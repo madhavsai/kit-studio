@@ -1,0 +1,37 @@
+{
+ "css": [
+  "Montserrat:wght@300;500"
+ ],
+ "mood": "calm",
+ "speed": 0.92,
+ "lines": [
+  "In eighteen sixty-five, it was a paper mill beside a river in Finland.",
+  "Later, the name was on rubber boots. Then on cables.",
+  "And then, on the phone in everybody's pocket.",
+  "At its peak, about four of every ten phones sold were Nokias.",
+  "In two thousand seven, a phone arrived with almost no buttons.",
+  "Six years later, Nokia agreed to sell its phone business."
+ ],
+ "fx": [
+  [
+   2,
+   "phone",
+   "pop"
+  ],
+  [
+   3,
+   "four",
+   "swell"
+  ],
+  [
+   4,
+   "buttons",
+   "hit"
+  ],
+  [
+   5,
+   "sell",
+   "drop"
+  ]
+ ]
+}

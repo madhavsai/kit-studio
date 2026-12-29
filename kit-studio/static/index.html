@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600;700;800&family=Anek+Devanagari:wght@400;600;700&family=Anek+Telugu:wght@400;600;700&family=Anek+Tamil:wght@400;600;700&family=Anek+Kannada:wght@400;600;700&family=Anek+Malayalam:wght@400;600;700&family=Anek+Bangla:wght@400;600;700&family=Anek+Gujarati:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Poppins:wght@800&family=Inter:wght@600&family=Playfair+Display:ital,wght@1,700&family=Bebas+Neue&family=Archivo+Black&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav id="rail" aria-label="Kit Studio">
+  <a class="name" href="#new">Kit Studio</a>
+  <a class="newkit" href="#new">New video</a>
+  <a class="go2" id="navStyles" href="#styles">Styles</a>
+  <a class="go2" href="/editor/">Edit my recording</a>
+  <h2>Projects</h2>
+  <div id="kits"></div>
+</nav>
+
+<main id="styles" hidden><iframe title="Video style library" data-src="/library/video%20generation/style-library/"></iframe></main>
+
+<main id="new" hidden>
+  <h1>What do you want to make?</h1>
+  <p class="lead">You'll see a written plan first. Nothing is made until you approve it.</p>
+  <form id="newForm">
+    <div class="choices" id="kind">
+      <label><input type="radio" name="kind" value="reel" checked><b>Reel or Short</b><span>Vertical, 15 seconds to 3 minutes</span></label>
+      <label><input type="radio" name="kind" value="youtube"><b>YouTube video</b><span>Widescreen, 1 to 20 minutes</span></label>
+      <label><input type="radio" name="kind" value="course"><b>Course</b><span>Modules of lessons, with reels to promote it</span></label>
+    </div>
+    <label class="field">What is it about?<textarea id="topic" rows="2" placeholder="For example: how a payment gateway keeps working when one bank is down"></textarea></label>
+    <details class="group" id="material"><summary>Use my own material</summary><div class="in">
+      <label class="drop" id="drop">
+        <input type="file" id="files" multiple accept=".pdf,.docx,.html,.htm,.txt,.md">
+        <b id="dropText">Drop a PDF, Word or HTML file here, or choose one</b>
+        <span id="dropList"></span>
+      </label>
+      <label class="field">Or paste text<textarea id="paste" rows="4"></textarea></label>
+      <div class="pair">
+        <label class="field">Only from page<input id="first" inputmode="numeric" placeholder="First"></label>
+        <label class="field">to page<input id="last" inputmode="numeric" placeholder="Last"></label>
+      </div></div></details>
+    <fieldset><legend>How much</legend><div id="amount"></div><p id="total" role="status"></p></fieldset>
+    <fieldset><legend>Look</legend><div id="newLook"></div></fieldset>
+    <fieldset><legend>Languages</legend><div class="chips" id="newLangs"></div></fieldset>
+    <div id="newMore"></div>
+    <div class="presets"><label>Preset <select id="preset"></select></label><button type="button" class="quiet" id="dropPreset" hidden>Delete preset</button>
+      <input id="presetName" placeholder="Name these settings" maxlength="40" aria-label="Name for a new preset"><button type="button" class="plain" id="savePreset">Save as preset</button></div>
+    <p class="err" id="newErr" role="alert"></p>
+    <button class="go" id="newGo">Plan the videos</button>
+  </form>
+</main>
+
+<main id="kit" hidden>
+  <header id="kitHead"><h1 id="kitTitle"></h1>
+    <div class="tabs" role="tablist"><a data-tab="plan">Plan</a><a data-tab="videos">Videos</a><a data-tab="settings">Settings</a><a data-tab="sell">Download all</a><a id="tutorLink" target="_blank">Live tutor</a>
+      <button class="quiet" id="deleteKit">Delete project</button></div>
+    <p class="busy" id="busy" hidden><i></i><span></span></p>
+    <p class="err" id="kitErr" role="alert"></p></header>
+
+  <section id="plan" hidden>
+    <div class="sheet">
+      <div class="reading"><label>Read in <select id="readIn"></select></label><span id="legend"></span></div>
+      <article id="doc"></article>
+      <form id="approve" hidden>
+        <h2>Make these videos</h2>
+        <div class="chips" id="langs"></div>
+        <label class="tick"><input type="checkbox" id="checkScript"> Let me read the script before the voice is recorded</label>
+        <button class="go" id="approveGo"></button>
+      </form>
+    </div>
+    <aside class="talk">
+      <div id="log" aria-live="polite"></div>
+      <form id="say">
+        <p id="target" hidden><span></span><button type="button" class="quiet" id="untarget">Whole plan instead</button></p>
+        <textarea id="sayText" rows="3" placeholder="Tell me what to change. For example: merge the first two videos" aria-label="What should change?"></textarea>
+        <div><button class="go small" id="sayGo">Change the plan</button><button type="button" class="quiet" id="undo">Undo last change</button></div>
+      </form>
+    </aside>
+  </section>
+
+  <section id="videos" hidden><div id="vlist"></div><div id="vview"></div></section>
+
+  <section id="settings" hidden><form id="setForm"></form></section>
+
+  <section id="sell" hidden>
+    <p class="lead">One zip with the finished videos and subtitles. Lessons also get slides, teacher notes and a quiz.</p>
+    <form id="sellForm">
+      <label class="field">Name on the files<input id="buyer" placeholder="Optional"></label>
+      <label class="field">Logo to add (PNG or JPG)<input type="file" id="logo" accept=".png,.jpg,.jpeg"></label>
+      <label class="field">Language<select id="sellLang"></select></label>
+      <button class="go" id="sellGo">Make the zip</button>
+    </form>
+    <div id="exports"></div>
+  </section>
+</main>
+<div id="toast" role="status"></div>
+<script src="options.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

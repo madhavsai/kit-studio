@@ -1,0 +1,43 @@
+{
+ "css": [
+  "EB Garamond:ital,wght@0,500;1,500"
+ ],
+ "mood": "calm",
+ "speed": 0.9,
+ "gap": 0.85,
+ "tail": 3,
+ "lines": [
+  "It is ten past four in the morning, and one window is lit.",
+  "She isn't famous. She packs boxes in a warehouse, from eight until six.",
+  "But this hour is hers.",
+  "On the first morning, she wrote one sentence, and crossed it out.",
+  "On the second morning, she wrote two, and kept one.",
+  "It is not a lot, one sentence.",
+  "But she came back. In the rain. With a cold. On the day her mother was in hospital.",
+  "By the end of the year, there were three hundred and sixty sentences. Some of them were good.",
+  "Nobody clapped. The bus came at seven, the same as always.",
+  "But on the bus, she was a person who was writing a book."
+ ],
+ "fx": [
+  [
+   0,
+   "lit",
+   "tick"
+  ],
+  [
+   3,
+   "crossed",
+   "marker"
+  ],
+  [
+   7,
+   "three",
+   "swell"
+  ],
+  [
+   9,
+   "book",
+   "title"
+  ]
+ ]
+}

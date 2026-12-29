@@ -1,0 +1,458 @@
+{
+ "tick": {
+  "lead": 0.0,
+  "bed": 3.0,
+  "takes": [
+   {
+    "file": "tick_1.wav",
+    "at": 0.0012,
+    "lufs": -22.27
+   },
+   {
+    "file": "tick_2.wav",
+    "at": 0.0012,
+    "lufs": -23.31
+   },
+   {
+    "file": "tick_3.wav",
+    "at": 0.0012,
+    "lufs": -20.81
+   }
+  ]
+ },
+ "tock": {
+  "lead": -0.04,
+  "bed": 8.0,
+  "takes": [
+   {
+    "file": "tock_1.wav",
+    "at": 0.0122,
+    "lufs": -13.88
+   },
+   {
+    "file": "tock_2.wav",
+    "at": 0.0122,
+    "lufs": -10.48
+   },
+   {
+    "file": "tock_3.wav",
+    "at": 0.0122,
+    "lufs": -13.91
+   }
+  ]
+ },
+ "hit": {
+  "lead": 0.0,
+  "bed": 7.5,
+  "takes": [
+   {
+    "file": "hit_1.wav",
+    "at": 0.0,
+    "lufs": -7.26
+   },
+   {
+    "file": "hit_2.wav",
+    "at": 0.0,
+    "lufs": -6.94
+   },
+   {
+    "file": "hit_3.wav",
+    "at": 0.0,
+    "lufs": -6.17
+   }
+  ]
+ },
+ "land": {
+  "lead": 0.03,
+  "bed": 8.0,
+  "takes": [
+   {
+    "file": "land_1.wav",
+    "at": 0.0012,
+    "lufs": -10.08
+   },
+   {
+    "file": "land_2.wav",
+    "at": 0.0012,
+    "lufs": -7.15
+   },
+   {
+    "file": "land_3.wav",
+    "at": 0.0012,
+    "lufs": -9.98
+   },
+   {
+    "file": "land_4.wav",
+    "at": 0.0012,
+    "lufs": -9.48
+   }
+  ]
+ },
+ "land.light": {
+  "lead": -0.06,
+  "bed": 3.0,
+  "takes": [
+   {
+    "file": "land-light_1.wav",
+    "at": 0.0012,
+    "lufs": -12.68
+   },
+   {
+    "file": "land-light_2.wav",
+    "at": 0.0012,
+    "lufs": -12.71
+   },
+   {
+    "file": "land-light_3.wav",
+    "at": 0.0012,
+    "lufs": -11.99
+   }
+  ]
+ },
+ "pop": {
+  "lead": 0.004,
+  "bed": 8.5,
+  "takes": [
+   {
+    "file": "pop_1.wav",
+    "at": 0.0025,
+    "lufs": -6.81
+   },
+   {
+    "file": "pop_2.wav",
+    "at": 0.0025,
+    "lufs": -6.8
+   },
+   {
+    "file": "pop_3.wav",
+    "at": 0.0025,
+    "lufs": -6.33
+   },
+   {
+    "file": "pop_4.wav",
+    "at": 0.0025,
+    "lufs": -6.55
+   }
+  ]
+ },
+ "whoosh.short": {
+  "lead": 0.037,
+  "bed": 9.0,
+  "takes": [
+   {
+    "file": "whoosh-short_1.wav",
+    "at": 0.1305,
+    "lufs": -7.05
+   },
+   {
+    "file": "whoosh-short_2.wav",
+    "at": 0.1475,
+    "lufs": -10.79
+   },
+   {
+    "file": "whoosh-short_3.wav",
+    "at": 0.1415,
+    "lufs": -8.58
+   }
+  ]
+ },
+ "whoosh.long": {
+  "lead": 0.003,
+  "bed": 8.5,
+  "takes": [
+   {
+    "file": "whoosh-long_1.wav",
+    "at": 0.1375,
+    "lufs": -8.67
+   },
+   {
+    "file": "whoosh-long_2.wav",
+    "at": 0.1695,
+    "lufs": -7.98
+   }
+  ]
+ },
+ "riser": {
+  "lead": -0.023,
+  "bed": 8.0,
+  "takes": [
+   {
+    "file": "riser_1.wav",
+    "at": 0.6965,
+    "lufs": -12.14
+   },
+   {
+    "file": "riser_2.wav",
+    "at": 0.7395,
+    "lufs": -11.42
+   }
+  ]
+ },
+ "swell": {
+  "lead": 0.042,
+  "bed": 9.5,
+  "takes": [
+   {
+    "file": "swell_1.wav",
+    "at": 0.5695,
+    "lufs": -8.37
+   },
+   {
+    "file": "swell_2.wav",
+    "at": 0.5475,
+    "lufs": -7.92
+   }
+  ]
+ },
+ "drop": {
+  "lead": 0.0,
+  "bed": 7.0,
+  "takes": [
+   {
+    "file": "drop_1.wav",
+    "at": 0.0,
+    "lufs": -7.69
+   },
+   {
+    "file": "drop_2.wav",
+    "at": 0.0,
+    "lufs": -8.68
+   }
+  ]
+ },
+ "click": {
+  "lead": -0.011,
+  "bed": 6.5,
+  "takes": [
+   {
+    "file": "click_1.wav",
+    "at": 0.004,
+    "lufs": -16.17
+   },
+   {
+    "file": "click_2.wav",
+    "at": 0.0042,
+    "lufs": -17.91
+   }
+  ]
+ },
+ "click.confirm": {
+  "lead": 0.0,
+  "bed": 8.5,
+  "takes": [
+   {
+    "file": "click-confirm_1.wav",
+    "at": 0.0035,
+    "lufs": -6.08
+   }
+  ]
+ },
+ "snap": {
+  "lead": 0.009,
+  "bed": 4.0,
+  "takes": [
+   {
+    "file": "snap_1.wav",
+    "at": 0.0005,
+    "lufs": -13.64
+   },
+   {
+    "file": "snap_2.wav",
+    "at": 0.0,
+    "lufs": -13.76
+   }
+  ]
+ },
+ "bell": {
+  "lead": -0.02,
+  "bed": 7.5,
+  "takes": [
+   {
+    "file": "bell_G4.wav",
+    "at": 0.0,
+    "lufs": -7.07
+   },
+   {
+    "file": "bell_A4.wav",
+    "at": 0.0,
+    "lufs": -8.06
+   },
+   {
+    "file": "bell_C5.wav",
+    "at": 0.0,
+    "lufs": -7.15
+   },
+   {
+    "file": "bell_D5.wav",
+    "at": 0.0,
+    "lufs": -7.56
+   },
+   {
+    "file": "bell_E5.wav",
+    "at": 0.0,
+    "lufs": -6.11
+   },
+   {
+    "file": "bell_G5.wav",
+    "at": 0.0,
+    "lufs": -7.11
+   },
+   {
+    "file": "bell_A5.wav",
+    "at": 0.0,
+    "lufs": -8.91
+   },
+   {
+    "file": "bell_C6.wav",
+    "at": 0.0,
+    "lufs": -6.85
+   },
+   {
+    "file": "bell_D6.wav",
+    "at": 0.0,
+    "lufs": -6.88
+   },
+   {
+    "file": "bell_E6.wav",
+    "at": 0.0,
+    "lufs": -5.75
+   }
+  ]
+ },
+ "stamp": {
+  "lead": -0.04,
+  "bed": 8.0,
+  "takes": [
+   {
+    "file": "stamp.wav",
+    "at": 0.0002,
+    "lufs": -11.75
+   }
+  ]
+ },
+ "coin": {
+  "lead": 0.0,
+  "bed": 7.5,
+  "takes": [
+   {
+    "file": "coin_1.wav",
+    "at": 0.0001,
+    "lufs": -9.18
+   },
+   {
+    "file": "coin_2.wav",
+    "at": 0.0001,
+    "lufs": -8.77
+   },
+   {
+    "file": "coin_3.wav",
+    "at": 0.0001,
+    "lufs": -8.75
+   }
+  ]
+ },
+ "marker": {
+  "lead": 0.0,
+  "bed": 4.0,
+  "takes": [
+   {
+    "file": "marker_ring.wav",
+    "at": 0.009,
+    "lufs": -8.91
+   },
+   {
+    "file": "marker_write.wav",
+    "at": 0.0689,
+    "lufs": -10.17
+   }
+  ]
+ },
+ "title": {
+  "lead": 0.06,
+  "bed": 8.0,
+  "takes": [
+   {
+    "file": "title.wav",
+    "at": 0.2368,
+    "lufs": -11.39
+   }
+  ]
+ },
+ "logo": {
+  "lead": 0.06,
+  "bed": 9.0,
+  "takes": [
+   {
+    "file": "logo.wav",
+    "at": 0.296,
+    "lufs": -12.22
+   }
+  ]
+ },
+ "key": {
+  "lead": 0.008,
+  "bed": 6.5,
+  "takes": [
+   {
+    "file": "key_1.wav",
+    "at": 0.0105,
+    "lufs": -15.36
+   },
+   {
+    "file": "key_2.wav",
+    "at": 0.009,
+    "lufs": -17.39
+   },
+   {
+    "file": "key_3.wav",
+    "at": 0.0085,
+    "lufs": -17.19
+   },
+   {
+    "file": "key_4.wav",
+    "at": 0.0095,
+    "lufs": -15.54
+   },
+   {
+    "file": "key_5.wav",
+    "at": 0.0088,
+    "lufs": -16.36
+   },
+   {
+    "file": "key_6.wav",
+    "at": 0.0095,
+    "lufs": -17.75
+   },
+   {
+    "file": "key_7.wav",
+    "at": 0.0088,
+    "lufs": -16.71
+   },
+   {
+    "file": "key_8.wav",
+    "at": 0.0095,
+    "lufs": -15.98
+   },
+   {
+    "file": "key_9.wav",
+    "at": 0.0082,
+    "lufs": -15.91
+   },
+   {
+    "file": "key_10.wav",
+    "at": 0.0098,
+    "lufs": -16.69
+   },
+   {
+    "file": "key_11.wav",
+    "at": 0.0095,
+    "lufs": -15.62
+   },
+   {
+    "file": "key_12.wav",
+    "at": 0.0092,
+    "lufs": -15.83
+   }
+  ]
+ }
+}

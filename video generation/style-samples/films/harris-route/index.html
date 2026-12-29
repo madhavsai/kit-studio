@@ -1,0 +1,39 @@
+<!doctype html><meta charset=utf-8><title>Map story</title><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@700&family=Inter:wght@600;800&display=block"><style>body{margin:0;background:#000;overflow:hidden}</style><script type=importmap>{"imports":{"three":"/three/three.module.js"}}</script><script type=module>
+import {T,L,W,H,TAU,at,c,G,txt,circ,trace,curve,grain,vignette,scene,go,paint,paper,three,R,io,io5,out,clamp,lerp} from "/kit.js";
+const land=await (await fetch("/land.json")).json(),polys=land.features.flatMap(f=>f.geometry.type=="Polygon"?[f.geometry.coordinates]:f.geometry.coordinates),D=Math.PI/180;
+const NY=[-73.8,40.6],TK=[139.8,35.7];
+const v=([a,b])=>[Math.cos(b*D)*Math.cos(a*D),Math.sin(b*D),-Math.cos(b*D)*Math.sin(a*D)],A=v(NY),B=v(TK),om=Math.acos(A[0]*B[0]+A[1]*B[1]+A[2]*B[2]);
+const gc=Array.from({length:121},(_,i)=>{const k=i/120,p=Math.sin((1-k)*om)/Math.sin(om),q=Math.sin(k*om)/Math.sin(om);return A.map((x,n)=>x*p+B[n]*q)}),ll=gc.map(p=>[Math.atan2(-p[2],p[0])/D,Math.asin(p[1])/D]);
+/* the printed map, centred on the Pacific, 90N to 60S */
+const tex=(w,h,f)=>paint(w,h,g=>{g.drawImage(paper(w,h,"#1d3a47",4),0,0);g.strokeStyle="rgba(230,240,230,.13)";g.lineWidth=2;for(let i=0;i<=24;i++){g.beginPath();g.moveTo(i*w/24,0);g.lineTo(i*w/24,h);g.stroke()}for(let i=0;i<=12;i++){g.beginPath();g.moveTo(0,i*h/12);g.lineTo(w,i*h/12);g.stroke()}for(const o of[-360,0,360]){g.beginPath();for(const r of polys)for(const ring of r)ring.forEach((q,i)=>{const p=f([q[0]+o,q[1]]);i?g.lineTo(...p):g.moveTo(...p)});g.fillStyle="#d9c79c";g.fill("evenodd");g.strokeStyle="#7d6a42";g.lineWidth=2.5;g.stroke()}});
+const mer=b=>Math.log(Math.tan(Math.PI/4+clamp(b,-80,80)*D/2)),MW=3400,MH=2300,FM=([a,b])=>[((a+360+20)%360)/360*MW,MH*.62-mer(b)*MW/TAU];
+const flat=paint(MW,MH,g=>{const F=([a,b])=>[(a+20)/360*MW,MH*.62-mer(b)*MW/TAU];g.drawImage(tex(MW,MH,F),0,0)});
+const globeT=tex(4096,2048,([a,b])=>[(a+180)/360*4096,(90-b)/180*2048]);
+const X=await three({fov:32,alpha:true,exposure:1.25}),{THREE}=X;const map=new THREE.CanvasTexture(globeT);map.colorSpace=THREE.SRGBColorSpace;map.anisotropy=8;
+const ball=X.add(new THREE.SphereGeometry(2,96,64),new THREE.MeshStandardMaterial({map,roughness:.9}));ball.receiveShadow=false;X.s.add(new THREE.HemisphereLight("#ffffff","#223344",1.5));const sun=new THREE.DirectionalLight("#fff0d8",2.6);X.s.add(sun);
+const string=(k,col,r=.017)=>{const m=X.add(new THREE.BufferGeometry(),new THREE.MeshStandardMaterial({color:col,emissive:col,emissiveIntensity:.55,roughness:.6}));m.castShadow=false;return m},line=string(1,"#ff4b2b");
+const pins=[A,B].map(p=>{const m=X.add(new THREE.SphereGeometry(.045,24,16),new THREE.MeshStandardMaterial({color:"#ffd23f",emissive:"#ffb700",emissiveIntensity:.5}),...p.map(x=>x*2.02));return m});
+function tag(s,x,y,k,col="#ffd23f",sz=58){txt(s,x,y,{size:sz,font:"Bebas Neue",w:400,col,a:k,stroke:9,sc:"rgba(8,18,24,.85)",sp:2})}
+const hand=(s,x,y,k,r=-.05,sz=64)=>G(x,y,()=>{c.save();c.beginPath();c.rect(-700,-100,1400*clamp(k),200);c.clip();txt(s,0,0,{size:sz,font:"Caveat",stroke:8,sc:"rgba(8,18,24,.7)"});c.restore()},{r});
+const st=[0,L[3].s-.25];
+go(['400 40px "Bebas Neue"','700 40px "Caveat"'],t=>{c.fillStyle="#0b161c";c.fillRect(0,0,W,H);const p=FM(NY),q=FM(TK);
+ if(t<st[1]){const k0=io(t/3.6),k1=io((t-L[1].s)/2.5),k2=io((t-at(2,"stretches"))/2.2);const z=lerp(lerp(2.0,1.15,k0),lerp(1.12,.86,k2),k1),cx=lerp(lerp(p[0]-60,(p[0]+q[0])/2,k0),(p[0]+q[0])/2,k1),cy=lerp(lerp(p[1],1130,k0),lerp(1120,1000,k2),k1);
+  c.save();c.translate(W/2,H/2);c.rotate(lerp(-.05,0,k1));c.scale(z,z);c.translate(-cx,-cy);c.drawImage(flat,0,0);
+  if(k2>0){const y0=FM([0,58])[1],y1=FM([0,78])[1];c.fillStyle=`rgba(255,75,43,${.30*k2})`;c.fillRect(0,y1-60,MW,y0-y1+60);for(let i=0;i<9;i++){const x=900+i*230,a=FM([0,66])[1],l=90*k2+12*Math.sin(t*3+i);c.strokeStyle="#fff";c.lineWidth=7;c.beginPath();c.moveTo(x-l,a);c.lineTo(x+l,a);[-1,1].forEach(s=>{c.moveTo(x+s*(l-20),a-18);c.lineTo(x+s*l,a);c.lineTo(x+s*(l-20),a+18)});c.stroke()}}
+  if(t>=L[1].s)trace([p,q],io((t-at(1,"straight"))/1.6),"#ffd23f",11,{dash:[30,20]});
+  [[p,"NEW YORK",0,"new"],[q,"TOKYO",0,"tokyo"]].forEach(([a,s,i,w])=>{const k=R(t,at(i,w)-.05,.35);circ(...a,17*k,"#ff4b2b","#fff",6);tag(s,a[0],a[1]-44,k)});c.restore();
+  if(t<L[1].s){hand("why ALASKA?",W/2-60,250,R(t,at(0,"alaska")-.1,.6),-.06,120)}
+  if(t>=L[2].s)G(W/2,H-150,()=>{txt("A FLAT MAP IS A LIE",0,0,{size:150,font:"Bebas Neue",w:400,col:"#fff",stroke:16,sc:"rgba(8,18,24,.8)",a:R(t,at(2,"flat")-.05,.25)})},{s:1+.10*(1-R(t,at(2,"lie"),.35))});
+  if(t>=L[1].s&&t<L[2].s)hand("looks right...",W/2,860,R(t,at(1,"california"),.6),-.03,86);
+  const o=clamp((t-st[1]+.3)/.3);if(o>0){c.fillStyle=`rgba(11,22,28,${o})`;c.fillRect(0,0,W,H)}
+ }else{const u=t-st[1],k=io5((t-at(4,"string"))/4.2),sp=lerp(-60,-150,io((t-st[1])/3.2)),la=lerp(20,58,io((t-L[4].s+.6)/2.6)),d=lerp(12,7.7,io(u/2.6))+.9*io((t-L[5].s)/2),e=[Math.cos(la*D)*Math.cos(sp*D),Math.sin(la*D),-Math.cos(la*D)*Math.sin(sp*D)];
+  for(let i=0;i<150;i++){const x=(i*811.7)%W,y=(i*397.3)%H;circ(x,y,1+(i%3)*.6,`rgba(255,255,255,${.15+.25*(i%4)/4})`)}
+  const h=c.createRadialGradient(W/2,H/2,300,W/2,H/2,760);h.addColorStop(0,"rgba(90,170,190,.42)");h.addColorStop(1,"rgba(90,170,190,0)");c.fillStyle=h;c.fillRect(0,0,W,H);
+  X.look(e.map(x=>x*d),[0,0,0]);sun.position.set(e[0]*6+2,e[1]*6+4,e[2]*6+2);const n=Math.max(2,Math.round(120*k)),pts=gc.slice(0,n+1).map((q,i)=>new THREE.Vector3(...q.map(x=>x*(2.02+.05*Math.sin(i/120*Math.PI)))));line.geometry.dispose();line.visible=k>0;line.geometry=new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),n*2,.02,8);X.draw();
+  const a=X.pt(A.map(x=>x*2.05)),b=X.pt(B.map(x=>x*2.05)),vis=P=>P[0]*e[0]+P[1]*e[1]+P[2]*e[2]>.18;if(vis(A))tag("NEW YORK",a[0]+20,a[1]+80,R(u,.5));if(vis(B))tag("TOKYO",b[0],b[1]+80,R(u,1));
+  if(t<L[4].s)hand("pull a string tight",350,200,R(t,at(3,"pull")-.1,.7),.05,88);
+  [["CANADA",[-100,60],"canada"],["ALASKA",[-152,64],"alaska"],["JAPAN",[139,43],"japan"]].forEach(([s,g,w])=>{const k=R(t,at(4,w)-.1,.4);if(k>0&&vis(v(g))){const m=X.pt(v(g).map(x=>x*2.04));tag(s,m[0],m[1]+(s=="CANADA"?70:s=="ALASKA"?80:-60),k,"#fff",50)}});
+  if(t>=L[5].s)txt("THE SHORTEST WAY",W/2,H-70,{size:150,font:"Bebas Neue",w:400,stroke:16,sc:"rgba(8,18,24,.85)",a:R(t,at(5,"shortest")-.1,.3)});
+  const o=1-clamp(u/.3);if(o>0){c.fillStyle=`rgba(11,22,28,${o})`;c.fillRect(0,0,W,H)}}
+ grain(t,.10);vignette(.5)});
+</script>

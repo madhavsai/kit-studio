@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+kit-studio/data/
+video generation/editor/data/
+video generation/style-samples/cache/
+video generation/style-samples/films/*/mix.wav
+node_modules/
+*.log

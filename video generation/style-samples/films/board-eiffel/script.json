@@ -1,0 +1,55 @@
+{
+ "name": "MagnatesMedia-style evidence board",
+ "mood": "driving",
+ "volume": "quiet",
+ "lines": [
+  "In 1925, one man sold the Eiffel Tower. He did not own it.",
+  "Victor Lustig read in a newspaper that the tower was costing Paris a fortune to repair.",
+  "So he printed fake government letters, and invited scrap metal dealers to a luxury hotel.",
+  "The tower will be sold for scrap, he said. Keep it secret.",
+  "One dealer, André Poisson, paid. Lustig took the cash, and ran to Austria.",
+  "Poisson was too embarrassed to call the police. So Lustig came back, and tried to sell it again."
+ ],
+ "fx": [
+  [
+   0,
+   "sold",
+   "stamp"
+  ],
+  [
+   1,
+   "newspaper",
+   "snap"
+  ],
+  [
+   2,
+   "letters",
+   "land"
+  ],
+  [
+   2,
+   "dealers",
+   "snap"
+  ],
+  [
+   3,
+   "secret",
+   "stamp"
+  ],
+  [
+   4,
+   "paid",
+   "coin"
+  ],
+  [
+   4,
+   "ran",
+   "whoosh.short"
+  ],
+  [
+   5,
+   "again",
+   "hit"
+  ]
+ ]
+}

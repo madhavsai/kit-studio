@@ -1,0 +1,75 @@
+{
+ "css": [
+  "Anton"
+ ],
+ "mood": "driving",
+ "volume": "quiet",
+ "speed": 0.98,
+ "gap": 0.65,
+ "tail": 2.6,
+ "lines": [
+  "For one summer, everybody was in the same room.",
+  "It was an app where you could only talk. No photos. No typing. Just voices.",
+  "You needed an invitation. So everybody wanted one.",
+  "In March, it had one thousand users. By August, ten million.",
+  "Investors queued. One of them offered four billion dollars. The founders said no.",
+  "Then the parks opened again.",
+  "People went outside. They saw their friends. They forgot to come back.",
+  "The rooms got smaller. Fifty people. Twelve. Two.",
+  "The big companies copied the idea in a weekend. Then even they got bored.",
+  "Nothing had gone wrong. No scandal. No crash. Just silence.",
+  "It was never really an app. It was one lonely summer."
+ ],
+ "fx": [
+  [
+   0,
+   "everybody",
+   "land"
+  ],
+  [
+   2,
+   "invitation",
+   "pop"
+  ],
+  [
+   3,
+   "million",
+   "hit"
+  ],
+  [
+   4,
+   "no",
+   "stamp"
+  ],
+  [
+   5,
+   "opened",
+   "whoosh.long"
+  ],
+  [
+   7,
+   "fifty",
+   "tick"
+  ],
+  [
+   7,
+   "twelve",
+   "tick"
+  ],
+  [
+   7,
+   "two",
+   "tick"
+  ],
+  [
+   9,
+   "silence",
+   "drop"
+  ],
+  [
+   10,
+   "lonely",
+   "title"
+  ]
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "name": "Kurzgesagt-style flat science",
+ "mood": "warm",
+ "lines": [
+  "Drop an ant from an aeroplane, and it will probably just walk away.",
+  "Every falling thing is pulled down by its weight, and pushed back by the air.",
+  "Make an animal ten times longer, and its skin grows a hundred times. But its weight grows a thousand times.",
+  "So big animals have too much weight, and not enough skin to catch the air.",
+  "A mouse gets a bump. A human breaks. A horse, sadly, splashes.",
+  "And the ant? It drifts down like a tiny parachute, and gets on with its day."
+ ],
+ "fx": [
+  [
+   0,
+   "drop",
+   "whoosh.long"
+  ],
+  [
+   1,
+   "weight",
+   "pop"
+  ],
+  [
+   1,
+   "air",
+   "pop"
+  ],
+  [
+   2,
+   "ten",
+   "pop"
+  ],
+  [
+   2,
+   "hundred",
+   "pop"
+  ],
+  [
+   2,
+   "thousand",
+   "land"
+  ],
+  [
+   4,
+   "bump",
+   "land.light"
+  ],
+  [
+   4,
+   "breaks",
+   "land"
+  ],
+  [
+   4,
+   "splashes",
+   "hit"
+  ],
+  [
+   5,
+   "parachute",
+   "swell"
+  ]
+ ]
+}

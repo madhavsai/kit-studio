@@ -1,0 +1,42 @@
+{
+ "css": [
+  "Patrick Hand"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "volume": "quiet",
+ "lines": [
+  "When someone says they are five minutes away, they are looking for their keys.",
+  "Two minutes away means they are in the shower.",
+  "I'm just parking means they have found one shoe.",
+  "And I'm here? That means they have left the house.",
+  "So the closer they say they are, the longer you should wait."
+ ],
+ "fx": [
+  [
+   0,
+   "five",
+   "marker"
+  ],
+  [
+   1,
+   "two",
+   "marker"
+  ],
+  [
+   2,
+   "parking",
+   "marker"
+  ],
+  [
+   3,
+   "here",
+   "marker"
+  ],
+  [
+   4,
+   "longer",
+   "swell"
+  ]
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "o-madhubani": {
+  "css": [
+   "Yatra One"
+  ],
+  "mood": "warm",
+  "speed": 0.92,
+  "gap": 1.3,
+  "tail": 2.5,
+  "lines": [
+   "A small fish lived in a small pond.",
+   "Every night, her grandmother drew a river for her, line by line, so she would not forget it.",
+   "One year the rains came, and the pond spilled over its edge.",
+   "The small fish went with the water.",
+   "In the first pond, the lotus said: stay. It is quiet here.",
+   "In the second pond, the peacock said: stay. I will dance for you.",
+   "In the third pond, the moon said: stay. I come here every night.",
+   "Each time, the small fish said thank you, and kept going.",
+   "Then one morning, the water had no other side.",
+   "There were hundreds of fish, and they looked just the way her grandmother had drawn them.",
+   "She had never seen the river before. But she knew every line of it."
+  ],
+  "fx": [
+   [
+    1,
+    "line",
+    "marker"
+   ],
+   [
+    2,
+    "spilled",
+    "whoosh.long"
+   ],
+   [
+    4,
+    "stay",
+    "pop"
+   ],
+   [
+    5,
+    "stay",
+    "pop"
+   ],
+   [
+    6,
+    "stay",
+    "pop"
+   ],
+   [
+    8,
+    "no",
+    "swell"
+   ],
+   [
+    10,
+    "line",
+    "title"
+   ]
+  ]
+ },
+ "o-warli": {
+  "css": [
+   "Kalam:wght@700"
+  ],
+  "mood": "warm",
+  "speed": 0.92,
+  "gap": 1.65,
+  "tail": 2.5,
+  "lines": [
+   "In this village, a house takes one day.",
+   "At sunrise, one family stands on empty ground. All they have is a rope.",
+   "Then ten people come, carrying wood.",
+   "Ten more come with mud, mixed with straw.",
+   "Ten more bring grass for the roof.",
+   "The children carry water, and spill half of it.",
+   "Nobody is paid. Everybody is fed.",
+   "By noon, there are walls. Before the cows come home, there is a roof.",
+   "At sunset, there is a house where there was no house.",
+   "But nobody goes home. The drum starts, and they dance around it, hand in hand.",
+   "Next month, another family will need a house. And they already know who will come."
+  ],
+  "fx": [
+   [
+    1,
+    "rope",
+    "tick"
+   ],
+   [
+    2,
+    "wood",
+    "land.light"
+   ],
+   [
+    3,
+    "mud",
+    "land.light"
+   ],
+   [
+    4,
+    "grass",
+    "land.light"
+   ],
+   [
+    5,
+    "spill",
+    "drop"
+   ],
+   [
+    7,
+    "walls",
+    "land"
+   ],
+   [
+    7,
+    "roof",
+    "land"
+   ],
+   [
+    9,
+    "drum",
+    "hit"
+   ],
+   [
+    10,
+    "come",
+    "title"
+   ]
+  ]
+ },
+ "o-indian-miniature": {
+  "css": [
+   "Cormorant Garamond:ital,wght@0,600;1,600"
+  ],
+  "mood": "calm",
+  "speed": 0.92,
+  "gap": 1.6,
+  "tail": 2.5,
+  "lines": [
+   "There was once a king who could not sleep.",
+   "On the first night, he counted his gold. He was still counting at sunrise.",
+   "On the second night, he counted his elephants. Then he worried about who would feed them.",
+   "On the third night, he counted his enemies. That did not help at all.",
+   "On the fourth night, he gave up, and walked out into the garden.",
+   "There, under a tree, he heard a terrible sound. It was the gardener, snoring.",
+   "The king woke him. What is your secret? What do you count?",
+   "Count? said the gardener. I planted a tree today. It is in the ground. What is there to count?",
+   "The king lay down beside him in the grass.",
+   "In the morning, the whole palace went looking for the king. They found him by the snoring."
+  ],
+  "fx": [
+   [
+    1,
+    "gold",
+    "coin"
+   ],
+   [
+    2,
+    "elephants",
+    "land"
+   ],
+   [
+    3,
+    "enemies",
+    "hit"
+   ],
+   [
+    5,
+    "terrible",
+    "drop"
+   ],
+   [
+    9,
+    "snoring",
+    "title"
+   ]
+  ]
+ },
+ "o-realistic-3d-rally": {
+  "css": [
+   "Barlow Condensed:wght@600;700"
+  ],
+  "mood": "driving",
+  "speed": 0.96,
+  "gap": 2.1,
+  "tail": 3,
+  "lines": [
+   "The mountain road closes in one minute.",
+   "There is one lake, one forest, and one bridge between this car and the gate.",
+   "Behind it, the snow has already started.",
+   "First, the lake. Ice doesn't forgive a hard turn. So the driver turns early, and softly.",
+   "Then the forest. The low sun goes out behind the trees, and the headlights come on.",
+   "Thirty seconds.",
+   "The bridge is one car wide, and a long way down.",
+   "Ten seconds. The gate is already closing.",
+   "Nobody speaks.",
+   "And then, it's behind them.",
+   "The road is closed. And they are on the right side of it."
+  ],
+  "fx": [
+   [
+    0,
+    "closes",
+    "title"
+   ],
+   [
+    3,
+    "ice",
+    "whoosh.long"
+   ],
+   [
+    4,
+    "headlights",
+    "tick"
+   ],
+   [
+    5,
+    "thirty",
+    "hit"
+   ],
+   [
+    6,
+    "bridge",
+    "whoosh.short"
+   ],
+   [
+    7,
+    "gate",
+    "riser"
+   ],
+   [
+    9,
+    "behind",
+    "hit"
+   ]
+  ]
+ }
+}

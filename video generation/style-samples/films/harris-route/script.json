@@ -1,0 +1,54 @@
+{
+ "name": "Johnny Harris-style map story",
+ "mood": "focus",
+ "lines": [
+  "You're flying from New York to Tokyo. So why is your plane over Alaska?",
+  "On a flat map, the straight line crosses California and the Pacific.",
+  "But a flat map is a lie. It stretches everything near the poles.",
+  "Put the same two cities on a globe, and pull a string tight between them.",
+  "The string goes north. Over Canada, past Alaska, and down to Japan.",
+  "It looks like a detour. It is the shortest way there."
+ ],
+ "fx": [
+  [
+   0,
+   "new",
+   "tick"
+  ],
+  [
+   0,
+   "tokyo",
+   "tick"
+  ],
+  [
+   1,
+   "straight",
+   "marker"
+  ],
+  [
+   2,
+   "lie",
+   "hit"
+  ],
+  [
+   3,
+   "globe",
+   "whoosh.long"
+  ],
+  [
+   3,
+   "pull",
+   "riser"
+  ],
+  [
+   4,
+   "north",
+   "marker"
+  ],
+  [
+   5,
+   "shortest",
+   "title"
+  ]
+ ]
+}

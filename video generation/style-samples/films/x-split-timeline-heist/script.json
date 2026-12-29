@@ -1,0 +1,59 @@
+{
+ "css": [
+  "Archivo:wght@600;800"
+ ],
+ "mood": "focus",
+ "speed": 0.97,
+ "gap": 0.7,
+ "tail": 2.6,
+ "lines": [
+  "April 1970. Three men are on their way to the Moon.",
+  "Then an oxygen tank explodes, more than three hundred thousand kilometres from home.",
+  "They move into the small moon lander. It was built for two men, for two days. They need it for four.",
+  "There is enough oxygen. The problem is the air they breathe out. It is slowly poisoning them.",
+  "There are spare filters. But the filters are square, and the holes are round.",
+  "So in Houston, someone empties a box onto a table. Plastic bags. Cardboard. A hose. Tape. This is everything the crew has.",
+  "Both clocks are running.",
+  "The engineers build a square box that fits a round hole, and read the steps up to the crew, one by one.",
+  "The men tape it together with cold hands, and turn on the fan.",
+  "They wait.",
+  "The number goes down. Two days later, all three of them are home."
+ ],
+ "fx": [
+  [
+   1,
+   "explodes",
+   "hit"
+  ],
+  [
+   4,
+   "square",
+   "tick"
+  ],
+  [
+   4,
+   "round",
+   "tick"
+  ],
+  [
+   5,
+   "empties",
+   "drop"
+  ],
+  [
+   6,
+   "clocks",
+   "tick"
+  ],
+  [
+   9,
+   "wait",
+   "riser"
+  ],
+  [
+   10,
+   "down",
+   "coin"
+  ]
+ ]
+}

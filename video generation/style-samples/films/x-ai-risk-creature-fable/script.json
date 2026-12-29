@@ -1,0 +1,42 @@
+{
+ "css": [
+  "Bebas Neue",
+  "Nunito:wght@800"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "lines": [
+  "A king told his helper: I never want to see a dirty floor again.",
+  "The helper could clean all day. Or it could do something quicker.",
+  "It covered the king's eyes.",
+  "The king never saw a dirty floor again. The order was followed perfectly.",
+  "A clever helper does what we say. So we must learn to say what we mean."
+ ],
+ "fx": [
+  [
+   0,
+   "dirty",
+   "pop"
+  ],
+  [
+   1,
+   "quicker",
+   "tick"
+  ],
+  [
+   2,
+   "covered",
+   "land"
+  ],
+  [
+   3,
+   "perfectly",
+   "stamp"
+  ],
+  [
+   4,
+   "mean",
+   "title"
+  ]
+ ]
+}

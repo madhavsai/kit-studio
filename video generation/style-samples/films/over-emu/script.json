@@ -1,0 +1,65 @@
+{
+ "name": "OverSimplified-style comedy history",
+ "mood": "upbeat",
+ "speed": 1.02,
+ "lines": [
+  "In 1932, Australia declared war. On birds.",
+  "Around twenty thousand emus had marched into the wheat farms, and they were hungry.",
+  "So the army sent Major Meredith, two machine guns, and ten thousand rounds.",
+  "The emus did not line up. They split into small groups, and ran.",
+  "One gun was mounted on a truck. The truck could not keep up.",
+  "After about a month, the army went home. Final score. Emus, one. Army, zero."
+ ],
+ "fx": [
+  [
+   0,
+   "birds",
+   "hit"
+  ],
+  [
+   1,
+   "marched",
+   "tick"
+  ],
+  [
+   2,
+   "meredith",
+   "pop"
+  ],
+  [
+   2,
+   "two",
+   "pop"
+  ],
+  [
+   2,
+   "ten",
+   "pop"
+  ],
+  [
+   3,
+   "ran",
+   "whoosh.short"
+  ],
+  [
+   4,
+   "truck",
+   "land"
+  ],
+  [
+   5,
+   "final",
+   "riser"
+  ],
+  [
+   5,
+   "one",
+   "bell"
+  ],
+  [
+   5,
+   "zero",
+   "drop"
+  ]
+ ]
+}

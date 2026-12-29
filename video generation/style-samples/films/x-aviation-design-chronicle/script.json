@@ -1,0 +1,58 @@
+{
+ "css": [
+  "Archivo:wght@500;800"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.7,
+ "tail": 2.6,
+ "lines": [
+  "Look at the front of a 747. Why does it have a hump?",
+  "In the nineteen sixties, everyone thought the future was supersonic. Big slow planes would soon be out of work.",
+  "So the engineers planned a second life. When the passengers left, this plane would carry cargo.",
+  "Cargo is easiest to load through the front. So the whole nose had to swing open.",
+  "But the pilots were sitting in the nose.",
+  "So they moved the pilots upstairs, above the door.",
+  "A small bump makes a lot of drag. So they stretched it back, smooth and long. That is the hump.",
+  "There was some space left behind the pilots. The airlines put a bar in it.",
+  "The supersonic future never really came. The temporary plane was built for more than fifty years.",
+  "The most famous shape in the sky was made for boxes."
+ ],
+ "fx": [
+  [
+   0,
+   "hump",
+   "pop"
+  ],
+  [
+   1,
+   "supersonic",
+   "whoosh.long"
+  ],
+  [
+   3,
+   "open",
+   "whoosh.short"
+  ],
+  [
+   4,
+   "pilots",
+   "tick"
+  ],
+  [
+   5,
+   "upstairs",
+   "pop"
+  ],
+  [
+   6,
+   "stretched",
+   "whoosh.long"
+  ],
+  [
+   9,
+   "boxes",
+   "title"
+  ]
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "css": [
+  "Anton",
+  "Barlow Condensed:wght@600;700"
+ ],
+ "mood": "driving",
+ "volume": "quiet",
+ "lines": [
+  "This is all the water on Earth.",
+  "Ninety-seven percent is salty. You can't drink it.",
+  "Three percent is fresh. But most of that is ice.",
+  "What's left, in rivers, lakes and the ground, is less than one percent.",
+  "That thin line is everyone's water."
+ ],
+ "fx": [
+  [
+   1,
+   "ninety",
+   "land"
+  ],
+  [
+   2,
+   "three",
+   "land"
+  ],
+  [
+   2,
+   "ice",
+   "pop"
+  ],
+  [
+   3,
+   "less",
+   "hit"
+  ],
+  [
+   4,
+   "thin",
+   "riser"
+  ]
+ ]
+}

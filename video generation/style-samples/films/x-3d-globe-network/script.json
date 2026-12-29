@@ -1,0 +1,73 @@
+{
+ "css": [
+  "Archivo:wght@500;700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.75,
+ "tail": 2.6,
+ "lines": [
+  "You press Enter in Pune.",
+  "Your question becomes light, and leaves through a thread of glass about as thin as a hair.",
+  "In Mumbai, it goes under the sea.",
+  "The cable lies on the ocean floor, in the dark, about as thick as a garden hose.",
+  "Inside it, light travels two hundred thousand kilometres in one second. Even so, it gets weak.",
+  "So about every eighty kilometres, a small machine makes it bright again.",
+  "Past Arabia. Up the Red Sea. Under the Mediterranean.",
+  "Often, the answer is waiting in India. This time, it's on a computer in Europe.",
+  "There and back is about twenty thousand kilometres. It takes about a tenth of a second.",
+  "You haven't even taken your finger off the key."
+ ],
+ "fx": [
+  [
+   0,
+   "enter",
+   "land"
+  ],
+  [
+   1,
+   "light",
+   "whoosh.short"
+  ],
+  [
+   2,
+   "under",
+   "drop"
+  ],
+  [
+   5,
+   "bright",
+   "pop"
+  ],
+  [
+   6,
+   "arabia",
+   "tick"
+  ],
+  [
+   6,
+   "red",
+   "tick"
+  ],
+  [
+   6,
+   "mediterranean",
+   "tick"
+  ],
+  [
+   7,
+   "computer",
+   "coin"
+  ],
+  [
+   8,
+   "back",
+   "whoosh.long"
+  ],
+  [
+   9,
+   "finger",
+   "tick"
+  ]
+ ]
+}

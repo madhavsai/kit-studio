@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reel Factory</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Bebas+Neue&family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600&family=Montserrat:wght@700;800;900&family=Oswald:wght@500;700&family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="editor.css">
+<script src="composition.js"></script>
+</head>
+<body class="simple">
+<header class="top">
+  <div class="brand"><a href="/" id="back">Kit Studio</a> Edit my recording</div>
+  <div class="proj">
+    <select id="projSel" title="Project"></select>
+    <input id="newName" placeholder="new project name" maxlength="60">
+    <select id="newFormat" title="Format for the new project"><option value="reel">Reel 9:16</option><option value="youtube">YouTube 16:9</option><option value="square">Square 1:1</option></select>
+    <button id="newBtn" class="ghost">New</button>
+    <span id="saveState" class="muted"></span>
+    <span id="notice" class="notice" role="status"></span>
+  </div>
+  <div class="exp">
+    <span id="expState" class="muted"></span>
+    <button id="modeBtn" class="ghost">Show timeline</button>
+    <button id="exportBtn" class="primary">Export MP4</button>
+  </div>
+</header>
+
+<main class="work">
+  <aside class="left">
+    <nav class="tabs"><button data-tab="style" class="on">Style</button><button data-tab="factory">Factory</button><button data-tab="exports">Exports</button></nav>
+    <section class="pane" data-pane="style">
+      <h3>Format</h3>
+      <select id="formatSel" style="width:100%"><option value="reel">Reel / Short 9:16 (1080×1920)</option><option value="youtube">YouTube long-form 16:9 (1920×1080)</option><option value="square">Square 1:1 (1080×1080)</option></select>
+      <h3>Caption style <small>click one, then fine-tune</small></h3>
+      <div id="presets" class="presets"></div>
+      <label class="row"><input type="checkbox" id="capOn" checked> Show captions</label>
+      <div id="controls" class="controls"></div>
+    </section>
+    <section class="pane" data-pane="factory" hidden>
+      <p class="muted small">Every tool from the reels and repos you saved, placed at the step where it fits.
+        <b>Built-in</b> works here now · <b>local</b> runs on your PC · <b>skill</b> = Claude Code skill: install once,
+        then drop what it makes into the media bin.</p>
+      <div id="factory"></div>
+    </section>
+    <section class="pane" data-pane="exports" hidden>
+      <div id="exports"></div>
+    </section>
+  </aside>
+
+  <section class="center">
+    <div class="stage-wrap" id="stageWrap">
+      <div class="stage" id="stage">
+        <div class="layer" id="mainLayer"></div>
+        <div class="layer" id="brollLayer"></div>
+        <div class="ov-root" id="ovRoot"></div>
+        <div class="empty-hint" id="emptyHint">Drop your recording anywhere on this page.<br>Then say below what to change.</div>
+      </div>
+    </div>
+    <div class="transport">
+      <button id="playBtn" class="primary round" title="Play / pause (Space)">&#9654;</button>
+      <span id="tc" class="tc">0:00.0 / 0:00.0</span>
+      <button id="splitBtn" class="ghost" title="Split selected clip at playhead (S)">Split</button>
+      <button id="delBtn" class="ghost" title="Delete selected (Del)">Delete</button>
+      <button id="addText" class="ghost" title="Add a hook / title at the playhead">+ Text</button>
+      <button id="undoBtn" class="ghost" title="Undo the last change (Ctrl+Z)" disabled>Undo</button>
+      <label class="muted small" title="Zooms the timeline only, not the video">Timeline zoom <input type="range" id="zoom" min="1" max="240" value="60"></label>
+    </div>
+    <div class="agent" id="agent">
+      <div class="agent-title">Say what to change <span>you'll see it before it's applied</span></div>
+      <div class="agent-log" id="agentLog"></div>
+      <form class="agent-bar" id="agentForm">
+        <input id="agentIn" autocomplete="off" maxlength="2000"
+          placeholder="For example: cut the pauses, add calm music, make the captions yellow">
+        <button class="primary" id="agentSend">Send</button>
+      </form>
+      <div class="ideas" id="ideas"><button data-idea="Cut the pauses and the filler words">Clean it up</button><button data-idea="Add a hook at the start in big text">Hook</button><button data-idea="Make the captions bigger and yellow">Captions</button><button data-idea="Add calm music, quiet">Music</button><button data-idea="Add sound effects on the most important words">Sound effects</button><button data-idea="Add a voice-over at the start that says: ">Voice-over</button><button data-idea="Make a thumbnail with 3 big words">Thumbnail</button></div>
+    </div>
+  </section>
+
+  <aside class="right">
+    <h3>Media <small>drag files anywhere on the page</small></h3>
+    <label class="drop" id="dropZone">Drop video, image or audio here, or <u>browse</u>
+      <input type="file" id="fileIn" multiple accept="video/*,image/*,audio/*" hidden></label>
+    <div id="mediaList" class="media"></div>
+    <h3>Selected</h3>
+    <div id="inspector" class="inspector"><p class="muted small">Click a clip on the timeline.</p></div>
+  </aside>
+</main>
+
+<section class="timeline" id="timeline">
+  <div class="tl-head">
+    <div class="tl-label"></div>
+    <div class="tl-scroll" id="tlScroll">
+      <div class="tl-inner" id="tlInner">
+        <div class="ruler" id="ruler"></div>
+        <div class="track" data-track="text"><span class="tname">Text</span></div>
+        <div class="track" data-track="broll"><span class="tname">B-roll</span></div>
+        <div class="track" data-track="main"><span class="tname">Main</span></div>
+        <div class="track" data-track="audio"><span class="tname">Audio</span></div>
+        <div class="track score" id="scoreLane"><span class="tname">Brain</span><canvas id="scoreCanvas" height="44"></canvas></div>
+        <div class="playhead" id="playhead"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="audioPool" hidden></div>
+<div class="dropping" id="dropping">Drop to add to the media bin</div>
+<script src="editor.js"></script>
+</body>
+</html>

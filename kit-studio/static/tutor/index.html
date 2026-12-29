@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live tutor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600;700&family=Anek+Telugu:wght@400;600;700&family=Anek+Devanagari:wght@400;600;700&display=swap">
+<style>
+/* Tool layout: topics + ask on the left, the board in the middle, the detail card on the right. */
+:root{
+  --bg:#f4f5f7; --panel:#ffffff; --ink:#18202c; --soft:#5d6678; --line:#dde1e8; --board:#fbfbfc; --dot:#e3e6ec;
+  --accent:#2c5be0; --marker:#f2c744; --warn:#c2410c;
+  --k-actor:#7c3aed; --k-process:#2563eb; --k-model:#db2777; --k-store:#059669; --k-data:#0891b2; --k-external:#64748b; --k-decision:#d97706; --k-guard:#dc2626;
+  --sans:'Anek Latin','Anek Telugu','Anek Devanagari',system-ui,sans-serif; --mono:'Anek Latin',sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0f1218; --panel:#161a22; --ink:#e6e9ef; --soft:#98a1b3; --line:#2a303c; --board:#12161d; --dot:#1d222c;
+  --accent:#86a2ff; --marker:#e3bd45; --warn:#f08a4b; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#0f1218; --panel:#161a22; --ink:#e6e9ef; --soft:#98a1b3; --line:#2a303c; --board:#12161d; --dot:#1d222c;
+  --accent:#86a2ff; --marker:#e3bd45; --warn:#f08a4b; color-scheme:dark }
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.5 var(--sans);display:grid;grid-template-columns:290px minmax(0,1fr) 340px;grid-template-rows:auto minmax(0,1fr)}
+header{grid-column:1/-1;display:flex;align-items:center;gap:14px;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel)}
+header h1{font-size:16px;margin:0}
+header .muted{color:var(--soft);font-size:12.5px}
+aside,main,.detail{min-height:0;overflow:auto}
+aside{background:var(--panel);border-right:1px solid var(--line);padding:12px}
+.detail{background:var(--panel);border-left:1px solid var(--line);padding:14px}
+main{display:flex;flex-direction:column;padding:12px 14px;gap:8px}
+h2{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--soft);margin:14px 0 6px}
+.ask{display:flex;flex-direction:column;gap:6px}
+.ask input{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.hits{display:flex;flex-direction:column;gap:4px;margin-top:4px}
+.hit{all:unset;cursor:pointer;padding:6px 8px;border-radius:6px;border:1px solid var(--line);font-size:12.5px}
+.hit:hover,.hit:focus-visible{border-color:var(--accent)}
+.hit small{display:block;color:var(--soft);font:11px var(--mono)}
+.nomatch{font-size:12.5px;color:var(--warn)}
+.topic{all:unset;display:block;cursor:pointer;padding:5px 8px;border-radius:6px;font-size:13px}
+.topic:hover,.topic:focus-visible{background:var(--bg)}
+.topic.on{background:var(--ink);color:var(--panel)}
+.topic small{font:11px var(--mono);opacity:.7}
+.crumbs{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:13px}
+.crumbs button{all:unset;cursor:pointer;color:var(--accent)}
+.crumbs .sep{color:var(--soft)}
+.summary{color:var(--soft);font-size:13px;margin:0}
+.boardwrap{flex:1;min-height:0;background:var(--board);border:1px solid var(--line);border-radius:10px;
+  background-image:radial-gradient(var(--dot) 1.2px,transparent 1.2px);background-size:22px 22px;display:flex}
+svg.board{width:100%;height:100%}
+.n rect,.n path{transition:stroke-width .2s,opacity .3s}
+.n{cursor:pointer}
+.n:focus{outline:none}
+.n:focus-visible rect.box{stroke-width:4}
+.el{transition:opacity .35s}
+.hidden{opacity:0;pointer-events:none}
+.el.dim{opacity:.22}
+.el.hidden{opacity:0}
+.el{transition:opacity .45s}
+.player{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button.b{font:600 13px var(--sans);border:1px solid var(--ink);background:var(--ink);color:var(--panel);border-radius:999px;padding:6px 14px;cursor:pointer}
+button.b.ghost{background:transparent;color:var(--ink)}
+button.b:disabled{opacity:.4;cursor:default}
+.caption{min-height:46px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:14px}
+.talk{display:flex;gap:8px;align-items:center}
+.talk input{flex:1;min-width:0;font:inherit;padding:9px 12px;border:2px solid var(--accent);border-radius:999px;background:var(--panel);color:var(--ink)}
+.livebtn{flex:none;font:600 13px var(--sans);border:2px solid var(--accent);background:var(--accent);color:var(--panel);border-radius:999px;padding:8px 14px;cursor:pointer}
+.livebtn[data-state="live"],.livebtn[data-state="connecting"]{background:var(--warn);border-color:var(--warn)}
+.livestatus{font:12px var(--mono);color:var(--soft);min-height:16px}
+.livestatus[data-state="live"]::before{content:"● ";color:var(--warn);animation:pulse 1.2s infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.convo{display:flex;flex-direction:column;gap:4px;max-height:110px;overflow:auto;font-size:12.5px}
+.convo:empty{display:none}
+.convo .you{align-self:flex-end;background:var(--ink);color:var(--panel);padding:4px 10px;border-radius:10px}
+.convo .tut{align-self:flex-start;color:var(--soft)}
+.beat{font:11px var(--mono);color:var(--soft)}
+.detail h3{margin:0 0 4px;font-size:17px}
+.kind{font:11px var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.detail p{margin:6px 0}
+.detail ul{margin:4px 0 8px;padding-left:18px}
+.detail .lbl{font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-top:12px}
+.detail .iv{background:var(--bg);border-left:3px solid var(--marker);padding:8px 10px;border-radius:0 6px 6px 0}
+.qs li{cursor:pointer}
+.qs li:hover{color:var(--accent)}
+.warnbox{font-size:12px;color:var(--warn);margin-top:10px}
+@media (max-width:1100px){body{grid-template-columns:240px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto}.detail{grid-column:1/-1;border-left:0;border-top:1px solid var(--line);max-height:40vh}}
+@media (max-width:700px){body{display:block;height:auto}aside,.detail,main{overflow:visible}.boardwrap{height:60vh}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="kitTitle">Live tutor</h1>
+  <span class="muted" id="stats"></span>
+  <a class="muted" id="backToKit" style="margin-left:auto" href="/">Back to the kit</a>
+</header>
+
+<aside>
+  <div class="ask">
+    <h2 style="margin-top:0">Ask a question</h2>
+    <input id="q" placeholder="Search the diagrams" autocomplete="off">
+    <div class="hits" id="hits"></div>
+  </div>
+  <h2>Topics</h2>
+  <div id="topics"></div>
+</aside>
+
+<main>
+  <div class="crumbs" id="crumbs"></div>
+  <p class="summary" id="summary"></p>
+  <div class="boardwrap"><svg class="board" id="svg" viewBox="0 0 1200 720" role="img" aria-label="Diagram"></svg></div>
+  <div class="player">
+    <button class="b" id="playBtn">Explain it</button>
+    <button class="b ghost" id="prevBtn">◀ Back</button>
+    <button class="b ghost" id="nextBtn">Next ▶</button>
+    <button class="b ghost" id="allBtn">Show all</button>
+    <label class="beat"><input type="checkbox" id="voice" checked> speak</label>
+    <label class="beat"><input type="checkbox" id="zoom" checked> zoom to part</label>
+    <span class="beat" id="beatNo"></span>
+  </div>
+  <div class="caption" id="caption">Click a part of the diagram for its details, or press <b>Explain it</b> to watch the tutor draw it step by step.</div>
+  <form class="talk" id="talk" autocomplete="off">
+    <button type="button" class="livebtn" id="liveBtn" data-state="idle">🎙 Talk to the tutor</button>
+    <input id="say" placeholder="Or type a question about this kit">
+    <button class="b" id="sayBtn">Ask</button>
+  </form>
+  <div class="livestatus" id="liveStatus" aria-live="polite"></div>
+  <div class="convo" id="convo" aria-live="polite"></div>
+</main>
+
+<section class="detail" id="detail"></section>
+
+<script src="https://cdn.jsdelivr.net/npm/elkjs@0.9.3/lib/elk.bundled.js"></script>
+<script src="/render2.js"></script>
+<script src="library.js"></script>
+<script>window.VOICES = {}; document.getElementById("kitTitle").textContent = window.KIT_TITLE || "Live tutor"; document.getElementById("backToKit").href = "/#" + (window.KIT_ID || "");</script>
+<script>
+const LIB = window.LIBRARY || [];
+const $ = id => document.getElementById(id);
+const S = { topic: null, view: 'overview', diagram: null, beat: -1, playing: false, sel: null, timer: null };
+const CW = 1200, CH = 720, X0 = 110, Y0 = 92, DX = 196, DY = 180, NW = 172, NH = 72;
+const tok = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const pos = s => [X0 + s[0] * DX, Y0 + s[1] * DY];
+
+/* ---------------- topics + stats ---------------- */
+function renderTopics() {
+  const mods = {};
+  LIB.forEach(t => (mods[t.module] = mods[t.module] || []).push(t));
+  $('topics').innerHTML = Object.entries(mods).map(([m, ts]) => `<h2>${esc(m)}</h2>` + ts.map(t =>
+    `<button class="topic${S.topic && S.topic.id === t.id ? ' on' : ''}" data-t="${t.id}">${esc(t.title)} <small>· ${1 + Object.keys(t.dives).length}</small></button>`).join('')).join('');
+  const n = LIB.reduce((a, t) => a + 1 + Object.keys(t.dives).length, 0);
+  $('stats').textContent = `${LIB.length} topics · ${n} diagrams`;
+}
+
+/* ---------------- drawing ---------------- */
+function edgePoint(from, to) {           // where the line from 'from' centre towards 'to' leaves the box
+  const [x1, y1] = from, [x2, y2] = to, dx = x2 - x1, dy = y2 - y1;
+  const sx = dx ? (NW / 2 + 4) / Math.abs(dx) : Infinity, sy = dy ? (NH / 2 + 4) / Math.abs(dy) : Infinity, s = Math.min(sx, sy);
+  return [x1 + dx * s, y1 + dy * s];
+}
+function wrap(text, max) {
+  const out = []; let line = '';
+  for (const w of String(text).split(/\s+/)) { if ((line + ' ' + w).trim().length > max) { if (line) out.push(line); line = w; } else line = (line + ' ' + w).trim(); }
+  if (line) out.push(line); return out;
+}
+let DRAW_SEQ = 0;
+async function drawV2() {
+  const d = S.diagram, seq = ++DRAW_SEQ;
+  const c = { ink: tok('--ink'), soft: tok('--soft'), panel: tok('--panel'), line: tok('--line'), accent: tok('--accent'),
+              marker: tok('--marker'), warn: tok('--warn'), overview: S.view === 'overview',
+              kind: e => tok('--k-' + (e.kind || { tensor: 'model', op: 'process', neurons: 'actor', matrix: 'data', sequence: 'store' }[e.type])) || tok('--accent') };
+  let h;
+  try { h = await window.draw2(d, c); }
+  catch (err) { h = `<text x="40" y="60" fill="${c.warn}" font-size="14">Could not lay out this diagram: ${esc(err.message || err)}</text>`; }
+  if (seq !== DRAW_SEQ || S.diagram !== d) return;        // a newer diagram was opened meanwhile
+  $('svg').innerHTML = h; fitView(); applyState();
+  window.dispatchEvent(new Event('diagram-drawn'));
+}
+function draw() {
+  if (S.diagram && S.diagram.v === 2) return drawV2();
+  const d = S.diagram, svg = $('svg');
+  const els = d.elements, by = Object.fromEntries(els.map(e => [e.id, e]));
+  const ink = tok('--ink'), soft = tok('--soft'), panel = tok('--panel'), line = tok('--line'), accent = tok('--accent');
+  let h = `<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="${soft}"/></marker></defs>`;
+  // groups first (behind)
+  for (const g of els.filter(e => e.type === 'group')) {
+    const ps = g.members.map(m => by[m]).filter(Boolean).map(n => pos(n.slot));
+    if (!ps.length) continue;
+    const x = Math.min(...ps.map(p => p[0])) - NW / 2 - 16, y = Math.min(...ps.map(p => p[1])) - NH / 2 - 30;
+    const w = Math.max(...ps.map(p => p[0])) - Math.min(...ps.map(p => p[0])) + NW + 32, hh = Math.max(...ps.map(p => p[1])) - Math.min(...ps.map(p => p[1])) + NH + 46;
+    h += `<g class="el" data-id="${g.id}"><rect x="${x}" y="${y}" width="${w}" height="${hh}" rx="14" fill="none" stroke="${line}" stroke-width="2" stroke-dasharray="6 5"/>
+      <text x="${x + 12}" y="${y + 18}" fill="${soft}" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">${esc(g.label)}</text></g>`;
+  }
+  // edges
+  for (const e of els.filter(e => e.type === 'edge')) {
+    const a = by[e.from], b = by[e.to]; if (!a || !b) continue;
+    const pa = pos(a.slot), pb = pos(b.slot), s = edgePoint(pa, pb), t = edgePoint(pb, pa);
+    const dash = e.style === 'async' ? 'stroke-dasharray="7 6"' : e.style === 'control' ? 'stroke-dasharray="2 5"' : '';
+    const mx = (s[0] + t[0]) / 2, my = (s[1] + t[1]) / 2;
+    h += `<g class="el" data-id="${e.id}"><line x1="${s[0]}" y1="${s[1]}" x2="${t[0]}" y2="${t[1]}" stroke="${soft}" stroke-width="2" ${dash} marker-end="url(#ah)"/>
+      ${e.label ? `<rect x="${mx - e.label.length * 3.6 - 6}" y="${my - 11}" width="${e.label.length * 7.2 + 12}" height="20" rx="10" fill="${panel}" stroke="${line}"/>
+      <text x="${mx}" y="${my + 4}" text-anchor="middle" fill="${soft}" font-size="11.5" font-family="Inter, sans-serif">${esc(e.label)}</text>` : ''}</g>`;
+  }
+  // nodes
+  for (const n of els.filter(e => e.type === 'node')) {
+    const [cx, cy] = pos(n.slot), col = tok('--k-' + n.kind) || accent, x = cx - NW / 2, y = cy - NH / 2;
+    const shape = n.kind === 'store'
+      ? `<path class="box" d="M${x},${y + 10} a${NW / 2},10 0 0 0 ${NW},0 v${NH - 18} a${NW / 2},10 0 0 1 -${NW},0 z M${x},${y + 10} a${NW / 2},10 0 0 1 ${NW},0" fill="${panel}" stroke="${col}" stroke-width="2.2"/>`
+      : n.kind === 'decision'
+      ? `<path class="box" d="M${cx},${y - 6} L${x + NW + 6},${cy} L${cx},${y + NH + 6} L${x - 6},${cy} z" fill="${panel}" stroke="${col}" stroke-width="2.2"/>`
+      : `<rect class="box" x="${x}" y="${y}" width="${NW}" height="${NH}" rx="${n.kind === 'actor' ? 36 : n.kind === 'model' ? 18 : 9}" fill="${panel}" stroke="${col}" stroke-width="2.2"/>`;
+    const lab = wrap(n.label, 18), sub = n.sub ? wrap(n.sub, 26).slice(0, 1) : [];
+    const ty = cy - (lab.length + sub.length - 1) * 8 + 4;
+    h += `<g class="el n" data-id="${n.id}" tabindex="0" role="button" aria-label="${esc(n.label)}">${shape}
+      <rect x="${x + 8}" y="${y - 9}" width="${n.kind.length * 7 + 12}" height="16" rx="8" fill="${col}"/>
+      <text x="${x + 14}" y="${y + 3}" fill="#fff" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">${n.kind.toUpperCase()}</text>
+      ${lab.map((l, i) => `<text x="${cx}" y="${ty + i * 16}" text-anchor="middle" fill="${ink}" font-family="Inter, sans-serif" font-size="14" font-weight="700">${esc(l)}</text>`).join('')}
+      ${sub.map((l, i) => `<text x="${cx}" y="${ty + lab.length * 16 + i * 14}" text-anchor="middle" fill="${soft}" font-family="Inter, sans-serif" font-size="11.5">${esc(l)}</text>`).join('')}
+      ${n.dive && S.view === 'overview' ? `<g><circle cx="${x + NW - 4}" cy="${y + NH - 4}" r="11" fill="${accent}"/><text x="${x + NW - 4}" y="${y + NH}" text-anchor="middle" fill="${panel}" font-size="13" font-weight="700">+</text></g>` : ''}</g>`;
+  }
+  // notes, formulas, tables
+  for (const e of els.filter(e => ['note', 'formula', 'table'].includes(e.type))) {
+    const [cx, cy] = pos(e.slot);
+    if (e.type === 'formula') {
+      const txt = plainMath(e.text), w = Math.min(420, txt.length * 7.6 + 24);
+      h += `<g class="el" data-id="${e.id}"><rect x="${cx - w / 2}" y="${cy - 16}" width="${w}" height="32" rx="6" fill="${panel}" stroke="${accent}"/>
+        <text x="${cx}" y="${cy + 5}" text-anchor="middle" fill="${ink}" font-family="JetBrains Mono, monospace" font-size="12.5">${esc(txt)}</text></g>`;
+    } else if (e.type === 'note') {
+      const ls = wrap(e.text, 34), w = 250, hh = ls.length * 16 + 18, warn = e.tone === 'warn';
+      h += `<g class="el" data-id="${e.id}"><rect x="${cx - w / 2}" y="${cy - hh / 2}" width="${w}" height="${hh}" rx="8" fill="${panel}" stroke="${warn ? tok('--warn') : tok('--marker')}" stroke-width="2"/>
+        ${ls.map((l, i) => `<text x="${cx - w / 2 + 12}" y="${cy - hh / 2 + 22 + i * 16}" fill="${ink}" font-size="12.5" font-family="Inter, sans-serif">${esc(l)}</text>`).join('')}</g>`;
+    } else {
+      const cols = e.columns, rows = e.rows || [], rh = 24;
+      // each column as wide as its longest cell, so nothing is cut
+      const cws = cols.map((c, ci) => Math.min(170, Math.max(...[c, ...rows.map(r => r[ci] ?? '')].map(x => String(x).length)) * 6.8 + 16));
+      const w = cws.reduce((a, b) => a + b, 0), hh = (rows.length + 1) * rh, x0 = cx - w / 2;
+      let t = `<rect x="${x0}" y="${cy - hh / 2}" width="${w}" height="${hh}" rx="6" fill="${panel}" stroke="${line}"/>`;
+      [cols, ...rows].forEach((r, ri) => r.forEach((c, ci) => {
+        const x = x0 + 8 + cws.slice(0, ci).reduce((a, b) => a + b, 0);
+        t += `<text x="${x}" y="${cy - hh / 2 + 17 + ri * rh}" fill="${ri ? ink : soft}" font-size="${ri ? 11.5 : 10.5}" font-weight="${ri ? 400 : 700}" font-family="${ri ? 'Inter, sans-serif' : 'JetBrains Mono, monospace'}">${esc(String(c).slice(0, 24))}</text>`; }));
+      h += `<g class="el" data-id="${e.id}">${t}</g>`;
+    }
+  }
+  svg.innerHTML = h;
+  fitView();
+  applyState();
+}
+
+/* zoom the board to the drawing, so a small diagram still fills the space */
+function fitView() {
+  const svg = $('svg'); svg.setAttribute('viewBox', `0 0 ${CW} ${CH}`);
+  let b; try { b = svg.getBBox(); } catch (e) { return; }
+  if (!b || !b.width) return;
+  const pad = 40, w = Math.max(b.width + pad * 2, 560), h = Math.max(b.height + pad * 2, 340);
+  S.fullView = [b.x + b.width / 2 - w / 2, b.y + b.height / 2 - h / 2, w, h];
+  S.camView = S.fullView.slice(); S.camKey = '';
+  svg.setAttribute('viewBox', S.fullView.join(' '));
+}
+
+/* camera: like an app demo, glide to the part being explained and back out to the whole drawing */
+function camera(ids) {
+  const svg = $('svg'); if (!S.fullView) return;
+  const key = [...ids].sort().join(',');
+  if (key === S.camKey) return; S.camKey = key;
+  let target = S.fullView;
+  if (ids.size && $('zoom').checked) {
+    const bs = [...svg.querySelectorAll('.el')].filter(g => ids.has(g.dataset.id)).map(g => { try { return g.getBBox(); } catch (e) { return null; } })
+      .filter(b => b && b.width);
+    if (bs.length) {
+      const x0 = Math.min(...bs.map(b => b.x)), y0 = Math.min(...bs.map(b => b.y));
+      const x1 = Math.max(...bs.map(b => b.x + b.width)), y1 = Math.max(...bs.map(b => b.y + b.height));
+      const F = S.fullView, r = F[2] / F[3];
+      // the part plus breathing room, never closer than ~40% of the drawing, same shape as the board
+      let w = Math.max(x1 - x0 + 160, F[2] * 0.4), h = Math.max(y1 - y0 + 140, F[3] * 0.4);
+      if (w / h > r) h = w / r; else w = h * r;
+      w = Math.min(w, F[2]); h = Math.min(h, F[3]);
+      const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+      target = [cx - w / 2, cy - h / 2, w, h];
+    }
+  }
+  const from = (S.camView || S.fullView).slice(), t0 = performance.now(), dur = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 750;
+  const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  cancelAnimationFrame(S.camRaf);
+  const stepCam = now => {
+    const t = dur ? Math.min(1, (now - t0) / dur) : 1, k = ease(t);
+    S.camView = from.map((v, i) => v + (target[i] - v) * k);
+    svg.setAttribute('viewBox', S.camView.join(' '));
+    if (t < 1) S.camRaf = requestAnimationFrame(stepCam);
+  };
+  S.camRaf = requestAnimationFrame(stepCam);
+}
+
+/* plain-text maths: undo LaTeX if the model slipped some in */
+function plainMath(t) {
+  return String(t).replace(/\\frac\{([^{}]*)\}\{([^{}]*)\}/g, '($1)/($2)').replace(/\\cdot/g, '·').replace(/\\times/g, '×')
+    .replace(/\\(sqrt|sum|log|exp|max|min)/g, '$1').replace(/\\(left|right)/g, '').replace(/[{}]/g, '').replace(/\\/g, '');
+}
+
+/* reveal / highlight state from the explain beats */
+function applyState() {
+  const d = S.diagram; if (!d) return;
+  const beats = d.explain || [];
+  const revealed = new Set(), hl = new Set();
+  if (S.live && S.beat < 0) { S.live.revealed.forEach(x => revealed.add(x)); S.live.hl.forEach(x => hl.add(x)); }
+  else if (S.beat < 0) d.elements.forEach(e => revealed.add(e.id));
+  else for (let i = 0; i <= S.beat; i++) (beats[i].reveal || []).forEach(x => revealed.add(x));
+  if (S.beat >= 0) {
+    const b = beats[S.beat];   // what this step talks about: its highlight, else what it just drew (minus arrows)
+    const ids = (b.highlight && b.highlight.length) ? b.highlight
+      : (b.reveal || []).filter(x => (d.elements.find(e => e.id === x) || {}).type !== 'edge');
+    ids.forEach(x => hl.add(x));
+  }
+  const focus = new Set(hl);                        // what the tutor is explaining (not a part you clicked)
+  if (S.sel) hl.add(S.sel);
+  const marker = tok('--marker');
+  // an edge between two focused parts stays bright with them
+  const byId = Object.fromEntries(d.elements.map(e => [e.id, e]));
+  const lit = new Set(focus);
+  let grew = true;                                   // a focused group lights everything inside it
+  while (grew) { grew = false; d.elements.forEach(e => { if (e.type === 'group' && lit.has(e.id)) (e.members || []).forEach(m => { if (!lit.has(m)) { lit.add(m); grew = true; } }); }); }
+  d.elements.forEach(e => { if (e.type === 'edge' && lit.has(e.from) && lit.has(e.to)) lit.add(e.id); });
+  $('svg').querySelectorAll('.el').forEach(g => {
+    const id = g.dataset.id;
+    g.classList.toggle('hidden', !revealed.has(id));
+    g.classList.toggle('dim', focus.size > 0 && $('zoom').checked && !lit.has(id) && (byId[id] || {}).type !== 'group');
+    const box = g.querySelector('.box') || g.querySelector('line') || g.querySelector('rect');
+    if (!box) return;
+    if (!box.dataset.stroke) { box.dataset.stroke = box.getAttribute('stroke'); box.dataset.sw = box.getAttribute('stroke-width') || 2; }
+    box.setAttribute('stroke', hl.has(id) ? marker : box.dataset.stroke);
+    box.setAttribute('stroke-width', hl.has(id) ? 5 : box.dataset.sw);
+  });
+  camera(focus);
+  const n = beats.length;
+  $('beatNo').textContent = S.beat >= 0 ? `step ${S.beat + 1} / ${n}` : `${n} steps`;
+  $('caption').innerHTML = S.beat >= 0 ? esc(beats[S.beat].say) : $('caption').innerHTML;
+  $('prevBtn').disabled = S.beat <= 0; $('nextBtn').disabled = S.beat >= n - 1;
+}
+
+/* ---------------- navigation ---------------- */
+function open(topicId, view = 'overview', autoplay = false) {
+  stop();
+  S.topic = LIB.find(t => t.id === topicId); S.view = view; S.sel = null; S.beat = -1; S.live = null;
+  S.diagram = view === 'overview' ? S.topic.overview : S.topic.dives[view];
+  const parent = view === 'overview' ? null : S.topic.overview.elements.find(e => e.id === view);
+  $('crumbs').innerHTML = `<button data-go="overview">${esc(S.topic.title)}</button>` +
+    (parent ? `<span class="sep">›</span><b>${esc(parent.label)} (low-level)</b>` : `<span class="sep">›</span><b>Overview</b>`);
+  $('summary').textContent = (S.topic.draft ? '✏️ Drawn live just now: a draft, not reviewed yet. ' : '') + (S.diagram.summary || '');
+  $('caption').innerHTML = 'Click a part for its details' + (view === 'overview' ? ', or the <b>+</b> on a part to dive into its low-level design.' : '.') + ' <b>Explain it</b> plays the tutor’s step-by-step drawing.';
+  renderTopics(); draw(); showDetail(null);
+  try { localStorage.setItem('kit-tutor-' + window.KIT_ID, JSON.stringify([topicId, view])); } catch (e) {}
+  if (autoplay) play();
+}
+
+function showDetail(id) {
+  const d = S.diagram, box = $('detail');
+  const n = id && d.elements.find(e => e.id === id);
+  const probs = S.view === 'overview' ? S.topic.overview_problems : d.problems;
+  const qs = (d.questions || []).map(q => `<li>${esc(q)}</li>`).join('');
+  if (!n) {
+    box.innerHTML = `<div class="lbl" style="margin-top:0">This diagram answers</div><ul class="qs">${qs}</ul>
+      ${probs && probs.length ? `<div class="warnbox">Checks still flag: ${probs.map(esc).join('; ')}</div>` : '<div class="beat">Passed all layout and reference checks.</div>'}`;
+    return;
+  }
+  const det = n.detail || {}, col = tok('--k-' + n.kind) || tok('--accent');
+  const facts = [n.shape && 'shape ' + (Array.isArray(n.shape) ? n.shape.join(' × ') : n.shape), n.repeat && 'repeated ×' + n.repeat,
+                 n.count && n.count + ' units', n.dims, n.frozen && 'frozen (not trained)'].filter(Boolean).join(' · ');
+  box.innerHTML = `<div class="kind" style="color:${col}">${esc(n.kind || n.type)}</div><h3>${esc(n.label || n.symbol)}</h3>
+    ${n.sub ? `<div class="beat">${esc(n.sub)}</div>` : ''}${facts ? `<div class="beat">${esc(facts)}</div>` : ''}
+    <div class="lbl">What</div><p>${esc(det.what)}</p>
+    <div class="lbl">How it works</div><p>${esc(det.how)}</p>
+    ${det.numbers && det.numbers.length ? `<div class="lbl">Numbers</div><ul>${det.numbers.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+    ${det.pitfalls && det.pitfalls.length ? `<div class="lbl">Pitfalls</div><ul>${det.pitfalls.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+    ${det.interview ? `<div class="lbl">Interview angle</div><div class="iv">${esc(det.interview)}</div>` : ''}
+    ${n.dive && S.view === 'overview' ? `<p style="margin-top:14px"><button class="b" data-dive="${n.id}">Dive into its low-level design ›</button></p>` : ''}`;
+}
+
+/* ---------------- explain player ---------------- */
+/* Speech: the pre-recorded Kokoro clip for this exact line (voice.py), else the most natural browser voice. */
+let AUDIO_EL = null, VOICE_PICK = null;
+function bestBrowserVoice() {
+  if (VOICE_PICK || !('speechSynthesis' in window)) return VOICE_PICK;
+  const vs = speechSynthesis.getVoices().filter(v => /^en/i.test(v.lang));
+  const rank = v => (/natural|neural/i.test(v.name) ? 0 : /online/i.test(v.name) ? 1 : /google/i.test(v.name) ? 2 : 5) + (/en-(US|GB|IN)/i.test(v.lang) ? 0 : 0.5);
+  VOICE_PICK = vs.sort((a, b) => rank(a) - rank(b))[0] || null;
+  return VOICE_PICK;
+}
+if ('speechSynthesis' in window) speechSynthesis.onvoiceschanged = () => { VOICE_PICK = null; };
+function say(text, done) {
+  const file = (window.VOICES || {})[text];
+  if (!$('voice').checked) { S.timer = setTimeout(done, Math.max(2200, text.split(/\s+/).length * 380)); return; }
+  if (file) {
+    AUDIO_EL = new Audio(file);
+    AUDIO_EL.onended = () => { S.timer = setTimeout(done, 300); };
+    AUDIO_EL.onerror = () => { AUDIO_EL = null; browserSay(text, done); };
+    AUDIO_EL.play().catch(() => browserSay(text, done));
+    return;
+  }
+  browserSay(text, done);
+}
+function browserSay(text, done) {
+  if (!('speechSynthesis' in window)) { S.timer = setTimeout(done, Math.max(2200, text.split(/\s+/).length * 380)); return; }
+  const u = new SpeechSynthesisUtterance(text); u.rate = 1.0;
+  const v = bestBrowserVoice(); if (v) u.voice = v;
+  u.onend = () => { S.timer = setTimeout(done, 350); };
+  u.onerror = () => { S.timer = setTimeout(done, 1500); };
+  speechSynthesis.cancel(); speechSynthesis.speak(u);
+}
+function play() {
+  if (S.playing) return stop();
+  S.playing = true; $('playBtn').textContent = 'Pause'; S.sel = null;
+  if (S.beat >= (S.diagram.explain || []).length - 1) S.beat = -1;
+  step();
+}
+function step() {
+  if (!S.playing) return;
+  const beats = S.diagram.explain || [];
+  if (S.beat >= beats.length - 1) return stop();
+  S.beat++; applyState();
+  say(beats[S.beat].say, step);
+}
+function stop() {
+  S.playing = false; clearTimeout(S.timer); if ('speechSynthesis' in window) speechSynthesis.cancel();
+  if (AUDIO_EL) { AUDIO_EL.onended = AUDIO_EL.onerror = null; AUDIO_EL.pause(); AUDIO_EL = null; }   // interrupting stops the voice at once
+  $('playBtn').textContent = 'Explain it';
+}
+
+/* ---------------- ask: fetch, don't redraw ---------------- */
+const STOP = new Set('a an the is are was of to in on for and or how what why does do when which with it its this that i my me can be by from vs versus about into should'.split(' '));
+const toks = s => String(s).toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length > 1 && !STOP.has(w)).map(w => w.replace(/(ing|es|s)$/, ''));
+let INDEX = [];
+function buildIndex() {
+  INDEX = [];
+  for (const t of LIB) {
+    const add = (view, d, parentLabel) => {
+      const nodes = d.elements.filter(e => e.label && e.detail);
+      const fields = [[(d.questions || []).join(' '), 3], [d.title + ' ' + (parentLabel || '') + ' ' + t.title, 2.5],
+        [nodes.map(n => n.label + ' ' + (n.sub || '')).join(' '), 2], [d.summary || '', 1.5],
+        [nodes.map(n => Object.values(n.detail || {}).flat().join(' ')).join(' '), 0.6]];
+      const tf = {};
+      for (const [text, w] of fields) for (const k of toks(text)) tf[k] = (tf[k] || 0) + w;
+      INDEX.push({ topic: t.id, view, title: parentLabel ? `${parentLabel} — low-level` : `${t.title} — overview`, ttl: t.title, tf });
+    };
+    add('overview', t.overview);
+    for (const [id, d] of Object.entries(t.dives)) add(id, d, (t.overview.elements.find(e => e.id === id) || {}).label);
+  }
+  const df = {}; INDEX.forEach(x => Object.keys(x.tf).forEach(k => df[k] = (df[k] || 0) + 1));
+  INDEX.forEach(x => x.idf = k => Math.log(1 + INDEX.length / (df[k] || INDEX.length)));
+}
+function search(q) {
+  const qt = [...new Set(toks(q))]; if (!qt.length) return [];
+  return INDEX.map(x => ({ x, s: qt.reduce((a, k) => a + (x.tf[k] ? (Math.log(1 + x.tf[k]) * x.idf(k)) : 0), 0) / Math.sqrt(qt.length) }))
+    .filter(r => r.s > 0).sort((a, b) => b.s - a.s).slice(0, 4);
+}
+function onAsk() {
+  const q = $('q').value.trim(), out = $('hits');
+  if (!q) { out.innerHTML = ''; return; }
+  const r = search(q);
+  if (!r.length || r[0].s < 1.2) {
+    out.innerHTML = `<div class="nomatch">No pre-drawn diagram matches well. The live tutor would draw this one fresh and save it for review.</div>`; return;
+  }
+  out.innerHTML = r.map(({ x, s }) => `<button class="hit" data-topic="${x.topic}" data-view="${x.view}">${esc(x.title)}<small>${esc(x.ttl)} · match ${s.toFixed(1)}</small></button>`).join('');
+}
+
+/* ---------------- wiring ---------------- */
+$('topics').onclick = e => { const b = e.target.closest('[data-t]'); if (b) open(b.dataset.t); };
+$('crumbs').onclick = e => { if (e.target.closest('[data-go]')) open(S.topic.id); };
+$('svg').addEventListener('click', e => {
+  const dv = e.target.closest('[data-dive]');            // the + badge on a part or block that has a zoomed-in view
+  if (dv && S.view === 'overview' && S.topic.dives[dv.dataset.dive]) return open(S.topic.id, dv.dataset.dive, false);
+  const g = e.target.closest('.n'); if (!g) return;
+  const n = S.diagram.elements.find(x => x.id === g.dataset.id);
+  if (e.target.closest('circle') && n.dive && S.view === 'overview') return open(S.topic.id, n.id, false);
+  S.sel = n.id; showDetail(n.id); applyState();
+});
+$('svg').addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.closest('.n')) e.target.dispatchEvent(new MouseEvent('click', { bubbles: true })); });
+$('detail').addEventListener('click', e => {
+  const b = e.target.closest('[data-dive]'); if (b) return open(S.topic.id, b.dataset.dive, true);
+  const li = e.target.closest('.qs li'); if (li) { $('q').value = li.textContent; onAsk(); }
+});
+$('hits').onclick = e => { const b = e.target.closest('[data-topic]'); if (b) open(b.dataset.topic, b.dataset.view, true); };
+$('q').addEventListener('input', onAsk);
+$('zoom').addEventListener('change', () => { S.camKey = null; applyState(); });
+$('playBtn').onclick = play;
+$('nextBtn').onclick = () => { stop(); S.beat = Math.min(S.beat + 1, S.diagram.explain.length - 1); applyState(); };
+$('prevBtn').onclick = () => { stop(); S.beat = Math.max(S.beat - 1, 0); applyState(); };
+$('allBtn').onclick = () => { stop(); S.beat = -1; S.sel = null; applyState(); $('caption').textContent = 'Everything shown. Click any part for its details.'; };
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => S.diagram && draw());
+
+/* ---------------- interrupt: ask while it explains ---------------- */
+const DEEP = /\b(inside|internal|internals|under the hood|deeper|low.?level|step by step|in detail|how (does|do|is) .* (work|built|implemented))\b/i;
+function nodeScore(q, n) {
+  const qt = [...new Set(toks(q))]; if (!qt.length) return 0;
+  const head = toks(n.label + ' ' + (n.sub || '')), body = toks(Object.values(n.detail || {}).flat().join(' '));
+  let s = 0;
+  for (const k of qt) { if (head.includes(k)) s += 3; s += Math.min(2, body.filter(w => w === k).length * 0.5); }
+  return s / Math.sqrt(qt.length);
+}
+function log(who, text) {
+  const d = document.createElement('div'); d.className = who === 'you' ? 'you' : 'tut'; d.innerHTML = text;
+  $('convo').appendChild(d); $('convo').scrollTop = 1e9;
+}
+function speakOnce(text) { if ($('voice').checked) say(text, () => {}); }
+
+S.resume = null;
+function interrupt(text) {
+  text = text.trim(); if (!text) return;
+  const was = S.playing ? { topic: S.topic.id, view: S.view, beat: S.beat } : null;
+  stop(); log('you', esc(text));
+  const nodes = S.diagram.elements.filter(e => e.label && e.detail);
+  const best = nodes.map(n => ({ n, s: nodeScore(text, n) })).sort((a, b) => b.s - a.s)[0];
+  const hits = search(text), lib = hits[0];
+  const sameTopic = lib && lib.x.topic === S.topic.id;
+  // 1. about a part that's on screen now
+  if (best && best.s >= 2 && (!lib || sameTopic || best.s >= lib.s * 0.7)) {
+    const n = best.n;
+    if (n.dive && S.view === 'overview' && DEEP.test(text)) {
+      log('tut', `Opening the inside of <b>${esc(n.label)}</b>.`);
+      return open(S.topic.id, n.id, true);
+    }
+    S.beat = -1; S.sel = n.id; showDetail(n.id); applyState();
+    const d = n.detail || {}, speech = `${n.label}. ${d.what || ''} ${d.how || ''}`.trim();
+    $('caption').textContent = speech;
+    S.resume = was;
+    log('tut', `Pointing at <b>${esc(n.label)}</b>.` + (n.dive && S.view === 'overview' ? ' Ask “how does it work inside?” for its low-level diagram.' : '') +
+      (was ? ' <button class="b ghost" data-resume="1" style="padding:2px 10px;font-size:12px">Continue where we were</button>' : ''));
+    return speakOnce(speech);
+  }
+  // 2. a different diagram in the library: fetch it, don't redraw
+  if (lib && lib.s >= 1.2) {
+    log('tut', `Fetched the pre-drawn diagram <b>${esc(lib.x.title)}</b>.`);
+    return open(lib.x.topic, lib.x.view, true);
+  }
+  // 3. nothing pre-drawn fits
+  const msg = "I don't have a pre-drawn diagram for that yet. The live tutor would draw it fresh and save it for review.";
+  $('caption').textContent = msg; log('tut', msg); speakOnce(msg);
+}
+function resume() {
+  const r = S.resume; S.resume = null; if (!r) return;
+  if (S.topic.id !== r.topic || S.view !== r.view) open(r.topic, r.view);
+  S.sel = null; S.beat = Math.max(-1, r.beat - 1); S.playing = true; $('playBtn').textContent = 'Pause'; step();
+}
+$('talk').addEventListener('submit', e => { e.preventDefault(); const t = $('say').value.trim(); $('say').value = ''; if (!t) return; if (!(window.sendToLive && window.sendToLive(t))) interrupt(t); });
+$('convo').addEventListener('click', e => { if (e.target.closest('[data-resume]')) { e.target.closest('[data-resume]').remove(); resume(); } });
+window.addEventListener('keydown', e => { if (e.key === '/' && !e.target.matches('input,textarea')) { e.preventDefault(); $('say').focus(); } });
+
+
+
+if (!LIB.length) {
+  document.querySelector('main').innerHTML = '<p>This kit has no diagrams yet. Make a video first, then come back to talk about it.</p>';
+} else {
+  buildIndex(); renderTopics();
+  let last = null; try { last = JSON.parse(localStorage.getItem('kit-tutor-' + window.KIT_ID)); } catch (e) {}
+  const ok = last && LIB.some(t => t.id === last[0] && (last[1] === 'overview' || t.dives[last[1]]));
+  open(ok ? last[0] : LIB[0].id, ok ? last[1] : 'overview');
+}
+</script>
+<script src="live.js"></script>
+</body>
+</html>

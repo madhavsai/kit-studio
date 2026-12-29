@@ -1,0 +1,59 @@
+{
+ "css": [
+  "Yatra One"
+ ],
+ "mood": "warm",
+ "speed": 0.92,
+ "gap": 1.3,
+ "tail": 2.5,
+ "lines": [
+  "A small fish lived in a small pond.",
+  "Every night, her grandmother drew a river for her, line by line, so she would not forget it.",
+  "One year the rains came, and the pond spilled over its edge.",
+  "The small fish went with the water.",
+  "In the first pond, the lotus said: stay. It is quiet here.",
+  "In the second pond, the peacock said: stay. I will dance for you.",
+  "In the third pond, the moon said: stay. I come here every night.",
+  "Each time, the small fish said thank you, and kept going.",
+  "Then one morning, the water had no other side.",
+  "There were hundreds of fish, and they looked just the way her grandmother had drawn them.",
+  "She had never seen the river before. But she knew every line of it."
+ ],
+ "fx": [
+  [
+   1,
+   "line",
+   "marker"
+  ],
+  [
+   2,
+   "spilled",
+   "whoosh.long"
+  ],
+  [
+   4,
+   "stay",
+   "pop"
+  ],
+  [
+   5,
+   "stay",
+   "pop"
+  ],
+  [
+   6,
+   "stay",
+   "pop"
+  ],
+  [
+   8,
+   "no",
+   "swell"
+  ],
+  [
+   10,
+   "line",
+   "title"
+  ]
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "css": [
+  "Arimo:ital,wght@0,700;1,700"
+ ],
+ "mood": "focus",
+ "speed": 0.94,
+ "lines": [
+  "The electrons in this wire are moving slower than a snail.",
+  "So why does the lamp light up at once?",
+  "Because the wire is already full of electrons.",
+  "Push one in at this end, and one comes out at the other end.",
+  "The push is very fast. The electrons are not."
+ ],
+ "fx": [
+  [
+   1,
+   "light",
+   "coin"
+  ],
+  [
+   2,
+   "full",
+   "pop"
+  ],
+  [
+   3,
+   "push",
+   "whoosh.short"
+  ],
+  [
+   3,
+   "out",
+   "pop"
+  ],
+  [
+   4,
+   "fast",
+   "whoosh.long"
+  ]
+ ]
+}

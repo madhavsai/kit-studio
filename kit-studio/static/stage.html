@@ -1,0 +1,64 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Stage</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wght@400;500;600;700;800&family=Anek+Devanagari:wght@400;500;600;700;800&family=Anek+Telugu:wght@400;500;600;700;800&family=Anek+Tamil:wght@400;600;700&family=Anek+Kannada:wght@400;600;700&family=Anek+Malayalam:wght@400;600;700&family=Anek+Bangla:wght@400;600;700&family=Anek+Gujarati:wght@400;600;700&display=block">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:100%;height:100%;overflow:hidden}
+body{font-family:var(--type);background:var(--bg);color:var(--ink)}
+[data-texture=dots] body{background:radial-gradient(circle,var(--line) 1.7px,transparent 2px) 0 0/34px 34px var(--bg)}
+[data-texture=grid] body{background:linear-gradient(var(--grid) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/40px 40px var(--bg)}
+[data-texture=grid]{--grid:color-mix(in srgb,var(--line) 38%,transparent)}
+.scene h1,.big b,.tb b{font-family:var(--head)}
+.scene{position:absolute;inset:0;opacity:0}
+.scene h1{position:absolute;font-weight:700;line-height:1.12;letter-spacing:-.01em;text-wrap:balance}
+.scene svg{position:absolute;display:block;mask:linear-gradient(transparent,#000 5%,#000 95%,transparent),linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent);mask-composite:intersect}
+.big{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:.5em}
+.big b{font-weight:800;line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+.big i{font-style:normal;color:var(--soft);text-wrap:balance}
+.big u{display:block;text-decoration:none;background:var(--marker);height:.16em;width:2.2em;border-radius:1em}
+.pts{position:absolute;display:flex;flex-direction:column;justify-content:center}
+.pts div{display:flex;gap:.7em;align-items:baseline;line-height:1.25;text-wrap:balance}
+.pts div::before{content:"";flex:none;width:.42em;height:.42em;border-radius:50%;background:var(--marker);transform:translateY(-.12em)}
+#cap{position:absolute;text-align:center;font-weight:700;line-height:1.25;text-wrap:balance}
+#cap span{background:var(--ink);color:var(--bg);padding:.1em .42em;border-radius:.28em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+/* Indian scripts reach further below the line */
+.in .big b{line-height:1.22;padding-bottom:.12em}.in #cap span{padding:.14em .42em .26em}.in #cap{line-height:1.5}
+/* wide */
+.w h1{left:80px;right:80px;top:52px;font-size:50px}
+.w svg{left:60px;top:140px;width:1800px;height:900px}
+.w .big{padding:0 200px 40px}.w .big b{font-size:112px}.w .big i{font-size:52px}.w .big u{font-size:60px}
+.w .pts{left:200px;right:200px;top:170px;bottom:90px;gap:44px;font-size:60px;font-weight:600}
+.w #cap{left:200px;right:200px;bottom:44px;font-size:44px}
+.w.capped svg{height:800px}.w.capped .pts{bottom:190px}.w.capped .big{padding-bottom:150px}
+/* tall: keep clear of the phone app's own buttons at the top and bottom */
+.t h1{left:70px;right:70px;top:200px;font-size:66px;text-align:center}
+.t svg{left:40px;top:370px;width:1000px;height:1000px}
+.t .big{padding:0 90px 260px}.t .big b{font-size:112px}.t .big i{font-size:56px}.t .big u{font-size:64px}
+.t .pts{left:90px;right:90px;top:400px;height:940px;gap:44px;font-size:62px;font-weight:600}
+.t #cap{left:70px;right:70px;top:1430px;font-size:58px}
+/* quiz: the choices are there from the start, then the right one is marked */
+.pts.quiz div{border:3px solid var(--line);background:var(--panel);border-radius:18px;padding:.45em .7em}.pts.quiz div::before{border-radius:.12em}
+.pts.quiz div.right{border-color:var(--marker);box-shadow:0 0 0 4px var(--marker)}
+.t .pts.quiz{gap:32px;font-size:54px}
+#logo img{position:absolute;max-width:250px;max-height:74px;object-fit:contain}.w #logo img{right:36px;top:34px}.t #logo img{right:60px;top:96px}
+#handle{position:absolute;font-weight:600;color:var(--soft);font-size:26px}.w #handle{left:40px;bottom:28px}.t #handle{left:0;right:0;top:130px;text-align:center;font-size:34px}
+/* thumbnail */
+.thumb #handle,.thumb #logo,.thumb #cap{display:none}
+.tb{position:absolute;inset:0}.tb .tx{position:absolute;display:flex;flex-direction:column;justify-content:center;gap:36px;overflow:hidden}
+.tb b{font-weight:800;line-height:1.08;letter-spacing:-.02em;overflow-wrap:break-word}.tb i{font-style:normal;font-weight:600;color:var(--soft)}.tb i:empty{display:none}
+.tb mark{background:var(--marker);color:var(--on-marker);padding:0 .12em;border-radius:.08em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.tb .art{position:absolute}.tb .art svg{position:static;width:100%;height:100%;mask:none}
+.w .tb .tx{left:90px;top:60px;bottom:60px;width:880px}.w .tb b{font-size:190px}.w .tb i{font-size:58px}.w .tb .art{left:1010px;right:50px;top:60px;bottom:60px}
+.w .tb.plain .tx{width:1740px}.w .tb.plain b{font-size:260px}
+.t .tb .tx{left:80px;right:80px;top:300px;height:640px}.t .tb b{font-size:170px}.t .tb i{font-size:56px}.t .tb .art{left:60px;right:60px;top:960px;height:720px}
+.t .tb.plain .tx{height:1200px}
+.tb.image .art{inset:0;width:auto;height:auto}.tb.image img{width:100%;height:100%;object-fit:cover;display:block}
+.tb.image .tx{background:var(--bg);border-radius:28px;padding:40px 50px}.w .tb.image .tx{left:70px;top:auto;bottom:70px;width:1100px;height:520px}.t .tb.image .tx{top:auto;bottom:380px;height:560px}
+</style></head><body>
+<div id="scenes"></div><div id="logo"></div><div id="handle"></div><div id="cap"><span></span></div><div id="caps" class="ov-root"></div>
+<script src="https://cdn.jsdelivr.net/npm/elkjs@0.9.3/lib/elk.bundled.js"></script>
+<script src="render2.js"></script>
+<script src="/editor/composition.js"></script>
+<script>document.head.insertAdjacentHTML('beforeend', '<style>' + OVERLAY_CSS + '</style>')</script>
+<script src="stage.js"></script>
+</body></html>

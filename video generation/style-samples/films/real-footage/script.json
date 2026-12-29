@@ -1,0 +1,21 @@
+{
+ "name": "Real-footage documentary",
+ "mood": "calm",
+ "speed": 0.92,
+ "volume": "normal",
+ "lines": [
+  "This is not a film set. These are real people, in San Francisco, in April 1906.",
+  "The Miles brothers fixed a camera to the front of a cable car, and let it roll down Market Street.",
+  "Nobody has right of way. Boys run in front of the camera, just to be seen.",
+  "The negative was sent to New York by train.",
+  "Days later, at 5:12 in the morning, the earthquake came.",
+  "Then the fire. Most of the street you just saw was gone."
+ ],
+ "fx": [
+  [
+   4,
+   "earthquake",
+   "drop"
+  ]
+ ]
+}

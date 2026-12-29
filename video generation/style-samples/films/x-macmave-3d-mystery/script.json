@@ -1,0 +1,54 @@
+{
+ "css": [
+  "Spectral:ital,wght@0,500;1,500"
+ ],
+ "mood": "calm",
+ "speed": 0.9,
+ "gap": 0.7,
+ "tail": 3,
+ "lines": [
+  "December 1900. A small island, far off the coast of Scotland.",
+  "Three men look after the lighthouse. There is nobody else.",
+  "One night, a passing ship notices that the light is out.",
+  "Bad weather keeps the relief boat away until the day after Christmas.",
+  "When it lands, nobody comes down to meet it.",
+  "Inside, the lamp is clean. The beds are empty. The fire is cold.",
+  "Two storm coats are missing. The third is still on its hook.",
+  "So the third man went out into a December storm without his coat.",
+  "Below the lighthouse, iron railings are bent, high above the sea.",
+  "The report said that a great wave took all three. Probably, it did.",
+  "But nobody saw it. And the light had already gone out."
+ ],
+ "fx": [
+  [
+   2,
+   "out",
+   "drop"
+  ],
+  [
+   4,
+   "nobody",
+   "swell"
+  ],
+  [
+   6,
+   "hook",
+   "tick"
+  ],
+  [
+   8,
+   "bent",
+   "hit"
+  ],
+  [
+   9,
+   "wave",
+   "riser"
+  ],
+  [
+   10,
+   "out",
+   "drop"
+  ]
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "css": [
+  "Kalam:wght@700"
+ ],
+ "mood": "warm",
+ "speed": 0.92,
+ "gap": 1.65,
+ "tail": 2.5,
+ "lines": [
+  "In this village, a house takes one day.",
+  "At sunrise, one family stands on empty ground. All they have is a rope.",
+  "Then ten people come, carrying wood.",
+  "Ten more come with mud, mixed with straw.",
+  "Ten more bring grass for the roof.",
+  "The children carry water, and spill half of it.",
+  "Nobody is paid. Everybody is fed.",
+  "By noon, there are walls. Before the cows come home, there is a roof.",
+  "At sunset, there is a house where there was no house.",
+  "But nobody goes home. The drum starts, and they dance around it, hand in hand.",
+  "Next month, another family will need a house. And they already know who will come."
+ ],
+ "fx": [
+  [
+   1,
+   "rope",
+   "tick"
+  ],
+  [
+   2,
+   "wood",
+   "land.light"
+  ],
+  [
+   3,
+   "mud",
+   "land.light"
+  ],
+  [
+   4,
+   "grass",
+   "land.light"
+  ],
+  [
+   5,
+   "spill",
+   "drop"
+  ],
+  [
+   7,
+   "walls",
+   "land"
+  ],
+  [
+   7,
+   "roof",
+   "land"
+  ],
+  [
+   9,
+   "drum",
+   "hit"
+  ],
+  [
+   10,
+   "come",
+   "title"
+  ]
+ ]
+}

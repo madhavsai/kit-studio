@@ -1,0 +1,55 @@
+{
+ "name": "PS1 low-poly game",
+ "mood": "driving",
+ "tall": true,
+ "speed": 1.03,
+ "lines": [
+  "New mission. Reach the exam hall. Three minutes.",
+  "Your auto has one speed. Your mother has already called twice.",
+  "Cow on the road. Do not honk. She has right of way.",
+  "One minute left. Take the shortcut.",
+  "You made it. The exam is tomorrow."
+ ],
+ "fx": [
+  [
+   0,
+   "new",
+   "riser"
+  ],
+  [
+   0,
+   "three",
+   "tick"
+  ],
+  [
+   1,
+   "called",
+   "bell"
+  ],
+  [
+   2,
+   "cow",
+   "hit"
+  ],
+  [
+   3,
+   "one",
+   "tick"
+  ],
+  [
+   3,
+   "shortcut",
+   "whoosh.long"
+  ],
+  [
+   4,
+   "made",
+   "coin"
+  ],
+  [
+   4,
+   "tomorrow",
+   "drop"
+  ]
+ ]
+}

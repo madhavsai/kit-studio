@@ -1,0 +1,287 @@
+x-satire-punch-explainer|Black screen, neon chalk drawings and angry punchlines.
+x-casually-minimal-doodle|White page, wobbly marker charts and a very dry joke.
+x-infographics-flat-motion|Flat cartoon people in suits acting out facts in bright rooms.
+x-llm-transformer-3d|Black background with glowing maths and 3D grids.
+x-system-arch-iso|White page, neat server icons and arrows showing each step.
+x-algorithm-manim-canvas|Purple screen where a path-finding search spreads like light.
+x-intuitive-3d-physics|Shiny 3D blocks on black, with arrows showing invisible forces.
+x-kinetic-data-poster|A bold poster where big numbers and bars grow.
+x-stat-chart-race|Coloured bars racing past each other as the years pass.
+x-ai-risk-creature-fable|A storybook tale with cute animals and a serious lesson.
+x-branch-hardware-3d|A very close 3D look inside chips and electronics.
+x-coldfusion-empire|Calm, dark documentary about how a company rose.
+x-vox-halftone|Paper-look maps and models with yellow marker labels.
+x-magnates-corkboard|Dark evidence board with papers, pins and money clues.
+x-split-timeline-heist|3D action seen from above, second by second.
+x-sunnyv2-rise-fall|Black screen, huge words and one dramatic object that breaks.
+x-aviation-blackbox-radar|Flight data, radar and black box, counting down to the moment.
+x-fern-3d-crime-room|3D crime scene with faceless figures and cold light.
+x-ponzi-pyramid-collapse|Simple round people on white, explaining a money trick.
+x-dayone-docu-essay|Quiet black drawings with very little colour, about one person's life.
+x-aviation-design-chronicle|Blueprint-blue drawings that show how a plane was designed.
+x-kento-bento-blueprint|Cartoon crime story told with photos and plans on a table.
+x-lemmino-noir-dossier|Grey 3D scene with one red clue and slow narration.
+x-epichistory-3d-campaign|Huge painted 3D armies at sunset, like a film trailer.
+x-macmave-3d-mystery|A dark 3D night scene with something strange in the sky.
+x-3d-globe-network|Deep-sea and globe views following a cable or signal.
+x-geopolitics-chokepoint|Paper-and-satellite map that zooms in on one important place.
+x-wealth-compounding|Torn green paper and simple money charts.
+x-macro-cycle-clock|Golden gears on navy that show how the economy turns.
+x-rich-vs-broke-cashflow|Bold flat characters with money flowing along arrows.
+x-inflation-basket-shrink|Real-looking groceries on a scale with price stickers.
+x-spotlight-map-flyover|Dark glowing 3D map with vehicles moving along routes.
+x-empire-territory-timelapse|Orange map filling up as a business or country grows.
+x-battle-map-tactics|Old parchment map with blocks of soldiers moving.
+x-billion-dark-cinema|Black and gold, slow camera and short wise lines.
+x-metro-line-growth|A city map where coloured metro lines grow year by year.
+x-ops-room-track|War-room map with ships and planes moving in real time.
+x-military-toe-cards|Printed cards that count people and vehicles in a team.
+x-siege-fortress-diagram|Hand-painted map of a fort, with the attack drawn on it.
+x-naval-convoy-chart|Moody ship scenes with dates and names, like a war diary.
+x-polity-year-morph|Black world map where coloured countries change each year.
+x-empire-rank-timeline|A map beside a ranking list that keeps changing.
+x-border-microcartography|Satellite map with a magnifying circle on odd borders.
+x-geo-puzzle-diagram|Cut-out blocks of land that explain a geography puzzle.
+x-nation-animated-chronicle|A country as a cartoon character living through its history.
+x-rise-fall-map-essay|Flat history characters on bold green and orange.
+x-ancient-civ-mapboard|Old-paper map with ancient faces and cities.
+x-token-senate-diagram|Roman-style board where coloured tiles are votes.
+x-flotilla-track-diagram|Navy-blue sea chart with yellow ships and attack lines.
+x-finance-diorama-3d|Old documents and coins on a wooden desk, film-like.
+x-polymatter-vector-econ|Clean routes and icons over a map, explaining business.
+x-realdata-3d-columns|3D objects standing in a line to compare their size.
+x-bazbattles-war-parchment|Dark red battle map with leader badges.
+x-eastory-frontline-map|Blue and red war map with a front line moving day by day.
+x-geohistory-map-chronicle|Plain white map where borders change with each date.
+x-oversimplified-history-stage|Round-headed funny history characters on a stage.
+x-blackhole-glsl|A realistic glowing black hole with simple labels.
+x-exploded-3d|A machine floating apart in 3D, each part labelled.
+x-kurzgesagt-cosmos|Bright flat shapes, cute astronauts and big science.
+x-bio-cellular-micro|Clean, realistic 3D organs with labels.
+x-wealth-scale-skyscraper|Giant 3D cubes beside a city to show how big a number is.
+x-dopamine-brain-spike|Glowing brain chemicals moving on a black screen.
+x-clean-vector-explainer|Tidy white icons on dark, linked in a loop.
+x-motorsport-crash-replay|3D race cars frozen and replayed like TV sport.
+x-heritage-architecture-walk|A walk through an old building as it once looked.
+x-amerra-medical-3d|A 3D camera trip through the inside of the body.
+x-ancient-athens-3d|Clean 3D models of ancient temples and streets.
+x-astrum-space-odyssey|Slow, realistic flight past spacecraft and planets.
+x-cellular-bio-3d|Blue underwater-like world inside a living cell.
+x-crash-physics-3d|3D cars in slow motion, showing how a crash happens.
+x-evolution-agent-blobs|Little blobs living, trading and evolving, with a live chart.
+x-hoog-3d-monolith|Toy-like 3D bridges and ports in dramatic light.
+x-lesics-engineering-3d|A motor or machine opened up on white, with moving arrows.
+x-science-scale-journeys|A long zoom out through space, from small to huge.
+x-pharma-moa-whiteboard|Coloured marker drawing of how a medicine works.
+x-machine-cutaway-3d|A machine cut open on black, with coloured labelled parts.
+x-engineering-force-diagram|Glossy pipes and arrows that make physics easy to see.
+x-civic-infra-exploded|A globe and hidden city systems, lifted out and labelled.
+x-structural-load-sketch|Blue graph paper with walls, soil and force arrows.
+x-industrial-flow-cutaway|A factory tower cut open, with liquid flowing inside.
+x-nautical-diagram-cutaway|A ship in blue water, with arrows for weight and floating.
+x-anatomy-orbit-tutorial|A slow turn around muscles and bones, with names.
+x-organ-physiology-anim|Simple 3D body with blood moving through it.
+x-clinical-procedure-3d|A gentle 3D view of each step in an operation.
+x-cosmos-ambient-odyssey|Very slow drifting through galaxies with soft music.
+x-speculative-ship-systems|Comic-book spaceships with a bold caption bar.
+x-canon-ship-turntable|A detailed spaceship side view with measurements.
+x-globaldata-3d-scale|Planets or objects lined up by size in a dark studio.
+x-nasa-cosmos-sim|Science-lab quality space simulation in gold and black.
+x-domino-chain-3d|Bigger and bigger dominoes falling in the real world.
+x-pareto-80-20-lever|Thick outlines and one simple object that proves the idea.
+x-desktop-stickman-studio|A stick figure fighting inside your computer screen.
+x-mindset-minimal-ink|White stick figure on dark grey, with a few strong words.
+x-stick-qa-history|Square-headed history characters answering one question.
+x-illustrated-civilization-story|Inked portraits on pale paper, with dry humour.
+x-domain-knowledge-poster|One huge colourful map of a whole subject.
+x-cgpgrey-stick-logic|Stick figures in hats arguing about rules.
+x-schooloflife-vintage-collage|White page, black ink and one bright colour, about feelings.
+x-teded-editorial-cutout|Soft paper-cut storybook with a small hero.
+x-sports-telestrator|Football pitch from above, with players as numbers and arrows.
+x-macbook-3d-showcase|A laptop opening in soft white light to show your product.
+x-saas-spatial-tour|Glass panels floating apart to show the parts of an app.
+x-iphone-spatial-reel|A phone turning in the centre with feature cards around it.
+x-spatial-command-k|Big 3D keyboard keys that launch actions.
+x-github-3d-skyline|Your daily work shown as a 3D city.
+x-bento-keynote|Small 3D objects in a tray, one for each feature.
+x-product-hunt-teaser|A flip counter and coins for launch day.
+x-before-after-ux-slider|A roller passes over, and messy becomes neat.
+x-pricing-tier-magnet|Three pillars for three plans, with one pulling you in.
+x-founder-mrr-milestone|A golden staircase above the clouds for a money goal.
+x-kinetic-stomp-drums|Huge words hitting on every drum beat.
+x-social-thread-viral|Paper planes that split and spread like a post.
+x-year-wrapped-recap|Bright year-in-review screens with your best numbers.
+x-quiz-countdown-hook|Three doors, a ticking beat and one question.
+x-receipt-expose-scroll|A long paper bill unrolling, one hidden charge at a time.
+x-day30-challenge-tracker|A wooden calendar where each day flips over.
+x-quote-highlighter-reel|An old book opening on one line worth keeping.
+x-viral-retention-hook|A strange little machine that makes you wait for the end.
+x-agent-swarm-orch|A cloud of small pieces joining into one shape.
+x-cinema-code-diff|Blocks lifted off a track to show slow code made fast.
+x-cli-terminal-launch|A toy-like computer where one command is typed.
+x-ai-automation-pipeline|A marble rolling through a machine that does the work.
+x-old-vs-new-workflow|Two tracks and two balls: the slow way and the fast way.
+x-prompt-to-profit-loop|Spinning rings that show one idea coming back as more.
+x-side-hustle-scoreboard|Pillars of different heights that score each choice.
+x-api-cost-showdown|A brass balance weighing two prices.
+x-local-vs-cloud-stack|A box on a desk linked by springs to a cloud.
+x-tool-stack-blueprint|Neon layers stacked in the dark, one for each tool.
+x-quantum-fluid-shader|Beads dancing into patterns on a dark plate.
+x-swiss-kinetic|Cream paper, black rings, red blocks and strict type.
+x-cyberpunk-glitch|A cracked black tower with red light inside.
+x-liquid-glass-manifesto|Clear glass discs bending soft colours, very calm.
+x-glb-3d-showcase|Any 3D object turning on a lit stage, with a text panel.
+l-archive-lighttable|Old photographs studied on a light table.
+l-art-deco|Black and gold 1920s lines, like a grand hotel.
+l-ascii-crt|Pictures made of glowing letters on an old screen.
+l-assembly-line-diagram|A cartoon factory that shows a process step by step.
+l-backrooms|Shaky home video of empty yellow rooms.
+l-bauhaus-shapes|Circles, squares and slopes in blue and yellow.
+l-blueprint|White technical lines on blue paper.
+l-brick-toy|A small world built from toy bricks.
+l-briefing-board|Whiteboard with sketches and pinned notes comparing options.
+l-caption-news|News photos with big numbers and yellow captions.
+l-cel-anime-80s|Neon-pink 1980s anime nights.
+l-chalkboard|A classroom board with neat chalk writing.
+l-circuit-board|A green circuit board where glowing lines carry power.
+l-city-symphony|Real city shots cut to music, almost no words.
+l-colored-pencil|Soft pencil drawing showing nature above and below ground.
+l-comic-history|Cartoon leaders shouting on a map.
+l-countdown|Live-TV split screen with a ticking clock.
+l-crayon-book|A child's crayon picture book.
+l-crayon-world|A crayon drawing you can move through in 3D.
+l-dark-documentary|Almost black screen, thin text and one faint object.
+l-dark-keynote|A dark tech launch with one glowing app window.
+l-data-physical|Data made from real wooden blocks and wheels.
+l-dataviz|One careful chart with hand-written notes.
+l-desktop-flythrough|Camera flying over phones and cards on a desk.
+l-double-exposure|Two pictures living inside one shape.
+l-engraving|Fine old engraving, like a museum science book.
+l-firefly-pointillism|Pictures made of glowing dots in the dark.
+l-flat-space-explainer|Bright flat space scenes with a friendly satellite.
+l-flow-field|Thousands of thin lines showing wind or water.
+l-game-show|A loud purple quiz stage with cheering characters.
+l-gilded-illumination|Gold-edged pictures from a medieval storybook.
+l-glass-product|A glossy product in black space with soft reflections.
+l-halftone-dossier|A funny police file with dots and stamps.
+l-hardcore-info|Thin line drawing of a product, one part in orange.
+l-hd-2d|Pixel characters in a deep, softly lit 3D world.
+l-hologram-hud|A blue hologram turning, with numbers around it.
+l-impasto|Thick, moving oil paint.
+l-ink-wash|Misty mountains in black Chinese ink.
+l-instruction-manual|Furniture-manual line drawings with part numbers.
+l-ipad-sketch|Warm hand-drawn notes, as if on a tablet.
+l-iso-infographic|A small tilted world that shows a journey with numbers.
+l-isometric-picture-book|Tiny people from above, showing how crowds behave.
+l-kino-montage|Black, red and white posters cut like an old Soviet film.
+l-lidar-survey|A landscape made of millions of scan points.
+l-living-screencast|An app recording with a small mascot helping.
+l-lowpoly-island|A small glowing island built from simple shapes.
+l-manga-panels|Black-and-white manga with speed lines and one red accent.
+l-map-explainer|Realistic 3D terrain with a glowing route.
+l-marker-paper|Black marker on white paper, one simple question.
+l-memphis-diorama|A playful pastel mini-town.
+l-microgame|Five-second game rounds with a big button.
+l-microscope|Real microscope pictures with a measuring scale.
+l-midcentury-toon|Friendly 1950s advert cartoons.
+l-neon-tubes|Bent neon signs flickering at night.
+l-news-package|A TV news bulletin in black and yellow.
+l-newsreel|Scratched 1920s news film with a loud announcer.
+l-one-bit-dither|Only black and white dots, no grey.
+l-one-line|A whole picture drawn with one unbroken line.
+l-oscilloscope-math|Green glowing waves that draw maths.
+l-paper-lantern|Layers of cut paper lit from behind.
+l-paper-popup|A pop-up book that opens into a scene.
+l-papercut-red|Red festival paper-cuts on a blue night.
+l-pen-plotter|A real-looking pen drawing map lines on paper.
+l-pictogram-motion|Public-sign icons that act out a story.
+l-pip-simulation|Little dots stacking into live charts.
+l-pixel-rpg|A 16-bit role-playing game with quests.
+l-pop-art|Loud repeated pictures in comic colours.
+l-precise-mechanism|Clean gears, one colour for each job.
+l-printed-long-take|White scratches on black, in one long camera move.
+l-risograph|Grainy two-colour print, pink and yellow.
+l-rubber-hose|1930s cartoon where cups and pans dance.
+l-satellite-briefing|Earth from space, with calm labels.
+l-scifi-toon|A goofy space-lab cartoon.
+l-scratch-film|Glowing scratches on black film.
+l-security-xray|Airport-scanner colours that show what is inside.
+l-shadow-puppet|Shadow puppets on a lit cloth stage.
+l-silent-film|A 1920s silent comedy with title cards.
+l-silhouette-rhythm|Black shapes against huge sunset colours.
+l-silkscreen-poster|A travel poster in a few flat colours.
+l-sketchnote|One page of doodles, arrows and key words.
+l-spreadsheet|A story told only inside spreadsheet cells.
+l-spy-titles|A 1960s spy film opening in red and black.
+l-stained-glass|Church windows that light up and tell a tale.
+l-stick-explainer|Clean stick figures and one orange idea.
+l-swiss-motion|A strict poster grid that moves.
+l-teardown|A gadget lifted apart on black.
+l-telestrator|Real match pictures with yellow lines and circles.
+l-text-flash-cuts|Hard cuts of red, black and giant words.
+l-thermal-camera|The world in purple and orange heat colours.
+l-tilt-shift|A real-looking city that seems like a toy.
+l-transit-map|A tilted metro map with stations lighting up.
+l-ukiyoe|Japanese woodblock waves and mountains.
+l-urban-sketch|Pen and watercolour, drawn on the spot.
+l-vintage-collage|Torn paper, old stamps and engravings.
+l-visual-investigation|News-style proof: photos, times and places.
+l-watercolor|Soft wet paint spreading into a landscape.
+l-white-model|A white city model with light and data on it.
+l-whiteboard|A hand writing the idea on a whiteboard.
+l-woodcut|Rough black-and-white carved print.
+f-01-kinetic-rsvp-launch|One word at a time on a clean screen, very fast.
+f-02-macro-ui-shader|One button or slider filling the whole black screen.
+f-03-monochrome-3d-dof|Black and white app with only one line in focus.
+f-04-3d-command-palette|A floating search bar and tiles flying at high speed.
+f-05-prism-edge-network|A beam of light splitting through a dark prism.
+f-06-codeflow-diff-ide|Code lines turning from red to green across many files.
+f-07-elastic-zoom-demo|A screen recording that zooms like elastic on each click.
+f-08-editorial-teal-search|Deep teal, magazine type and answers with sources.
+f-09-repo-showcase-grid|Six small looping projects in a neat grid.
+f-10-parchment-serif-editorial|Warm cream paper with a quiet book-like font.
+f-11-emotive-watercolor-point|Tiny coloured dots that slowly become a picture.
+f-12-monochrome-ink-blocks|Black ink people building with simple blocks.
+f-13-multiplayer-vector-canvas|Many coloured cursors designing on one big canvas.
+f-14-swiss-bauhaus-poster|Bold shapes and type that move on the beat.
+f-15-tactile-gouache-motion|Soft hand-painted shapes telling a small story.
+f-16-editorial-data-explainer|Cut paper photos mixed with news-style charts.
+f-17-cinemascope-35mm-trailer|A wide, grainy film trailer with a slow, uneasy mood.
+f-18-liquid-glass-optics|Clear glass shapes bending the picture behind them.
+f-19-crank-1bit-handheld|A small yellow gadget with a black-and-white screen.
+f-20-glyph-dot-matrix|White dots lighting up on a black device.
+f-21-industrial-spec-manual|A grey and orange machine shown like a manual.
+f-22-optical-lens-monograph|Black-and-white camera craft, slow and close.
+f-23-luminous-mesh-fintech|Flowing silk colours with a metal bank card.
+f-24-splitflap-fintech-board|An airport flip board that clacks out words.
+f-25-amber-quant-terminal|Orange numbers on a black trading screen.
+f-26-tactical-contour-sandtable|A glowing 3D map used to plan a mission.
+f-27-gamified-candy-3d|Candy-coloured 3D buttons and a cheerful mascot.
+f-28-dopamine-wrapped-data|Very bright screens with one huge number each.
+f-29-elastic-pastel-browser|Soft pastel windows that stretch and change.
+f-30-cosmos-starfield-chronicle|White text and thin lines among the stars.
+f-31-phosphor-crt-arcade|A curved green arcade screen from 1989.
+f-32-high-contrast-mincho-teaser|Huge white serif letters slammed on black.
+f-33-inflatable-ceramic-3d|Soft, puffy 3D characters like matte balloons.
+f-34-blueprint-cad-drafting|Exact blueprint lines and a product coming apart.
+f-35-editorial-magazine-collage|Dotted magazine cut-outs on coloured paper.
+f-36-investigative-red-thread|A pinboard of clues joined with red thread.
+f-37-tokyo-risograph-zine|Pink and blue print of a Tokyo night street.
+f-38-continuity-ui-explainer|A phone screen that opens into the real room.
+a-ps2|A wet neon night city, like a 2001 console game.
+a-sims|A cut-open house from above, like a 2004 life game.
+a-roblox|Blocky plastic people in bright rooms, one-word captions.
+a-anthropic|The horizon stays still while whole worlds change around it.
+a-low-poly|Chunky 1990s game graphics with yellow captions.
+a-minecraft|A house building itself block by block.
+a-zach-d-films|Shiny 3D cartoon showing "what would happen if".
+a-dan-koe|One white line on black that grows and splits.
+a-stick-figure|A bright cartoon world with big-headed stick people.
+a-map-route|A white 3D city with a blue route and a red pin.
+a-breakdown|A gadget floats apart, each layer named.
+a-graph|One line climbing while a big number counts up.
+a-minimalistic-graphics|Thin white steps on black, with a dot climbing them.
+r-process-3d-host|Parts glowing with heat on a factory line, with a small guide.
+r-stickman|Simple stick people on white paper, quick and funny.
+r-tool-reel-host|A cartoon host in the corner showing one tool after another.
+r-ui-launch|An app screen building itself, one tap at a time.

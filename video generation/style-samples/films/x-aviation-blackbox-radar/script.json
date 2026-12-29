@@ -1,0 +1,64 @@
+{
+ "css": [
+  "IBM Plex Mono:wght@500;700",
+  "Archivo:wght@800"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.75,
+ "tail": 2.6,
+ "lines": [
+  "The fifteenth of January, 2009. A plane leaves New York with one hundred and fifty-five people.",
+  "About a minute and a half later, it meets a flock of geese.",
+  "Both engines lose power. It is less than nine hundred metres up.",
+  "From here, the recorder counts every second.",
+  "In the first moments, the captain takes the controls. The other pilot tries to restart the engines.",
+  "The controller offers one runway. Then another. The captain looks at both, and says no.",
+  "There is only one long, flat, empty place in the city. The river.",
+  "With a minute and a half left, he tells the passengers to brace.",
+  "The plane comes down on the water, and it holds together.",
+  "It took about three and a half minutes. Every one of them got out alive."
+ ],
+ "fx": [
+  [
+   1,
+   "geese",
+   "hit"
+  ],
+  [
+   2,
+   "power",
+   "drop"
+  ],
+  [
+   3,
+   "recorder",
+   "tick"
+  ],
+  [
+   5,
+   "no",
+   "stamp"
+  ],
+  [
+   6,
+   "river",
+   "land"
+  ],
+  [
+   7,
+   "brace",
+   "riser"
+  ],
+  [
+   8,
+   "water",
+   "hit"
+  ],
+  [
+   9,
+   "alive",
+   "title"
+  ]
+ ]
+}

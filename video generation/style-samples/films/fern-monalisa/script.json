@@ -1,0 +1,50 @@
+{
+ "name": "Fern-style 3D crime scene",
+ "mood": "driving",
+ "volume": "quiet",
+ "speed": 0.93,
+ "lines": [
+  "August 21st, 1911. The Louvre is closed for cleaning.",
+  "A man in a white smock walks into the Salon Carré. Nobody looks twice. He used to work here.",
+  "He lifts one small painting off its four hooks.",
+  "On a back staircase he removes the frame, and hides the panel under his smock.",
+  "It takes the museum more than a day to notice. For two years, the Mona Lisa sits in a trunk in his Paris apartment.",
+  "His name was Vincenzo Peruggia. He was caught only when he tried to sell it."
+ ],
+ "fx": [
+  [
+   0.2,
+   "title"
+  ],
+  [
+   1,
+   "walks",
+   "tock"
+  ],
+  [
+   2,
+   "lifts",
+   "riser"
+  ],
+  [
+   2,
+   "hooks",
+   "click"
+  ],
+  [
+   3,
+   "removes",
+   "snap"
+  ],
+  [
+   4,
+   "notice",
+   "hit"
+  ],
+  [
+   5,
+   "vincenzo",
+   "drop"
+  ]
+ ]
+}

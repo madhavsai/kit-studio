@@ -1,0 +1,58 @@
+{
+ "css": [
+  "Cinzel:wght@600;800"
+ ],
+ "mood": "driving",
+ "speed": 0.94,
+ "gap": 0.75,
+ "tail": 2.8,
+ "lines": [
+  "The year is 218 BC. Rome controls the sea.",
+  "So Hannibal of Carthage decides to come by land. Over the Alps. With elephants.",
+  "He starts the climb with tens of thousands of men, and thirty-seven elephants.",
+  "The mountain tribes roll rocks down onto the path.",
+  "Near the top, the snow comes early. Men slip, and the mules go with them.",
+  "At one point, the road is simply gone. A landslide has taken it.",
+  "So the army stops, in the snow, and builds a new one.",
+  "After about fifteen days, they come down into Italy. Perhaps half of them are left.",
+  "Rome had been watching the sea.",
+  "Hannibal stays in Italy for about fifteen years. And Rome never forgets his name."
+ ],
+ "fx": [
+  [
+   0,
+   "rome",
+   "hit"
+  ],
+  [
+   1,
+   "elephants",
+   "land"
+  ],
+  [
+   3,
+   "rocks",
+   "hit"
+  ],
+  [
+   5,
+   "gone",
+   "drop"
+  ],
+  [
+   7,
+   "italy",
+   "title"
+  ],
+  [
+   8,
+   "sea",
+   "swell"
+  ],
+  [
+   9,
+   "never",
+   "hit"
+  ]
+ ]
+}

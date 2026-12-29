@@ -1,0 +1,69 @@
+{
+ "css": [
+  "Special Elite",
+  "Bangers"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.75,
+ "tail": 2.4,
+ "lines": [
+  "London, October 2024. Somebody orders cheese.",
+  "Not a little cheese. Twenty-two tonnes of very good cheddar.",
+  "The buyer says he works with a big French supermarket. The emails look right. The contract looks right.",
+  "So the sellers do what sellers do. They load it.",
+  "Nine hundred and fifty wheels of cheese, wrapped in cloth, leave in lorries.",
+  "Nobody breaks a window. Nobody wears a mask.",
+  "Then the bill isn't paid. The supermarket has never heard of him.",
+  "Three hundred thousand pounds of cheddar has simply driven away.",
+  "People were told to look out for something strange: very good cheese, at a very low price.",
+  "And the small company that was robbed still paid every farmer in full."
+ ],
+ "fx": [
+  [
+   0,
+   "orders",
+   "stamp"
+  ],
+  [
+   1,
+   "twenty",
+   "land"
+  ],
+  [
+   2,
+   "emails",
+   "tick"
+  ],
+  [
+   2,
+   "contract",
+   "stamp"
+  ],
+  [
+   4,
+   "leave",
+   "whoosh.long"
+  ],
+  [
+   5,
+   "window",
+   "tick"
+  ],
+  [
+   6,
+   "never",
+   "hit"
+  ],
+  [
+   7,
+   "away",
+   "whoosh.long"
+  ],
+  [
+   9,
+   "paid",
+   "stamp"
+  ]
+ ]
+}

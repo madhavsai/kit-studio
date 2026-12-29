@@ -1,0 +1,48 @@
+{
+ "css": [
+  "Cormorant Garamond:ital,wght@0,600;1,600"
+ ],
+ "mood": "calm",
+ "speed": 0.92,
+ "gap": 1.6,
+ "tail": 2.5,
+ "lines": [
+  "There was once a king who could not sleep.",
+  "On the first night, he counted his gold. He was still counting at sunrise.",
+  "On the second night, he counted his elephants. Then he worried about who would feed them.",
+  "On the third night, he counted his enemies. That did not help at all.",
+  "On the fourth night, he gave up, and walked out into the garden.",
+  "There, under a tree, he heard a terrible sound. It was the gardener, snoring.",
+  "The king woke him. What is your secret? What do you count?",
+  "Count? said the gardener. I planted a tree today. It is in the ground. What is there to count?",
+  "The king lay down beside him in the grass.",
+  "In the morning, the whole palace went looking for the king. They found him by the snoring."
+ ],
+ "fx": [
+  [
+   1,
+   "gold",
+   "coin"
+  ],
+  [
+   2,
+   "elephants",
+   "land"
+  ],
+  [
+   3,
+   "enemies",
+   "hit"
+  ],
+  [
+   5,
+   "terrible",
+   "drop"
+  ],
+  [
+   9,
+   "snoring",
+   "title"
+  ]
+ ]
+}

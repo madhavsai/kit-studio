@@ -1,0 +1,59 @@
+{
+ "css": [
+  "Barlow Condensed:wght@600;700"
+ ],
+ "mood": "driving",
+ "speed": 0.96,
+ "gap": 2.1,
+ "tail": 3,
+ "lines": [
+  "The mountain road closes in one minute.",
+  "There is one lake, one forest, and one bridge between this car and the gate.",
+  "Behind it, the snow has already started.",
+  "First, the lake. Ice doesn't forgive a hard turn. So the driver turns early, and softly.",
+  "Then the forest. The low sun goes out behind the trees, and the headlights come on.",
+  "Thirty seconds.",
+  "The bridge is one car wide, and a long way down.",
+  "Ten seconds. The gate is already closing.",
+  "Nobody speaks.",
+  "And then, it's behind them.",
+  "The road is closed. And they are on the right side of it."
+ ],
+ "fx": [
+  [
+   0,
+   "closes",
+   "title"
+  ],
+  [
+   3,
+   "ice",
+   "whoosh.long"
+  ],
+  [
+   4,
+   "headlights",
+   "tick"
+  ],
+  [
+   5,
+   "thirty",
+   "hit"
+  ],
+  [
+   6,
+   "bridge",
+   "whoosh.short"
+  ],
+  [
+   7,
+   "gate",
+   "riser"
+  ],
+  [
+   9,
+   "behind",
+   "hit"
+  ]
+ ]
+}

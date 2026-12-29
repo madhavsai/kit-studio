@@ -1,0 +1,60 @@
+{
+ "name": "3Blue1Brown-style maths",
+ "mood": "calm",
+ "speed": 0.94,
+ "lines": [
+  "Add up odd numbers, starting from one, and something strange happens.",
+  "One. One plus three is four. Plus five is nine. Plus seven is sixteen.",
+  "Every answer is a perfect square. Why?",
+  "Don't calculate. Look. One is a single dot. Three more wrap around its corner.",
+  "Five wrap around that. Then seven. Then nine. Each odd number is an L that grows the square by one.",
+  "So the first n odd numbers must add up to n squared. No algebra needed."
+ ],
+ "fx": [
+  [
+   1,
+   "three",
+   "tick"
+  ],
+  [
+   1,
+   "five",
+   "tick"
+  ],
+  [
+   1,
+   "seven",
+   "tick"
+  ],
+  [
+   3,
+   "single",
+   "pop"
+  ],
+  [
+   3,
+   "wrap",
+   "pop"
+  ],
+  [
+   4,
+   "five",
+   "pop"
+  ],
+  [
+   4,
+   "seven",
+   "pop"
+  ],
+  [
+   4,
+   "nine",
+   "pop"
+  ],
+  [
+   5,
+   "n",
+   "title"
+  ]
+ ]
+}

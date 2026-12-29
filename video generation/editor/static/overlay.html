@@ -1,0 +1,36 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>overlay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Bebas+Neue&family=Inter:wght@400;600;800&family=Montserrat:wght@700;800;900&family=Oswald:wght@500;700&family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@600;800;900&display=block" rel="stylesheet">
+<style>html,body{margin:0;background:transparent;overflow:hidden}</style>
+<script src="composition.js"></script>
+</head><body>
+<div id="root" class="ov-root"></div>
+<script>
+/* Used only by render.py: load the project and its transcripts, then window.renderAt(t). */
+document.head.insertAdjacentHTML('beforeend', '<style>' + OVERLAY_CSS + '</style>');
+window.ready = (async () => {
+  const name = new URLSearchParams(location.search).get('project');
+  const project = await (await fetch('api/project/' + encodeURIComponent(name))).json();
+  const W = project.width || 1080, H = project.height || 1920;
+  for (const el of [document.documentElement, document.body, document.getElementById('root')]) {
+    el.style.width = W + 'px'; el.style.height = H + 'px';
+  }
+  const transcripts = {};
+  for (const c of project.tracks.main || []) {
+    if (transcripts[c.media]) continue;
+    const r = await fetch('api/transcript/' + encodeURIComponent(c.media));
+    if (r.ok) transcripts[c.media] = await r.json();
+  }
+  const st = Object.assign({}, PRESETS.hormozi, project.style || {});
+  const words = captionWords(project, transcripts);
+  const cache = { words, pages: captionPages(words, st.words || 3), lastKey: null };
+  const root = document.getElementById('root');
+  window.renderAt = t => renderFrame(root, project, transcripts, t, cache);
+  await document.fonts.ready;
+  // make sure every font face the style uses is actually loaded before the first frame
+  await document.fonts.load(`${st.italic ? 'italic ' : ''}${st.weight} 80px "${st.font}"`);
+  return true;
+})();
+</script>
+</body></html>

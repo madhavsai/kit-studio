@@ -1,0 +1,41 @@
+{
+ "css": [
+  "Barlow:wght@600;700"
+ ],
+ "mood": "focus",
+ "speed": 0.96,
+ "lines": [
+  "Your photos live in here, and nothing inside moves.",
+  "Go closer. The chip is a tower of tiny cells, layer on layer.",
+  "Each cell is a trap for electrons. Fill it, and it reads as zero. Leave it empty, and it reads as one.",
+  "No wire touches the trap, so the electrons stay, even with the power off.",
+  "Billions of traps, full or empty. That is your holiday."
+ ],
+ "fx": [
+  [
+   1,
+   "closer",
+   "whoosh.long"
+  ],
+  [
+   2,
+   "fill",
+   "pop"
+  ],
+  [
+   2,
+   "empty",
+   "pop"
+  ],
+  [
+   3,
+   "off",
+   "drop"
+  ],
+  [
+   4,
+   "holiday",
+   "title"
+  ]
+ ]
+}

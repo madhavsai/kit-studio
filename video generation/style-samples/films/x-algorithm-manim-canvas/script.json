@@ -1,0 +1,40 @@
+{
+ "css": [
+  "EB Garamond:ital,wght@0,500;0,600;1,500"
+ ],
+ "mood": "calm",
+ "lines": [
+  "Your map app does not know the way home.",
+  "So it starts at your door, and spreads out like water.",
+  "It always steps to the nearest corner it hasn't visited yet.",
+  "When the water touches home, it stops.",
+  "Then it walks back along the shortest trail. That is your blue line."
+ ],
+ "fx": [
+  [
+   1,
+   "spreads",
+   "swell"
+  ],
+  [
+   2,
+   "nearest",
+   "tick"
+  ],
+  [
+   3,
+   "touches",
+   "pop"
+  ],
+  [
+   4,
+   "back",
+   "whoosh.long"
+  ],
+  [
+   4,
+   "blue",
+   "title"
+  ]
+ ]
+}

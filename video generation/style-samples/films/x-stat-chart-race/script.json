@@ -1,0 +1,36 @@
+{
+ "css": [
+  "Inter:wght@600;800"
+ ],
+ "mood": "driving",
+ "volume": "quiet",
+ "lines": [
+  "Nineteen fifty. China is far ahead, and India is second.",
+  "Japan is fifth. Keep an eye on it.",
+  "Indonesia climbs. Pakistan and Nigeria start at the bottom.",
+  "One by one, they all go past Japan.",
+  "And in twenty twenty-three, after seventy years of chasing, India goes past China."
+ ],
+ "fx": [
+  [
+   1,
+   "fifth",
+   "tick"
+  ],
+  [
+   2,
+   "climbs",
+   "whoosh.short"
+  ],
+  [
+   3,
+   "past",
+   "whoosh.short"
+  ],
+  [
+   4,
+   "past",
+   "title"
+  ]
+ ]
+}

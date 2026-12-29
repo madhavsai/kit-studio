@@ -1,0 +1,45 @@
+{
+ "css": [
+  "Baloo 2:wght@700;800"
+ ],
+ "mood": "upbeat",
+ "lines": [
+  "What if every phone stopped working for one day?",
+  "At nine, nobody can pay for breakfast.",
+  "At eleven, the taxi driver asks a real person for directions.",
+  "By four, two neighbours who never spoke are sharing tea.",
+  "At midnight the phones come back. And the street goes quiet again."
+ ],
+ "fx": [
+  [
+   0,
+   "stopped",
+   "drop"
+  ],
+  [
+   1,
+   "nine",
+   "tick"
+  ],
+  [
+   2,
+   "eleven",
+   "tick"
+  ],
+  [
+   3,
+   "four",
+   "tick"
+  ],
+  [
+   3,
+   "tea",
+   "pop"
+  ],
+  [
+   4,
+   "back",
+   "coin"
+  ]
+ ]
+}

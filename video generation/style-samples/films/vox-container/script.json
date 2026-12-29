@@ -1,0 +1,63 @@
+{
+ "name": "Vox-style paper collage",
+ "mood": "upbeat",
+ "lines": [
+  "This metal box changed what everything in your house costs.",
+  "Before 1956, ships were loaded by hand. Sack by sack, crate by crate. It could take a week.",
+  "Then a trucking boss named Malcolm McLean had a simple idea. Don't unload the truck. Lift the whole box.",
+  "In April 1956 his ship, the Ideal X, left Newark for Houston with 58 of them.",
+  "By one famous estimate, loading a ton by hand cost 5 dollars 86. By box? 16 cents.",
+  "No new engine. No new fuel. Just a box that fits everywhere."
+ ],
+ "fx": [
+  [
+   0.3,
+   "stamp"
+  ],
+  [
+   1,
+   "sack",
+   "land"
+  ],
+  [
+   1,
+   "crate",
+   "land"
+  ],
+  [
+   2,
+   "mclean",
+   "marker"
+  ],
+  [
+   2,
+   "lift",
+   "whoosh.short"
+  ],
+  [
+   3,
+   "ideal",
+   "whoosh.long"
+  ],
+  [
+   3,
+   "58",
+   "pop"
+  ],
+  [
+   4,
+   "5",
+   "stamp"
+  ],
+  [
+   4,
+   "16",
+   "coin"
+  ],
+  [
+   5,
+   "box",
+   "hit"
+  ]
+ ]
+}

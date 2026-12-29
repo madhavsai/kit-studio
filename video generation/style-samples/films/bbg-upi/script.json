@@ -1,0 +1,54 @@
+{
+ "name": "ByteByteGo-style system diagram",
+ "mood": "focus",
+ "lines": [
+  "You scan a QR code, and pay. What happens in the next few seconds?",
+  "Your app sends the payment request to its partner bank, which passes it to NPCI, the switch in the middle.",
+  "NPCI asks your bank to take the money out. Your PIN is checked here, not in the app.",
+  "Your bank says done. Only then does NPCI ask the shop's bank to add the money.",
+  "Both answers go back through the switch, and two phones say, paid.",
+  "One rule keeps it safe. If the second step fails, the first one is reversed."
+ ],
+ "fx": [
+  [
+   0,
+   "scan",
+   "click"
+  ],
+  [
+   1,
+   "partner",
+   "pop"
+  ],
+  [
+   1,
+   "npci",
+   "pop"
+  ],
+  [
+   2,
+   "bank",
+   "pop"
+  ],
+  [
+   2,
+   "pin",
+   "click.confirm"
+  ],
+  [
+   3,
+   "add",
+   "coin"
+  ],
+  [
+   4,
+   "paid",
+   "bell"
+  ],
+  [
+   5,
+   "reversed",
+   "whoosh.short"
+  ]
+ ]
+}

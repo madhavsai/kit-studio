@@ -1,0 +1,65 @@
+{
+ "name": "LEMMiNO-style dark mystery",
+ "mood": "calm",
+ "speed": 0.92,
+ "lines": [
+  "On August 15th, 1977, a radio telescope in Ohio was listening to an empty patch of sky.",
+  "For 72 seconds, it heard something.",
+  "The computer printed six characters. 6, E, Q, U, J, 5.",
+  "Each one is a loudness. Quiet, rising, then a peak about thirty times above the noise.",
+  "Days later, the astronomer Jerry Ehman circled them in red, and wrote one word.",
+  "People have searched that patch many times since. It has never been heard again."
+ ],
+ "fx": [
+  [
+   1,
+   "heard",
+   "drop"
+  ],
+  [
+   2,
+   "6",
+   "key"
+  ],
+  [
+   2,
+   "e",
+   "key"
+  ],
+  [
+   2,
+   "q",
+   "key"
+  ],
+  [
+   2,
+   "u",
+   "key"
+  ],
+  [
+   2,
+   "j",
+   "key"
+  ],
+  [
+   2,
+   "5",
+   "key"
+  ],
+  [
+   3,
+   "peak",
+   "riser"
+  ],
+  [
+   4,
+   "circled",
+   "marker"
+  ],
+  [
+   5,
+   "never",
+   "tock"
+  ]
+ ]
+}

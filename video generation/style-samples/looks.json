@@ -1,0 +1,15 @@
+{
+"vox-container":{"title":"The box that made everything cheaper","at":12,"look":"Paper map and cut-outs on a desk, scissor edges, halftone, tape, one yellow marker, camera moves over the table."},
+"harris-route":{"title":"Why your flight goes over Alaska","at":17,"look":"Dark map with one glowing route, then the flat map turns into a globe. Hand-drawn marks on top."},
+"fern-monalisa":{"title":"How the Mona Lisa was stolen","at":14,"look":"Plain grey 3D rooms seen from above, one red colour for what matters, slow camera, small labels."},
+"lemmino-wow":{"title":"The Wow! signal","at":15,"look":"Nearly black, one soft light, real-looking papers, thin type, long pauses."},
+"kurz-ant":{"title":"Why an ant survives any fall","at":12,"look":"Flat bright shapes, rounded characters, deep gradients, everything moves a little."},
+"math-odd":{"title":"Odd numbers make squares","at":16,"look":"Black background, blue and yellow shapes, a formula that builds as you watch."},
+"cutaway-lock":{"title":"How a door lock works","at":13,"look":"3D object on a clean stage, cut open, each part in its own colour with a label."},
+"over-emu":{"title":"The Emu War","at":12,"look":"Round-headed cartoon people, thick outlines, map gags, fast jokes, big captions."},
+"board-eiffel":{"title":"The man who sold the Eiffel Tower","at":16,"look":"Cork board, photos, pins and red string. The camera travels from clue to clue."},
+"bbg-upi":{"title":"What happens in a UPI payment","at":16,"look":"White page, tidy boxes and icons, numbered steps, a dot that travels along the arrows."},
+"ps1-auto":{"title":"Auto race to the exam hall","at":8,"look":"Chunky 1990s game 3D, wobbling corners, few pixels, game menus and text boxes."},
+"real-footage":{"title":"San Francisco, four days before the fire","at":8,"look":"Real public-domain film from 1906, slow voice, plain serif captions, film grain."},
+"real-ai":{"title":"The city before it wakes up","at":5,"look":"Realistic people and places made by local AI models (Z-Image photo, Wan 2.2 motion), natural light, handheld camera. Say it is AI-made when you post it."}
+}

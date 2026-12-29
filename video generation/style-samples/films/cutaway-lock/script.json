@@ -1,0 +1,49 @@
+{
+ "name": "Jared Owen-style 3D cutaway",
+ "mood": "focus",
+ "lines": [
+  "This is the lock on your front door. Let's open it up and see how it works.",
+  "Inside is a cylinder that wants to turn. Five pairs of pins stop it.",
+  "Each pair is cut at a different height, and a spring pushes it down.",
+  "With no key, the blue pins cross the gap, and the cylinder is stuck.",
+  "Slide in the right key, and every ridge lifts its pin by exactly the right amount.",
+  "Now all the gaps line up. The cylinder turns, and the door opens."
+ ],
+ "fx": [
+  [
+   0,
+   "open",
+   "whoosh.short"
+  ],
+  [
+   1,
+   "pins",
+   "tick"
+  ],
+  [
+   2,
+   "spring",
+   "click"
+  ],
+  [
+   3,
+   "stuck",
+   "land"
+  ],
+  [
+   4,
+   "slide",
+   "riser"
+  ],
+  [
+   5,
+   "line",
+   "snap"
+  ],
+  [
+   5,
+   "turns",
+   "click.confirm"
+  ]
+ ]
+}
