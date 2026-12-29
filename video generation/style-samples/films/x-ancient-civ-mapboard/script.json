@@ -1,0 +1,408 @@
+{
+ "css": [
+  "Marcellus SC"
+ ],
+ "mood": "calm",
+ "speed": 1.0,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Marcellus SC",
+  "w": 400,
+  "bg": "parch",
+  "bgk": "#dcc79a",
+  "ink": "#3b2614",
+  "land": "#cdb27c",
+  "coast": "#6d4a24",
+  "ac": [
+   "#8f2d1e",
+   "#2b5b6b",
+   "#b58427"
+  ],
+  "on": "#f5e7c4",
+  "tag": "#3b2614",
+  "tagc": "#f5e7c4",
+  "trans": "fade",
+  "td": 0.9,
+  "pan": "rgba(255,246,220,.6)",
+  "ps": "#6d4a24",
+  "fin": [
+   "grain"
+  ],
+  "dash": [
+   20,
+   14
+  ],
+  "lw": 6
+ },
+ "lines": [
+  "Four thousand five hundred years ago, there was a city here with better drains than most cities had in eighteen hundred.",
+  "It's on the Indus. And it wasn't alone.",
+  "The streets were straight. The bricks were the same size, in cities hundreds of kilometres apart.",
+  "Houses had a room for washing. The water went into a covered drain, in the street.",
+  "They sold beads as far away as Mesopotamia.",
+  "They had stone weights that matched, and small square seals, with animals on them.",
+  "And here's what we haven't found. No great palace. No king's name. No statue of a battle.",
+  "Perhaps they were peaceful. Perhaps we just can't tell.",
+  "They wrote. Nobody alive can read it.",
+  "After about nineteen hundred B C, people slowly left. The rivers had moved, or the rains had.",
+  "A million people, or more, and we don't know one of their names.",
+  "But we do know that they washed."
+ ],
+ "scenes": [
+  {
+   "k": "map",
+   "c": [
+    70,
+    27,
+    34
+   ],
+   "p": [
+    [
+     68.1,
+     27.3,
+     "Mohenjo-daro"
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "c": [
+    71,
+    27,
+    38
+   ],
+   "a": [
+    [
+     70,
+     27,
+     5.5,
+     2
+    ]
+   ],
+   "p": [
+    [
+     68.1,
+     27.3,
+     "Mohenjo-daro"
+    ],
+    [
+     72.9,
+     30.6,
+     "Harappa"
+    ],
+    [
+     70.2,
+     23.9,
+     "Dholavira"
+    ],
+    [
+     72.2,
+     22.5,
+     "Lothal"
+    ]
+   ]
+  },
+  {
+   "k": "iso",
+   "b": [
+    [
+     -3,
+     -2.0,
+     0,
+     1.4,
+     1,
+     0.7,
+     2
+    ],
+    [
+     -1,
+     -2.0,
+     0,
+     1.4,
+     1,
+     0.7,
+     2
+    ],
+    [
+     1,
+     -2.0,
+     0,
+     1.4,
+     1,
+     0.7,
+     2
+    ],
+    [
+     3,
+     -2.0,
+     0,
+     1.4,
+     1,
+     0.7,
+     2
+    ],
+    [
+     -3,
+     -0.3999999999999999,
+     0,
+     1.4,
+     1,
+     0.7,
+     2
+    ],
+    [
+     -1,
+     -0.3999999999999999,
+     0,
+     1.4,
+     1,
+     0.7,
+     2
+    ],
+    [
+     1,
+     -0.3999999999999999,
+     0,
+     1.4,
+     1,
+     0.7,
+     2
+    ],
+    [
+     3,
+     -0.3999999999999999,
+     0,
+     1.4,
+     1,
+     0.7,
+     2
+    ],
+    [
+     -3,
+     1.2000000000000002,
+     0,
+     1.4,
+     1,
+     0.7,
+     2
+    ],
+    [
+     -1,
+     1.2000000000000002,
+     0,
+     1.4,
+     1,
+     0.7,
+     2
+    ],
+    [
+     1,
+     1.2000000000000002,
+     0,
+     1.4,
+     1,
+     0.7,
+     2
+    ],
+    [
+     3,
+     1.2000000000000002,
+     0,
+     1.4,
+     1,
+     0.7,
+     2
+    ]
+   ],
+   "lab": "1 : 2 : 4"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "house",
+     "house"
+    ],
+    [
+     "droplets",
+     "washing"
+    ],
+    [
+     "waves",
+     "drain"
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "c": [
+    57,
+    27,
+    22
+   ],
+   "p": [
+    [
+     70.2,
+     23.9,
+     "Dholavira"
+    ],
+    [
+     46.1,
+     31,
+     "Ur"
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1,
+     0.2
+    ]
+   ],
+   "v": "sailboat"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "weight",
+     "the same weights"
+    ],
+    [
+     "square",
+     "small square seals"
+    ],
+    [
+     "beef",
+     "a bull, or an elephant"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "castle",
+     "a palace",
+     0
+    ],
+    [
+     "crown",
+     "a king",
+     0
+    ],
+    [
+     "swords",
+     "a battle",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "circle-question-mark",
+   "lab": "we can't tell"
+  },
+  {
+   "k": "type",
+   "t": "Nobody|can read it",
+   "hl": "nobody"
+  },
+  {
+   "k": "map",
+   "c": [
+    74,
+    27,
+    34
+   ],
+   "p": [
+    [
+     68.1,
+     27.3,
+     ""
+    ],
+    [
+     72.9,
+     30.6,
+     ""
+    ],
+    [
+     79,
+     28,
+     "east",
+     1
+    ]
+   ],
+   "r": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "n": 120,
+   "m": 0,
+   "lab": ""
+  },
+  {
+   "k": "icon",
+   "i": "bath",
+   "lab": "clean"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "thousand",
+   "swell"
+  ],
+  [
+   1,
+   "alone",
+   "swell"
+  ],
+  [
+   2,
+   "were",
+   "land.light"
+  ],
+  [
+   4,
+   "sold",
+   "swell"
+  ],
+  [
+   5,
+   "stone",
+   "pop"
+  ],
+  [
+   7,
+   "they",
+   "pop"
+  ],
+  [
+   8,
+   "wrote",
+   "hit"
+  ],
+  [
+   10,
+   "people",
+   "tick"
+  ],
+  [
+   11,
+   "that",
+   "pop"
+  ]
+ ]
+}

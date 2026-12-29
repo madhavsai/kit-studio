@@ -1,0 +1,206 @@
+{
+ "css": [
+  "Fredoka:wght@700"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Fredoka",
+  "bg": "shapes",
+  "bgk": "#eaf9d8",
+  "ink": "#2f4a14",
+  "ac": [
+   "#58cc02",
+   "#1cb0f6",
+   "#ffc800",
+   "#ff6b6b"
+  ],
+  "pan": "#fff",
+  "ps": "#cfe8b0",
+  "r": 40,
+  "trans": "drop",
+  "td": 0.5,
+  "lw": 10,
+  "dr": [
+   "mascot"
+  ],
+  "mc": "#ffc800",
+  "box": {
+   "x1": 1660
+  },
+  "depth": 52,
+  "on": "#fff"
+ },
+ "lines": [
+  "This is Dot. Dot's thirsty. So are you. You've just got one of you in charge.",
+  "Drink a glass of water. Then press this.",
+  "Plop! One drop. It's worth nothing. You want another one already.",
+  "Seven days in a row, and Dot gets a hat.",
+  "It's a small hat. People have changed their lives for less.",
+  "Miss a day, and Dot doesn't get angry. Dot just looks at the tap.",
+  "That's the trick, by the way. You won't do it for your kidneys. You'll do it for a yellow blob.",
+  "So we did one thing differently. After thirty days, it stops counting.",
+  "No streak to lose. No red number. You know how to drink water now.",
+  "Dot moves in with somebody else. It's sad, for a minute.",
+  "Then you get up, and fill a glass. And nobody claps. And you drink it."
+ ],
+ "scenes": [
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.45,
+     "wave",
+     "Hi!"
+    ]
+   ]
+  },
+  {
+   "k": "button",
+   "t": "I drank!",
+   "i": "glass-water",
+   "c": 1,
+   "w": 1000,
+   "on": "press"
+  },
+  {
+   "k": "crowd",
+   "i": "droplet",
+   "n": 8,
+   "m": 1,
+   "c": 8,
+   "lab": "1 of 8"
+  },
+  {
+   "k": "ring",
+   "p": 1,
+   "lab": "7 days"
+  },
+  {
+   "k": "icon",
+   "i": "hat-glasses",
+   "lab": "very small"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.42,
+     "sad",
+     "It's fine."
+    ]
+   ],
+   "x": [
+    [
+     "droplet",
+     0.62,
+     0.5,
+     150
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Reasons to drink",
+   "d": [
+    [
+     "your health",
+     12
+    ],
+    [
+     "the blob",
+     88
+    ]
+   ],
+   "suf": "%"
+  },
+  {
+   "k": "num",
+   "b": 30,
+   "lab": "days, then it stops"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "check",
+     "a habit",
+     1
+    ],
+    [
+     "x",
+     "a streak",
+     0
+    ],
+    [
+     "x",
+     "a red dot",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "wave",
+     "Bye!"
+    ]
+   ]
+  },
+  {
+   "k": "button",
+   "t": "Done",
+   "c": 0,
+   "w": 800,
+   "on": "drink"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "thirsty",
+   "pop"
+  ],
+  [
+   1,
+   "glass",
+   "click"
+  ],
+  [
+   2,
+   "drop",
+   "tick"
+  ],
+  [
+   4,
+   "people",
+   "pop"
+  ],
+  [
+   5,
+   "angry",
+   "pop"
+  ],
+  [
+   7,
+   "differently",
+   "coin"
+  ],
+  [
+   8,
+   "lose",
+   "pop"
+  ],
+  [
+   10,
+   "fill",
+   "click"
+  ]
+ ]
+}

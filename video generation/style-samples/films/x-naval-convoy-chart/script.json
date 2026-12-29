@@ -1,0 +1,99 @@
+{
+ "css": [
+  "Special Elite",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.55,
+ "tail": 2.4,
+ "target": 55,
+ "art": "moody oil-painted 1940s naval scene, grey North Atlantic, merchant ships in fog, war diary mood, muted blue-grey, no text, no letters, no watermark",
+ "look": {
+  "font": "Special Elite",
+  "w": 400,
+  "col": "#efe6cf",
+  "size": 70,
+  "title": "WHY SHIPS CROSSED IN A GROUP",
+  "ts": 92,
+  "trans": "fade",
+  "td": 0.9,
+  "fx": [
+   "fog",
+   "grain"
+  ],
+  "gr": 0.1,
+  "fog": "rgba(190,205,215,.22)",
+  "words": [
+   [
+    0,
+    "1941",
+    "North Atlantic, 1941",
+    "tl"
+   ],
+   [
+    5,
+    "dot",
+    "one dot, or one bigger dot",
+    "b"
+   ],
+   [
+    8,
+    "escorts",
+    "the escorts",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "The North Atlantic, 1941. Forty ships, and no lights.",
+  "They carry wheat, fuel, and boots. Under the water, submarines are looking for them.",
+  "It looks like a mistake. Forty ships together is a very big target.",
+  "Surely it's safer to go alone, and hide?",
+  "But think about the sea. It's enormous. From a submarine, you can see a few miles.",
+  "Forty ships alone make forty dots to find. Together, they're one dot, a little bigger.",
+  "So most days, the submarine sees nothing at all.",
+  "And when it does find them, it can only attack a few before it has to hide.",
+  "Because the escorts are there, small fast warships, listening.",
+  "Slowest ship sets the speed. Nobody likes that. Everybody does it.",
+  "Many ships were still lost, and many sailors.",
+  "But together, more of them saw the harbour."
+ ],
+ "pics": [
+  "a large group of dark merchant ships at night on a rough grey sea",
+  "a submarine under dark green water, seen from the side",
+  "aerial view of forty ships in neat rows on a grey ocean",
+  "one lonely merchant ship on a huge empty grey ocean",
+  "view through a periscope of an empty grey horizon",
+  "an old naval chart with a small cluster of ship models on it",
+  "a tired submarine captain at a periscope in dim red light",
+  "an explosion far away on a dark sea at night, ships in silhouette",
+  "a small warship cutting through big waves, spray",
+  "an old rusty merchant ship with thick smoke, other ships beside it",
+  "an empty lifeboat on a calm grey sea at dawn",
+  "ships arriving at a misty harbour at dawn, small crowd waving"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "submarines",
+   "drop"
+  ],
+  [
+   5,
+   "dot",
+   "tick"
+  ],
+  [
+   7,
+   "attack",
+   "hit"
+  ],
+  [
+   11,
+   "harbour",
+   "swell"
+  ]
+ ]
+}

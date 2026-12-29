@@ -1,0 +1,240 @@
+{
+ "css": [
+  "Urbanist:wght@800"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Urbanist",
+  "w": 800,
+  "bgk": "#eef1f5",
+  "ink": "#1b2430",
+  "ac": [
+   "#2f6bff",
+   "#ff8a1f",
+   "#19a974",
+   "#b0b8c4"
+  ],
+  "pan": "#fff",
+  "r": 16,
+  "trans": "fade",
+  "td": 0.5,
+  "lw": 7,
+  "gst": "#ffffff",
+  "gin": "rgba(255,255,255,.4)",
+  "on": "#fff"
+ },
+ "lines": [
+  "Why does your bicycle have more than one gear?",
+  "The blue wheel's at your feet. The orange one's at the back wheel. One chain joins them.",
+  "Blue has forty teeth. Orange has twenty.",
+  "So one turn of your feet's two turns of the wheel.",
+  "That's fast. But it isn't free. You have to push twice as hard.",
+  "Now here's a hill. Twice as hard, up a hill, is walking.",
+  "So the green one comes in. It's big. Forty teeth.",
+  "One turn of your feet's now only one turn of the wheel. Slow, and easy.",
+  "The work's the same. You climb the same hill. You just cut it into smaller bites.",
+  "And your legs have a favourite speed. About eighty turns a minute.",
+  "Gears don't make you stronger. They let your legs stay at eighty.",
+  "So change before the hill. Not halfway up it, swearing."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "bike",
+   "lab": "why?"
+  },
+  {
+   "k": "gears",
+   "d": [
+    [
+     "your feet",
+     210
+    ],
+    [
+     "back wheel",
+     105
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "Teeth",
+   "d": [
+    [
+     "front",
+     40
+    ],
+    [
+     "back",
+     20
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "footprints",
+    "your feet",
+    "1 turn"
+   ],
+   "b": [
+    "loader-pinwheel",
+    "the wheel",
+    "2 turns"
+   ],
+   "lab": "="
+  },
+  {
+   "k": "vs",
+   "a": [
+    "gauge",
+    "speed",
+    "× 2"
+   ],
+   "b": [
+    "biceps-flexed",
+    "push",
+    "× 2"
+   ],
+   "lab": "+"
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.12,
+      0.74
+     ],
+     [
+      0.5,
+      0.62
+     ],
+     [
+      0.88,
+      0.26
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.42,
+     0.52,
+     0.72,
+     0.28,
+     -0.1,
+     1
+    ]
+   ],
+   "t": [
+    [
+     0.5,
+     0.88,
+     "the hill doesn't care"
+    ]
+   ]
+  },
+  {
+   "k": "gears",
+   "d": [
+    [
+     "your feet",
+     160
+    ],
+    [
+     "low gear",
+     160
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "footprints",
+    "your feet",
+    "1 turn"
+   ],
+   "b": [
+    "snail",
+    "the wheel",
+    "1 turn"
+   ],
+   "lab": "="
+  },
+  {
+   "k": "crowd",
+   "i": "cookie",
+   "n": 16,
+   "m": 16,
+   "c": 16,
+   "lab": "small bites"
+  },
+  {
+   "k": "num",
+   "b": 80,
+   "lab": "turns a minute, or so"
+  },
+  {
+   "k": "type",
+   "t": "Stay at 80",
+   "hl": "80"
+  },
+  {
+   "k": "icon",
+   "i": "mountain",
+   "lab": "before!"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "your",
+   "pop"
+  ],
+  [
+   1,
+   "your",
+   "tock"
+  ],
+  [
+   2,
+   "forty",
+   "tick"
+  ],
+  [
+   4,
+   "free",
+   "hit"
+  ],
+  [
+   5,
+   "twice",
+   "whoosh.short"
+  ],
+  [
+   7,
+   "your",
+   "hit"
+  ],
+  [
+   8,
+   "climb",
+   "tick"
+  ],
+  [
+   10,
+   "make",
+   "hit"
+  ],
+  [
+   11,
+   "before",
+   "pop"
+  ]
+ ]
+}

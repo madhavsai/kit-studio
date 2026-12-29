@@ -1,0 +1,106 @@
+{
+ "css": [
+  "Bebas Neue",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.9,
+ "tail": 2.4,
+ "target": 55,
+ "art": "cinematic 35mm anamorphic film still, wide shot, grainy, uneasy mood, remote dry village, old stone well, teal and orange dusk, no text, no letters, no watermark",
+ "look": {
+  "font": "Bebas Neue",
+  "w": 400,
+  "col": "#f0e6d6",
+  "size": 100,
+  "sp": 10,
+  "title": "THIS SUMMER",
+  "ts": 110,
+  "trans": "light",
+  "td": 0.8,
+  "fx": [
+   "grain",
+   "vig",
+   "dust"
+  ],
+  "gr": 0.13,
+  "words": [
+   [
+    3,
+    "answered",
+    "IT ANSWERED",
+    "b"
+   ],
+   [
+    7,
+    "deeper",
+    "DEEPER",
+    "b"
+   ],
+   [
+    11,
+    "well",
+    "THE WELL",
+    "c",
+    260
+   ]
+  ]
+ },
+ "lines": [
+  "In this village, the well had been dry for eleven years.",
+  "Children still dropped stones in it, and counted.",
+  "One. Two. Three. Tap.",
+  "Then one evening, a girl called her name down. And it answered.",
+  "Not an echo. An echo doesn't get your name wrong.",
+  "Her father brought a rope.",
+  "The village stood around, and nobody stood close.",
+  "He went deeper than the rope was long.",
+  "In the morning, there was water. It was warm.",
+  "Don't drink it, said the oldest woman. She wouldn't say why.",
+  "But it was so hot. And the girl was so thirsty.",
+  "The Well."
+ ],
+ "pics": [
+  "an old stone well in the middle of an empty dusty village square at dusk",
+  "two children leaning over an old stone well, dry land",
+  "view straight down into a deep dark stone well",
+  "a young girl alone at an old well at dusk, wind in her hair",
+  "close-up of a frightened young girl's face lit from below, dusk",
+  "a man with a long rope and a lantern beside a stone well at night",
+  "villagers standing in a wide circle around a well at night with lanterns",
+  "a man with a lantern hanging on a rope deep inside a dark stone shaft",
+  "still dark water filling an old stone well to the top at dawn",
+  "an old woman's face in shadow with a shawl, one hand raised",
+  "a hand reaching toward dark water in a stone well",
+  "an empty village square with an old well at night, one lantern on the ground"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "tap",
+   "tock"
+  ],
+  [
+   3,
+   "answered",
+   "drop"
+  ],
+  [
+   7,
+   "deeper",
+   "riser"
+  ],
+  [
+   9,
+   "drink",
+   "hit"
+  ],
+  [
+   11,
+   "well",
+   "title"
+  ]
+ ]
+}

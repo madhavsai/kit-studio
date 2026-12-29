@@ -1,0 +1,110 @@
+{
+ "css": [
+  "Saira Condensed:wght@800",
+  "Inter:wght@500"
+ ],
+ "mood": "driving",
+ "speed": 1.0,
+ "gap": 0.45,
+ "tail": 2.4,
+ "target": 55,
+ "art": "detailed sci-fi concept art, comic-book ink and colour, giant space elevator cable rising from an ocean platform, engineering cutaway, no text, no letters, no watermark",
+ "look": {
+  "font": "Saira Condensed",
+  "w": 800,
+  "col": "#0c1420",
+  "box": "#ffc62e",
+  "size": 88,
+  "title": "COULD WE BUILD A LIFT TO SPACE?",
+  "ts": 110,
+  "trans": "slice",
+  "td": 0.45,
+  "cut": 1,
+  "gut": "#ffc62e",
+  "fx": [
+   "dots"
+  ],
+  "words": [
+   [
+    2,
+    "thirty",
+    "36,000 KM UP",
+    "l"
+   ],
+   [
+    4,
+    "counterweight",
+    "COUNTERWEIGHT",
+    "l"
+   ],
+   [
+    6,
+    "cable",
+    "THE PROBLEM: THE CABLE",
+    "l"
+   ],
+   [
+    9,
+    "nanotubes",
+    "CARBON NANOTUBES",
+    "l"
+   ]
+  ]
+ },
+ "lines": [
+  "Rockets are loud, and mostly fuel. What if we took the lift?",
+  "The idea's old, and the physics works. On paper.",
+  "Go up about thirty-six thousand kilometres, over the equator.",
+  "There, an orbit takes exactly one day. So the station stays above one spot.",
+  "Hang a cable down. Put a counterweight further out, to keep it tight.",
+  "Now a climber can go up it, with no rocket at all. It takes about a week.",
+  "Here's the problem. The cable has to hold itself.",
+  "Make it from steel, and it would snap under its own weight, long before that.",
+  "We need something far stronger, and far lighter.",
+  "Carbon nanotubes might be strong enough. So far, the perfect ones are tiny.",
+  "Then there's lightning, old satellites, and one very long fall.",
+  "So, not yet. But press the button, and be patient."
+ ],
+ "pics": [
+  "a giant space elevator cable rising from the ocean into space, tiny ships below",
+  "an engineer's desk with drawings of a cable from Earth to space",
+  "a space station above the Earth's equator with a cable going down",
+  "the Earth from space with a glowing ring orbit and one station",
+  "a long cable from Earth to a big rock counterweight far in space",
+  "a round climbing vehicle with solar panels on a cable above clouds",
+  "close-up of a giant cable under extreme tension, strands breaking",
+  "a snapped giant steel cable whipping through clouds",
+  "a scientist holding up a tiny thread of black material in a laboratory",
+  "a glowing honeycomb carbon tube under a microscope",
+  "lightning striking a huge cable tower in the ocean, satellites above",
+  "a finger pressing a glowing lift button inside a futuristic cabin with stars outside"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "lift",
+   "title"
+  ],
+  [
+   2,
+   "up",
+   "riser"
+  ],
+  [
+   7,
+   "snap",
+   "hit"
+  ],
+  [
+   10,
+   "lightning",
+   "hit"
+  ],
+  [
+   11,
+   "button",
+   "click.confirm"
+  ]
+ ]
+}

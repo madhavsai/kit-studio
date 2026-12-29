@@ -1,0 +1,312 @@
+{
+ "css": [
+  "Encode Sans:wght@800"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Encode Sans",
+  "w": 800,
+  "bg": "grid",
+  "bgk": "#e8e4da",
+  "gl": "rgba(60,50,30,.08)",
+  "ink": "#2a2a28",
+  "ac": [
+   "#e4572e",
+   "#2e86ab",
+   "#f3a712",
+   "#6a994e"
+  ],
+  "isoS": "rgba(0,0,0,.25)",
+  "trans": "drop",
+  "td": 0.6,
+  "r": 8,
+  "pan": "#fff",
+  "side": "rgba(0,0,0,.3)",
+  "tag": "#2a2a28",
+  "lw": 7
+ },
+ "lines": [
+  "Take one street, and lift the lid.",
+  "On top, there's tarmac. About as thick as a phone is tall.",
+  "Under that, stones, so that the rain has somewhere to go.",
+  "Then the cables. Phone, internet, power. Closest to the top, because they break the most.",
+  "Next, gas. In a yellow pipe, so that a digger stops in time.",
+  "Then the water that you drink. It's under pressure. It can go uphill.",
+  "And at the bottom, the water that you've finished with.",
+  "It has no pump, mostly. It just goes downhill. So it has to be the lowest.",
+  "That's why the whole city's tilted, a tiny bit, and you've never noticed.",
+  "If somebody digs one hole, seven companies have to agree.",
+  "So when they dig up your road, for the third time this year,",
+  "they aren't being stupid. They're taking turns."
+ ],
+ "scenes": [
+  {
+   "k": "iso",
+   "size": 86,
+   "b": [
+    [
+     -4,
+     -2,
+     0,
+     8,
+     4,
+     0.3,
+     "#8a8a86"
+    ],
+    [
+     -4,
+     -3.4,
+     0,
+     8,
+     1.4,
+     0.45,
+     3
+    ],
+    [
+     -3.4,
+     -3.2,
+     0.45,
+     1.6,
+     1,
+     2.2,
+     0
+    ],
+    [
+     -1,
+     -3.2,
+     0.45,
+     1.6,
+     1,
+     3,
+     1
+    ],
+    [
+     1.6,
+     -3.2,
+     0.45,
+     1.6,
+     1,
+     1.8,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "stack",
+   "d": [
+    [
+     "tarmac",
+     "car"
+    ],
+    [
+     "stones",
+     "gem"
+    ],
+    [
+     "soil",
+     "shovel"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "cloud-rain",
+   "lab": "somewhere to go"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "phone",
+     "phone"
+    ],
+    [
+     "wifi",
+     "internet"
+    ],
+    [
+     "zap",
+     "power"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "flame",
+   "lab": "yellow means: stop digging"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "droplets",
+     "tank"
+    ],
+    [
+     "arrow-up",
+     "uphill"
+    ],
+    [
+     "house",
+     "tap"
+    ]
+   ]
+  },
+  {
+   "k": "stack",
+   "d": [
+    [
+     "cables",
+     "cable"
+    ],
+    [
+     "gas",
+     "flame"
+    ],
+    [
+     "clean water",
+     "droplet"
+    ],
+    [
+     "waste water",
+     "waves"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "h": "The drain",
+   "d": [
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3
+   ],
+   "nonum": 1
+  },
+  {
+   "k": "num",
+   "b": 1,
+   "suf": " cm",
+   "lab": "down, for every metre or so"
+  },
+  {
+   "k": "net",
+   "i": "shovel",
+   "o": [
+    [
+     "phone",
+     ""
+    ],
+    [
+     "wifi",
+     ""
+    ],
+    [
+     "zap",
+     ""
+    ],
+    [
+     "flame",
+     ""
+    ],
+    [
+     "droplet",
+     ""
+    ],
+    [
+     "waves",
+     ""
+    ],
+    [
+     "car",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "sad",
+     "Again?"
+    ]
+   ],
+   "x": [
+    [
+     "traffic-cone",
+     0.6,
+     0.7,
+     190
+    ],
+    [
+     "shovel",
+     0.72,
+     0.6,
+     260
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Taking|turns",
+   "hl": "turns"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "street",
+   "land.light"
+  ],
+  [
+   1,
+   "about",
+   "land.light"
+  ],
+  [
+   2,
+   "that",
+   "pop"
+  ],
+  [
+   4,
+   "yellow",
+   "pop"
+  ],
+  [
+   5,
+   "water",
+   "pop"
+  ],
+  [
+   7,
+   "mostly",
+   "riser"
+  ],
+  [
+   8,
+   "tilted",
+   "coin"
+  ],
+  [
+   10,
+   "they",
+   "pop"
+  ],
+  [
+   11,
+   "being",
+   "hit"
+  ]
+ ]
+}

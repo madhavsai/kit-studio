@@ -1,0 +1,242 @@
+{
+ "css": [
+  "Anybody:wght@800"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Anybody",
+  "w": 800,
+  "bg": "grid",
+  "gl": "rgba(0,0,0,.06)",
+  "bgk": "#f5fbf4",
+  "ink": "#0f2417",
+  "ac": [
+   "#0aa84f",
+   "#ff5a5f",
+   "#0f2417"
+  ],
+  "area": 1,
+  "trans": "fade",
+  "td": 0.35,
+  "lw": 12,
+  "dim": "rgba(15,36,23,.14)",
+  "pan": "#fff",
+  "r": 16,
+  "box": {
+   "y1": 950
+  }
+ },
+ "lines": [
+  "Fold a piece of paper once. It's two sheets thick. Obviously.",
+  "Again. Four. Again. Eight. It's still nothing.",
+  "At seven, your hands give up. A hundred and twenty-eight.",
+  "But let's say that you've got very strong hands.",
+  "Ten folds. As thick as your hand is wide.",
+  "Twenty. A thirty-storey building.",
+  "Twenty-three. A kilometre up.",
+  "Thirty, and it's in space. A hundred and seven kilometres.",
+  "Look at the line. It was flat for so long. It wasn't resting.",
+  "Forty-two folds. You've reached the Moon.",
+  "Nothing happened, and nothing happened, and then the Moon.",
+  "Be careful with things that double. They look like nothing, until lunch."
+ ],
+ "scenes": [
+  {
+   "k": "line",
+   "d": [
+    1,
+    2
+   ],
+   "x": [
+    "0",
+    "1 fold"
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    1,
+    2,
+    4,
+    8
+   ],
+   "x": [
+    "0",
+    "1",
+    "2",
+    "3 folds"
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+   ],
+   "x": [
+    "0",
+    "7 folds"
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "biceps-flexed",
+   "lab": "go on"
+  },
+  {
+   "k": "num",
+   "b": 10,
+   "suf": " cm",
+   "lab": "10 folds"
+  },
+  {
+   "k": "num",
+   "b": 105,
+   "suf": " m",
+   "lab": "20 folds"
+  },
+  {
+   "k": "line",
+   "h": "Height in metres",
+   "d": [
+    1.6384,
+    3.2768,
+    6.5536,
+    13.1072,
+    26.2144,
+    52.4288,
+    104.8576,
+    209.7152,
+    419.4304,
+    838.8608
+   ],
+   "x": [
+    "14",
+    "23 folds"
+   ]
+  },
+  {
+   "k": "num",
+   "b": 107,
+   "suf": " km",
+   "lab": "30 folds"
+  },
+  {
+   "k": "line",
+   "h": "Height in km",
+   "d": [
+    1e-07,
+    2e-07,
+    4e-07,
+    8e-07,
+    1.6e-06,
+    3.2e-06,
+    6.4e-06,
+    1.28e-05,
+    2.56e-05,
+    5.12e-05,
+    0.0001024,
+    0.0002048,
+    0.0004096,
+    0.0008192,
+    0.0016384,
+    0.0032768,
+    0.0065536,
+    0.0131072,
+    0.0262144,
+    0.0524288,
+    0.1048576,
+    0.2097152,
+    0.4194304,
+    0.8388608,
+    1.6777216,
+    3.3554432,
+    6.7108864,
+    13.4217728,
+    26.8435456,
+    53.6870912,
+    107.3741824
+   ],
+   "x": [
+    "0",
+    "10",
+    "20",
+    "30"
+   ]
+  },
+  {
+   "k": "num",
+   "b": 440000,
+   "suf": " km",
+   "lab": "42 folds"
+  },
+  {
+   "k": "type",
+   "t": "then the|Moon",
+   "hl": "moon"
+  },
+  {
+   "k": "type",
+   "t": "× 2",
+   "hl": "2",
+   "size": 460
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "piece",
+   "riser"
+  ],
+  [
+   1,
+   "four",
+   "riser"
+  ],
+  [
+   2,
+   "your",
+   "riser"
+  ],
+  [
+   4,
+   "thick",
+   "coin"
+  ],
+  [
+   5,
+   "building",
+   "coin"
+  ],
+  [
+   7,
+   "space",
+   "coin"
+  ],
+  [
+   8,
+   "line",
+   "riser"
+  ],
+  [
+   10,
+   "happened",
+   "hit"
+  ],
+  [
+   11,
+   "with",
+   "hit"
+  ]
+ ]
+}

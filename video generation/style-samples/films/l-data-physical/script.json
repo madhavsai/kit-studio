@@ -1,0 +1,109 @@
+{
+ "css": [
+  "Andika:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.4,
+ "target": 55,
+ "art": "overhead photograph of data made from real objects on a wooden table, glass jars filled with dried beans, wooden blocks, string, soft window light, neat, no text, no letters, no watermark",
+ "look": {
+  "font": "Andika",
+  "w": 700,
+  "col": "#fff",
+  "sh": "rgba(50,25,5,.9)",
+  "title": "Our year, in jars",
+  "ts": 140,
+  "trans": "push",
+  "td": 0.5,
+  "cut": 1,
+  "fx": [
+   "dust"
+  ],
+  "words": [
+   [
+    1,
+    "bean",
+    "1 jar = 1 month, 1 bean = 1 customer",
+    "b",
+    56
+   ],
+   [
+    4,
+    "april",
+    "April",
+    "b"
+   ],
+   [
+    7,
+    "july",
+    "July",
+    "b"
+   ],
+   [
+    9,
+    "december",
+    "December",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "We wanted to understand our year. So we bought some beans.",
+  "Each jar is a month. Each bean is one customer.",
+  "It took all evening, and we lost some under the fridge.",
+  "January's nearly empty. We'd just opened. Four of these beans are my mother.",
+  "April's better. That's when we fixed the sign.",
+  "May, June. You can see it climbing.",
+  "On a screen, this would be a line. Here, you can pick it up.",
+  "And this is July. We don't talk about July. It rained.",
+  "The red beans are people who came back. Look how many there are by autumn.",
+  "December doesn't fit. It's on the table, and on the floor.",
+  "We never liked numbers much. But I know how heavy that jar was.",
+  "Next year, we're going to need a bigger table. And then we'll make soup."
+ ],
+ "pics": [
+  "a wooden table with twelve empty glass jars in a row and a bag of dried beans",
+  "a hand dropping one dried bean into a glass jar",
+  "dried beans scattered on a wooden floor and table",
+  "a glass jar with only a few dried beans at the bottom",
+  "a glass jar one third full of dried beans on a wooden table",
+  "three glass jars in a row with rising levels of beans",
+  "two hands lifting a heavy glass jar full of beans",
+  "a nearly empty glass jar with a few beans, rainy window behind",
+  "a glass jar with mixed white and dark red beans",
+  "an overflowing glass jar with beans spilling over a table",
+  "twelve glass jars with different amounts of beans in a row, evening light",
+  "a big pot of bean soup on a wooden table beside empty jars"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "bean",
+   "tick"
+  ],
+  [
+   2,
+   "lost",
+   "pop"
+  ],
+  [
+   7,
+   "july",
+   "drop"
+  ],
+  [
+   9,
+   "december",
+   "coin"
+  ],
+  [
+   11,
+   "soup",
+   "pop"
+  ]
+ ]
+}

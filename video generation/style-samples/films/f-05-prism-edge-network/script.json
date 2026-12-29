@@ -1,0 +1,175 @@
+{
+ "css": [
+  "Exo:wght@800"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Exo",
+  "w": 800,
+  "bg": "spot",
+  "bgc": [
+   "#10131f",
+   "#000"
+  ],
+  "bgk": "#000",
+  "ink": "#fff",
+  "ac": [
+   "#ffffff",
+   "#4ab8ff",
+   "#ffe14d"
+  ],
+  "trans": "fade",
+  "td": 0.7,
+  "lw": 5,
+  "fin": [
+   "bloom"
+  ],
+  "pan": "rgba(255,255,255,.08)",
+  "ps": "rgba(255,255,255,.3)",
+  "r": 12,
+  "sty": "glow",
+  "glow": 14
+ },
+ "lines": [
+  "White light goes in. It looks simple. It isn't.",
+  "In sixteen sixty-six, a young man was stuck at home, because of the plague.",
+  "He'd bought a small glass triangle, at a fair.",
+  "Everybody thought that the glass put the colours in.",
+  "So he did a clever thing. He took only the red, and sent it through another one.",
+  "It came out red. Just red. The glass added nothing.",
+  "The colours were already in there. All of them, walking together.",
+  "Glass slows them down. But not equally. Violet's slowest, so it bends the most.",
+  "Each one leaves by its own door.",
+  "A raindrop does it for free, and doesn't write a book about it.",
+  "He did. His name was Newton. The plague passed."
+ ],
+ "scenes": [
+  {
+   "k": "prism"
+  },
+  {
+   "k": "icon",
+   "i": "house",
+   "lab": "1666"
+  },
+  {
+   "k": "prism",
+   "n": 1
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "sun",
+     "white"
+    ],
+    [
+     "triangle",
+     "glass adds?"
+    ],
+    [
+     "rainbow",
+     "colours"
+    ]
+   ]
+  },
+  {
+   "k": "prism",
+   "n": 2
+  },
+  {
+   "k": "type",
+   "t": "Still red",
+   "hl": "red"
+  },
+  {
+   "k": "prism",
+   "d": [
+    "red",
+    "orange",
+    "yellow",
+    "green",
+    "blue",
+    "violet"
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "How much it bends (sketch)",
+   "d": [
+    [
+     "red",
+     42
+    ],
+    [
+     "green",
+     47
+    ],
+    [
+     "violet",
+     55
+    ]
+   ]
+  },
+  {
+   "k": "prism"
+  },
+  {
+   "k": "icon",
+   "i": "cloud-rain-wind",
+   "lab": "free"
+  },
+  {
+   "k": "type",
+   "t": "Newton",
+   "hl": "newton"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "light",
+   "swell"
+  ],
+  [
+   1,
+   "young",
+   "pop"
+  ],
+  [
+   2,
+   "small",
+   "swell"
+  ],
+  [
+   4,
+   "thing",
+   "swell"
+  ],
+  [
+   5,
+   "just",
+   "hit"
+  ],
+  [
+   7,
+   "slows",
+   "tick"
+  ],
+  [
+   8,
+   "leaves",
+   "swell"
+  ],
+  [
+   10,
+   "newton",
+   "hit"
+  ]
+ ]
+}

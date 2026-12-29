@@ -1,0 +1,159 @@
+{
+ "css": [
+  "DM Serif Display"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "DM Serif Display",
+  "w": 400,
+  "bgk": "#1f3d36",
+  "ink": "#f6efdf",
+  "ac": [
+   "#ffb35c"
+  ],
+  "trans": "up",
+  "td": 0.6,
+  "lw": 7,
+  "in": "rise",
+  "f2": "DM Serif Display",
+  "w2": 400,
+  "tag": "#ffb35c",
+  "tagc": "#1f3d36",
+  "pan": "rgba(255,255,255,.08)"
+ },
+ "lines": [
+  "My grandfather fixed bicycles, and he had one sentence for everything.",
+  "Oil it before it squeaks.",
+  "He said it about chains.",
+  "He said it about knees.",
+  "When my cousin got married, he said it at the wedding. Into the microphone.",
+  "People laughed. He wasn't joking.",
+  "Call your friend before you need something.",
+  "Say thank you before they stop.",
+  "Sleep before you're ill.",
+  "I found his oil can last month. It was full.",
+  "Of course it was.",
+  "Oil it before it squeaks. Mohan Lal, bicycles."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "bike",
+   "lab": "Grandfather"
+  },
+  {
+   "k": "type",
+   "t": "Oil it before|it squeaks",
+   "hl": "before",
+   "size": 230
+  },
+  {
+   "k": "icon",
+   "i": "link-2",
+   "lab": "chains"
+  },
+  {
+   "k": "icon",
+   "i": "person-standing",
+   "lab": "knees"
+  },
+  {
+   "k": "type",
+   "t": "Oil it before|it squeaks",
+   "hl": "squeaks",
+   "size": 230
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "stand"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Call|before you need",
+   "hl": "before"
+  },
+  {
+   "k": "type",
+   "t": "Thank them|before they stop",
+   "hl": "before"
+  },
+  {
+   "k": "type",
+   "t": "Sleep before|you're ill",
+   "hl": "before"
+  },
+  {
+   "k": "icon",
+   "i": "spray-can",
+   "lab": "full"
+  },
+  {
+   "k": "type",
+   "t": "Of course",
+   "hl": "course"
+  },
+  {
+   "k": "type",
+   "t": "Oil it before|it squeaks",
+   "hl": "before",
+   "size": 210,
+   "no": "Mohan Lal  ·  bicycles  ·  an invented grandfather"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "fixed",
+   "pop"
+  ],
+  [
+   1,
+   "squeaks",
+   "hit"
+  ],
+  [
+   2,
+   "about",
+   "pop"
+  ],
+  [
+   4,
+   "cousin",
+   "hit"
+  ],
+  [
+   5,
+   "laughed",
+   "pop"
+  ],
+  [
+   7,
+   "before",
+   "hit"
+  ],
+  [
+   8,
+   "before",
+   "hit"
+  ],
+  [
+   10,
+   "course",
+   "hit"
+  ],
+  [
+   11,
+   "squeaks",
+   "hit"
+  ]
+ ]
+}

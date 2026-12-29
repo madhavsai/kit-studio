@@ -1,0 +1,223 @@
+{
+ "css": [
+  "VT323",
+  "Courier Prime:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "VT323",
+  "w": 400,
+  "f2": "Courier Prime",
+  "w2": 700,
+  "bgk": "#c9c3b6",
+  "ink": "#1c1b19",
+  "ac": [
+   "#c0261c",
+   "#1c1b19",
+   "#77716a"
+  ],
+  "pan": "#fbfaf5",
+  "trans": "up",
+  "td": 0.5,
+  "r": 0,
+  "tbg": "#fbfaf5",
+  "tc": "#1c1b19",
+  "tc2": "#77716a",
+  "tc3": "#1c1b19",
+  "ok": "#1c1b19",
+  "no": "#c0261c",
+  "lw": 6,
+  "pshadow": "rgba(0,0,0,.25)"
+ },
+ "lines": [
+  "The ticket says one thousand. So you type in one card, for one thousand.",
+  "Then the receipt starts to print.",
+  "A convenience fee. A hundred and eighteen. Whose convenience?",
+  "A payment fee. So you're paying, to pay.",
+  "An e-ticket fee. They emailed you a picture.",
+  "Insurance. You didn't ask for it. The box was already ticked.",
+  "And tax. On the fees.",
+  "Total, one thousand, two hundred and seventy-four.",
+  "None of it's secret. It just arrives one small step at a time.",
+  "By then, you've chosen the seat, and told your friends.",
+  "So before the last button, scroll up. Untick two boxes.",
+  "This bill's an example. Yours is in your email."
+ ],
+ "scenes": [
+  {
+   "k": "num",
+   "b": 1000,
+   "pre": "₹",
+   "lab": "the ticket"
+  },
+  {
+   "k": "term",
+   "nobar": 1,
+   "size": 60,
+   "d": [
+    "> CONCERT TICKET",
+    "$ 1 x ticket         1000"
+   ]
+  },
+  {
+   "k": "term",
+   "nobar": 1,
+   "size": 60,
+   "d": [
+    "$ 1 x ticket         1000",
+    "- convenience fee     118"
+   ]
+  },
+  {
+   "k": "term",
+   "nobar": 1,
+   "size": 60,
+   "d": [
+    "$ 1 x ticket         1000",
+    "- convenience fee     118",
+    "- payment fee          25"
+   ]
+  },
+  {
+   "k": "term",
+   "nobar": 1,
+   "size": 60,
+   "d": [
+    "$ 1 x ticket         1000",
+    "- convenience fee     118",
+    "- payment fee          25",
+    "- e-ticket fee         30"
+   ]
+  },
+  {
+   "k": "ui",
+   "t": "Almost there!",
+   "d": [
+    [
+     "square-check",
+     "Insurance",
+     "₹49"
+    ],
+    [
+     "square-check",
+     "Donate",
+     "₹10"
+    ]
+   ],
+   "btn": "Pay now"
+  },
+  {
+   "k": "num",
+   "b": 42,
+   "pre": "₹",
+   "lab": "tax on the fees"
+  },
+  {
+   "k": "num",
+   "a": 1000,
+   "b": 1274,
+   "pre": "₹",
+   "lab": "total"
+  },
+  {
+   "k": "line",
+   "d": [
+    1000,
+    1118,
+    1143,
+    1173,
+    1232,
+    1274
+   ],
+   "min": 900,
+   "pre": "₹"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "cheer",
+     "Front row!"
+    ],
+    [
+     0.6,
+     "cheer"
+    ],
+    [
+     0.72,
+     "cheer"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "square-x",
+     "insurance"
+    ],
+    [
+     "square-x",
+     "donation"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Check|yours",
+   "hl": "yours"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "says",
+   "coin"
+  ],
+  [
+   1,
+   "receipt",
+   "key"
+  ],
+  [
+   2,
+   "hundred",
+   "key"
+  ],
+  [
+   4,
+   "emailed",
+   "key"
+  ],
+  [
+   5,
+   "already",
+   "click"
+  ],
+  [
+   7,
+   "thousand",
+   "coin"
+  ],
+  [
+   8,
+   "secret",
+   "riser"
+  ],
+  [
+   10,
+   "last",
+   "pop"
+  ],
+  [
+   11,
+   "example",
+   "hit"
+  ]
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "css": [
+  "Mulish:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Mulish",
+  "w": 800,
+  "bg": "grad",
+  "bgc": [
+   "#ffe3d3",
+   "#cfe0ff"
+  ],
+  "bgk": "#efe1ea",
+  "ink": "#27304a",
+  "ac": [
+   "#4d6bfe",
+   "#ff7d6b",
+   "#ffc24b"
+  ],
+  "pan": "#fff",
+  "pshadow": "rgba(40,50,90,.25)",
+  "r": 22,
+  "trans": "zoom",
+  "td": 0.5,
+  "lw": 7,
+  "dr": [
+   "mascot"
+  ],
+  "mc": "#ff7d6b",
+  "box": {
+   "x1": 1640
+  }
+ },
+ "lines": [
+  "Hi! I'm Pip. I live in the corner. Let's fix this calendar.",
+  "Oh. Oh no. When do you eat?",
+  "First, open settings. It's the small wheel. I'll wait.",
+  "Find the length. It says sixty minutes. Who chose that? Nobody.",
+  "Make it twenty-five.",
+  "Now, block an hour for lunch. Give it a serious name.",
+  "I'm so proud of you.",
+  "Next, this one's been here since twenty twenty-one. Who's in it?",
+  "Just you. You've been meeting yourself.",
+  "Press delete. Go on. I'll hold your hand.",
+  "Look at that. White space. It's lovely in here.",
+  "If anyone asks, say that the small orange thing did it."
+ ],
+ "scenes": [
+  {
+   "k": "ui",
+   "t": "Monday",
+   "d": [
+    [
+     "users",
+     "Meeting",
+     "9:00"
+    ],
+    [
+     "users",
+     "Meeting",
+     "10:00"
+    ],
+    [
+     "users",
+     "Meeting",
+     "11:00"
+    ]
+   ],
+   "dx": -120
+  },
+  {
+   "k": "ui",
+   "t": "Tuesday",
+   "d": [
+    [
+     "users",
+     "Meeting",
+     "12:00"
+    ],
+    [
+     "users",
+     "Meeting",
+     "13:00"
+    ],
+    [
+     "users",
+     "Meeting about meetings",
+     "14:00"
+    ]
+   ],
+   "dx": -120
+  },
+  {
+   "k": "ui",
+   "t": "Calendar",
+   "d": [
+    [
+     "settings",
+     "Settings"
+    ],
+    [
+     "bell",
+     "Alerts"
+    ],
+    [
+     "palette",
+     "Colours"
+    ]
+   ],
+   "btn": "Settings",
+   "dx": -120
+  },
+  {
+   "k": "num",
+   "b": 60,
+   "lab": "minutes, because it's round"
+  },
+  {
+   "k": "num",
+   "a": 60,
+   "b": 25,
+   "lab": "minutes"
+  },
+  {
+   "k": "ui",
+   "t": "New event",
+   "d": [
+    [
+     "utensils",
+     "Strategic Review"
+    ],
+    [
+     "repeat",
+     "Every day"
+    ]
+   ],
+   "btn": "Save",
+   "dx": -120
+  },
+  {
+   "k": "icon",
+   "i": "heart"
+  },
+  {
+   "k": "ui",
+   "t": "Weekly sync",
+   "d": [
+    [
+     "user-x",
+     "Left the company"
+    ],
+    [
+     "user-x",
+     "Left the company"
+    ],
+    [
+     "user-round",
+     "You"
+    ]
+   ],
+   "dx": -120
+  },
+  {
+   "k": "type",
+   "t": "Just you",
+   "hl": "you"
+  },
+  {
+   "k": "ui",
+   "t": "Weekly sync",
+   "d": [
+    [
+     "trash-2",
+     "Delete all"
+    ]
+   ],
+   "btn": "Delete",
+   "dx": -120
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Hours of meetings",
+   "d": [
+    [
+     "before",
+     24
+    ],
+    [
+     "after",
+     9
+    ]
+   ],
+   "suf": " h",
+   "hl": 1
+  },
+  {
+   "k": "type",
+   "t": "Blame Pip",
+   "hl": "pip"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "corner",
+   "click"
+  ],
+  [
+   1,
+   "when",
+   "click"
+  ],
+  [
+   2,
+   "open",
+   "click"
+  ],
+  [
+   4,
+   "make",
+   "coin"
+  ],
+  [
+   5,
+   "hour",
+   "click"
+  ],
+  [
+   7,
+   "this",
+   "click"
+  ],
+  [
+   8,
+   "been",
+   "hit"
+  ],
+  [
+   10,
+   "that",
+   "tick"
+  ],
+  [
+   11,
+   "asks",
+   "hit"
+  ]
+ ]
+}

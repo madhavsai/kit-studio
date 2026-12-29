@@ -1,0 +1,85 @@
+{
+ "css": [
+  "Outfit:wght@600",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.7,
+ "tail": 2.4,
+ "target": 55,
+ "art": "stylised dark city skyline at night, black towers with tiny lit windows, soft halo glow, deep blue sky, minimal, cinematic illustration, no text, no letters, no watermark",
+ "look": {
+  "font": "Outfit",
+  "w": 600,
+  "col": "#ffe7b0",
+  "sb": 30,
+  "title": "The city that saves its lights",
+  "ts": 104,
+  "trans": "fade",
+  "td": 1,
+  "fx": [
+   "dust"
+  ],
+  "words": [
+   [
+    3,
+    "stars",
+    "no stars",
+    "b"
+   ],
+   [
+    10,
+    "stars",
+    "4,000 stars",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "At night, this city used to shine like a coin.",
+  "Empty offices, all lit. Signs for shops that were closed.",
+  "The birds got lost between the towers.",
+  "And there were no stars. A child asked what they were for.",
+  "So the city tried one thing. After eleven, if nobody's there, it goes dark.",
+  "First, one tower. People thought it was broken.",
+  "Then the bridge. Then the stadium.",
+  "The street lamps stayed, but they learned to look down.",
+  "The birds found the river again.",
+  "The bill got smaller. The nights got longer.",
+  "And one evening, over the car park, there were stars.",
+  "The child counted to forty, and fell asleep."
+ ],
+ "pics": [
+  "a huge bright city skyline at night with thousands of lit windows",
+  "empty glowing office floors at night seen from outside",
+  "a flock of birds circling confused between glowing towers at night",
+  "a child at a window looking at an empty orange night sky above a city",
+  "a city skyline at night with half of the towers dark",
+  "one completely dark tower among bright towers at night",
+  "a dark bridge over a river at night, a few small lamps",
+  "street lamps with soft warm light cones pointing down on a quiet street",
+  "birds flying in a line above a dark river, moonlight",
+  "a dark calm city at night with a few warm windows",
+  "a sky full of stars above a dark city skyline",
+  "a child asleep by a window, stars outside above a dark city"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   4,
+   "dark",
+   "drop"
+  ],
+  [
+   5,
+   "one",
+   "tick"
+  ],
+  [
+   10,
+   "stars",
+   "swell"
+  ]
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "css": [
+  "Special Elite"
+ ],
+ "mood": "calm",
+ "speed": 0.94,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Special Elite",
+  "w": 400,
+  "bgk": "#0c0d0f",
+  "ink": "#e9e2d0",
+  "ac": [
+   "#c1272d",
+   "#d8c9a3",
+   "#6c7a89"
+  ],
+  "dr": [
+   "thread"
+  ],
+  "fin": [
+   "vig",
+   "grain"
+  ],
+  "tag": "rgba(10,10,12,.85)",
+  "tagc": "#e9e2d0",
+  "r": 2,
+  "trans": "fade",
+  "td": 0.9,
+  "lw": 6,
+  "pan": "rgba(12,12,14,.82)",
+  "ps": "#6c7a89",
+  "ls": 60
+ },
+ "lines": [
+  "Case nineteen. Somebody ate the wedding cake.",
+  "Nobody left the building. There were eighty guests, and one locked kitchen.",
+  "The groom's uncle was seen near the door. He says that he was lost.",
+  "Exhibit one. A fork. It's clean. Too clean.",
+  "Exhibit two. Crumbs. They go to the window.",
+  "The window's nine inches wide. The uncle isn't.",
+  "So who's small, and quiet, and knew about the cake?",
+  "Exhibit three. A child's shoe, under the table.",
+  "We lifted the cloth.",
+  "Three children. Asleep. One had a sugar rose in her hand.",
+  "The uncle had known all night. He was guarding the door for them.",
+  "Case closed. He asked if there was any left."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "lab": "case 19",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "lab": "the uncle",
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "lab": "exhibit 1",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "lab": "exhibit 2",
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "user-round",
+     "the uncle",
+     0
+    ],
+    [
+     "chef-hat",
+     "the baker",
+     0
+    ],
+    [
+     "circle-question-mark",
+     "somebody small"
+    ]
+   ],
+   "p": 7,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "lab": "exhibit 3",
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "p": 10
+  },
+  {
+   "k": "pic",
+   "p": 11
+  },
+  {
+   "k": "pic",
+   "p": 12
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "nineteen",
+   "swell"
+  ],
+  [
+   1,
+   "left",
+   "swell"
+  ],
+  [
+   2,
+   "seen",
+   "swell"
+  ],
+  [
+   4,
+   "crumbs",
+   "swell"
+  ],
+  [
+   5,
+   "inches",
+   "swell"
+  ],
+  [
+   7,
+   "three",
+   "swell"
+  ],
+  [
+   8,
+   "cloth",
+   "swell"
+  ],
+  [
+   10,
+   "known",
+   "swell"
+  ],
+  [
+   11,
+   "closed",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "a ruined three-tier wedding cake on a table in a dark empty hall, one hard beam of light through fog",
+  "a heavy closed kitchen door in a dark corridor with light under it, fog, film noir",
+  "a stout older Indian man in a dark suit half in shadow, hard side light, film noir portrait",
+  "a single shining silver fork on black velvet, one hard beam of light",
+  "a trail of white cake crumbs across a dark wooden floor toward a window with moonlight",
+  "a very small high open window in a dark kitchen, moonlight and fog coming in",
+  "a dark cork board with blank pinned papers, one lamp",
+  "one small child's shiny shoe under a long white tablecloth, dark room, single beam of light",
+  "a hand lifting the edge of a white tablecloth in a dark hall, flashlight beam",
+  "three children in party clothes asleep on the floor under a table, soft warm light, icing on their faces",
+  "an older Indian man in a suit sitting on a chair in front of a closed door, faint smile, film noir light",
+  "one last slice of white cake on a plate in a dark room under a lamp"
+ ],
+ "art": "moody low-key cinematic photograph, desaturated, fog, one hard light beam, no text, no letters, no watermark"
+}

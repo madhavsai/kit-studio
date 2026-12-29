@@ -1,0 +1,206 @@
+{
+ "css": [
+  "Archivo Narrow:wght@700"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Archivo Narrow",
+  "bgk": "#111",
+  "ink": "#fff",
+  "ac": [
+   "#ffe600",
+   "#ff4b3e",
+   "#ffffff"
+  ],
+  "tint": "rgba(0,0,0,.38)",
+  "tag": "#ffe600",
+  "tagc": "#111",
+  "r": 0,
+  "trans": "push",
+  "td": 0.35,
+  "lw": 8,
+  "sub": 1,
+  "subc": "#ffe600",
+  "subo": "#000",
+  "subs": 54,
+  "box": {
+   "y1": 860
+  }
+ },
+ "lines": [
+  "A street in Bengaluru turned off its lights, and got a surprise.",
+  "There are sixty lamps on this road. They used to burn all night.",
+  "Residents asked for something simple. A light that waits for you.",
+  "Now they stay at a fifth of their brightness, until someone walks past.",
+  "In our example, the bill drops by more than half.",
+  "But that wasn't the surprise.",
+  "In the second week, people began to see fireflies.",
+  "They'd always been there. The lamps were too bright.",
+  "Children are now allowed up late, on Fridays.",
+  "Not everybody's happy. Some feel less safe, and they've asked for two lamps back.",
+  "They got them. That's how it should work.",
+  "This story's invented. Fireflies really do need the dark."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Lights off",
+   "hl": "off",
+   "p": 1,
+   "pic": 1
+  },
+  {
+   "k": "num",
+   "b": 60,
+   "lab": "lamps",
+   "p": 2,
+   "pic": 1
+  },
+  {
+   "k": "icon",
+   "i": "footprints",
+   "lab": "it waits",
+   "p": 3,
+   "pic": 1
+  },
+  {
+   "k": "ring",
+   "p": 0.2,
+   "lab": "until you come"
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "before",
+     100
+    ],
+    [
+     "after",
+     44
+    ]
+   ],
+   "suf": "%",
+   "hl": 1,
+   "p": 5,
+   "pic": 1
+  },
+  {
+   "k": "type",
+   "t": "Not that.",
+   "hl": "not",
+   "p": 6,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "vs",
+   "a": [
+    "lamp",
+    "before",
+    "0 seen"
+   ],
+   "b": [
+    "sparkles",
+    "after",
+    "dozens"
+   ],
+   "p": 8,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "p": 9
+  },
+  {
+   "k": "num",
+   "b": 2,
+   "lab": "lamps back on",
+   "p": 10,
+   "pic": 1
+  },
+  {
+   "k": "icon",
+   "i": "handshake",
+   "lab": "agreed",
+   "p": 11,
+   "pic": 1
+  },
+  {
+   "k": "type",
+   "t": "Look up,|lights off",
+   "hl": "off",
+   "p": 12,
+   "pic": 1
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "bengaluru",
+   "hit"
+  ],
+  [
+   1,
+   "sixty",
+   "coin"
+  ],
+  [
+   2,
+   "asked",
+   "pop"
+  ],
+  [
+   4,
+   "bill",
+   "tick"
+  ],
+  [
+   5,
+   "surprise",
+   "hit"
+  ],
+  [
+   7,
+   "been",
+   "hit"
+  ],
+  [
+   8,
+   "allowed",
+   "swell"
+  ],
+  [
+   10,
+   "them",
+   "pop"
+  ],
+  [
+   11,
+   "invented",
+   "hit"
+  ]
+ ],
+ "pics": [
+  "an Indian residential street at night with orange street lamps, wet road",
+  "a row of street lamps at night in an Indian city, looking up",
+  "an empty dark lane with one lamp on in the distance",
+  "a dim quiet residential lane at night, trees",
+  "a dark blurred street background at night",
+  "a dark tree canopy at night",
+  "many small glowing fireflies among trees beside a dark lane at night",
+  "dark green leaves at night, out of focus",
+  "Indian children with parents standing in a dark garden looking at fireflies, seen from behind",
+  "one bright street lamp at a corner at night",
+  "a quiet lane with warm house windows at night",
+  "a starry sky over dark trees"
+ ],
+ "art": "realistic night news photograph, no text, no letters, no watermark"
+}

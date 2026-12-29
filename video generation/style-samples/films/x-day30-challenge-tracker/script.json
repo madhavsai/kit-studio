@@ -1,0 +1,203 @@
+{
+ "css": [
+  "Gaegu:wght@700"
+ ],
+ "mood": "warm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Gaegu",
+  "bg": "desk",
+  "bgk": "#b9824a",
+  "ink": "#2d1a0b",
+  "ac": [
+   "#c43a2a",
+   "#2f7d5b",
+   "#f2c14e"
+  ],
+  "pan": "#fdf6e6",
+  "ps": "#2d1a0b",
+  "ph": "rgba(45,26,11,.35)",
+  "r": 8,
+  "trans": "flip",
+  "td": 0.6,
+  "sty": "hand",
+  "boil": 0,
+  "j": 3,
+  "lw": 7,
+  "dim": "rgba(45,26,11,.4)",
+  "pbg": "#fdf6e6",
+  "skin": "#fdf6e6",
+  "hcol": "#2d1a0b"
+ },
+ "lines": [
+  "Day one. No sugar in my tea, for thirty days.",
+  "Day one was fine. I told everyone.",
+  "Day two. The tea tastes like a wet road.",
+  "Day four. I'm eating jam, from the jar. That's not tea, so it's allowed.",
+  "Day seven. A headache, and a long argument with a colleague, about chairs.",
+  "Day nine. I broke it. One wedding. Two cups.",
+  "The rule book says, start again. I've decided that the rule book's wrong.",
+  "Day fourteen. I can taste the ginger. Was there always ginger?",
+  "Day twenty. Someone gives me the old tea, by accident. It's like drinking a cake.",
+  "Day thirty. I put half a spoon back. Because I want it. Not because I can't stop.",
+  "Twenty-eight days out of thirty.",
+  "That isn't failing. That's ninety-three percent."
+ ],
+ "scenes": [
+  {
+   "k": "num",
+   "b": 1,
+   "lab": "day"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "cheer",
+     "Easy!"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "coffee",
+   "lab": "wet road"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "check",
+     "jam",
+     1
+    ],
+    [
+     "check",
+     "dates",
+     1
+    ],
+    [
+     "x",
+     "sugar in tea",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "point",
+     "MY chair."
+    ],
+    [
+     0.65,
+     "shrug"
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "square",
+   "n": 30,
+   "m": 9,
+   "c": 10,
+   "lab": "day 9: broken"
+  },
+  {
+   "k": "type",
+   "t": "Just carry on",
+   "hl": "on"
+  },
+  {
+   "k": "icon",
+   "i": "sprout",
+   "lab": "ginger!"
+  },
+  {
+   "k": "icon",
+   "i": "cake",
+   "lab": "too sweet"
+  },
+  {
+   "k": "bars",
+   "h": "Spoons in each cup",
+   "d": [
+    [
+     "before",
+     3
+    ],
+    [
+     "after",
+     0.5
+    ]
+   ],
+   "dec": 1
+  },
+  {
+   "k": "crowd",
+   "i": "square-check",
+   "n": 30,
+   "m": 28,
+   "c": 10,
+   "lab": "28 of 30"
+  },
+  {
+   "k": "ring",
+   "p": 0.93,
+   "lab": "a good mark"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "thirty",
+   "coin"
+  ],
+  [
+   1,
+   "told",
+   "pop"
+  ],
+  [
+   2,
+   "like",
+   "pop"
+  ],
+  [
+   4,
+   "headache",
+   "pop"
+  ],
+  [
+   5,
+   "broke",
+   "tick"
+  ],
+  [
+   7,
+   "taste",
+   "pop"
+  ],
+  [
+   8,
+   "someone",
+   "pop"
+  ],
+  [
+   10,
+   "thirty",
+   "tick"
+  ],
+  [
+   11,
+   "failing",
+   "riser"
+  ]
+ ]
+}

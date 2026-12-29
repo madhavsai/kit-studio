@@ -1,0 +1,102 @@
+{
+ "css": [
+  "Archivo Black",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.4,
+ "target": 55,
+ "art": "macro photograph of a tall model skyscraper built of small studded plastic toy bricks on a baseplate, glossy plastic, clean studio background, toy figures, no text, no letters, no watermark",
+ "look": {
+  "font": "Archivo Black",
+  "w": 400,
+  "col": "#fff",
+  "out": "#1547a0",
+  "size": 92,
+  "title": "Tall things must bend",
+  "ts": 120,
+  "trans": "push",
+  "td": 0.45,
+  "cut": 1,
+  "fps": 12,
+  "fx": [],
+  "words": [
+   [
+    4,
+    "sway",
+    "SWAY",
+    "b"
+   ],
+   [
+    7,
+    "core",
+    "THE CORE",
+    "b"
+   ],
+   [
+    9,
+    "ball",
+    "A HEAVY BALL",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Build a tower. Now blow on it.",
+  "On a real skyscraper, the wind pushes like a very large, patient hand.",
+  "If the tower is stiff and thin, the push goes straight to the bottom.",
+  "Crack. So engineers don't fight the wind. They let the tower move a little.",
+  "The top of a very tall building can sway by tens of centimetres.",
+  "It's normal. It's meant to do that. Please finish your coffee.",
+  "Three things keep it safe. First, deep feet.",
+  "Second, a strong core up the middle, where the lifts are.",
+  "Third, corners that are cut or rounded, so the wind can't get a grip.",
+  "And some towers hang a heavy ball near the top.",
+  "The tower goes left, the ball is late, and pulls it back.",
+  "So blow again. Harder. Still here."
+ ],
+ "pics": [
+  "a tall narrow toy brick tower on a baseplate, a toy figure blowing at it",
+  "a tall toy brick skyscraper with small toy clouds beside it",
+  "a leaning toy brick tower with cracks near its base",
+  "scattered broken toy bricks from a fallen tower",
+  "the top of a toy brick skyscraper leaning slightly, side view",
+  "a toy minifigure in an office at the top of a tower holding a tiny coffee cup",
+  "cutaway of a toy brick tower with deep foundation bricks underground",
+  "a toy brick skyscraper cut open showing a thick central core with a lift",
+  "a toy brick skyscraper with rounded corners, seen from above",
+  "a big yellow toy ball hanging on strings inside the top of a toy brick tower",
+  "a big yellow ball swinging inside a leaning toy brick tower",
+  "a proud toy minifigure standing on top of a tall toy brick skyscraper"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "tower",
+   "pop"
+  ],
+  [
+   3,
+   "crack",
+   "hit"
+  ],
+  [
+   7,
+   "core",
+   "tick"
+  ],
+  [
+   9,
+   "ball",
+   "drop"
+  ],
+  [
+   11,
+   "here",
+   "title"
+  ]
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "css": [
+  "Fredoka:wght@700"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Fredoka",
+  "bg": "spot",
+  "bgc": [
+   "#fdf6ea",
+   "#d9c7a8"
+  ],
+  "bgk": "#d9c7a8",
+  "ink": "#3b2f23",
+  "ac": [
+   "#ef5b4c",
+   "#f6a93b",
+   "#f3d34a",
+   "#62b86b",
+   "#3f93d8",
+   "#8a6bd1"
+  ],
+  "trans": "push",
+  "td": 0.5,
+  "d3": 1,
+  "pan": "#fff",
+  "r": 26
+ },
+ "lines": [
+  "A domino can knock down another one that's one and a half times bigger.",
+  "That sounds small. So let's keep going.",
+  "Start with one as big as your fingernail.",
+  "The fifth's as tall as a coffee cup.",
+  "The tenth's as tall as a table.",
+  "Number thirteen is taller than any person who's ever lived.",
+  "Here's the chain, so far.",
+  "The twentieth's taller than the Taj Mahal's dome. Forty-four metres.",
+  "Number twenty-five is as high as the Eiffel Tower, and a bit.",
+  "And number twenty-nine is higher than any building on earth.",
+  "All because something the size of a fingernail fell over.",
+  "So be careful what you push. Or, do push it."
+ ],
+ "scenes": [
+  {
+   "k": "domino",
+   "n": 2,
+   "r": 2.2
+  },
+  {
+   "k": "domino",
+   "n": 9,
+   "r": 1.34
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "1st",
+     2,
+     "box",
+     0.2
+    ]
+   ],
+   "suf": " cm"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "1st",
+     2,
+     "box",
+     0.2
+    ],
+    [
+     "5th",
+     10,
+     "box",
+     0.2
+    ],
+    [
+     "cup",
+     10,
+     "coffee"
+    ]
+   ],
+   "suf": " cm"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "5th",
+     10,
+     "box",
+     0.2
+    ],
+    [
+     "10th",
+     77,
+     "box",
+     0.2
+    ],
+    [
+     "table",
+     75,
+     "box",
+     1
+    ]
+   ],
+   "suf": " cm"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "you",
+     1.7,
+     "person-standing"
+    ],
+    [
+     "13th",
+     2.8,
+     "box",
+     0.2
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "domino",
+   "n": 13,
+   "r": 1.27
+  },
+  {
+   "k": "num",
+   "b": 44,
+   "suf": " m",
+   "lab": "number 20"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Eiffel",
+     330,
+     "box",
+     0.4
+    ],
+    [
+     "25th",
+     336,
+     "box",
+     0.2
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "line",
+   "h": "Height of each domino",
+   "d": [
+    0,
+    0,
+    1,
+    3,
+    6,
+    20,
+    44,
+    100,
+    336,
+    760,
+    1700
+   ],
+   "suf": " m",
+   "x": [
+    "1",
+    "10",
+    "20",
+    "29"
+   ]
+  },
+  {
+   "k": "domino",
+   "n": 14,
+   "r": 1.25
+  },
+  {
+   "k": "type",
+   "t": "Push it",
+   "hl": "push"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "knock",
+   "tick"
+  ],
+  [
+   1,
+   "sounds",
+   "tick"
+  ],
+  [
+   2,
+   "with",
+   "land.light"
+  ],
+  [
+   4,
+   "table",
+   "land.light"
+  ],
+  [
+   5,
+   "thirteen",
+   "land.light"
+  ],
+  [
+   7,
+   "than",
+   "coin"
+  ],
+  [
+   8,
+   "high",
+   "land.light"
+  ],
+  [
+   10,
+   "something",
+   "tick"
+  ],
+  [
+   11,
+   "what",
+   "hit"
+  ]
+ ]
+}

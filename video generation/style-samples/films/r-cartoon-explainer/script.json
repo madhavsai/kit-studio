@@ -1,0 +1,241 @@
+{
+ "css": [
+  "Sniglet:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Sniglet",
+  "w": 800,
+  "bg": "sky",
+  "bgc": [
+   "#7fd4ff",
+   "#d9f5ff"
+  ],
+  "gnd": "#8bd35b",
+  "bgk": "#7fd4ff",
+  "ink": "#1b1b1b",
+  "ac": [
+   "#ff6b57",
+   "#ffd23f",
+   "#6c63ff",
+   "#2fbf71"
+  ],
+  "pan": "#fff",
+  "ps": "#1b1b1b",
+  "r": 34,
+  "ph": "rgba(0,0,0,.15)",
+  "trans": "drop",
+  "td": 0.5,
+  "lw": 13,
+  "ilw": 1.6,
+  "skin": "#ffe0bd",
+  "bob": 1,
+  "hr": 66
+ },
+ "lines": [
+  "This is Germaine. She's a cold. She's new here.",
+  "She comes in through your nose. She doesn't knock.",
+  "She finds one cell, and asks it to make copies. A lot of copies.",
+  "Then the alarm goes. The body's guards wake up.",
+  "They make it hot in here. Germaine hates that.",
+  "They open all the taps, to wash her out. That's your nose. Sorry.",
+  "So the runny nose isn't her. It's you, cleaning.",
+  "Can you take an antibiotic? No. That's for bacteria. She's a virus.",
+  "It's like calling a plumber, because of a wasp.",
+  "After about a week, the guards win. They also draw her picture, and keep it.",
+  "So she can never come back.",
+  "But she's got two hundred cousins."
+ ],
+ "scenes": [
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.45,
+     "wave",
+     "Hi!",
+     null,
+     3
+    ]
+   ],
+   "x": [
+    [
+     "sparkles",
+     0.65,
+     0.4,
+     130
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "door-open",
+   "lab": "the nose"
+  },
+  {
+   "k": "crowd",
+   "i": "bug",
+   "n": 44,
+   "m": 44,
+   "c": 11,
+   "lab": "Germaine, Germaine, Germaine"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.2,
+     "run",
+     null,
+     "shield",
+     2
+    ],
+    [
+     0.4,
+     "run",
+     "Hey!",
+     "shield",
+     2
+    ],
+    [
+     0.62,
+     "run",
+     null,
+     "shield",
+     2
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "thermometer-sun",
+   "lab": "warm on purpose"
+  },
+  {
+   "k": "icon",
+   "i": "droplets",
+   "lab": "sorry!"
+  },
+  {
+   "k": "type",
+   "t": "It's you!",
+   "hl": "you"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "pill",
+     "antibiotic",
+     0
+    ],
+    [
+     "bed",
+     "rest",
+     1
+    ],
+    [
+     "glass-water",
+     "water",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "shrug",
+     "Not my job.",
+     "wrench",
+     0
+    ]
+   ],
+   "x": [
+    [
+     "bug",
+     0.65,
+     0.35,
+     130
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "frame",
+   "lab": "WANTED: Germaine"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "sad",
+     "Bye.",
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "bug",
+   "n": 90,
+   "m": 90,
+   "c": 18,
+   "lab": "hello!"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "germaine",
+   "pop"
+  ],
+  [
+   1,
+   "through",
+   "pop"
+  ],
+  [
+   2,
+   "cell",
+   "tick"
+  ],
+  [
+   4,
+   "make",
+   "pop"
+  ],
+  [
+   5,
+   "open",
+   "pop"
+  ],
+  [
+   7,
+   "antibiotic",
+   "pop"
+  ],
+  [
+   8,
+   "calling",
+   "pop"
+  ],
+  [
+   10,
+   "come",
+   "pop"
+  ],
+  [
+   11,
+   "cousins",
+   "tick"
+  ]
+ ]
+}

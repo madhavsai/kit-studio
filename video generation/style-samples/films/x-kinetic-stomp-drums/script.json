@@ -1,0 +1,173 @@
+{
+ "css": [
+  "Bowlby One"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.6,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Bowlby One",
+  "w": 400,
+  "up": 1,
+  "bgk": "#ffffff",
+  "ink": "#0a0a0a",
+  "ac": [
+   "#ff2d2d",
+   "#0a0a0a",
+   "#ffcc00"
+  ],
+  "trans": "cut",
+  "hit": 1,
+  "in": "slam",
+  "lw": 14,
+  "lead": 1.0
+ },
+ "lines": [
+  "Wake up.",
+  "Feet on the floor. Cold.",
+  "Shoes. Where are the shoes?",
+  "Door. Stairs. Street.",
+  "The first hundred steps are the worst.",
+  "Your legs say no. Your lungs say no. The dog says yes.",
+  "Left. Right. Left. Right.",
+  "At one kilometre, you hate everyone.",
+  "At two, you hate fewer people.",
+  "At three, something happens. The street gets quiet, and your feet find the drum.",
+  "Left. Right. You aren't running. It's running you.",
+  "Four. Five. Home.",
+  "Shower. Tea. Everybody's still asleep.",
+  "Tomorrow? Wake up."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "WAKE|UP",
+   "hl": "up"
+  },
+  {
+   "k": "type",
+   "t": "FEET|FLOOR|COLD",
+   "hl": "cold"
+  },
+  {
+   "k": "type",
+   "t": "SHOES?",
+   "hl": "shoes"
+  },
+  {
+   "k": "type",
+   "t": "DOOR|STAIRS|STREET",
+   "hl": "street"
+  },
+  {
+   "k": "num",
+   "b": 100,
+   "lab": "the worst steps",
+   "d": 1
+  },
+  {
+   "k": "type",
+   "t": "NO NO|YES",
+   "hl": "yes"
+  },
+  {
+   "k": "type",
+   "t": "LEFT RIGHT|LEFT RIGHT",
+   "hl": "right"
+  },
+  {
+   "k": "type",
+   "t": "1 KM|HATE",
+   "hl": "hate"
+  },
+  {
+   "k": "type",
+   "t": "2 KM|HMM",
+   "hl": "hmm"
+  },
+  {
+   "k": "wave",
+   "w": [
+    [
+     1,
+     6,
+     1.4
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "IT'S|RUNNING|YOU",
+   "hl": "you"
+  },
+  {
+   "k": "type",
+   "t": "FOUR|FIVE|HOME",
+   "hl": "home"
+  },
+  {
+   "k": "type",
+   "t": "SHOWER|TEA",
+   "hl": "tea"
+  },
+  {
+   "k": "type",
+   "t": "WAKE|UP",
+   "hl": "wake"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "wake",
+   "hit"
+  ],
+  [
+   1,
+   "floor",
+   "hit"
+  ],
+  [
+   2,
+   "where",
+   "hit"
+  ],
+  [
+   4,
+   "hundred",
+   "coin"
+  ],
+  [
+   5,
+   "legs",
+   "hit"
+  ],
+  [
+   7,
+   "hate",
+   "hit"
+  ],
+  [
+   8,
+   "fewer",
+   "hit"
+  ],
+  [
+   10,
+   "right",
+   "hit"
+  ],
+  [
+   11,
+   "five",
+   "hit"
+  ],
+  [
+   13,
+   "wake",
+   "hit"
+  ]
+ ]
+}

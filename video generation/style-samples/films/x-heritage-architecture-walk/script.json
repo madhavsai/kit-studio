@@ -1,0 +1,95 @@
+{
+ "css": [
+  "Eczar:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.55,
+ "tail": 2.4,
+ "target": 55,
+ "art": "realistic 3D reconstruction of the medieval Indian city of Hampi in its great days, granite temples, carved pillars, busy bazaar, golden light, no text, no letters, no watermark",
+ "look": {
+  "font": "Eczar",
+  "w": 700,
+  "col": "#fff0cf",
+  "title": "Hampi, before it fell",
+  "ts": 120,
+  "trans": "fade",
+  "td": 1,
+  "fx": [
+   "dust"
+  ],
+  "words": [
+   [
+    0,
+    "1520",
+    "around 1520",
+    "b"
+   ],
+   [
+    5,
+    "chariot",
+    "the stone chariot",
+    "b"
+   ],
+   [
+    10,
+    "1565",
+    "1565",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Come in by the north road. It's about 1520.",
+  "You'll smell it first. Pepper, horses, and jasmine.",
+  "The market street is wide, with stone pillars on both sides.",
+  "Travellers wrote that jewels were sold here, in the open.",
+  "A visitor from Portugal said the city looked as large as Rome.",
+  "Here's the stone chariot. It's a small temple, made to look ready to leave.",
+  "Put your hand on the pillar. It's cold, even now.",
+  "Water comes in on stone channels, to pools with steps like folded paper.",
+  "The queen's elephants live better than most people.",
+  "In the evening, there are lamps on every step.",
+  "In 1565, there was a battle, far from here. The army lost. The city was attacked and left.",
+  "The road is still here. So are the stones. Walk slowly."
+ ],
+ "pics": [
+  "a wide stone road leading to a grand medieval Indian city among giant granite boulders",
+  "baskets of spices and jasmine garlands in a medieval Indian bazaar",
+  "a long medieval Indian market street with stone pillared halls on both sides, crowds",
+  "a merchant selling red gems and pearls on a cloth in a medieval Indian bazaar",
+  "a Portuguese traveller in 16th century clothes looking over a huge Indian city from a hill",
+  "a carved granite stone chariot temple in a courtyard, golden light",
+  "a hand touching a finely carved granite temple pillar",
+  "a geometric stepped stone tank filled with clear water",
+  "decorated elephants in front of a long domed stone elephant stable",
+  "a medieval Indian temple tower at dusk with thousands of oil lamps",
+  "a medieval Indian city with smoke at sunset, empty street",
+  "ruins of Hampi today, stone pillars among boulders at sunrise"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "market",
+   "whoosh.long"
+  ],
+  [
+   5,
+   "chariot",
+   "tick"
+  ],
+  [
+   10,
+   "battle",
+   "drop"
+  ],
+  [
+   11,
+   "road",
+   "swell"
+  ]
+ ]
+}

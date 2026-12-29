@@ -1,0 +1,112 @@
+{
+ "css": [
+  "Gochi Hand",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 0.95,
+ "gap": 0.4,
+ "tail": 2.4,
+ "target": 55,
+ "art": "hand-drawn wobbly ink outlines with loose flat colour slightly outside the lines, sketchy animation frame, white background, funny, no text, no letters, no watermark",
+ "look": {
+  "font": "Gochi Hand",
+  "w": 400,
+  "col": "#1d1d1d",
+  "sh": "rgba(255,255,255,.95)",
+  "sb": 18,
+  "title": "Why cats sit on your work",
+  "ts": 130,
+  "size": 110,
+  "trans": "push",
+  "td": 0.35,
+  "fps": 8,
+  "cut": 1,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.04,
+  "lab": "#444",
+  "words": [
+   [
+    3,
+    "warm",
+    "1. it's warm",
+    "b"
+   ],
+   [
+    5,
+    "looking",
+    "2. you're looking at it",
+    "b"
+   ],
+   [
+    7,
+    "smells",
+    "3. it smells of you",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "You have a deadline. You also have a cat.",
+  "The house has eleven soft places. She's chosen your keyboard.",
+  "She's written forty pages of the letter J.",
+  "Reason one. It's warm. Cats like places much warmer than we do.",
+  "You made a heater, and then you put your work on it.",
+  "Reason two. You're looking at it.",
+  "If you look at a thing all day, and not at her, that thing is where she should be.",
+  "Reason three. It smells of you. That may help her feel safe.",
+  "So give her an empty box, next to the laptop.",
+  "Pretend to work in the box. Look very busy.",
+  "She'll take it from you in four minutes.",
+  "Now finish quickly. She's looking at the printer."
+ ],
+ "pics": [
+  "a worried person at a desk with a laptop, a round grey cat with a very serious face watching",
+  "a round grey cat with a very serious face sitting on a laptop keyboard",
+  "a laptop screen full of scribbles, a round grey cat with a very serious face lying across it",
+  "a round grey cat with a very serious face sleeping on a warm glowing laptop",
+  "a person pointing at a laptop with heat waves, confused",
+  "a person staring at a paper, a round grey cat with a very serious face staring at the person",
+  "a round grey cat with a very serious face sitting on top of a paper in front of a person's face",
+  "a round grey cat with a very serious face rubbing her cheek on a book",
+  "an empty cardboard box on a desk beside a laptop",
+  "a person seriously typing inside an empty cardboard box, a round grey cat with a very serious face watching",
+  "a round grey cat with a very serious face sitting proudly inside a cardboard box",
+  "a round grey cat with a very serious face staring at a printer from a desk"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "keyboard",
+   "key"
+  ],
+  [
+   3,
+   "warm",
+   "pop"
+  ],
+  [
+   5,
+   "looking",
+   "pop"
+  ],
+  [
+   7,
+   "smells",
+   "pop"
+  ],
+  [
+   10,
+   "four",
+   "tick"
+  ],
+  [
+   11,
+   "printer",
+   "hit"
+  ]
+ ]
+}

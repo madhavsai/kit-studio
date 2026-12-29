@@ -1,0 +1,276 @@
+{
+ "css": [
+  "Mali:wght@700"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Mali",
+  "head": "box",
+  "bgk": "#f3e9d2",
+  "bg": "grad",
+  "bgc": [
+   "#f8f1de",
+   "#e8d8b4"
+  ],
+  "ink": "#2b241c",
+  "skin": "#fbe3c0",
+  "ac": [
+   "#b5342b",
+   "#2f5f8f",
+   "#4f8a4c",
+   "#d9a326"
+  ],
+  "trans": "cut",
+  "lw": 9,
+  "bub": "#fff",
+  "r": 6,
+  "pan": "#fff",
+  "ps": "#2b241c"
+ },
+ "lines": [
+  "Why did men used to wear wigs?",
+  "It's sixteen fifty-five. The king of France is seventeen, and his hair's falling out.",
+  "Now, a king can't be bald. So he hires forty-eight wigmakers.",
+  "Everyone at court says, what beautiful hair.",
+  "And the next morning, everyone at court has a wig.",
+  "Across the sea, his cousin Charles is going grey. So he gets one, too.",
+  "There was another reason. Lice.",
+  "If you shave your head, there's nowhere for them to live. You can boil a wig.",
+  "And a big one cost a lot, so it told everybody that you were rich.",
+  "That's where bigwig comes from.",
+  "Then, in seventeen ninety-five, Britain put a tax on hair powder.",
+  "And that was the end of it. Except for lawyers. Nobody's told them."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Why the|wigs?",
+   "hl": "wigs"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "sad",
+     "My hair!",
+     "crown",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 48,
+   "lab": "wigmakers"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.25,
+     "cheer",
+     "Wow.",
+     null,
+     1
+    ],
+    [
+     0.4,
+     "cheer",
+     "So real.",
+     null,
+     2
+    ],
+    [
+     0.7,
+     "stand",
+     null,
+     "crown",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.2,
+     "stand",
+     null,
+     "cloud",
+     1
+    ],
+    [
+     0.4,
+     "stand",
+     null,
+     "cloud",
+     2
+    ],
+    [
+     0.6,
+     "stand",
+     null,
+     "cloud",
+     3
+    ],
+    [
+     0.8,
+     "stand",
+     "Hmm.",
+     "crown",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "point",
+     "Me too.",
+     "crown",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "bug",
+   "lab": "the other reason"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "hold",
+     "Dinner?",
+     null,
+     2
+    ]
+   ],
+   "x": [
+    [
+     "cooking-pot",
+     0.6,
+     0.66,
+     280
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "Wig size, by importance",
+   "d": [
+    [
+     "clerk",
+     2
+    ],
+    [
+     "judge",
+     6
+    ],
+    [
+     "king",
+     12
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Bigwig",
+   "hl": "bigwig"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "point",
+     "That's a guinea.",
+     null,
+     1
+    ],
+    [
+     0.65,
+     "sad",
+     "Never mind.",
+     "cloud",
+     2
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "stand",
+     null,
+     "cloud",
+     0
+    ],
+    [
+     0.6,
+     "stand",
+     "Objection!",
+     "cloud",
+     1
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "wear",
+   "hit"
+  ],
+  [
+   1,
+   "king",
+   "pop"
+  ],
+  [
+   2,
+   "bald",
+   "coin"
+  ],
+  [
+   4,
+   "morning",
+   "pop"
+  ],
+  [
+   5,
+   "cousin",
+   "pop"
+  ],
+  [
+   7,
+   "your",
+   "pop"
+  ],
+  [
+   8,
+   "told",
+   "tick"
+  ],
+  [
+   10,
+   "seventeen",
+   "pop"
+  ],
+  [
+   11,
+   "except",
+   "pop"
+  ]
+ ]
+}

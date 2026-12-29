@@ -1,0 +1,218 @@
+{
+ "css": [
+  "Nunito:wght@900"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Nunito",
+  "w": 900,
+  "bg": "grad",
+  "bgc": [
+   "#3730a3",
+   "#7c3aed"
+  ],
+  "bgk": "#4c1d95",
+  "ink": "#fff",
+  "ac": [
+   "#fbbf24",
+   "#34d399",
+   "#f472b6",
+   "#60a5fa"
+  ],
+  "pan": "rgba(255,255,255,.14)",
+  "r": 26,
+  "trans": "push",
+  "td": 0.4,
+  "lw": 8,
+  "dr": [
+   "mascot"
+  ],
+  "mc": "#fbbf24",
+  "box": {
+   "x1": 1660
+  },
+  "uib": "#ffffff"
+ },
+ "lines": [
+  "Four free things that are already on your phone. You've never opened them.",
+  "One. The level. It tells you if the shelf is straight.",
+  "It was the shelf. It wasn't the wall. Now you know.",
+  "Two. The magnifier. It's for the tiny words on medicine.",
+  "Also for looking at a biscuit. It's a planet.",
+  "Three. It can read a sign to you, in a language that you don't speak.",
+  "So the green door wasn't the toilet.",
+  "Four. Sounds. It can listen for the doorbell, or a baby, and shake.",
+  "It was made for deaf people. It's also good for people with headphones.",
+  "Look under settings, then accessibility. It depends on the phone.",
+  "You paid for all of it. Go and look."
+ ],
+ "scenes": [
+  {
+   "k": "crowd",
+   "i": "smartphone",
+   "n": 4,
+   "m": 4,
+   "c": 4,
+   "lab": "already there"
+  },
+  {
+   "k": "ui",
+   "dev": "phone",
+   "t": "0°",
+   "d": [
+    [
+     "ruler",
+     "Level"
+    ],
+    [
+     "check",
+     "Straight"
+    ]
+   ],
+   "dx": -120
+  },
+  {
+   "k": "type",
+   "t": "Oh.",
+   "hl": "oh"
+  },
+  {
+   "k": "ui",
+   "dev": "phone",
+   "t": "Magnify",
+   "d": [
+    [
+     "zoom-in",
+     "8× bigger"
+    ],
+    [
+     "flashlight",
+     "Light on"
+    ]
+   ],
+   "dx": -120
+  },
+  {
+   "k": "icon",
+   "i": "cookie",
+   "lab": "a planet",
+   "dx": -100
+  },
+  {
+   "k": "ui",
+   "dev": "phone",
+   "t": "Camera",
+   "d": [
+    [
+     "scan-text",
+     "出口"
+    ],
+    [
+     "languages",
+     "Exit"
+    ]
+   ],
+   "dx": -120
+  },
+  {
+   "k": "icon",
+   "i": "door-open",
+   "lab": "exit",
+   "dx": -100
+  },
+  {
+   "k": "ui",
+   "dev": "phone",
+   "t": "Listening",
+   "d": [
+    [
+     "bell",
+     "Doorbell"
+    ],
+    [
+     "baby",
+     "Baby"
+    ],
+    [
+     "vibrate",
+     "Shake me"
+    ]
+   ],
+   "dx": -120
+  },
+  {
+   "k": "icon",
+   "i": "ear",
+   "lab": "for everyone",
+   "dx": -100
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "settings",
+     "settings"
+    ],
+    [
+     "accessibility",
+     "accessibility"
+    ],
+    [
+     "gift",
+     "free things"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Go look",
+   "hl": "go"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "free",
+   "tick"
+  ],
+  [
+   1,
+   "tells",
+   "click"
+  ],
+  [
+   2,
+   "wall",
+   "hit"
+  ],
+  [
+   4,
+   "looking",
+   "pop"
+  ],
+  [
+   5,
+   "read",
+   "click"
+  ],
+  [
+   7,
+   "sounds",
+   "click"
+  ],
+  [
+   8,
+   "deaf",
+   "pop"
+  ],
+  [
+   10,
+   "look",
+   "hit"
+  ]
+ ]
+}

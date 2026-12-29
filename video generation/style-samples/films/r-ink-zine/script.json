@@ -1,0 +1,212 @@
+{
+ "css": [
+  "Rubik Dirt"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Rubik Dirt",
+  "w": 400,
+  "sty": "riso",
+  "bg": "paper",
+  "bgk": "#f4ecd8",
+  "ink": "#1c1c2b",
+  "ac": [
+   "#ff4d3d",
+   "#00a59b",
+   "#ffc400"
+  ],
+  "sh": "#ff4d3d",
+  "sx": -8,
+  "trans": "drop",
+  "td": 0.4,
+  "lw": 12,
+  "fin": [
+   "half",
+   [
+    "grain",
+    0.16
+   ]
+  ],
+  "pan": "#ffe27a",
+  "r": 0,
+  "on": "#f4ecd8",
+  "skin": "#f4ecd8",
+  "hit": 1
+ },
+ "lines": [
+  "Issue four. How to fix things, instead of buying them again.",
+  "Page one. The zip's stuck. Rub a pencil on it. That's it. That's the page.",
+  "Page two. Wobbly table? Don't fold paper. Turn the table a little.",
+  "Page three. A hole in your sock. Sew it in a colour that shows.",
+  "A mend that you can see is a medal.",
+  "Page four. The fan's noisy. It isn't angry. It's dusty.",
+  "Page five's by Lata, who's eleven. Glue isn't a plan, she says.",
+  "Find out why it broke. Then fix that.",
+  "Page six. When to give up. If it's electric, and wet.",
+  "The back page is empty. It's for your fix.",
+  "Copy this. Staple it. Leave it on a bus.",
+  "No rights reserved. Four pages were printed upside down. Fix it."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "FIX IT|no. 4",
+   "hl": "fix"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "pencil",
+     "pencil"
+    ],
+    [
+     "move-vertical",
+     "zip"
+    ],
+    [
+     "thumbs-up",
+     "ha"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "rotate-cw",
+   "lab": "a quarter turn, usually"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.45,
+     "cheer",
+     "Look at my sock!"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "medal",
+   "lab": "for socks"
+  },
+  {
+   "k": "icon",
+   "i": "fan",
+   "lab": "clean me"
+  },
+  {
+   "k": "type",
+   "t": "Glue isn't|a plan",
+   "hl": "plan"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "search",
+     "why?"
+    ],
+    [
+     "wrench",
+     "that"
+    ],
+    [
+     "droplet",
+     "then glue"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "zap",
+   "lab": "stop!"
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.5,
+     0.48,
+     300,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "copy",
+     "copy"
+    ],
+    [
+     "paperclip",
+     "staple"
+    ],
+    [
+     "bus",
+     "bus"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "dn ǝpᴉsdn",
+   "hl": "",
+   "size": 200
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "four",
+   "hit"
+  ],
+  [
+   1,
+   "stuck",
+   "pop"
+  ],
+  [
+   2,
+   "wobbly",
+   "pop"
+  ],
+  [
+   4,
+   "that",
+   "pop"
+  ],
+  [
+   5,
+   "four",
+   "pop"
+  ],
+  [
+   7,
+   "broke",
+   "pop"
+  ],
+  [
+   8,
+   "when",
+   "pop"
+  ],
+  [
+   10,
+   "this",
+   "pop"
+  ],
+  [
+   11,
+   "reserved",
+   "hit"
+  ]
+ ]
+}

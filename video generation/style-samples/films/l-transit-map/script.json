@@ -1,0 +1,327 @@
+{
+ "css": [
+  "Asap:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Asap",
+  "w": 800,
+  "bgk": "#0f1a2b",
+  "ink": "#fff",
+  "ac": [
+   "#ff4d4d",
+   "#3fa7ff",
+   "#ffd23f",
+   "#52d17c"
+  ],
+  "pan": "#fff",
+  "on": "#0f1a2b",
+  "r": 60,
+  "ico": "#0f1a2b",
+  "trans": "push",
+  "td": 0.5,
+  "lw": 20,
+  "ilw": 2,
+  "tl": 1.5,
+  "wall": "#ff4d4d",
+  "vsc": "#0f1a2b"
+ },
+ "lines": [
+  "Welcome to the Dinner Line. Mind the gap.",
+  "This train starts at Shop. Please have your bag ready.",
+  "Next stop, Chop. Change here for the Crying Line. It's the onions.",
+  "At Cook, there are two platforms. Rice is on one. Dal is on two.",
+  "They must leave at different times, to arrive together.",
+  "So the rice waits. Don't stand near the doors.",
+  "There's a delay at Salt. Somebody can't find it.",
+  "Both lines meet at Eat. This is the busiest station in the house.",
+  "Passengers for Second Helping, please stay on the train.",
+  "The last stop is Wash. All passengers must get off here.",
+  "Look at how empty the platform is. Suddenly.",
+  "This train will run again tomorrow. It always does."
+ ],
+ "scenes": [
+  {
+   "k": "time",
+   "d": [
+    [
+     "",
+     "Shop"
+    ],
+    [
+     "",
+     "Chop"
+    ],
+    [
+     "",
+     "Cook"
+    ],
+    [
+     "",
+     "Eat"
+    ],
+    [
+     "",
+     "Wash"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "shopping-basket",
+   "lab": "SHOP",
+   "col": 1
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.08,
+      0.5
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.92,
+      0.5
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.5,
+     0.5,
+     0.8,
+     0.2,
+     0,
+     1
+    ]
+   ],
+   "t": [
+    [
+     0.5,
+     0.62,
+     "Chop"
+    ],
+    [
+     0.84,
+     0.17,
+     "Crying Line"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.08,
+      0.5
+     ],
+     [
+      0.35,
+      0.5
+     ],
+     [
+      0.45,
+      0.32
+     ],
+     [
+      0.92,
+      0.32
+     ]
+    ],
+    [
+     [
+      0.35,
+      0.5
+     ],
+     [
+      0.45,
+      0.68
+     ],
+     [
+      0.92,
+      0.68
+     ]
+    ]
+   ],
+   "a": [],
+   "t": [
+    [
+     0.7,
+     0.27,
+     "1  Rice"
+    ],
+    [
+     0.7,
+     0.8,
+     "2  Dal"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Minutes on the fire",
+   "d": [
+    [
+     "dal",
+     30
+    ],
+    [
+     "rice",
+     15
+    ]
+   ],
+   "suf": " min"
+  },
+  {
+   "k": "clock",
+   "a": 15,
+   "b": 0,
+   "step": 1,
+   "lab": "rice departs"
+  },
+  {
+   "k": "type",
+   "t": "Delay",
+   "hl": "delay"
+  },
+  {
+   "k": "net",
+   "i": "utensils",
+   "o": [
+    [
+     "user-round",
+     "Dad"
+    ],
+    [
+     "user-round",
+     "Mum"
+    ],
+    [
+     "baby",
+     "Bittu"
+    ],
+    [
+     "cat",
+     "cat"
+    ],
+    [
+     "phone",
+     "aunt, on phone"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "utensils",
+     "eat"
+    ],
+    [
+     "cooking-pot",
+     "more"
+    ],
+    [
+     "smile",
+     "more"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "droplets",
+   "lab": "WASH",
+   "col": 1
+  },
+  {
+   "k": "crowd",
+   "i": "user",
+   "n": 5,
+   "m": 1,
+   "c": 5,
+   "lab": "you"
+  },
+  {
+   "k": "time",
+   "d": [
+    [
+     "7 pm",
+     "Mon"
+    ],
+    [
+     "7 pm",
+     "Tue"
+    ],
+    [
+     "7 pm",
+     "Wed"
+    ],
+    [
+     "7 pm",
+     "forever"
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "dinner",
+   "tick"
+  ],
+  [
+   1,
+   "train",
+   "pop"
+  ],
+  [
+   2,
+   "stop",
+   "whoosh.short"
+  ],
+  [
+   4,
+   "must",
+   "tick"
+  ],
+  [
+   5,
+   "waits",
+   "tick"
+  ],
+  [
+   7,
+   "lines",
+   "pop"
+  ],
+  [
+   8,
+   "second",
+   "pop"
+  ],
+  [
+   10,
+   "empty",
+   "tick"
+  ],
+  [
+   11,
+   "train",
+   "tick"
+  ]
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "css": [
+  "Host Grotesk:wght@800"
+ ],
+ "mood": "driving",
+ "speed": 1.0,
+ "gap": 0.6,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Host Grotesk",
+  "w": 800,
+  "bgk": "#ffffff",
+  "ink": "#0b0b0b",
+  "ac": [
+   "#ff4d00"
+  ],
+  "trans": "cut",
+  "lw": 10,
+  "sp": -5
+ },
+ "lines": [
+  "This is one word at a time.",
+  "You can't skip ahead. There's no ahead.",
+  "Normally, your eyes jump. Four jumps for every line. And they go back, a lot, without telling you.",
+  "Here, the word comes to you. So your eyes can sit down.",
+  "People read about two hundred and forty words a minute. This is nearly two hundred. It feels like more.",
+  "Try it with a list. Bread. Milk. Eggs. That blue thing for the sink.",
+  "Try it with bad news.",
+  "I sold your guitar.",
+  "See? You couldn't look away.",
+  "It's good for a few lines. It's terrible for a novel. You need to go back, in a novel.",
+  "So use it for one thing, that somebody has to hear.",
+  "I didn't sell your guitar."
+ ],
+ "scenes": [
+  {
+   "k": "rsvp",
+   "hl": "one"
+  },
+  {
+   "k": "rsvp",
+   "hl": "no"
+  },
+  {
+   "k": "rsvp",
+   "hl": "jump,back"
+  },
+  {
+   "k": "rsvp",
+   "hl": "sit"
+  },
+  {
+   "k": "rsvp",
+   "hl": "more"
+  },
+  {
+   "k": "rsvp",
+   "hl": "bread,milk,eggs,blue"
+  },
+  {
+   "k": "rsvp",
+   "hl": "bad"
+  },
+  {
+   "k": "rsvp",
+   "hl": "sold,guitar"
+  },
+  {
+   "k": "rsvp",
+   "hl": "away"
+  },
+  {
+   "k": "rsvp",
+   "hl": "terrible,back"
+  },
+  {
+   "k": "rsvp",
+   "hl": "one"
+  },
+  {
+   "k": "rsvp",
+   "hl": "didn't"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "word",
+   "tick"
+  ],
+  [
+   1,
+   "ahead",
+   "tick"
+  ],
+  [
+   2,
+   "your",
+   "tick"
+  ],
+  [
+   4,
+   "read",
+   "tick"
+  ],
+  [
+   5,
+   "list",
+   "tick"
+  ],
+  [
+   7,
+   "your",
+   "tick"
+  ],
+  [
+   8,
+   "away",
+   "tick"
+  ],
+  [
+   10,
+   "that",
+   "tick"
+  ],
+  [
+   11,
+   "your",
+   "tick"
+  ]
+ ]
+}

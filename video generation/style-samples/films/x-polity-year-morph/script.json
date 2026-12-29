@@ -1,0 +1,415 @@
+{
+ "css": [
+  "Jost:wght@600"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Jost",
+  "w": 600,
+  "bgk": "#000",
+  "ink": "#fff",
+  "land": "#1c1c1c",
+  "coast": "#3a3a3a",
+  "cw": 2,
+  "ac": [
+   "#3fa7ff",
+   "#ff6b5b",
+   "#ffd166",
+   "#53d39c"
+  ],
+  "aa": 0.9,
+  "on": "#000",
+  "tag": "rgba(0,0,0,.7)",
+  "tagc": "#fff",
+  "trans": "fade",
+  "td": 0.6
+ },
+ "lines": [
+  "This is a map of an idea. The idea is the number zero.",
+  "Around the year three hundred B C, in Babylon, it's only a gap. Two small marks for, nothing here.",
+  "In India, it becomes a dot. Then, a number, that you can add.",
+  "By eight hundred and thirty, it's in Baghdad.",
+  "Traders carry it across North Africa.",
+  "And here, for a long time, it stops.",
+  "In twelve hundred and two, a young man from Pisa writes a book about it.",
+  "Merchants love it. Officials don't. In twelve ninety-nine, Florence bans the new numbers in account books.",
+  "They said that a zero's too easy to change into a six.",
+  "It spreads anyway. By fifteen hundred, it's everywhere that people sell things.",
+  "Now it's half of everything that a computer says.",
+  "Not bad, for nothing."
+ ],
+ "scenes": [
+  {
+   "k": "map",
+   "c": [
+    50,
+    25,
+    7
+   ],
+   "h": "Zero"
+  },
+  {
+   "k": "map",
+   "h": "300 BC",
+   "c": [
+    60,
+    28,
+    10
+   ],
+   "a": [
+    [
+     44,
+     33,
+     5,
+     1
+    ]
+   ],
+   "p": [
+    [
+     44.4,
+     32.5,
+     "Babylon",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "628",
+   "c": [
+    65,
+    27,
+    11
+   ],
+   "a": [
+    [
+     77,
+     24,
+     10,
+     0
+    ]
+   ],
+   "p": [
+    [
+     72.3,
+     25,
+     "Brahmagupta",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "830",
+   "c": [
+    60,
+    28,
+    10
+   ],
+   "a": [
+    [
+     77,
+     24,
+     10,
+     0
+    ],
+    [
+     45,
+     32,
+     10,
+     3
+    ]
+   ],
+   "p": [
+    [
+     44.4,
+     33.3,
+     "Baghdad",
+     3
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "1000",
+   "c": [
+    35,
+    30,
+    10
+   ],
+   "a": [
+    [
+     77,
+     24,
+     10,
+     0
+    ],
+    [
+     45,
+     32,
+     12,
+     3
+    ],
+    [
+     20,
+     30,
+     11,
+     3
+    ],
+    [
+     2,
+     33,
+     9,
+     3
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "1100",
+   "c": [
+    25,
+    38,
+    13
+   ],
+   "a": [
+    [
+     45,
+     32,
+     12,
+     3
+    ],
+    [
+     20,
+     30,
+     11,
+     3
+    ],
+    [
+     2,
+     33,
+     9,
+     3
+    ],
+    [
+     -4,
+     38,
+     4,
+     3
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "1202",
+   "c": [
+    12,
+    42,
+    30
+   ],
+   "a": [
+    [
+     11,
+     43.5,
+     3,
+     2
+    ]
+   ],
+   "p": [
+    [
+     10.4,
+     43.7,
+     "Pisa",
+     2
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "1299",
+   "c": [
+    12,
+    43,
+    42
+   ],
+   "a": [
+    [
+     11,
+     43.5,
+     3,
+     1
+    ]
+   ],
+   "p": [
+    [
+     11.25,
+     43.8,
+     "Florence",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "0 → 6",
+   "hl": "6"
+  },
+  {
+   "k": "map",
+   "h": "1500",
+   "c": [
+    25,
+    42,
+    10
+   ],
+   "a": [
+    [
+     45,
+     32,
+     12,
+     3
+    ],
+    [
+     20,
+     30,
+     11,
+     3
+    ],
+    [
+     2,
+     33,
+     9,
+     3
+    ],
+    [
+     5,
+     46,
+     13,
+     2
+    ],
+    [
+     20,
+     50,
+     12,
+     2
+    ],
+    [
+     -3,
+     40,
+     7,
+     2
+    ],
+    [
+     77,
+     24,
+     12,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "Today",
+   "c": [
+    20,
+    20,
+    5.2
+   ],
+   "a": [
+    [
+     100,
+     40,
+     45,
+     0
+    ],
+    [
+     20,
+     10,
+     35,
+     0
+    ],
+    [
+     10,
+     50,
+     30,
+     0
+    ],
+    [
+     -100,
+     45,
+     35,
+     0
+    ],
+    [
+     -60,
+     -15,
+     28,
+     0
+    ],
+    [
+     135,
+     -25,
+     20,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "0",
+   "hl": "0",
+   "size": 620
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "idea",
+   "swell"
+  ],
+  [
+   1,
+   "year",
+   "swell"
+  ],
+  [
+   2,
+   "becomes",
+   "swell"
+  ],
+  [
+   4,
+   "carry",
+   "swell"
+  ],
+  [
+   5,
+   "long",
+   "swell"
+  ],
+  [
+   7,
+   "love",
+   "swell"
+  ],
+  [
+   8,
+   "said",
+   "hit"
+  ],
+  [
+   10,
+   "everything",
+   "swell"
+  ],
+  [
+   11,
+   "nothing",
+   "hit"
+  ]
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "css": [
+  "Share Tech Mono",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 1.0,
+ "gap": 0.45,
+ "tail": 2.4,
+ "target": 55,
+ "art": "airport security x-ray scan image of a suitcase, orange organic materials, blue metal, green mixed materials, white background, translucent overlapping objects, no text, no letters, no watermark",
+ "look": {
+  "font": "Share Tech Mono",
+  "w": 400,
+  "col": "#fff",
+  "box": "#0c2a4a",
+  "size": 66,
+  "title": "NEXT BAG",
+  "ts": 130,
+  "trans": "push",
+  "td": 0.5,
+  "cut": 1,
+  "fx": [
+   "scan"
+  ],
+  "words": [
+   [
+    1,
+    "orange",
+    "orange = food, cloth, paper",
+    "b"
+   ],
+   [
+    2,
+    "blue",
+    "blue = metal",
+    "b"
+   ],
+   [
+    4,
+    "cards",
+    "52 cards",
+    "tl"
+   ],
+   [
+    6,
+    "rabbit",
+    "RABBIT?",
+    "tl"
+   ],
+   [
+    10,
+    "hat",
+    "HAT",
+    "tl"
+   ]
+  ]
+ },
+ "lines": [
+  "Next bag, please.",
+  "Orange things are soft. Food, cloth, paper.",
+  "Blue things are metal. Green is somewhere in between.",
+  "This bag belongs to a man in a very shiny jacket.",
+  "Cards. A lot of cards. All of them are the same card.",
+  "Rope. In three pieces. Now it's one piece. It hasn't moved.",
+  "Stop. Go back. Is that a rabbit?",
+  "Sir, is there a rabbit in this bag? He says, there wasn't, this morning.",
+  "Run it again. No rabbit. Two doves.",
+  "Run it again. No doves. That's my watch. That's my actual watch.",
+  "There's nothing in it now but a hat.",
+  "Have a good flight, sir. Next bag. Why does this one have ears?"
+ ],
+ "pics": [
+  "x-ray scan of a closed suitcase on a conveyor belt",
+  "x-ray scan of clothes and an apple in orange colours",
+  "x-ray scan of keys, scissors and coins in blue colours",
+  "x-ray scan of a jacket with many metal buttons, orange and blue",
+  "x-ray scan of a stack of playing cards, orange, translucent",
+  "x-ray scan of a coiled rope in orange",
+  "x-ray scan of a suitcase with a rabbit shape in orange",
+  "x-ray scan of a rabbit skeleton toy shape inside a top hat, playful",
+  "x-ray scan of a suitcase with two bird shapes in orange",
+  "x-ray scan of a wristwatch in blue, gears visible",
+  "x-ray scan of an empty suitcase with one top hat",
+  "x-ray scan of a small backpack with two long rabbit ears sticking out"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "next",
+   "whoosh.short"
+  ],
+  [
+   4,
+   "cards",
+   "tick"
+  ],
+  [
+   6,
+   "stop",
+   "hit"
+  ],
+  [
+   8,
+   "doves",
+   "pop"
+  ],
+  [
+   9,
+   "watch",
+   "tock"
+  ],
+  [
+   11,
+   "ears",
+   "coin"
+  ]
+ ]
+}

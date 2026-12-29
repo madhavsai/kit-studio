@@ -1,0 +1,168 @@
+{
+ "css": [
+  "Rubik Bubbles"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Rubik Bubbles",
+  "w": 400,
+  "bg": "grad",
+  "bgc": [
+   "#ffd9ec",
+   "#cfe6ff"
+  ],
+  "bgk": "#e7def5",
+  "ink": "#3b2a6b",
+  "ac": [
+   "#ff7ac3",
+   "#8f7bff",
+   "#4fd2ff",
+   "#ffd36e"
+  ],
+  "trans": "fade",
+  "td": 0.9,
+  "lw": 6,
+  "pan": "rgba(255,255,255,.6)",
+  "r": 60
+ },
+ "lines": [
+  "Soap has two ends, and they don't agree about anything.",
+  "One end loves water. The other's afraid of it.",
+  "Put soap in water, and the frightened ends look for somewhere to hide.",
+  "They hide in grease. Head first.",
+  "Now the grease has a coat of soap, and the water can carry it away.",
+  "That's washing. It's not killing. It's moving house.",
+  "But some germs have a skin made of fat.",
+  "Soap gets into the skin, and pulls. And it falls apart.",
+  "It needs time. Twenty seconds.",
+  "Warm or cold, it doesn't matter very much. Your thumbs matter.",
+  "And a bubble's only soap, holding hands, with air in the middle."
+ ],
+ "scenes": [
+  {
+   "k": "blob"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "droplet",
+    "loves it"
+   ],
+   "b": [
+    "ghost",
+    "hates it"
+   ],
+   "lab": "+"
+  },
+  {
+   "k": "blob",
+   "n": 7,
+   "size": 150,
+   "sp": 460
+  },
+  {
+   "k": "blob",
+   "n": 3,
+   "size": 260,
+   "sp": 200,
+   "lab": "grease"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "pizza",
+     "grease"
+    ],
+    [
+     "bubbles",
+     "soap coat"
+    ],
+    [
+     "shower-head",
+     "gone"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Moving|house",
+   "hl": "house"
+  },
+  {
+   "k": "icon",
+   "i": "bug",
+   "lab": "a fat skin"
+  },
+  {
+   "k": "blob",
+   "n": 9,
+   "size": 110,
+   "sp": 560
+  },
+  {
+   "k": "clock",
+   "a": 20,
+   "b": 0,
+   "step": 1,
+   "lab": "seconds"
+  },
+  {
+   "k": "icon",
+   "i": "thumbs-up",
+   "lab": "wash them"
+  },
+  {
+   "k": "blob",
+   "n": 1,
+   "size": 330,
+   "sp": 30
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "ends",
+   "swell"
+  ],
+  [
+   1,
+   "water",
+   "hit"
+  ],
+  [
+   2,
+   "water",
+   "swell"
+  ],
+  [
+   4,
+   "coat",
+   "pop"
+  ],
+  [
+   5,
+   "killing",
+   "hit"
+  ],
+  [
+   7,
+   "gets",
+   "swell"
+  ],
+  [
+   8,
+   "time",
+   "tick"
+  ],
+  [
+   10,
+   "soap",
+   "swell"
+  ]
+ ]
+}

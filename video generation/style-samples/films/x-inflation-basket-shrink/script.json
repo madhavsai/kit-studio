@@ -1,0 +1,253 @@
+{
+ "css": [
+  "Archivo Black",
+  "Archivo:wght@600"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Archivo Black",
+  "w": 400,
+  "f2": "Archivo",
+  "w2": 600,
+  "ink": "#fff",
+  "bgk": "#111",
+  "ac": [
+   "#ffd23f",
+   "#ff5d5d",
+   "#6ee7a8"
+  ],
+  "tag": "#ffd23f",
+  "tagc": "#111",
+  "trans": "push",
+  "r": 6,
+  "tint": "rgba(0,0,0,.12)"
+ },
+ "lines": [
+  "This is a basket of shopping. Nothing special. Bread, milk, eggs, oil.",
+  "Say it costs five hundred, today.",
+  "Next year, it's the same basket. Same bread. Five hundred and thirty.",
+  "The bread didn't get better. The money got smaller.",
+  "At six percent a year, prices double in about twelve years.",
+  "But companies know that you hate a higher price. So they do something quieter.",
+  "They keep the price, and shrink the packet.",
+  "A hundred grams becomes ninety. Then eighty-two.",
+  "The bottle gets a deeper dent underneath. The biscuits get a bigger tray.",
+  "It's legal, if the weight is printed. It's just very small print.",
+  "So ignore the big number. Look for the price per kilo.",
+  "That's the one label that can't shrink."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.45,
+     0.4,
+     0.16,
+     0.24,
+     "bread"
+    ],
+    [
+     0.52,
+     0.36,
+     0.78,
+     0.2,
+     "milk"
+    ],
+    [
+     0.5,
+     0.62,
+     0.82,
+     0.7,
+     "eggs"
+    ]
+   ],
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "num": "500",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "num": "530",
+   "p": 3
+  },
+  {
+   "k": "vs",
+   "a": [
+    "wheat",
+    "bread",
+    "same"
+   ],
+   "b": [
+    "banknote",
+    "money",
+    "smaller"
+   ],
+   "lab": "≠"
+  },
+  {
+   "k": "line",
+   "d": [
+    500,
+    562,
+    631,
+    709,
+    797,
+    895,
+    1006
+   ],
+   "x": [
+    "now",
+    "4 yrs",
+    "8 yrs",
+    "12 yrs"
+   ],
+   "m": [
+    [
+     6,
+     "double"
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.32,
+     0.5,
+     0.1,
+     0.22,
+     "before"
+    ],
+    [
+     0.68,
+     0.55,
+     0.86,
+     0.24,
+     "after"
+    ]
+   ],
+   "p": 5
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Grams in the packet",
+   "d": [
+    [
+     "2023",
+     100
+    ],
+    [
+     "2024",
+     90
+    ],
+    [
+     "2025",
+     82
+    ]
+   ],
+   "hl": 2
+  },
+  {
+   "k": "pic",
+   "o": [
+    [
+     0.5,
+     0.5,
+     230
+    ]
+   ],
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "o": [
+    [
+     0.5,
+     0.48,
+     260
+    ]
+   ],
+   "p": 7
+  },
+  {
+   "k": "type",
+   "t": "Price|per kilo",
+   "hl": "kilo"
+  },
+  {
+   "k": "pic",
+   "p": 8
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "basket",
+   "swell"
+  ],
+  [
+   1,
+   "five",
+   "swell"
+  ],
+  [
+   2,
+   "year",
+   "swell"
+  ],
+  [
+   4,
+   "year",
+   "riser"
+  ],
+  [
+   5,
+   "know",
+   "swell"
+  ],
+  [
+   7,
+   "grams",
+   "tick"
+  ],
+  [
+   8,
+   "gets",
+   "swell"
+  ],
+  [
+   10,
+   "number",
+   "hit"
+  ],
+  [
+   11,
+   "that",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "a wicker basket with bread, a glass bottle of milk, eggs and cooking oil on a grey table",
+  "a wicker basket of groceries on a metal shop scale",
+  "the same wicker basket of groceries on a grey table, cooler light",
+  "a supermarket shelf with rows of plain packets of biscuits without any printing",
+  "two plain biscuit packets side by side, one clearly smaller, on a grey table",
+  "the bottom of a glass jar seen from below with a deep hollow",
+  "a magnifying glass over the back of a plain packet on a table",
+  "a small plain wicker basket with only one loaf of bread, lots of empty space"
+ ],
+ "art": "realistic product photograph, soft studio light, sharp, plain background, no text, no letters, no watermark"
+}

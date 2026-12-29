@@ -1,0 +1,290 @@
+{
+ "css": [
+  "Alumni Sans:wght@800"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Alumni Sans",
+  "w": 800,
+  "up": 1,
+  "bgk": "#0e0f1a",
+  "ink": "#fff",
+  "ac": [
+   "#ff5d73",
+   "#29d3c2",
+   "#ffc83d",
+   "#8a7dff",
+   "#59b8ff"
+  ],
+  "ghost": "rgba(255,255,255,.12)",
+  "dim": "rgba(255,255,255,.2)",
+  "trans": "push",
+  "td": 0.4,
+  "lw": 8,
+  "br": 10,
+  "pan": "rgba(255,255,255,.1)"
+ },
+ "lines": [
+  "Five pets. One flat. Who's really in charge? The numbers are made up. The feelings aren't.",
+  "In year one, the dog wins. Everybody loves the dog.",
+  "In year four, the parrot learns to say, dinner.",
+  "Now it's getting food whenever it likes. It's up to second.",
+  "In year seven, the cat finds the warm laptop.",
+  "She doesn't do anything. She just sits there. It's unbeatable.",
+  "The fish has a quiet decade.",
+  "Year twenty. The dog's gone. We don't talk about that part.",
+  "And then there's the tortoise.",
+  "It's outlived everyone. It's owned the flat since year forty.",
+  "It didn't win anything. It just didn't stop."
+ ],
+ "scenes": [
+  {
+   "k": "crowd",
+   "i": "paw-print",
+   "n": 5,
+   "m": 5,
+   "c": 5,
+   "lab": "five pets"
+  },
+  {
+   "k": "race",
+   "yrs": [
+    1,
+    3
+   ],
+   "suf": " pts",
+   "d": [
+    [
+     "dog",
+     40,
+     62,
+     70
+    ],
+    [
+     "cat",
+     10,
+     18,
+     30
+    ],
+    [
+     "fish",
+     12,
+     13,
+     14
+    ],
+    [
+     "parrot",
+     5,
+     14,
+     28
+    ],
+    [
+     "tortoise",
+     3,
+     5,
+     8
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "bird",
+   "lab": "“Dinner!”"
+  },
+  {
+   "k": "race",
+   "yrs": [
+    4,
+    6
+   ],
+   "suf": " pts",
+   "d": [
+    [
+     "dog",
+     74,
+     76,
+     78
+    ],
+    [
+     "cat",
+     40,
+     52,
+     66
+    ],
+    [
+     "fish",
+     14,
+     15,
+     15
+    ],
+    [
+     "parrot",
+     45,
+     72,
+     88
+    ],
+    [
+     "tortoise",
+     9,
+     12,
+     15
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "cat",
+   "lab": "7:00 to 19:00"
+  },
+  {
+   "k": "race",
+   "yrs": [
+    7,
+    9
+   ],
+   "suf": " pts",
+   "d": [
+    [
+     "dog",
+     80,
+     82,
+     83
+    ],
+    [
+     "cat",
+     84,
+     120,
+     170
+    ],
+    [
+     "fish",
+     15,
+     16,
+     16
+    ],
+    [
+     "parrot",
+     96,
+     104,
+     110
+    ],
+    [
+     "tortoise",
+     18,
+     22,
+     26
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "h": "The fish",
+   "d": [
+    12,
+    13,
+    14,
+    15,
+    15,
+    16,
+    16
+   ],
+   "max": 60,
+   "nonum": 1
+  },
+  {
+   "k": "type",
+   "t": "good dog",
+   "hl": "good"
+  },
+  {
+   "k": "icon",
+   "i": "turtle",
+   "lab": "year 30"
+  },
+  {
+   "k": "race",
+   "yrs": [
+    20,
+    50
+   ],
+   "suf": " pts",
+   "d": [
+    [
+     "cat",
+     190,
+     60,
+     0
+    ],
+    [
+     "fish",
+     16,
+     0,
+     0
+    ],
+    [
+     "parrot",
+     120,
+     140,
+     70
+    ],
+    [
+     "tortoise",
+     60,
+     150,
+     260
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Didn't|stop",
+   "hl": "stop"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "pets",
+   "tick"
+  ],
+  [
+   1,
+   "wins",
+   "riser"
+  ],
+  [
+   2,
+   "four",
+   "pop"
+  ],
+  [
+   4,
+   "seven",
+   "pop"
+  ],
+  [
+   5,
+   "just",
+   "riser"
+  ],
+  [
+   7,
+   "twenty",
+   "hit"
+  ],
+  [
+   8,
+   "tortoise",
+   "pop"
+  ],
+  [
+   10,
+   "just",
+   "hit"
+  ]
+ ]
+}

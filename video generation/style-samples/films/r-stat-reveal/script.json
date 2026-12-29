@@ -1,0 +1,160 @@
+{
+ "css": [
+  "Kumbh Sans:wght@900"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Kumbh Sans",
+  "w": 900,
+  "bgk": "#fff200",
+  "ink": "#0c0c0c",
+  "ac": [
+   "#0c0c0c",
+   "#ff2f6d",
+   "#0072ff"
+  ],
+  "dim": "rgba(0,0,0,.16)",
+  "trans": "zoom",
+  "td": 0.4,
+  "lw": 9,
+  "hit": 1,
+  "pan": "#fff",
+  "r": 16,
+  "vsc": "#fff200",
+  "sp": -6
+ },
+ "lines": [
+  "One hundred thousand.",
+  "That's how many times your heart beats in a day.",
+  "You didn't do any of them on purpose.",
+  "Each beat moves about a coffee cup of blood. A small one.",
+  "Add up a day of cups, and it's seven thousand litres.",
+  "That's forty-five bathtubs. Every day. Up the stairs, and everything.",
+  "The pump weighs less than a tin of beans.",
+  "It's never been switched off to be cleaned.",
+  "It started before you had a face.",
+  "By seventy, it's done two and a half billion.",
+  "It'd like you to take the stairs. Sometimes."
+ ],
+ "scenes": [
+  {
+   "k": "num",
+   "b": 100000,
+   "size": 400
+  },
+  {
+   "k": "icon",
+   "i": "heart-pulse",
+   "lab": "a day",
+   "col": 1
+  },
+  {
+   "k": "type",
+   "t": "On purpose:|0",
+   "hl": "0"
+  },
+  {
+   "k": "icon",
+   "i": "coffee",
+   "lab": "70 ml, roughly"
+  },
+  {
+   "k": "num",
+   "b": 7000,
+   "suf": " L",
+   "lab": "a day, or so"
+  },
+  {
+   "k": "crowd",
+   "i": "bath",
+   "n": 45,
+   "m": 45,
+   "c": 15,
+   "lab": "45 baths"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Grams",
+   "d": [
+    [
+     "tin of beans",
+     400
+    ],
+    [
+     "your heart",
+     300
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "icon",
+   "i": "power",
+   "lab": "never"
+  },
+  {
+   "k": "num",
+   "b": 6,
+   "lab": "weeks after you began, more or less"
+  },
+  {
+   "k": "num",
+   "b": 2500,
+   "suf": " million",
+   "lab": "beats"
+  },
+  {
+   "k": "icon",
+   "i": "footprints",
+   "lab": "sometimes",
+   "col": 1
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "thousand",
+   "coin"
+  ],
+  [
+   1,
+   "times",
+   "pop"
+  ],
+  [
+   2,
+   "purpose",
+   "hit"
+  ],
+  [
+   4,
+   "seven",
+   "coin"
+  ],
+  [
+   5,
+   "every",
+   "tick"
+  ],
+  [
+   7,
+   "been",
+   "pop"
+  ],
+  [
+   8,
+   "before",
+   "coin"
+  ],
+  [
+   10,
+   "take",
+   "pop"
+  ]
+ ]
+}

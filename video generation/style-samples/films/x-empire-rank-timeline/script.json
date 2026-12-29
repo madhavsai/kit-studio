@@ -1,0 +1,353 @@
+{
+ "css": [
+  "Rubik:wght@700"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Rubik",
+  "bg": "grad",
+  "bgc": [
+   "#10243f",
+   "#0a1526"
+  ],
+  "bgk": "#0a1526",
+  "ink": "#fff",
+  "ac": [
+   "#4dabf7",
+   "#ff8787",
+   "#ffd43b",
+   "#69db7c",
+   "#b197fc",
+   "#ffa94d"
+  ],
+  "land": "#1d3557",
+  "coast": "#35588a",
+  "trans": "up",
+  "td": 0.5,
+  "on": "#fff",
+  "tag": "rgba(8,18,34,.85)",
+  "tagc": "#fff",
+  "ghost": "rgba(255,255,255,.13)"
+ },
+ "lines": [
+  "Which was the world's biggest city? The answer keeps moving.",
+  "These are estimates. Nobody was counting properly.",
+  "Two thousand years ago, it's Rome. About a million people.",
+  "After Rome, look east. For centuries, the winner is in China.",
+  "Baghdad climbs. Then, the Mongols arrive.",
+  "In eighteen hundred, Beijing's still first.",
+  "Then coal happens. Look at London.",
+  "For about a hundred years, it's London. Then, New York.",
+  "And then, Tokyo.",
+  "Now, Delhi, Dhaka and Jakarta are pushing at the top.",
+  "No city has kept first place forever. Rome is a nice place for lunch."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "World's|biggest city",
+   "hl": "biggest"
+  },
+  {
+   "k": "icon",
+   "i": "scroll-text",
+   "lab": "historians' estimates"
+  },
+  {
+   "k": "map",
+   "h": "Year 100",
+   "c": [
+    45,
+    35,
+    8
+   ],
+   "p": [
+    [
+     12.5,
+     41.9,
+     "Rome  1m"
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "Year 750",
+   "c": [
+    80,
+    33,
+    8
+   ],
+   "p": [
+    [
+     108.9,
+     34.3,
+     "Chang'an",
+     1
+    ],
+    [
+     44.4,
+     33.3,
+     "Baghdad",
+     2
+    ]
+   ]
+  },
+  {
+   "k": "race",
+   "h": "800 to 1300",
+   "yrs": [
+    800,
+    1300
+   ],
+   "d": [
+    [
+     "Chang'an",
+     800,
+     500,
+     300,
+     200
+    ],
+    [
+     "Baghdad",
+     500,
+     1000,
+     900,
+     100
+    ],
+    [
+     "Kaifeng",
+     100,
+     500,
+     900,
+     300
+    ],
+    [
+     "Hangzhou",
+     90,
+     200,
+     600,
+     1100
+    ]
+   ],
+   "suf": "k"
+  },
+  {
+   "k": "map",
+   "h": "1800",
+   "c": [
+    80,
+    33,
+    8
+   ],
+   "p": [
+    [
+     116.4,
+     39.9,
+     "Beijing  1.1m",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "race",
+   "h": "1800 to 1900",
+   "yrs": [
+    1800,
+    1900
+   ],
+   "d": [
+    [
+     "Beijing",
+     1100,
+     1300,
+     1150,
+     1100
+    ],
+    [
+     "London",
+     950,
+     1900,
+     3800,
+     6400
+    ],
+    [
+     "Paris",
+     550,
+     1000,
+     1900,
+     2700
+    ],
+    [
+     "New York",
+     60,
+     500,
+     1800,
+     4200
+    ]
+   ],
+   "suf": "k"
+  },
+  {
+   "k": "map",
+   "h": "1930",
+   "c": [
+    -30,
+    40,
+    9
+   ],
+   "p": [
+    [
+     -0.1,
+     51.5,
+     "London",
+     1
+    ],
+    [
+     -74,
+     40.7,
+     "New York",
+     3
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "race",
+   "h": "1930 to 2000",
+   "yrs": [
+    1930,
+    2000
+   ],
+   "d": [
+    [
+     "New York",
+     10,
+     12,
+     16,
+     17.8
+    ],
+    [
+     "London",
+     8.1,
+     8.3,
+     7.6,
+     7.3
+    ],
+    [
+     "Tokyo",
+     5,
+     14,
+     28,
+     34.4
+    ],
+    [
+     "Delhi",
+     0.4,
+     1.8,
+     6,
+     15.7
+    ],
+    [
+     "Mexico City",
+     1,
+     4,
+     14,
+     18
+    ]
+   ],
+   "suf": "m",
+   "dec": 1
+  },
+  {
+   "k": "map",
+   "h": "Now",
+   "c": [
+    95,
+    20,
+    14
+   ],
+   "p": [
+    [
+     77.2,
+     28.6,
+     "Delhi",
+     2
+    ],
+    [
+     90.4,
+     23.8,
+     "Dhaka",
+     3
+    ],
+    [
+     106.8,
+     -6.2,
+     "Jakarta",
+     1
+    ],
+    [
+     139.7,
+     35.7,
+     "Tokyo",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Nobody stays|first",
+   "hl": "first"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "biggest",
+   "hit"
+  ],
+  [
+   1,
+   "estimates",
+   "pop"
+  ],
+  [
+   2,
+   "years",
+   "swell"
+  ],
+  [
+   4,
+   "climbs",
+   "riser"
+  ],
+  [
+   5,
+   "hundred",
+   "swell"
+  ],
+  [
+   7,
+   "hundred",
+   "swell"
+  ],
+  [
+   8,
+   "tokyo",
+   "riser"
+  ],
+  [
+   10,
+   "kept",
+   "hit"
+  ]
+ ]
+}

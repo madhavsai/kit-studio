@@ -1,0 +1,127 @@
+{
+ "css": [
+  "Lilita One",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 1.04,
+ "gap": 0.4,
+ "tail": 2.4,
+ "target": 55,
+ "art": "colourful comedy TV photo of a middle-aged Indian father with a moustache in a small sushi restaurant, funny expression, bright studio light, no text, no letters, no watermark",
+ "look": {
+  "font": "Lilita One",
+  "w": 400,
+  "col": "#ffe600",
+  "out": "#e4007f",
+  "size": 150,
+  "title": "FATHER TRIES SUSHI",
+  "ts": 150,
+  "trans": "flash",
+  "td": 0.25,
+  "cut": 1,
+  "fx": [],
+  "words": [
+   [
+    1,
+    "cold",
+    "COLD?!",
+    "tr"
+   ],
+   [
+    3,
+    "green",
+    "AVOCADO?",
+    "b"
+   ],
+   [
+    5,
+    "everything",
+    "ALL OF IT!!",
+    "b",
+    190
+   ],
+   [
+    6,
+    "silence",
+    "...",
+    "c",
+    300
+   ],
+   [
+    7,
+    "brain",
+    "BRAIN: OFFLINE",
+    "b"
+   ],
+   [
+    11,
+    "tomorrow",
+    "TOMORROW??",
+    "b",
+    190
+   ]
+  ]
+ },
+ "lines": [
+  "Father has never tried sushi. Father has opinions about sushi.",
+  "The rice is cold, he says. Who gave you cold rice? Are you poor?",
+  "The chef says nothing. The chef has seen fathers before.",
+  "He finds a small green ball. Ah, he says. Avocado.",
+  "No, says everyone.",
+  "He eats everything. The whole green ball.",
+  "Silence.",
+  "His nose has left the room. His brain is following it.",
+  "He drinks his water. He drinks everybody's water. He drinks the flowers' water.",
+  "Then he sits down. He's quiet. He tries one more piece.",
+  "Hmm, he says. We all lean in.",
+  "Not enough salt. Are we coming tomorrow?"
+ ],
+ "pics": [
+  "a middle-aged Indian father with a moustache looking suspiciously at a plate of sushi",
+  "a middle-aged Indian father with a moustache pointing at rice, shocked",
+  "a calm Japanese chef behind a counter with folded arms",
+  "close-up of a small ball of green wasabi on a plate",
+  "a family at a sushi table with hands raised in panic",
+  "a middle-aged Indian father with a moustache eating a green ball from chopsticks proudly",
+  "a middle-aged Indian father with a moustache frozen, eyes very wide, red face",
+  "a middle-aged Indian father with a moustache crying and holding his nose",
+  "a middle-aged Indian father with a moustache drinking from a flower vase",
+  "a middle-aged Indian father with a moustache calmly eating one piece of sushi",
+  "a family leaning in close over a table watching a father",
+  "a middle-aged Indian father with a moustache smiling with thumbs up, empty plates"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "cold",
+   "hit"
+  ],
+  [
+   3,
+   "avocado",
+   "pop"
+  ],
+  [
+   5,
+   "everything",
+   "riser"
+  ],
+  [
+   6,
+   "silence",
+   "hit"
+  ],
+  [
+   8,
+   "drinks",
+   "drop"
+  ],
+  [
+   11,
+   "tomorrow",
+   "coin"
+  ]
+ ]
+}

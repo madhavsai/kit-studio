@@ -1,0 +1,232 @@
+{
+ "css": [
+  "Hubot Sans:wght@800"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Hubot Sans",
+  "w": 800,
+  "bg": [
+   "spot",
+   "stars"
+  ],
+  "bgc": [
+   "#2a1a5e",
+   "#07040f"
+  ],
+  "bgk": "#07040f",
+  "ink": "#fff",
+  "ac": [
+   "#b28dff",
+   "#5ef1ff",
+   "#ff8ad8",
+   "#ffe066"
+  ],
+  "pan": "rgba(255,255,255,.1)",
+  "ps": "rgba(255,255,255,.35)",
+  "r": 26,
+  "trans": "zoom",
+  "td": 0.45,
+  "cam": 3,
+  "tl": 1.4,
+  "lw": 7,
+  "uib": "#1b1235",
+  "uic": "#fff",
+  "uip": "rgba(255,255,255,.1)"
+ },
+ "lines": [
+  "Imagine a kitchen where nothing's in a cupboard. It's all in the air.",
+  "You say the first two letters, and it comes to you.",
+  "S, P. Spoon.",
+  "You don't need to know where it lives. You only need its name.",
+  "Half a name's enough. Wrong spelling's fine. It knows you.",
+  "The things you use most come first. Tea. Always tea.",
+  "The fish kettle's at the back. It's very far away.",
+  "It can do things, too, not only find them. Type, boil.",
+  "Two seconds, and your hands never went looking.",
+  "After a week, you forget that there were ever cupboards.",
+  "After a month, you can't find a spoon in anybody else's house."
+ ],
+ "scenes": [
+  {
+   "k": "net",
+   "i": "search",
+   "o": [
+    [
+     "utensils",
+     "spoons"
+    ],
+    [
+     "soup",
+     "pots"
+    ],
+    [
+     "wheat",
+     "flour"
+    ],
+    [
+     "milk",
+     "milk"
+    ],
+    [
+     "egg",
+     "eggs"
+    ],
+    [
+     "cookie",
+     "biscuits"
+    ]
+   ]
+  },
+  {
+   "k": "ui",
+   "t": "sp",
+   "d": [
+    [
+     "utensils",
+     "spoon"
+    ],
+    [
+     "leaf",
+     "spinach"
+    ],
+    [
+     "sparkles",
+     "special jar"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "sp|spoon",
+   "hl": "spoon"
+  },
+  {
+   "k": "icon",
+   "i": "search",
+   "lab": "only its name"
+  },
+  {
+   "k": "ui",
+   "t": "tomatoe sorce",
+   "d": [
+    [
+     "soup",
+     "tomato sauce"
+    ],
+    [
+     "shopping-basket",
+     "buy tomatoes"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "How often",
+   "d": [
+    [
+     "tea",
+     61
+    ],
+    [
+     "salt",
+     44
+    ],
+    [
+     "fish kettle",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "fish",
+   "lab": "hello?",
+   "size": 180
+  },
+  {
+   "k": "ui",
+   "t": "boil",
+   "d": [
+    [
+     "flame",
+     "Boil water",
+     "now"
+    ],
+    [
+     "egg",
+     "Boil an egg",
+     "6 min"
+    ]
+   ],
+   "btn": "Go"
+  },
+  {
+   "k": "num",
+   "b": 2,
+   "suf": " s"
+  },
+  {
+   "k": "type",
+   "t": "What|cupboards?",
+   "hl": "cupboards"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "shrug",
+     "Sp?"
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "kitchen",
+   "pop"
+  ],
+  [
+   1,
+   "letters",
+   "click"
+  ],
+  [
+   2,
+   "spoon",
+   "hit"
+  ],
+  [
+   4,
+   "enough",
+   "click"
+  ],
+  [
+   5,
+   "most",
+   "tick"
+  ],
+  [
+   7,
+   "only",
+   "click"
+  ],
+  [
+   8,
+   "your",
+   "coin"
+  ],
+  [
+   10,
+   "month",
+   "pop"
+  ]
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "css": [
+  "Sigmar One"
+ ],
+ "mood": "driving",
+ "speed": 1.02,
+ "gap": 0.35,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Sigmar One",
+  "w": 400,
+  "up": 1,
+  "bgk": "#4aa3ff",
+  "ink": "#fff",
+  "ac": [
+   "#ffe14d",
+   "#ff4f4f",
+   "#52e07c"
+  ],
+  "sub": "word",
+  "subs": 88,
+  "subo": "#111",
+  "subh": "#ffe14d",
+  "trans": "cut",
+  "hit": 1,
+  "td": 0.3,
+  "lw": 10,
+  "tag": "#111",
+  "r": 14,
+  "pan": "#2563c9",
+  "f2": "Sigmar One",
+  "w2": 400
+ },
+ "lines": [
+  "I hid in a cupboard for a thousand hours.",
+  "Hour one. This is easy.",
+  "Hour nine. There's a bean in here. I've called him Greg.",
+  "Hour forty. My friends have stopped looking.",
+  "Hour ninety. They've sold the house.",
+  "New people. They seem nice. They have a dog.",
+  "The dog knows.",
+  "Hour four hundred. Greg's growing. He has a leaf.",
+  "Hour nine hundred. The dog brings me toast. We don't talk about it.",
+  "Hour nine hundred and ninety-nine. The door opens.",
+  "Found you, says my friend. He's got a beard now.",
+  "Your turn to count. Where's Greg going?"
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "p": 10
+  },
+  {
+   "k": "pic",
+   "p": 11
+  },
+  {
+   "k": "pic",
+   "p": 12
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "thousand",
+   "swell"
+  ],
+  [
+   1,
+   "this",
+   "swell"
+  ],
+  [
+   2,
+   "nine",
+   "swell"
+  ],
+  [
+   4,
+   "ninety",
+   "swell"
+  ],
+  [
+   5,
+   "they",
+   "swell"
+  ],
+  [
+   7,
+   "four",
+   "swell"
+  ],
+  [
+   8,
+   "nine",
+   "swell"
+  ],
+  [
+   10,
+   "says",
+   "swell"
+  ],
+  [
+   11,
+   "turn",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "a blocky plastic toy person hiding inside a white cupboard in a bright room",
+  "a blocky plastic toy person giving a thumbs up inside a dark cupboard",
+  "a blocky plastic toy person looking at one green bean in a cupboard",
+  "blocky plastic toy people eating pizza on a sofa in a bright room",
+  "a yellow blocky toy house on a green lawn with an empty wooden sign, blocky people with boxes",
+  "a blocky plastic toy family with a blocky dog in a bright kitchen",
+  "a blocky plastic toy dog staring at a closed white cupboard door",
+  "a blocky plastic toy person beside a small green sprout inside a dark cupboard",
+  "a blocky plastic toy dog holding toast at the open door of a cupboard",
+  "bright light coming through an opening cupboard door, blocky toy person covering its eyes",
+  "a blocky plastic toy person with a long grey beard pointing and smiling",
+  "a giant green beanstalk breaking through the roof of a blocky toy house, blue sky"
+ ],
+ "art": "blocky plastic toy characters in a bright simple 3D game world, square heads, no logos, no text, no letters, no watermark"
+}

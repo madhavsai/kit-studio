@@ -1,0 +1,105 @@
+{
+ "css": [
+  "Workbench",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.4,
+ "target": 55,
+ "art": "two-colour risograph print, fluorescent pink and blue ink, grainy misregistered texture, narrow Tokyo alley at night, tiny ramen bar, no text, no letters, no watermark",
+ "look": {
+  "font": "Workbench",
+  "w": 400,
+  "col": "#fff",
+  "out": "#1d2f8f",
+  "size": 92,
+  "title": "Six stools and a cook",
+  "ts": 120,
+  "trans": "print",
+  "td": 0.8,
+  "fps": 12,
+  "paper": "#f6efe6",
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.1,
+  "words": [
+   [
+    0,
+    "six",
+    "6 stools",
+    "b"
+   ],
+   [
+    4,
+    "eleven",
+    "11 p.m.",
+    "b"
+   ],
+   [
+    11,
+    "seven",
+    "7 stools",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "There are six stools, one cook, and one kind of soup.",
+  "You can touch both walls from the middle.",
+  "The cook is called Ken. He speaks about nine words a night.",
+  "Stool one is a taxi driver. He takes his gloves off to eat.",
+  "At eleven, stool four is always the nurse.",
+  "Stool six wobbles. People who sit on it come back anyway.",
+  "Nobody talks. The soup is loud enough.",
+  "One night in August, there's a seventh person. He's about eight years old.",
+  "He's looking for his father. Stool one stands up so fast that it falls over.",
+  "Ken puts down a small bowl. No charge, he says. That's two of his nine words.",
+  "The next evening, there's a box beside the wall.",
+  "Now there are seven."
+ ],
+ "pics": [
+  "a tiny Japanese ramen bar with six empty stools, night",
+  "a very narrow Tokyo alley at night with small lanterns, picture fills the whole frame, no border",
+  "a serious Japanese cook with a headband behind a counter, steam",
+  "a taxi driver with a cap eating noodles at a counter",
+  "a tired nurse eating soup at a small counter, night",
+  "one crooked wooden stool at a counter",
+  "close-up of a bowl of ramen with steam, egg and noodles",
+  "a small boy standing at the door of a tiny ramen bar at night",
+  "a taxi driver hugging a small boy in a tiny bar, a stool on the floor",
+  "a cook placing a small bowl of soup on a counter in front of a child",
+  "a wooden box used as a small stool in a tiny ramen bar",
+  "a tiny ramen bar seen from the alley, seven people inside, warm light"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "nine",
+   "tick"
+  ],
+  [
+   6,
+   "loud",
+   "pop"
+  ],
+  [
+   8,
+   "falls",
+   "hit"
+  ],
+  [
+   9,
+   "bowl",
+   "land.light"
+  ],
+  [
+   11,
+   "seven",
+   "title"
+  ]
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "css": [
+  "Domine:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Domine",
+  "bg": "paper",
+  "bgk": "#efe9dc",
+  "ink": "#1f1c17",
+  "ac": [
+   "#d7382d",
+   "#2b5c8a",
+   "#e2a72e"
+  ],
+  "tag": "#1f1c17",
+  "tagc": "#efe9dc",
+  "r": 0,
+  "lc": "#d7382d",
+  "trans": "flip",
+  "td": 0.6,
+  "lw": 8,
+  "ls": 46,
+  "pan": "#fff",
+  "ph": "rgba(0,0,0,.18)"
+ },
+ "lines": [
+  "In the nineteen fifties, an ordinary banana tasted different.",
+  "It was called the Gros Michel. Fatter, sweeter, and harder to bruise.",
+  "Every plant was a copy of the same plant. That's how you grow them.",
+  "So when a fungus learned to kill one, it could kill all of them.",
+  "It lives in the soil. You can't wash it out. By about nineteen sixty, it was over.",
+  "The companies had one other banana. Nobody liked it as much.",
+  "It bruised. It was blander. But it didn't get ill.",
+  "That's the Cavendish. That's yours. It's almost half of all the bananas grown.",
+  "It's also a copy of a copy of a copy.",
+  "And there's a new kind of that fungus. It reached South America in twenty nineteen.",
+  "In India, there are dozens of others. Red ones. Tiny ones. Go and buy a strange one."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.72,
+     0.25,
+     "Gros Michel"
+    ]
+   ],
+   "p": 2
+  },
+  {
+   "k": "crowd",
+   "i": "banana",
+   "n": 60,
+   "m": 60,
+   "c": 15,
+   "lab": "one plant, sixty times"
+  },
+  {
+   "k": "pic",
+   "p": 3
+  },
+  {
+   "k": "line",
+   "h": "Gros Michel exports (a sketch)",
+   "d": [
+    95,
+    92,
+    80,
+    55,
+    28,
+    6
+   ],
+   "nonum": 1,
+   "x": [
+    "1930",
+    "1945",
+    "1960"
+   ]
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "badge-alert",
+     "bruises",
+     0
+    ],
+    [
+     "meh",
+     "bland",
+     0
+    ],
+    [
+     "shield-check",
+     "survives",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "ring",
+   "p": 0.47,
+   "lab": "Cavendish, about"
+  },
+  {
+   "k": "crowd",
+   "i": "banana",
+   "n": 60,
+   "m": 60,
+   "c": 15,
+   "lab": "again"
+  },
+  {
+   "k": "map",
+   "c": [
+    -20,
+    5,
+    8
+   ],
+   "p": [
+    [
+     121,
+     24,
+     "",
+     1
+    ],
+    [
+     -73,
+     11,
+     "Colombia, 2019",
+     0
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "p": 5
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "fifties",
+   "swell"
+  ],
+  [
+   1,
+   "gros",
+   "swell"
+  ],
+  [
+   2,
+   "plant",
+   "tick"
+  ],
+  [
+   4,
+   "soil",
+   "riser"
+  ],
+  [
+   5,
+   "other",
+   "swell"
+  ],
+  [
+   7,
+   "yours",
+   "riser"
+  ],
+  [
+   8,
+   "copy",
+   "tick"
+  ],
+  [
+   10,
+   "there",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "halftone newspaper cut-out photo of a big bunch of bananas on torn cream paper with a red paper strip",
+  "halftone newspaper cut-out of one large banana on torn cream paper, blue paper block",
+  "halftone newspaper cut-out of a withered banana plantation, torn paper edges, red strip",
+  "halftone newspaper cut-out of a man in a 1950s suit looking doubtfully at a banana, torn cream paper",
+  "halftone newspaper cut-out of a colourful market stall with red, green and tiny bananas, torn paper"
+ ],
+ "art": "editorial mixed-media collage, halftone photograph cut-outs on cream paper, no writing, no text, no letters, no watermark"
+}

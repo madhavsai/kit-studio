@@ -1,0 +1,119 @@
+{
+ "css": [
+  "VT323",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.8,
+ "tail": 2.4,
+ "target": 55,
+ "art": "grainy 2000s camcorder footage frame, empty yellow office rooms, stained carpet, humming fluorescent ceiling lights, liminal space, unsettling, low quality video, no text, no letters, no watermark",
+ "look": {
+  "font": "VT323",
+  "w": 400,
+  "col": "#f4f2dc",
+  "sh": "rgba(0,0,0,.9)",
+  "sb": 10,
+  "size": 80,
+  "title": "FLOOR 7",
+  "tw": "tl",
+  "ts": 96,
+  "trans": "flash",
+  "flash": "#0a0a06",
+  "td": 0.35,
+  "cut": 1,
+  "fps": 15,
+  "fx": [
+   "scan",
+   "grain",
+   "flicker"
+  ],
+  "gr": 0.2,
+  "words": [
+   [
+    1,
+    "six",
+    "THE BUILDING HAS 6 FLOORS",
+    "b"
+   ],
+   [
+    11,
+    "seven",
+    "FLOOR 7",
+    "tl"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   11,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "The lift stopped at seven.",
+  "Our building has six floors.",
+  "I thought it was a joke. I held up the camera, and I walked out.",
+  "There are desks, but no chairs. There's a carpet, and it's wet.",
+  "The lights are humming. All of them, the same note.",
+  "I can hear a phone ringing. I can't find the phone.",
+  "Every window looks into another room.",
+  "I turned left four times. I should be back at the lift. I'm not.",
+  "There's a desk with my name on it. Nobody has my name here.",
+  "And on the desk, there's a cup of tea.",
+  "It's still warm.",
+  "Somewhere behind me, the lift says, floor seven."
+ ],
+ "pics": [
+  "view from inside an old lift, doors opening onto an empty yellow corridor",
+  "a long empty yellow corridor with many identical doors and ceiling lights",
+  "a large empty yellow room with random pillars and stained beige carpet",
+  "rows of empty office desks without chairs in a yellow room, damp dark carpet",
+  "fluorescent ceiling lights seen from below, one of them dim",
+  "an office window looking into another identical yellow room with another window",
+  "a corner where four identical yellow corridors meet",
+  "a single old desk with a nameplate and a lamp in the middle of an empty yellow room",
+  "a white cup of tea on an old office desk, faint steam, yellow light",
+  "extreme close-up of a cup of tea with steam, dark doorway far behind",
+  "an open lift glowing at the far end of a dark yellow corridor",
+  "an old beige telephone on the floor of an empty yellow corridor"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "stopped",
+   "tick"
+  ],
+  [
+   4,
+   "humming",
+   "swell"
+  ],
+  [
+   8,
+   "desk",
+   "hit"
+  ],
+  [
+   10,
+   "warm",
+   "drop"
+  ],
+  [
+   11,
+   "seven",
+   "tick"
+  ]
+ ]
+}

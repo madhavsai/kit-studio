@@ -1,0 +1,147 @@
+{
+ "css": [
+  "Newsreader:wght@600"
+ ],
+ "mood": "calm",
+ "speed": 0.9,
+ "gap": 0.9,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Newsreader",
+  "w": 600,
+  "bgk": "#e9ded0",
+  "ink": "#2b2521",
+  "ac": [
+   "#c9653b",
+   "#2b2521",
+   "#7a8f7b"
+  ],
+  "sub": 1,
+  "subs": 50,
+  "subo": "rgba(0,0,0,.45)",
+  "subc": "#fff",
+  "trans": "fade",
+  "td": 1.3,
+  "lw": 5,
+  "cam": 0,
+  "box": {
+   "y1": 860
+  }
+ },
+ "lines": [
+  "Keep your eye on the line. It isn't going to move.",
+  "Somebody's walking along it. They've been walking for a while.",
+  "The world behind them changes. It does that, when you walk.",
+  "They've left a town where everybody knew the answer.",
+  "They've crossed a winter where nobody did.",
+  "Sometimes there's company. Then there isn't.",
+  "Sometimes there's weather.",
+  "They don't ask how far. It's the wrong question for a line.",
+  "They ask, is it kind? Is it true? Shall we go on?",
+  "And the line says nothing, very politely.",
+  "Morning. The same place. A different world."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "p": 10
+  },
+  {
+   "k": "pic",
+   "p": 11
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "your",
+   "swell"
+  ],
+  [
+   1,
+   "along",
+   "swell"
+  ],
+  [
+   2,
+   "behind",
+   "swell"
+  ],
+  [
+   4,
+   "winter",
+   "swell"
+  ],
+  [
+   5,
+   "company",
+   "swell"
+  ],
+  [
+   7,
+   "wrong",
+   "swell"
+  ],
+  [
+   8,
+   "kind",
+   "swell"
+  ],
+  [
+   10,
+   "same",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "a wide flat desert at dawn, one person walking on the horizon, horizon exactly in the middle",
+  "a wide green grassland, one person walking on the horizon, horizon exactly in the middle, white sky",
+  "a wide calm sea with a wooden pier, one person walking on the horizon, horizon exactly in the middle",
+  "a small distant town on a flat plain, one person walking on the horizon, horizon exactly in the middle, dusk",
+  "a wide snow plain in fog, one person walking on the horizon, horizon exactly in the middle",
+  "a wide salt flat with mirror reflections, two people walking on the horizon, horizon exactly in the middle",
+  "a wide plain under huge dark storm clouds with rain, one person with an umbrella on the horizon, horizon exactly in the middle",
+  "a wide golden wheat field, one person walking on the horizon, horizon exactly in the middle, late sun",
+  "a wide field of red flowers, one person standing on the horizon, horizon exactly in the middle",
+  "a wide flat plain under a full sky of stars, one person with a lantern on the horizon, horizon exactly in the middle",
+  "a wide desert in bloom at sunrise, one person walking on the horizon, horizon exactly in the middle"
+ ],
+ "art": "wide cinematic landscape photograph, tiny figure, horizon perfectly level and centred, soft natural colours, no text, no letters, no watermark"
+}

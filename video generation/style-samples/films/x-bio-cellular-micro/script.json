@@ -1,0 +1,213 @@
+{
+ "css": [
+  "Nunito Sans:wght@800"
+ ],
+ "mood": "calm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Nunito Sans",
+  "w": 800,
+  "bg": "grad",
+  "bgc": [
+   "#eef5fb",
+   "#c9ddec"
+  ],
+  "bgk": "#e3eef7",
+  "ink": "#1d3b57",
+  "ac": [
+   "#d64550",
+   "#2c7fb8",
+   "#f2a541"
+  ],
+  "pan": "#fff",
+  "r": 20,
+  "trans": "fade",
+  "td": 0.7,
+  "tag": "rgba(255,255,255,.92)",
+  "tagc": "#1d3b57",
+  "lab": "#1d3b57"
+ },
+ "lines": [
+  "You cut your finger on some paper. It's almost nothing.",
+  "But underneath, an alarm has started.",
+  "First, the small blood vessel squeezes itself shut. That buys some time.",
+  "Then, platelets arrive. They're tiny plates, and when they touch the edge, they turn sticky.",
+  "In a minute or two, there's a soft plug.",
+  "Now your blood makes threads. A net, which catches red cells, and gets tight.",
+  "That's a scab, seen from the inside.",
+  "White cells crawl in, and eat anything that shouldn't be there.",
+  "Then, the builders. New skin grows in from both sides, underneath, in the dark.",
+  "After about a week, the scab falls off. Its job's done.",
+  "You put a plaster on it, and told everybody.",
+  "The rest of you just quietly got on with it."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "lab": "0 seconds",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "lab": "under the skin",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "lab": "the vessel narrows",
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "lab": "platelets",
+   "p": 4
+  },
+  {
+   "k": "clock",
+   "a": 0,
+   "b": 120,
+   "f": "hm",
+   "lab": "minutes"
+  },
+  {
+   "k": "pic",
+   "lab": "a net of fibrin",
+   "p": 5
+  },
+  {
+   "k": "stack",
+   "d": [
+    [
+     "threads",
+     "waypoints"
+    ],
+    [
+     "red cells",
+     "circle-dot"
+    ],
+    [
+     "platelets",
+     "disc"
+    ],
+    [
+     "skin",
+     "layers"
+    ]
+   ],
+   "up": 1
+  },
+  {
+   "k": "pic",
+   "lab": "white cell at work",
+   "p": 6
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "shield",
+     "stop"
+    ],
+    [
+     "brush-cleaning",
+     "clean"
+    ],
+    [
+     "hammer",
+     "build"
+    ]
+   ]
+  },
+  {
+   "k": "time",
+   "d": [
+    [
+     "1 min",
+     "plug"
+    ],
+    [
+     "10 min",
+     "net"
+    ],
+    [
+     "2 days",
+     "clean"
+    ],
+    [
+     "7 days",
+     "new skin"
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "lab": "very brave",
+   "p": 7
+  },
+  {
+   "k": "type",
+   "t": "You were busy.|It wasn't.",
+   "hl": "busy"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "finger",
+   "swell"
+  ],
+  [
+   1,
+   "alarm",
+   "swell"
+  ],
+  [
+   2,
+   "small",
+   "swell"
+  ],
+  [
+   4,
+   "soft",
+   "tick"
+  ],
+  [
+   5,
+   "blood",
+   "swell"
+  ],
+  [
+   7,
+   "cells",
+   "swell"
+  ],
+  [
+   8,
+   "builders",
+   "pop"
+  ],
+  [
+   10,
+   "told",
+   "swell"
+  ],
+  [
+   11,
+   "just",
+   "hit"
+  ]
+ ],
+ "pics": [
+  "a fingertip with a very thin small cut, clean, not gory",
+  "cutaway of layered skin with fine red blood vessels underneath",
+  "a translucent red blood vessel becoming narrow in the middle",
+  "many small pale disc-shaped platelets sticking together inside a blood vessel, spiky edges",
+  "red blood cells caught in a net of pale fibres, microscopic view",
+  "a large white blood cell surrounding small green rod bacteria, microscopic view",
+  "a fingertip with a small plain plaster wrapped around it"
+ ],
+ "art": "clean realistic medical 3D illustration, soft blue studio background, educational, no gore, no text, no letters, no watermark"
+}

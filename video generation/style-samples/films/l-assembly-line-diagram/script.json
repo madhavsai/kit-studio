@@ -1,0 +1,234 @@
+{
+ "css": [
+  "Chewy",
+  "Nunito:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Chewy",
+  "w": 400,
+  "f2": "Nunito",
+  "w2": 800,
+  "bg": "dots",
+  "bgk": "#ffe9c9",
+  "gl": "rgba(120,60,0,.1)",
+  "ink": "#3d2314",
+  "ac": [
+   "#f0603a",
+   "#3aa6a0",
+   "#f7b733",
+   "#7a62c9"
+  ],
+  "pan": "#fff",
+  "ps": "#3d2314",
+  "r": 26,
+  "ph": "rgba(61,35,20,.25)",
+  "trans": "push",
+  "td": 0.5,
+  "lw": 10
+ },
+ "lines": [
+  "Welcome to the pencil factory. Please don't touch anything.",
+  "Station one. Wood arrives, in flat pieces, about as thick as half a pencil.",
+  "Station two. A machine cuts little beds in it. Eight in a row.",
+  "Station three. The black part goes in. It isn't lead. It never was.",
+  "It's graphite and clay, baked, like very thin biscuits.",
+  "More clay makes it hard. More graphite makes it dark.",
+  "Station four. Another piece of wood goes on top. It's a sandwich.",
+  "Squeeze, and wait for the glue.",
+  "Station five. Cut the sandwich, and suddenly, there are eight pencils.",
+  "Then there's paint. Not one coat. Often, five or more.",
+  "Last station. A metal ring, and a rubber.",
+  "All of that, so you can lose it by Tuesday."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "factory",
+   "lab": "The Pencil Factory"
+  },
+  {
+   "k": "flow",
+   "h": "Station 1",
+   "n": [
+    [
+     "trees",
+     "wood"
+    ],
+    [
+     "scissors",
+     "cut"
+    ],
+    [
+     "rectangle-horizontal",
+     "slats"
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "minus",
+   "n": 8,
+   "m": 8,
+   "c": 8,
+   "lab": "8 little beds"
+  },
+  {
+   "k": "type",
+   "t": "Not lead!",
+   "hl": "lead"
+  },
+  {
+   "k": "flow",
+   "h": "The black part",
+   "n": [
+    [
+     "gem",
+     "graphite"
+    ],
+    [
+     "mountain",
+     "clay"
+    ],
+    [
+     "flame",
+     "bake"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "Graphite in it (rough)",
+   "d": [
+    [
+     "H",
+     55
+    ],
+    [
+     "HB",
+     68
+    ],
+    [
+     "B",
+     74
+    ],
+    [
+     "6B",
+     84
+    ]
+   ],
+   "suf": "%"
+  },
+  {
+   "k": "stack",
+   "d": [
+    [
+     "wood",
+     "rectangle-horizontal"
+    ],
+    [
+     "graphite",
+     "minus"
+    ],
+    [
+     "wood again",
+     "rectangle-horizontal"
+    ]
+   ]
+  },
+  {
+   "k": "clock",
+   "a": 60,
+   "b": 0,
+   "lab": "squeeze"
+  },
+  {
+   "k": "crowd",
+   "i": "pencil",
+   "n": 8,
+   "m": 8,
+   "c": 8,
+   "lab": "8 pencils"
+  },
+  {
+   "k": "num",
+   "b": 5,
+   "suf": "+",
+   "lab": "coats of paint"
+  },
+  {
+   "k": "flow",
+   "h": "Station 6",
+   "n": [
+    [
+     "pencil",
+     "pencil"
+    ],
+    [
+     "circle",
+     "ring"
+    ],
+    [
+     "eraser",
+     "rubber"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "circle-question-mark",
+   "lab": "where's my pencil?"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "pencil",
+   "pop"
+  ],
+  [
+   1,
+   "wood",
+   "pop"
+  ],
+  [
+   2,
+   "machine",
+   "tick"
+  ],
+  [
+   4,
+   "clay",
+   "pop"
+  ],
+  [
+   5,
+   "clay",
+   "tick"
+  ],
+  [
+   7,
+   "wait",
+   "tick"
+  ],
+  [
+   8,
+   "five",
+   "tick"
+  ],
+  [
+   10,
+   "station",
+   "pop"
+  ],
+  [
+   11,
+   "lose",
+   "pop"
+  ]
+ ]
+}

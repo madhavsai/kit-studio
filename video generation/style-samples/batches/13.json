@@ -1,0 +1,4545 @@
+{
+ "x-ai-automation-pipeline": {
+  "css": [
+   "Grandstander:wght@800"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Grandstander",
+   "w": 800,
+   "bg": "desk",
+   "bgk": "#d9b48a",
+   "ink": "#3a2210",
+   "ac": [
+    "#e2523f",
+    "#2f8f83",
+    "#f0b429"
+   ],
+   "pan": "#fff6e4",
+   "ph": "rgba(58,34,16,.3)",
+   "r": 30,
+   "trans": "push",
+   "td": 0.5,
+   "lw": 10,
+   "d3": 0
+  },
+  "lines": [
+   "Drop a marble in at the top. The marble's an email.",
+   "It rolls down, and meets the first gate. Is it a question, or a bill?",
+   "A bill? It turns left. A small arm reads the number, and writes it down.",
+   "A question? It goes right, and round the slow bend, where the AI is.",
+   "The AI doesn't answer. It writes a draft. That's an important word.",
+   "Then there's a bell. The bell's you.",
+   "You read it, change one line, and press send.",
+   "Without the machine, sixty emails took two hours. With it, twenty-five minutes.",
+   "What happens when a marble gets stuck? It must fall somewhere that you can see.",
+   "Most people forget that tray. Then they find it, in March.",
+   "So build the tray first. Then the machine.",
+   "It isn't magic. It's a marble, going downhill."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "mail",
+    "lab": "one email"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "mail",
+      "email"
+     ],
+     [
+      "split",
+      "gate"
+     ],
+     [
+      "receipt",
+      "bill"
+     ]
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "receipt",
+      "bill"
+     ],
+     [
+      "scan-text",
+      "read"
+     ],
+     [
+      "table",
+      "write"
+     ]
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "message-circle-question-mark",
+      "question"
+     ],
+     [
+      "bot",
+      "AI"
+     ],
+     [
+      "pencil",
+      "a draft"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "A draft",
+    "hl": "draft"
+   },
+   {
+    "k": "icon",
+    "i": "bell-ring",
+    "lab": "your turn"
+   },
+   {
+    "k": "ui",
+    "t": "Draft",
+    "d": [
+     [
+      "message-square",
+      "Hello Meera,"
+     ],
+     [
+      "pencil",
+      "We open at 9 on Sunday."
+     ]
+    ],
+    "btn": "Send"
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Minutes (example)",
+    "d": [
+     [
+      "by hand",
+      120
+     ],
+     [
+      "machine + you",
+      25
+     ]
+    ],
+    "hl": 1
+   },
+   {
+    "k": "icon",
+    "i": "inbox",
+    "lab": "the “stuck” tray"
+   },
+   {
+    "k": "crowd",
+    "i": "mail",
+    "n": 60,
+    "m": 60,
+    "lab": "hello, March"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "inbox",
+      "the stuck tray"
+     ],
+     [
+      "bell",
+      "the bell"
+     ],
+     [
+      "workflow",
+      "the machine"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Just|downhill",
+    "hl": "downhill"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "marble",
+    "pop"
+   ],
+   [
+    1,
+    "down",
+    "pop"
+   ],
+   [
+    2,
+    "turns",
+    "pop"
+   ],
+   [
+    4,
+    "writes",
+    "hit"
+   ],
+   [
+    5,
+    "bell",
+    "pop"
+   ],
+   [
+    7,
+    "machine",
+    "tick"
+   ],
+   [
+    8,
+    "happens",
+    "pop"
+   ],
+   [
+    10,
+    "tray",
+    "pop"
+   ],
+   [
+    11,
+    "marble",
+    "hit"
+   ]
+  ]
+ },
+ "x-old-vs-new-workflow": {
+  "css": [
+   "Cabin:wght@700"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Cabin",
+   "bg": "half",
+   "bgc": [
+    "#efe3d3",
+    "#d8ecf5"
+   ],
+   "bgk": "#efe3d3",
+   "ink": "#22303a",
+   "ac": [
+    "#c4662d",
+    "#1677a8",
+    "#eebb3c"
+   ],
+   "pan": "#fff",
+   "r": 18,
+   "trans": "bars",
+   "blk": "#1677a8",
+   "td": 0.7,
+   "lw": 9
+  },
+  "lines": [
+   "Two people have the same job today. Turn a one-hour meeting into notes.",
+   "Tom plays the recording. He types. He goes back. He types.",
+   "Tara gives the recording to a tool, and makes tea.",
+   "After ten minutes, Tom's at minute six.",
+   "Tara has all of it. But she doesn't send it.",
+   "She reads it, because it's written, we'll fire the budget. They'd said, file.",
+   "She fixes nine words, and cuts it down to one page.",
+   "Tom finishes after lunch. His notes are very complete. Eleven pages.",
+   "Nobody reads eleven pages.",
+   "The tool didn't win. Reading it did.",
+   "Fast on the boring bit. Slow on the bit that matters.",
+   "Tom's using it tomorrow. He's already asked her how."
+  ],
+  "scenes": [
+   {
+    "k": "vs",
+    "a": [
+     "user-round",
+     "Tom"
+    ],
+    "b": [
+     "user-round",
+     "Tara"
+    ]
+   },
+   {
+    "k": "flow",
+    "loop": 1,
+    "n": [
+     [
+      "play",
+      "play"
+     ],
+     [
+      "keyboard",
+      "type"
+     ],
+     [
+      "rewind",
+      "go back"
+     ],
+     [
+      "pause",
+      "stop"
+     ]
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "audio-lines",
+      "recording"
+     ],
+     [
+      "bot",
+      "tool"
+     ],
+     [
+      "coffee",
+      "tea"
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "After 10 minutes",
+    "d": [
+     [
+      "Tom",
+      6
+     ],
+     [
+      "Tara",
+      60
+     ]
+    ],
+    "suf": " min"
+   },
+   {
+    "k": "icon",
+    "i": "hand",
+    "lab": "not yet"
+   },
+   {
+    "k": "type",
+    "t": "fire ≠ file",
+    "hl": "fire"
+   },
+   {
+    "k": "num",
+    "b": 9,
+    "lab": "words fixed"
+   },
+   {
+    "k": "size",
+    "d": [
+     [
+      "Tara",
+      1,
+      "file-text"
+     ],
+     [
+      "Tom",
+      11,
+      "file-text"
+     ]
+    ],
+    "suf": " pages"
+   },
+   {
+    "k": "icon",
+    "i": "file-x",
+    "lab": "unread"
+   },
+   {
+    "k": "type",
+    "t": "Reading it|won",
+    "hl": "won"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "fast-forward",
+     "typing",
+     "fast"
+    ],
+    "b": [
+     "eye",
+     "checking",
+     "slow"
+    ],
+    "lab": "+"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.35,
+      "wave",
+      "Show me?"
+     ],
+     [
+      0.62,
+      "point",
+      "Sure."
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "have",
+    "hit"
+   ],
+   [
+    1,
+    "recording",
+    "pop"
+   ],
+   [
+    2,
+    "gives",
+    "pop"
+   ],
+   [
+    4,
+    "send",
+    "pop"
+   ],
+   [
+    5,
+    "because",
+    "hit"
+   ],
+   [
+    7,
+    "after",
+    "land.light"
+   ],
+   [
+    8,
+    "reads",
+    "pop"
+   ],
+   [
+    10,
+    "boring",
+    "hit"
+   ],
+   [
+    11,
+    "tomorrow",
+    "pop"
+   ]
+  ]
+ },
+ "x-prompt-to-profit-loop": {
+  "css": [
+   "Gabarito:wght@800"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Gabarito",
+   "w": 800,
+   "bg": "aurora",
+   "bgc": [
+    "#1b0f3b",
+    "#7b2ff7",
+    "#f107a3",
+    "#ff9a3d"
+   ],
+   "bgk": "#1b0f3b",
+   "ink": "#fff",
+   "ac": [
+    "#ffd23f",
+    "#ff7ac6",
+    "#7ee8fa"
+   ],
+   "pan": "rgba(255,255,255,.14)",
+   "ps": "rgba(255,255,255,.35)",
+   "r": 100,
+   "trans": "spin",
+   "td": 0.7,
+   "lw": 8,
+   "on": "#1b0f3b"
+  },
+  "lines": [
+   "One idea. Let's see how many times we can use it.",
+   "You're a baker, and a customer asks, why does my bread go flat?",
+   "You answer, on camera, for four minutes.",
+   "That's one long video. Now turn the wheel.",
+   "Cut out the best twenty seconds. And another. That's three short ones.",
+   "The words become an article. People look for it at midnight, with flat bread.",
+   "The article has one line at the end. I teach this, on Sundays.",
+   "Eight people come. They ask new questions.",
+   "And each question's a new idea. So the wheel goes round.",
+   "The first turn is heavy. Nobody's watching, and nobody comes.",
+   "Around the tenth, you stop pushing.",
+   "It was never about posting more. It was about one good question."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "lightbulb",
+    "lab": "one idea"
+   },
+   {
+    "k": "chat",
+    "d": [
+     [
+      "it",
+      "Why's my bread flat?"
+     ],
+     [
+      "me",
+      "Good question."
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "video",
+    "lab": "4 minutes"
+   },
+   {
+    "k": "flow",
+    "loop": 1,
+    "n": [
+     [
+      "video",
+      "video"
+     ],
+     [
+      "scissors",
+      "3 clips"
+     ],
+     [
+      "file-text",
+      "an article"
+     ],
+     [
+      "mail",
+      "a newsletter"
+     ]
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "scissors",
+      "the yeast bit"
+     ],
+     [
+      "scissors",
+      "the water bit"
+     ],
+     [
+      "scissors",
+      "the bit where you dropped it"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "search",
+    "lab": "“bread flat help”"
+   },
+   {
+    "k": "ui",
+    "t": "Bread class",
+    "d": [
+     [
+      "calendar",
+      "Sunday, 10 am"
+     ],
+     [
+      "users",
+      "8 places"
+     ],
+     [
+      "croissant",
+      "You eat what you make"
+     ]
+    ],
+    "btn": "Book"
+   },
+   {
+    "k": "crowd",
+    "i": "message-circle-question-mark",
+    "n": 8,
+    "m": 8,
+    "c": 4,
+    "lab": "new ideas"
+   },
+   {
+    "k": "flow",
+    "loop": 1,
+    "n": [
+     [
+      "lightbulb",
+      "idea"
+     ],
+     [
+      "video",
+      "content"
+     ],
+     [
+      "users",
+      "class"
+     ],
+     [
+      "message-circle-question-mark",
+      "questions"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "d": [
+     0,
+     0,
+     1,
+     1,
+     2,
+     4,
+     7,
+     13,
+     22
+    ],
+    "nonum": 1,
+    "h": "People, each month"
+   },
+   {
+    "k": "num",
+    "b": 10,
+    "suf": "th",
+    "lab": "turn, or so"
+   },
+   {
+    "k": "type",
+    "t": "One good|question",
+    "hl": "question"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "many",
+    "pop"
+   ],
+   [
+    1,
+    "customer",
+    "pop"
+   ],
+   [
+    2,
+    "camera",
+    "pop"
+   ],
+   [
+    4,
+    "twenty",
+    "pop"
+   ],
+   [
+    5,
+    "become",
+    "pop"
+   ],
+   [
+    7,
+    "people",
+    "tick"
+   ],
+   [
+    8,
+    "idea",
+    "pop"
+   ],
+   [
+    10,
+    "tenth",
+    "coin"
+   ],
+   [
+    11,
+    "about",
+    "hit"
+   ]
+  ]
+ },
+ "x-side-hustle-scoreboard": {
+  "css": [
+   "Racing Sans One"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Racing Sans One",
+   "w": 400,
+   "bg": "floor",
+   "bgc": [
+    "#16345c",
+    "#070f1e"
+   ],
+   "bgk": "#070f1e",
+   "ink": "#fff",
+   "ac": [
+    "#ffc93c",
+    "#ff6b6b",
+    "#4ecdc4",
+    "#a78bfa",
+    "#90be6d"
+   ],
+   "d3": 1,
+   "trans": "push",
+   "td": 0.45,
+   "fin": [
+    "vig"
+   ],
+   "lw": 7,
+   "pan": "rgba(255,255,255,.1)",
+   "r": 10
+  },
+  "lines": [
+   "Five small jobs, for a Saturday. Which one's worth it?",
+   "First, what do they pay per day? These are guesses, so argue with me.",
+   "Photos win. Finished? No.",
+   "Take away what you spend. Petrol. Butter. A camera.",
+   "Now, count all of the hours. Photos take one day to shoot, and one day to edit.",
+   "So here's what one hour is worth.",
+   "Teaching jumps to the top. The boring one.",
+   "There's one more column. How soon will somebody pay you?",
+   "And one more, that nobody writes down. Will you still do it in June?",
+   "If you hate it, the score's zero.",
+   "So don't copy my table. Copy the columns.",
+   "Mine says teaching. I'm going to bake anyway."
+  ],
+  "scenes": [
+   {
+    "k": "list",
+    "d": [
+     [
+      "book-open",
+      "teaching"
+     ],
+     [
+      "car",
+      "driving"
+     ],
+     [
+      "cake",
+      "baking"
+     ],
+     [
+      "camera",
+      "photos"
+     ],
+     [
+      "shirt",
+      "selling clothes"
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "h": "Per day (made-up example)",
+    "d": [
+     [
+      "teaching",
+      1800
+     ],
+     [
+      "driving",
+      1400
+     ],
+     [
+      "baking",
+      2200
+     ],
+     [
+      "photos",
+      4000
+     ],
+     [
+      "clothes",
+      900
+     ]
+    ],
+    "pre": "₹"
+   },
+   {
+    "k": "type",
+    "t": "Finished?|No.",
+    "hl": "no"
+   },
+   {
+    "k": "bars",
+    "h": "After costs",
+    "d": [
+     [
+      "teaching",
+      1750
+     ],
+     [
+      "driving",
+      700
+     ],
+     [
+      "baking",
+      1300
+     ],
+     [
+      "photos",
+      2400
+     ],
+     [
+      "clothes",
+      500
+     ]
+    ],
+    "pre": "₹"
+   },
+   {
+    "k": "bars",
+    "h": "Hours, really",
+    "d": [
+     [
+      "teaching",
+      5
+     ],
+     [
+      "driving",
+      10
+     ],
+     [
+      "baking",
+      9
+     ],
+     [
+      "photos",
+      16
+     ],
+     [
+      "clothes",
+      7
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "h": "Per hour",
+    "d": [
+     [
+      "teaching",
+      350
+     ],
+     [
+      "driving",
+      70
+     ],
+     [
+      "baking",
+      144
+     ],
+     [
+      "photos",
+      150
+     ],
+     [
+      "clothes",
+      71
+     ]
+    ],
+    "pre": "₹",
+    "hl": 0
+   },
+   {
+    "k": "icon",
+    "i": "graduation-cap",
+    "lab": "₹350 an hour"
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Weeks to the first money",
+    "d": [
+     [
+      "teaching",
+      1
+     ],
+     [
+      "driving",
+      1
+     ],
+     [
+      "baking",
+      3
+     ],
+     [
+      "photos",
+      8
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "In June?",
+    "hl": "june"
+   },
+   {
+    "k": "num",
+    "a": 350,
+    "b": 0,
+    "pre": "₹",
+    "lab": "if you hate it"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "wallet",
+      "after costs"
+     ],
+     [
+      "clock",
+      "per real hour"
+     ],
+     [
+      "calendar",
+      "weeks to first money"
+     ],
+     [
+      "heart",
+      "still in June?"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "cake",
+    "lab": "sorry, maths"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "small",
+    "pop"
+   ],
+   [
+    1,
+    "what",
+    "tick"
+   ],
+   [
+    2,
+    "finished",
+    "hit"
+   ],
+   [
+    4,
+    "hours",
+    "tick"
+   ],
+   [
+    5,
+    "hour",
+    "tick"
+   ],
+   [
+    7,
+    "column",
+    "tick"
+   ],
+   [
+    8,
+    "that",
+    "hit"
+   ],
+   [
+    10,
+    "table",
+    "pop"
+   ],
+   [
+    11,
+    "says",
+    "pop"
+   ]
+  ]
+ },
+ "x-api-cost-showdown": {
+  "css": [
+   "Bitter:wght@800"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Bitter",
+   "w": 800,
+   "bg": "spot",
+   "bgc": [
+    "#f4ead5",
+    "#d4bf97"
+   ],
+   "bgk": "#d4bf97",
+   "ink": "#3b2a14",
+   "ac": [
+    "#b8862b",
+    "#7a3b2e",
+    "#4f7a5b"
+   ],
+   "trans": "push",
+   "td": 0.6,
+   "pan": "#fffaf0",
+   "ps": "#b8862b",
+   "r": 8,
+   "lw": 8,
+   "wall": "#7a5a1f"
+  },
+  "lines": [
+   "On this side, you rent. On that side, you own.",
+   "Renting software costs a little, each month, for each person.",
+   "With three people, that's nothing. Tip it over. Rent wins.",
+   "Owning is free. That's what people say.",
+   "But somebody has to install it. And update it. And wake up when it breaks.",
+   "That somebody has a salary.",
+   "So free has a floor. It's flat, but it isn't zero.",
+   "Rent has no floor. But it climbs, with every person.",
+   "Where the two lines cross, that's your answer. Here, it's about twenty people.",
+   "Before that, rent, and don't feel bad.",
+   "After that, do the sum again. With the somebody in it.",
+   "The scales don't lie. People just forget to put things on them."
+  ],
+  "scenes": [
+   {
+    "k": "vs",
+    "a": [
+     "key-round",
+     "rent"
+    ],
+    "b": [
+     "house",
+     "own"
+    ],
+    "lab": "or"
+   },
+   {
+    "k": "num",
+    "b": 1000,
+    "pre": "₹",
+    "lab": "per person, per month (example)"
+   },
+   {
+    "k": "bars",
+    "h": "3 people, one year",
+    "d": [
+     [
+      "rent",
+      36
+     ],
+     [
+      "own",
+      240
+     ]
+    ],
+    "pre": "₹",
+    "suf": "k",
+    "hl": 0
+   },
+   {
+    "k": "type",
+    "t": "“It's free”",
+    "hl": "free"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "wrench",
+      "install"
+     ],
+     [
+      "refresh-cw",
+      "update"
+     ],
+     [
+      "moon",
+      "wake up at 3"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "user-cog",
+    "lab": "a somebody"
+   },
+   {
+    "k": "line",
+    "h": "Cost of owning",
+    "d": [
+     240,
+     242,
+     245,
+     248,
+     252,
+     256
+    ],
+    "suf": "k",
+    "pre": "₹",
+    "max": 700
+   },
+   {
+    "k": "line",
+    "h": "Rent, and own",
+    "d": [
+     36,
+     120,
+     240,
+     360,
+     480,
+     600
+    ],
+    "d2": [
+     240,
+     242,
+     245,
+     248,
+     252,
+     256
+    ],
+    "suf": "k",
+    "pre": "₹",
+    "x": [
+     "3",
+     "20",
+     "50 people"
+    ],
+    "n": [
+     "rent",
+     "own"
+    ]
+   },
+   {
+    "k": "num",
+    "b": 20,
+    "lab": "people, in this example"
+   },
+   {
+    "k": "icon",
+    "i": "key-round",
+    "lab": "under 20"
+   },
+   {
+    "k": "icon",
+    "i": "calculator",
+    "lab": "over 20"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "scale",
+     "what it costs"
+    ],
+    "b": [
+     "user-cog",
+     "who fixes it"
+    ],
+    "lab": "+"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "side",
+    "hit"
+   ],
+   [
+    1,
+    "software",
+    "coin"
+   ],
+   [
+    2,
+    "three",
+    "tick"
+   ],
+   [
+    4,
+    "install",
+    "pop"
+   ],
+   [
+    5,
+    "somebody",
+    "pop"
+   ],
+   [
+    7,
+    "floor",
+    "riser"
+   ],
+   [
+    8,
+    "lines",
+    "coin"
+   ],
+   [
+    10,
+    "that",
+    "pop"
+   ],
+   [
+    11,
+    "people",
+    "hit"
+   ]
+  ]
+ },
+ "x-local-vs-cloud-stack": {
+  "css": [
+   "Red Hat Display:wght@800"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Red Hat Display",
+   "w": 800,
+   "bg": "grad",
+   "bgc": [
+    "#dbe7ff",
+    "#f6f0ff"
+   ],
+   "bgk": "#e8ecff",
+   "ink": "#1a1f4a",
+   "ac": [
+    "#4457ff",
+    "#ff6f61",
+    "#17b890"
+   ],
+   "pan": "#fff",
+   "pshadow": "rgba(40,50,140,.14)",
+   "r": 32,
+   "trans": "up",
+   "td": 0.6,
+   "lw": 7,
+   "side": "rgba(26,31,74,.3)"
+  },
+  "lines": [
+   "There's a box under my desk, and there's a cloud. Both of them can think.",
+   "The cloud's enormous. It's somebody's building, full of machines.",
+   "The box has one good graphics card, and a fan that sounds like rain.",
+   "Ask the cloud something hard, and it's better. Let's be honest.",
+   "But your question has to travel. Out of the house, and back.",
+   "For a birthday poem, who cares? For someone's medical letter, I care.",
+   "The cloud charges for each word. The box charges for electricity.",
+   "So big, boring piles go to the box. Ten thousand photos, overnight.",
+   "And if the internet's down, the box doesn't notice.",
+   "It isn't a war. I use a rule.",
+   "Private, or lots of it? Box. Hard, and only once? Cloud.",
+   "And in winter, the box. It keeps my feet warm."
+  ],
+  "scenes": [
+   {
+    "k": "vs",
+    "a": [
+     "pc-case",
+     "box"
+    ],
+    "b": [
+     "cloud",
+     "cloud"
+    ],
+    "lab": "&"
+   },
+   {
+    "k": "crowd",
+    "i": "server",
+    "n": 84,
+    "m": 84,
+    "lab": "a small corner of it"
+   },
+   {
+    "k": "icon",
+    "i": "gpu",
+    "lab": "whirrr"
+   },
+   {
+    "k": "bars",
+    "h": "On hard questions (feeling, not data)",
+    "d": [
+     [
+      "box",
+      6
+     ],
+     [
+      "cloud",
+      9
+     ]
+    ],
+    "hl": 1
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "house",
+      "your room"
+     ],
+     [
+      "cable",
+      "cable"
+     ],
+     [
+      "cloud",
+      "their building"
+     ]
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "cake",
+      "birthday poem: cloud"
+     ],
+     [
+      "file-heart",
+      "medical letter: box"
+     ]
+    ]
+   },
+   {
+    "k": "vs",
+    "a": [
+     "zap",
+     "box",
+     "per hour"
+    ],
+    "b": [
+     "receipt",
+     "cloud",
+     "per word"
+    ],
+    "lab": "≠"
+   },
+   {
+    "k": "num",
+    "b": 10000,
+    "lab": "photos, one night"
+   },
+   {
+    "k": "icon",
+    "i": "wifi-off",
+    "lab": "still thinking"
+   },
+   {
+    "k": "type",
+    "t": "One rule",
+    "hl": "rule"
+   },
+   {
+    "k": "stack",
+    "d": [
+     [
+      "hard, once",
+      "cloud"
+     ],
+     [
+      "lots of it",
+      "pc-case"
+     ],
+     [
+      "private",
+      "lock"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "heater",
+    "lab": "2-in-1"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "desk",
+    "hit"
+   ],
+   [
+    1,
+    "building",
+    "tick"
+   ],
+   [
+    2,
+    "graphics",
+    "pop"
+   ],
+   [
+    4,
+    "question",
+    "pop"
+   ],
+   [
+    5,
+    "poem",
+    "pop"
+   ],
+   [
+    7,
+    "piles",
+    "coin"
+   ],
+   [
+    8,
+    "notice",
+    "pop"
+   ],
+   [
+    10,
+    "lots",
+    "land.light"
+   ],
+   [
+    11,
+    "keeps",
+    "pop"
+   ]
+  ]
+ },
+ "x-tool-stack-blueprint": {
+  "css": [
+   "Audiowide"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Audiowide",
+   "w": 400,
+   "bg": "floor",
+   "bgc": [
+    "#1a0b2e",
+    "#05020c"
+   ],
+   "gl": "rgba(255,60,200,.25)",
+   "bgk": "#05020c",
+   "ink": "#fff",
+   "ac": [
+    "#ff3cc8",
+    "#2de2e6",
+    "#f9c80e",
+    "#9d4edd",
+    "#3cff8f"
+   ],
+   "sty": "glow",
+   "glow": 20,
+   "trans": "up",
+   "td": 0.6,
+   "pan": "rgba(255,60,200,.08)",
+   "ps": "#ff3cc8",
+   "r": 10,
+   "lw": 6,
+   "fin": [
+    "bloom"
+   ],
+   "side": "rgba(0,0,0,.6)",
+   "on": "#fff"
+  },
+  "lines": [
+   "I make videos alone, in a bedroom. Here's everything, from the floor up.",
+   "Layer one. A desk, and a door that shuts.",
+   "Layer two. A microphone. People forgive a bad picture. They don't forgive bad sound.",
+   "Layer three. A text file. Every video starts as words.",
+   "Layer four. Something that draws. For me, that's code.",
+   "Layer five. Something that cuts.",
+   "Look at what isn't here. No camera that costs more than a scooter.",
+   "I bought one, once. It's holding up a shelf.",
+   "Every layer rests on the one below it. If the words are weak, nothing on top can save them.",
+   "So when a video feels wrong, I go down, not up.",
+   "It's nearly always layer three.",
+   "Sometimes, it's layer one. The neighbours have a drum kit."
+  ],
+  "scenes": [
+   {
+    "k": "stack",
+    "up": 1,
+    "d": [
+     [
+      "me",
+      "user-round"
+     ],
+     [
+      "edit",
+      "scissors"
+     ],
+     [
+      "voice",
+      "mic"
+     ],
+     [
+      "pictures",
+      "image"
+     ],
+     [
+      "the desk",
+      "lamp-desk"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "door-closed",
+    "lab": "1: a door"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "image-off",
+     "bad picture",
+     "fine"
+    ],
+    "b": [
+     "volume-x",
+     "bad sound",
+     "gone"
+    ]
+   },
+   {
+    "k": "term",
+    "f": "ideas.txt",
+    "d": [
+     "> why is the sky dark at night?",
+     "> how do lifts know?",
+     "# too boring: my new chair"
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "code-xml",
+    "lab": "4: code"
+   },
+   {
+    "k": "icon",
+    "i": "scissors",
+    "lab": "5: a cutter"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "camera",
+      "a big camera",
+      0
+     ],
+     [
+      "lamp",
+      "six lights",
+      0
+     ],
+     [
+      "users",
+      "a team",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "camera-off",
+    "lab": "a shelf"
+   },
+   {
+    "k": "stack",
+    "d": [
+     [
+      "cut",
+      "scissors"
+     ],
+     [
+      "draw",
+      "pen-tool"
+     ],
+     [
+      "words",
+      "file-text"
+     ],
+     [
+      "sound",
+      "mic"
+     ],
+     [
+      "door",
+      "door-closed"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Go down,|not up",
+    "hl": "down"
+   },
+   {
+    "k": "num",
+    "b": 3,
+    "lab": "the words"
+   },
+   {
+    "k": "icon",
+    "i": "drum",
+    "lab": "help"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "videos",
+    "land.light"
+   ],
+   [
+    1,
+    "desk",
+    "pop"
+   ],
+   [
+    2,
+    "microphone",
+    "hit"
+   ],
+   [
+    4,
+    "four",
+    "pop"
+   ],
+   [
+    5,
+    "five",
+    "pop"
+   ],
+   [
+    7,
+    "once",
+    "pop"
+   ],
+   [
+    8,
+    "layer",
+    "land.light"
+   ],
+   [
+    10,
+    "always",
+    "coin"
+   ],
+   [
+    11,
+    "layer",
+    "pop"
+   ]
+  ]
+ },
+ "x-quantum-fluid-shader": {
+  "css": [
+   "Tenor Sans"
+  ],
+  "mood": "calm",
+  "speed": 0.94,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Tenor Sans",
+   "w": 400,
+   "bgk": "#07060c",
+   "bg": "mesh",
+   "ink": "#fff",
+   "ac": [
+    "#6d5bff",
+    "#ff7ad9",
+    "#4be3ff"
+   ],
+   "trans": "fade",
+   "td": 1.1,
+   "fin": [
+    "bloom"
+   ],
+   "lw": 5,
+   "sp": 3,
+   "pr": 3.6,
+   "dim": "rgba(255,255,255,.18)"
+  },
+  "lines": [
+   "Put some sand on a metal plate.",
+   "Now pull a violin bow along the edge.",
+   "The plate sings. And the sand begins to walk.",
+   "It runs away from the places that shake, and it collects where nothing moves.",
+   "Play a higher note, and it all breaks up.",
+   "And settles again, as something new.",
+   "Nobody drew this. It was already there, inside the plate, waiting for that note.",
+   "A German called Chladni showed it to Napoleon.",
+   "Napoleon gave a prize to anyone who could explain it. It took a woman called Sophie Germain three tries, and eight years.",
+   "She was right, mostly. She wasn't invited to many dinners.",
+   "People who make violins still do this, to hear with their eyes.",
+   "Every sound has a shape. Usually, there just isn't any sand."
+  ],
+  "scenes": [
+   {
+    "k": "parts",
+    "a": "ball",
+    "b": "ball"
+   },
+   {
+    "k": "wave",
+    "w": [
+     [
+      1,
+      5,
+      1
+     ]
+    ]
+   },
+   {
+    "k": "parts",
+    "a": "ball",
+    "b": "ring"
+   },
+   {
+    "k": "parts",
+    "a": "ring",
+    "b": "snowflake"
+   },
+   {
+    "k": "wave",
+    "w": [
+     [
+      1,
+      14,
+      1.6
+     ]
+    ]
+   },
+   {
+    "k": "parts",
+    "a": "snowflake",
+    "b": "flower-2"
+   },
+   {
+    "k": "parts",
+    "a": "flower-2",
+    "b": "aperture"
+   },
+   {
+    "k": "type",
+    "t": "Chladni, 1809",
+    "hl": "chladni"
+   },
+   {
+    "k": "type",
+    "t": "Sophie|Germain",
+    "hl": "sophie"
+   },
+   {
+    "k": "parts",
+    "a": "aperture",
+    "b": "sigma"
+   },
+   {
+    "k": "parts",
+    "a": "sigma",
+    "b": "music"
+   },
+   {
+    "k": "wave",
+    "w": [
+     [
+      0.6,
+      3,
+      1
+     ],
+     [
+      0.4,
+      7,
+      1.4
+     ],
+     [
+      0.2,
+      13,
+      2
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "sand",
+    "swell"
+   ],
+   [
+    1,
+    "violin",
+    "swell"
+   ],
+   [
+    2,
+    "sings",
+    "swell"
+   ],
+   [
+    4,
+    "higher",
+    "swell"
+   ],
+   [
+    5,
+    "again",
+    "swell"
+   ],
+   [
+    7,
+    "called",
+    "hit"
+   ],
+   [
+    8,
+    "gave",
+    "hit"
+   ],
+   [
+    10,
+    "make",
+    "swell"
+   ],
+   [
+    11,
+    "sound",
+    "swell"
+   ]
+  ]
+ },
+ "x-swiss-kinetic": {
+  "css": [
+   "Inter Tight:wght@900"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.55,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Inter Tight",
+   "w": 900,
+   "bgk": "#f2ede1",
+   "ink": "#111",
+   "ac": [
+    "#e30613",
+    "#111111",
+    "#f2ede1"
+   ],
+   "al": "left",
+   "trans": "push",
+   "td": 0.4,
+   "in": "rise",
+   "lw": 12,
+   "r": 0,
+   "pan": "#dcd5c4",
+   "on": "#f2ede1",
+   "sp": -4,
+   "lead": 0.98
+  },
+  "lines": [
+   "A street sign has less than a second.",
+   "You're in a car. It's raining. You need one word.",
+   "So take out the beautiful letters.",
+   "Take out the frame, the shadow, and the small tree.",
+   "What's left is a word, and the space around it.",
+   "In the nineteen fifties, some people in Zurich and Basel made this into a rule.",
+   "A grid that you can't see.",
+   "One typeface. Two sizes. Everything lines up on the left.",
+   "People called it cold.",
+   "But when your train leaves in two minutes, cold is kind.",
+   "The best design is the one that you didn't notice.",
+   "You were already on the train."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "Less than|a second",
+    "hl": "second"
+   },
+   {
+    "k": "type",
+    "t": "One|word",
+    "hl": "one"
+   },
+   {
+    "k": "type",
+    "t": "No curls.",
+    "hl": "no"
+   },
+   {
+    "k": "list",
+    "al": "l",
+    "d": [
+     [
+      "frame",
+      "frame",
+      0
+     ],
+     [
+      "layers-2",
+      "shadow",
+      0
+     ],
+     [
+      "tree-pine",
+      "small tree",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.72,
+      0.5,
+      300,
+      0
+     ]
+    ],
+    "t": "space",
+    "tx": 0.09,
+    "al": "left",
+    "size": 190
+   },
+   {
+    "k": "type",
+    "t": "Zurich.|Basel.",
+    "hl": "zurich"
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.2,
+      0.28,
+      95,
+      0
+     ],
+     [
+      "square",
+      0.2,
+      0.52,
+      95,
+      1
+     ],
+     [
+      "square",
+      0.2,
+      0.76,
+      95,
+      1
+     ],
+     [
+      "square",
+      0.4,
+      0.28,
+      95,
+      1
+     ],
+     [
+      "square",
+      0.4,
+      0.52,
+      95,
+      1
+     ],
+     [
+      "square",
+      0.4,
+      0.76,
+      95,
+      1
+     ],
+     [
+      "square",
+      0.6000000000000001,
+      0.28,
+      95,
+      1
+     ],
+     [
+      "square",
+      0.6000000000000001,
+      0.52,
+      95,
+      1
+     ],
+     [
+      "square",
+      0.6000000000000001,
+      0.76,
+      95,
+      0
+     ],
+     [
+      "square",
+      0.8,
+      0.28,
+      95,
+      1
+     ],
+     [
+      "square",
+      0.8,
+      0.52,
+      95,
+      0
+     ],
+     [
+      "square",
+      0.8,
+      0.76,
+      95,
+      1
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "One face.|Two sizes.",
+    "hl": "two"
+   },
+   {
+    "k": "type",
+    "t": "Cold?",
+    "hl": "cold",
+    "size": 400
+   },
+   {
+    "k": "clock",
+    "a": 120,
+    "b": 0,
+    "f": "hm",
+    "lab": "platform 9"
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.72,
+      0.5,
+      310,
+      0
+     ]
+    ],
+    "t": "Didn't notice",
+    "tx": 0.09,
+    "al": "left",
+    "size": 170,
+    "tw": 800
+   },
+   {
+    "k": "type",
+    "t": "Already|gone",
+    "hl": "gone"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "sign",
+    "hit"
+   ],
+   [
+    1,
+    "need",
+    "hit"
+   ],
+   [
+    2,
+    "beautiful",
+    "hit"
+   ],
+   [
+    4,
+    "word",
+    "pop"
+   ],
+   [
+    5,
+    "fifties",
+    "hit"
+   ],
+   [
+    7,
+    "sizes",
+    "hit"
+   ],
+   [
+    8,
+    "called",
+    "hit"
+   ],
+   [
+    10,
+    "design",
+    "pop"
+   ],
+   [
+    11,
+    "already",
+    "hit"
+   ]
+  ]
+ },
+ "x-cyberpunk-glitch": {
+  "css": [
+   "Big Shoulders Display:wght@900",
+   "Share Tech Mono"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Big Shoulders Display",
+   "w": 900,
+   "f2": "Share Tech Mono",
+   "w2": 400,
+   "up": 1,
+   "bg": [
+    "spot",
+    "circuit"
+   ],
+   "bgc": [
+    "#2a0d10",
+    "#060304"
+   ],
+   "gl": "rgba(255,50,40,.12)",
+   "bgk": "#060304",
+   "ink": "#f3e9e6",
+   "ac": [
+    "#ff2e2e",
+    "#ffb000",
+    "#7a1010"
+   ],
+   "trans": "cut",
+   "hit": 1,
+   "fin": [
+    "glitch",
+    "scan",
+    "vig"
+   ],
+   "dr": [
+    "hud"
+   ],
+   "hud": "GRID-7",
+   "hudc": "#ff2e2e",
+   "pan": "rgba(255,46,46,.10)",
+   "ps": "#ff2e2e",
+   "r": 0,
+   "lw": 8,
+   "tbg": "#0a0405",
+   "tc": "#ffb000",
+   "tc3": "#ff8a7a"
+  },
+  "lines": [
+   "Three seventeen in the morning. The city goes dark, one block at a time.",
+   "It isn't a storm. It isn't an attack. It's arithmetic.",
+   "A power grid has one rule. What you make must equal what you use. Every second.",
+   "The heartbeat's fifty. If you use too much, it slows down.",
+   "Forty-nine point eight. Fine. Forty-nine point five. Not fine.",
+   "A machine at a power station feels it, and saves itself. It lets go.",
+   "Now there's even less power. So the heartbeat drops, again.",
+   "The next one lets go. And the next.",
+   "To save the rest, the grid cuts off a district. On purpose. It's yours.",
+   "Then, somebody has to start it all again. With no power.",
+   "They use a dam. Water doesn't need electricity to fall.",
+   "Five forty. Your fridge coughs. You never knew."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "03:17",
+    "hl": "03:17",
+    "size": 460
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "cloud-lightning",
+      "storm",
+      0
+     ],
+     [
+      "bug",
+      "attack",
+      0
+     ],
+     [
+      "calculator",
+      "arithmetic",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "vs",
+    "a": [
+     "factory",
+     "made"
+    ],
+    "b": [
+     "lamp",
+     "used"
+    ],
+    "lab": "="
+   },
+   {
+    "k": "wave",
+    "w": [
+     [
+      1,
+      7,
+      1.3
+     ]
+    ],
+    "lab": "50 Hz"
+   },
+   {
+    "k": "line",
+    "h": "Heartbeat",
+    "d": [
+     50,
+     49.9,
+     49.8,
+     49.5,
+     49.1,
+     48.8
+    ],
+    "dec": 1,
+    "min": 48,
+    "max": 50.3,
+    "suf": " Hz"
+   },
+   {
+    "k": "icon",
+    "i": "unplug",
+    "lab": "unit 4: offline"
+   },
+   {
+    "k": "flow",
+    "loop": 1,
+    "n": [
+     [
+      "trending-down",
+      "slower"
+     ],
+     [
+      "unplug",
+      "one lets go"
+     ],
+     [
+      "battery-low",
+      "less power"
+     ]
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "factory",
+    "n": 24,
+    "m": 17,
+    "c": 8,
+    "lab": "17 of 24 lost"
+   },
+   {
+    "k": "type",
+    "t": "Sorry",
+    "hl": "sorry",
+    "size": 420
+   },
+   {
+    "k": "term",
+    "f": "black start",
+    "d": [
+     "> diesel generator: ok",
+     "> dam 2: opening",
+     "> line 11: live",
+     "> district 7: wait"
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "dam",
+    "lab": "falling water"
+   },
+   {
+    "k": "type",
+    "t": "05:40",
+    "hl": "05:40",
+    "size": 460
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "seventeen",
+    "hit"
+   ],
+   [
+    1,
+    "attack",
+    "pop"
+   ],
+   [
+    2,
+    "grid",
+    "hit"
+   ],
+   [
+    4,
+    "eight",
+    "riser"
+   ],
+   [
+    5,
+    "power",
+    "pop"
+   ],
+   [
+    7,
+    "lets",
+    "tick"
+   ],
+   [
+    8,
+    "rest",
+    "hit"
+   ],
+   [
+    10,
+    "water",
+    "pop"
+   ],
+   [
+    11,
+    "forty",
+    "hit"
+   ]
+  ]
+ },
+ "x-liquid-glass-manifesto": {
+  "css": [
+   "Instrument Serif"
+  ],
+  "mood": "calm",
+  "speed": 0.92,
+  "gap": 0.9,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Instrument Serif",
+   "w": 400,
+   "bg": "aurora",
+   "bgc": [
+    "#efeaf6",
+    "#ffb7a5",
+    "#a9c7ff",
+    "#f7dfa0"
+   ],
+   "bgk": "#efeaf6",
+   "ink": "#2d2540",
+   "ac": [
+    "#7a5cff",
+    "#ff7d66",
+    "#3a9bdc"
+   ],
+   "trans": "fade",
+   "td": 1.2,
+   "in": "rise",
+   "pan": "rgba(255,255,255,.55)",
+   "ps": "rgba(255,255,255,.9)",
+   "r": 200,
+   "lw": 4,
+   "trail": 1
+  },
+  "lines": [
+   "We'd like to make fewer things.",
+   "Not better versions of the same thing, each September.",
+   "One lamp. It should outlive the table that it's standing on.",
+   "When it breaks, there'll be four screws. Not glue.",
+   "And a drawing, inside the base, for somebody that we'll never meet.",
+   "It'll have one switch. You'll find it in the dark.",
+   "The light should be the colour of late afternoon.",
+   "It won't know your name. It won't ask for your email.",
+   "Some people will say, it's only a lamp.",
+   "Yes. That was the hard part.",
+   "Leave it to somebody."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "Fewer|things",
+    "hl": "fewer"
+   },
+   {
+    "k": "crowd",
+    "i": "circle",
+    "n": 36,
+    "m": 1,
+    "c": 12
+   },
+   {
+    "k": "icon",
+    "i": "lamp",
+    "lab": "one lamp"
+   },
+   {
+    "k": "crowd",
+    "i": "bolt",
+    "n": 4,
+    "m": 4,
+    "c": 4,
+    "lab": "four screws"
+   },
+   {
+    "k": "icon",
+    "i": "drafting-compass",
+    "lab": "for a stranger"
+   },
+   {
+    "k": "morph",
+    "s": [
+     "circle",
+     "square",
+     "circle"
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.5,
+      0.5,
+      330,
+      1
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "It won't ask",
+    "hl": "won't"
+   },
+   {
+    "k": "type",
+    "t": "Only|a lamp",
+    "hl": "lamp"
+   },
+   {
+    "k": "type",
+    "t": "Yes.",
+    "hl": "yes",
+    "size": 420
+   },
+   {
+    "k": "morph",
+    "s": [
+     "drop",
+     "heart",
+     "circle"
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "make",
+    "hit"
+   ],
+   [
+    1,
+    "versions",
+    "tick"
+   ],
+   [
+    2,
+    "should",
+    "pop"
+   ],
+   [
+    4,
+    "inside",
+    "pop"
+   ],
+   [
+    5,
+    "switch",
+    "whoosh.short"
+   ],
+   [
+    7,
+    "your",
+    "hit"
+   ],
+   [
+    8,
+    "people",
+    "hit"
+   ],
+   [
+    10,
+    "somebody",
+    "whoosh.short"
+   ]
+  ]
+ },
+ "l-ascii-crt": {
+  "css": [
+   "Share Tech Mono"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Share Tech Mono",
+   "w": 400,
+   "up": 1,
+   "bgk": "#020602",
+   "ink": "#c8ffd0",
+   "ac": [
+    "#ffffff",
+    "#7dffa0",
+    "#ffe28a"
+   ],
+   "lw": 26,
+   "ilw": 2.6,
+   "trans": "blocks",
+   "blk": "#1d6b36",
+   "td": 0.5,
+   "fin": [
+    "ascii",
+    "crt"
+   ],
+   "pan": "rgba(200,255,210,.14)",
+   "ps": "#c8ffd0",
+   "r": 0,
+   "mono": "#7dffa8",
+   "sub": 1,
+   "subc": "#7dffa0",
+   "box": {
+    "y1": 860
+   }
+  },
+  "lines": [
+   "In the beginning, there was no screen. There was a printer.",
+   "You typed a question, and it answered, on paper. Very loudly.",
+   "People wanted pictures. The printer only had letters.",
+   "So they found out that a hash is dark, and a dot is light.",
+   "Put enough of them in rows, and stand far away.",
+   "Somebody made a cat.",
+   "Somebody always makes a cat.",
+   "In nineteen sixty-six, two engineers printed a picture like this, four metres wide, and hung it on their boss's wall.",
+   "He wasn't happy. It ended up in a museum show.",
+   "Now we've got millions of colours, and this still works.",
+   "Your eye does the last bit. It always did."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "printer"
+   },
+   {
+    "k": "icon",
+    "i": "message-square-more"
+   },
+   {
+    "k": "type",
+    "t": "A B C",
+    "size": 420
+   },
+   {
+    "k": "type",
+    "t": "# .",
+    "size": 520
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.5,
+      0.46,
+      330,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "cat",
+    "size": 640
+   },
+   {
+    "k": "crowd",
+    "i": "cat",
+    "n": 6,
+    "m": 6,
+    "c": 3
+   },
+   {
+    "k": "icon",
+    "i": "image",
+    "size": 600
+   },
+   {
+    "k": "icon",
+    "i": "landmark",
+    "size": 560
+   },
+   {
+    "k": "icon",
+    "i": "rocket",
+    "size": 620
+   },
+   {
+    "k": "icon",
+    "i": "eye",
+    "size": 640
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "there",
+    "pop"
+   ],
+   [
+    1,
+    "question",
+    "pop"
+   ],
+   [
+    2,
+    "wanted",
+    "hit"
+   ],
+   [
+    4,
+    "them",
+    "pop"
+   ],
+   [
+    5,
+    "made",
+    "pop"
+   ],
+   [
+    7,
+    "engineers",
+    "pop"
+   ],
+   [
+    8,
+    "ended",
+    "pop"
+   ],
+   [
+    10,
+    "does",
+    "pop"
+   ]
+  ]
+ },
+ "l-assembly-line-diagram": {
+  "css": [
+   "Chewy",
+   "Nunito:wght@800"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Chewy",
+   "w": 400,
+   "f2": "Nunito",
+   "w2": 800,
+   "bg": "dots",
+   "bgk": "#ffe9c9",
+   "gl": "rgba(120,60,0,.1)",
+   "ink": "#3d2314",
+   "ac": [
+    "#f0603a",
+    "#3aa6a0",
+    "#f7b733",
+    "#7a62c9"
+   ],
+   "pan": "#fff",
+   "ps": "#3d2314",
+   "r": 26,
+   "ph": "rgba(61,35,20,.25)",
+   "trans": "push",
+   "td": 0.5,
+   "lw": 10
+  },
+  "lines": [
+   "Welcome to the pencil factory. Please don't touch anything.",
+   "Station one. Wood arrives, in flat pieces, about as thick as half a pencil.",
+   "Station two. A machine cuts little beds in it. Eight in a row.",
+   "Station three. The black part goes in. It isn't lead. It never was.",
+   "It's graphite and clay, baked, like very thin biscuits.",
+   "More clay makes it hard. More graphite makes it dark.",
+   "Station four. Another piece of wood goes on top. It's a sandwich.",
+   "Squeeze, and wait for the glue.",
+   "Station five. Cut the sandwich, and suddenly, there are eight pencils.",
+   "Then there's paint. Not one coat. Often, five or more.",
+   "Last station. A metal ring, and a rubber.",
+   "All of that, so you can lose it by Tuesday."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "factory",
+    "lab": "The Pencil Factory"
+   },
+   {
+    "k": "flow",
+    "h": "Station 1",
+    "n": [
+     [
+      "trees",
+      "wood"
+     ],
+     [
+      "scissors",
+      "cut"
+     ],
+     [
+      "rectangle-horizontal",
+      "slats"
+     ]
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "minus",
+    "n": 8,
+    "m": 8,
+    "c": 8,
+    "lab": "8 little beds"
+   },
+   {
+    "k": "type",
+    "t": "Not lead!",
+    "hl": "lead"
+   },
+   {
+    "k": "flow",
+    "h": "The black part",
+    "n": [
+     [
+      "gem",
+      "graphite"
+     ],
+     [
+      "mountain",
+      "clay"
+     ],
+     [
+      "flame",
+      "bake"
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "h": "Graphite in it (rough)",
+    "d": [
+     [
+      "H",
+      55
+     ],
+     [
+      "HB",
+      68
+     ],
+     [
+      "B",
+      74
+     ],
+     [
+      "6B",
+      84
+     ]
+    ],
+    "suf": "%"
+   },
+   {
+    "k": "stack",
+    "d": [
+     [
+      "wood",
+      "rectangle-horizontal"
+     ],
+     [
+      "graphite",
+      "minus"
+     ],
+     [
+      "wood again",
+      "rectangle-horizontal"
+     ]
+    ]
+   },
+   {
+    "k": "clock",
+    "a": 60,
+    "b": 0,
+    "lab": "squeeze"
+   },
+   {
+    "k": "crowd",
+    "i": "pencil",
+    "n": 8,
+    "m": 8,
+    "c": 8,
+    "lab": "8 pencils"
+   },
+   {
+    "k": "num",
+    "b": 5,
+    "suf": "+",
+    "lab": "coats of paint"
+   },
+   {
+    "k": "flow",
+    "h": "Station 6",
+    "n": [
+     [
+      "pencil",
+      "pencil"
+     ],
+     [
+      "circle",
+      "ring"
+     ],
+     [
+      "eraser",
+      "rubber"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "circle-question-mark",
+    "lab": "where's my pencil?"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "pencil",
+    "pop"
+   ],
+   [
+    1,
+    "wood",
+    "pop"
+   ],
+   [
+    2,
+    "machine",
+    "tick"
+   ],
+   [
+    4,
+    "clay",
+    "pop"
+   ],
+   [
+    5,
+    "clay",
+    "tick"
+   ],
+   [
+    7,
+    "wait",
+    "tick"
+   ],
+   [
+    8,
+    "five",
+    "tick"
+   ],
+   [
+    10,
+    "station",
+    "pop"
+   ],
+   [
+    11,
+    "lose",
+    "pop"
+   ]
+  ]
+ },
+ "l-bauhaus-shapes": {
+  "css": [
+   "Josefin Sans:wght@700"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.7,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Josefin Sans",
+   "bgk": "#efe6d2",
+   "ink": "#16181d",
+   "ac": [
+    "#1f4ea3",
+    "#f2b705",
+    "#d63a2b",
+    "#16181d"
+   ],
+   "trans": "flip",
+   "td": 0.5,
+   "lw": 10,
+   "trail": 1,
+   "r": 0
+  },
+  "lines": [
+   "There was a circle, who lived at the top of a slope.",
+   "She was very good at one thing.",
+   "Down she went.",
+   "At the bottom, there was a square. He'd never moved in his life.",
+   "Doesn't it get boring? she said. Doesn't it make you sick? said he.",
+   "She couldn't stay. Whenever she stopped, she rolled.",
+   "So the square leaned. Only a little. It was the first time.",
+   "And she rested against him.",
+   "A triangle came past, and said, you two look like a house.",
+   "Nobody had thought of that.",
+   "From a long way off, it had a window, and a light on.",
+   "It was only three shapes. But you saw a house, didn't you?"
+  ],
+  "scenes": [
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "tri",
+      0.42,
+      0.62,
+      330,
+      1
+     ],
+     [
+      "circle",
+      0.4,
+      0.2,
+      90,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.5,
+      0.5,
+      260,
+      0
+     ]
+    ],
+    "spin": 1
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "tri",
+      0.3,
+      0.62,
+      330,
+      1
+     ],
+     [
+      "circle",
+      0.72,
+      0.76,
+      90,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.6,
+      0.62,
+      200,
+      2
+     ],
+     [
+      "circle",
+      0.3,
+      0.74,
+      90,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.32,
+      0.5,
+      190,
+      0
+     ],
+     [
+      "square",
+      0.68,
+      0.5,
+      190,
+      2
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "spin": 1,
+    "s": [
+     [
+      "circle",
+      0.2,
+      0.6,
+      120,
+      0
+     ],
+     [
+      "circle",
+      0.42,
+      0.62,
+      120,
+      0
+     ],
+     [
+      "circle",
+      0.64,
+      0.64,
+      120,
+      0
+     ],
+     [
+      "circle",
+      0.86,
+      0.66,
+      120,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.5,
+      0.5,
+      230,
+      2,
+      0.35
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.6,
+      0.56,
+      220,
+      2,
+      0.2
+     ],
+     [
+      "circle",
+      0.4,
+      0.62,
+      130,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.5,
+      0.66,
+      200,
+      2
+     ],
+     [
+      "tri",
+      0.5,
+      0.3,
+      220,
+      1
+     ],
+     [
+      "circle",
+      0.5,
+      0.68,
+      70,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "morph",
+    "s": [
+     "circle",
+     "square",
+     "tri",
+     "circle"
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.5,
+      0.62,
+      150,
+      3
+     ],
+     [
+      "tri",
+      0.5,
+      0.36,
+      170,
+      3
+     ],
+     [
+      "circle",
+      0.5,
+      0.62,
+      46,
+      1
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.24,
+      0.5,
+      150,
+      0
+     ],
+     [
+      "square",
+      0.5,
+      0.5,
+      140,
+      2
+     ],
+     [
+      "tri",
+      0.76,
+      0.52,
+      170,
+      1
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "circle",
+    "pop"
+   ],
+   [
+    1,
+    "good",
+    "pop"
+   ],
+   [
+    2,
+    "went",
+    "pop"
+   ],
+   [
+    4,
+    "said",
+    "pop"
+   ],
+   [
+    5,
+    "whenever",
+    "pop"
+   ],
+   [
+    7,
+    "against",
+    "pop"
+   ],
+   [
+    8,
+    "came",
+    "pop"
+   ],
+   [
+    10,
+    "long",
+    "pop"
+   ],
+   [
+    11,
+    "three",
+    "pop"
+   ]
+  ]
+ },
+ "l-blueprint": {
+  "css": [
+   "Special Gothic Expanded One",
+   "Share Tech Mono"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Special Gothic Expanded One",
+   "w": 400,
+   "f2": "Share Tech Mono",
+   "w2": 400,
+   "up": 1,
+   "bg": "blue",
+   "bgk": "#123f7a",
+   "gl": "rgba(255,255,255,.09)",
+   "ink": "#eaf3ff",
+   "ac": [
+    "#ffffff",
+    "#ffd166",
+    "#9fd0ff"
+   ],
+   "on": "#123f7a",
+   "wall": "#eaf3ff",
+   "trans": "fade",
+   "td": 0.5,
+   "lw": 5,
+   "fill": "rgba(255,255,255,.08)",
+   "pan": "rgba(255,255,255,.05)",
+   "ps": "#eaf3ff",
+   "r": 0,
+   "block": "DOOR HINGE  NO. 4",
+   "dash": null
+  },
+  "lines": [
+   "Sheet one. An ordinary door.",
+   "It weighs about twenty-five kilos. And it hangs in the air, all day.",
+   "What holds it? Three small hinges, and a few screws.",
+   "The door wants to fall. But it can't, so it tries to turn.",
+   "So the top hinge is being pulled out of the wall.",
+   "And the bottom one's being pushed in.",
+   "The further apart they are, the smaller those forces get.",
+   "That's why they're near the top, and the bottom, and not in the middle.",
+   "Then why's there a third one? It stops the wood from bending.",
+   "A careful carpenter puts it higher than the middle, to help the one that's pulling.",
+   "If your door's scratching the floor, don't cut the door.",
+   "Tighten the top screw. It's been holding on for years."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "door-closed",
+    "lab": "2000 x 900 mm"
+   },
+   {
+    "k": "num",
+    "b": 25,
+    "suf": " kg",
+    "lab": "hanging"
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.36,
+       0.2
+      ],
+      [
+       0.62,
+       0.2
+      ],
+      [
+       0.62,
+       0.84
+      ],
+      [
+       0.36,
+       0.84
+      ],
+      [
+       0.36,
+       0.2
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.24,
+      0.28,
+      0.35,
+      0.28,
+      0,
+      1
+     ],
+     [
+      0.24,
+      0.44,
+      0.35,
+      0.44,
+      0,
+      1
+     ],
+     [
+      0.24,
+      0.76,
+      0.35,
+      0.76,
+      0,
+      1
+     ]
+    ],
+    "t": [
+     [
+      0.18,
+      0.29,
+      "H1"
+     ],
+     [
+      0.18,
+      0.45,
+      "H2"
+     ],
+     [
+      0.18,
+      0.77,
+      "H3"
+     ]
+    ]
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.36,
+       0.2
+      ],
+      [
+       0.62,
+       0.2
+      ],
+      [
+       0.62,
+       0.84
+      ],
+      [
+       0.36,
+       0.84
+      ],
+      [
+       0.36,
+       0.2
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.49,
+      0.4,
+      0.49,
+      0.7,
+      0,
+      1
+     ],
+     [
+      0.6,
+      0.12,
+      0.7,
+      0.3,
+      -0.3,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.36,
+       0.2
+      ],
+      [
+       0.36,
+       0.84
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.38,
+      0.28,
+      0.56,
+      0.28,
+      0,
+      1
+     ]
+    ],
+    "t": [
+     [
+      0.6,
+      0.24,
+      "pull"
+     ]
+    ]
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.36,
+       0.2
+      ],
+      [
+       0.36,
+       0.84
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.38,
+      0.28,
+      0.56,
+      0.28,
+      0,
+      1
+     ],
+     [
+      0.56,
+      0.76,
+      0.38,
+      0.76,
+      0,
+      2
+     ]
+    ],
+    "t": [
+     [
+      0.6,
+      0.24,
+      "pull"
+     ],
+     [
+      0.62,
+      0.72,
+      "push"
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "h": "Pull on the top hinge",
+    "d": [
+     [
+      "0.5 m apart",
+      225
+     ],
+     [
+      "1 m",
+      112
+     ],
+     [
+      "1.5 m",
+      75
+     ]
+    ],
+    "suf": " N"
+   },
+   {
+    "k": "type",
+    "t": "Far apart",
+    "hl": "apart"
+   },
+   {
+    "k": "icon",
+    "i": "spline",
+    "lab": "H2: keeps it straight"
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.36,
+       0.2
+      ],
+      [
+       0.62,
+       0.2
+      ],
+      [
+       0.62,
+       0.84
+      ],
+      [
+       0.36,
+       0.84
+      ],
+      [
+       0.36,
+       0.2
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.24,
+      0.28,
+      0.35,
+      0.28,
+      0,
+      1
+     ],
+     [
+      0.24,
+      0.4,
+      0.35,
+      0.4,
+      0,
+      1
+     ],
+     [
+      0.24,
+      0.76,
+      0.35,
+      0.76,
+      0,
+      1
+     ]
+    ],
+    "t": [
+     [
+      0.15,
+      0.41,
+      "higher"
+     ]
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "scissors",
+      "cut the door",
+      0
+     ],
+     [
+      "wrench",
+      "tighten H1",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "bolt",
+    "lab": "thank you, H1"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "ordinary",
+    "pop"
+   ],
+   [
+    1,
+    "about",
+    "coin"
+   ],
+   [
+    2,
+    "holds",
+    "whoosh.short"
+   ],
+   [
+    4,
+    "being",
+    "whoosh.short"
+   ],
+   [
+    5,
+    "being",
+    "whoosh.short"
+   ],
+   [
+    7,
+    "bottom",
+    "hit"
+   ],
+   [
+    8,
+    "there",
+    "pop"
+   ],
+   [
+    10,
+    "scratching",
+    "pop"
+   ],
+   [
+    11,
+    "screw",
+    "pop"
+   ]
+  ]
+ },
+ "l-briefing-board": {
+  "css": [
+   "Gloria Hallelujah"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Gloria Hallelujah",
+   "w": 400,
+   "sty": "hand",
+   "boil": 0,
+   "j": 3,
+   "bgk": "#f7f8f6",
+   "ink": "#1f2937",
+   "ac": [
+    "#d9372c",
+    "#1f6fd6",
+    "#22935b",
+    "#8b5cf6"
+   ],
+   "pan": "#fff3a8",
+   "ph": "rgba(0,0,0,.14)",
+   "r": 2,
+   "trans": "erase",
+   "td": 0.7,
+   "lw": 7,
+   "skin": "#f7f8f6",
+   "dr": [
+    "tape"
+   ]
+  },
+  "lines": [
+   "Right. We need to get a hundred lunches up to the sixth floor, and the lift's broken.",
+   "What have we got? Four ideas. Let's put them all up.",
+   "One. Carry them. Ten each, ten trips.",
+   "That's sixty floors of stairs. For Ramesh.",
+   "Two. A rope, and a basket, out of the window. I like it. The police might not.",
+   "Three. A chain. One person on every landing. Nobody climbs more than one floor.",
+   "Four. Everyone comes down. No lunches move at all.",
+   "So, score them. Time, risk, and will people hate us?",
+   "Three and four are both fine. Which one's easy to undo, if it goes wrong?",
+   "Four. We can still do three, if it rains.",
+   "That took five minutes. Without the board, it'd be an hour, and a fight.",
+   "And nobody would've drawn the basket."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "100 lunches|floor 6",
+    "hl": "100"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "footprints",
+      "carry them"
+     ],
+     [
+      "cable",
+      "a rope and a basket"
+     ],
+     [
+      "users",
+      "a chain of people"
+     ],
+     [
+      "pizza",
+      "eat downstairs"
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "d": [
+     [
+      "trips",
+      10
+     ],
+     [
+      "floors",
+      60
+     ]
+    ],
+    "h": "1: carry"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "sad",
+      "No."
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "shopping-basket",
+    "lab": "2: brave"
+   },
+   {
+    "k": "stick",
+    "z": 0.85,
+    "p": [
+     [
+      0.14,
+      "hold"
+     ],
+     [
+      0.3,
+      "hold"
+     ],
+     [
+      0.46,
+      "hold"
+     ],
+     [
+      0.62,
+      "hold"
+     ],
+     [
+      0.78,
+      "hold"
+     ]
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "users",
+      "people"
+     ],
+     [
+      "arrow-down",
+      "stairs"
+     ],
+     [
+      "utensils",
+      "lunch"
+     ]
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "footprints",
+      "1: slow, safe, sad",
+      0
+     ],
+     [
+      "cable",
+      "2: fast, risky",
+      0
+     ],
+     [
+      "users",
+      "3: fast, safe",
+      1
+     ],
+     [
+      "pizza",
+      "4: free, crowded",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Easy to|undo?",
+    "hl": "undo"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "pizza",
+     "plan A",
+     "4"
+    ],
+    "b": [
+     "users",
+     "plan B",
+     "3"
+    ],
+    "lab": ">"
+   },
+   {
+    "k": "clock",
+    "a": 5,
+    "b": 0,
+    "lab": "minutes"
+   },
+   {
+    "k": "icon",
+    "i": "shopping-basket",
+    "lab": "miss you"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "need",
+    "hit"
+   ],
+   [
+    1,
+    "have",
+    "pop"
+   ],
+   [
+    2,
+    "them",
+    "tick"
+   ],
+   [
+    4,
+    "basket",
+    "pop"
+   ],
+   [
+    5,
+    "chain",
+    "pop"
+   ],
+   [
+    7,
+    "them",
+    "pop"
+   ],
+   [
+    8,
+    "four",
+    "hit"
+   ],
+   [
+    10,
+    "took",
+    "tick"
+   ],
+   [
+    11,
+    "drawn",
+    "pop"
+   ]
+  ]
+ },
+ "l-caption-news": {
+  "css": [
+   "Archivo Narrow:wght@700"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Archivo Narrow",
+   "bgk": "#111",
+   "ink": "#fff",
+   "ac": [
+    "#ffe600",
+    "#ff4b3e",
+    "#ffffff"
+   ],
+   "tint": "rgba(0,0,0,.38)",
+   "tag": "#ffe600",
+   "tagc": "#111",
+   "r": 0,
+   "trans": "push",
+   "td": 0.35,
+   "lw": 8,
+   "sub": 1,
+   "subc": "#ffe600",
+   "subo": "#000",
+   "subs": 54,
+   "box": {
+    "y1": 860
+   }
+  },
+  "lines": [
+   "A street in Bengaluru turned off its lights, and got a surprise.",
+   "There are sixty lamps on this road. They used to burn all night.",
+   "Residents asked for something simple. A light that waits for you.",
+   "Now they stay at a fifth of their brightness, until someone walks past.",
+   "In our example, the bill drops by more than half.",
+   "But that wasn't the surprise.",
+   "In the second week, people began to see fireflies.",
+   "They'd always been there. The lamps were too bright.",
+   "Children are now allowed up late, on Fridays.",
+   "Not everybody's happy. Some feel less safe, and they've asked for two lamps back.",
+   "They got them. That's how it should work.",
+   "This story's invented. Fireflies really do need the dark."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "Lights off",
+    "hl": "off",
+    "p": 1,
+    "pic": 1
+   },
+   {
+    "k": "num",
+    "b": 60,
+    "lab": "lamps",
+    "p": 2,
+    "pic": 1
+   },
+   {
+    "k": "icon",
+    "i": "footprints",
+    "lab": "it waits",
+    "p": 3,
+    "pic": 1
+   },
+   {
+    "k": "ring",
+    "p": 0.2,
+    "lab": "until you come"
+   },
+   {
+    "k": "bars",
+    "d": [
+     [
+      "before",
+      100
+     ],
+     [
+      "after",
+      44
+     ]
+    ],
+    "suf": "%",
+    "hl": 1,
+    "p": 5,
+    "pic": 1
+   },
+   {
+    "k": "type",
+    "t": "Not that.",
+    "hl": "not",
+    "p": 6,
+    "pic": 1
+   },
+   {
+    "k": "pic",
+    "p": 7
+   },
+   {
+    "k": "vs",
+    "a": [
+     "lamp",
+     "before",
+     "0 seen"
+    ],
+    "b": [
+     "sparkles",
+     "after",
+     "dozens"
+    ],
+    "p": 8,
+    "pic": 1
+   },
+   {
+    "k": "pic",
+    "p": 9
+   },
+   {
+    "k": "num",
+    "b": 2,
+    "lab": "lamps back on",
+    "p": 10,
+    "pic": 1
+   },
+   {
+    "k": "icon",
+    "i": "handshake",
+    "lab": "agreed",
+    "p": 11,
+    "pic": 1
+   },
+   {
+    "k": "type",
+    "t": "Look up,|lights off",
+    "hl": "off",
+    "p": 12,
+    "pic": 1
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "bengaluru",
+    "hit"
+   ],
+   [
+    1,
+    "sixty",
+    "coin"
+   ],
+   [
+    2,
+    "asked",
+    "pop"
+   ],
+   [
+    4,
+    "bill",
+    "tick"
+   ],
+   [
+    5,
+    "surprise",
+    "hit"
+   ],
+   [
+    7,
+    "been",
+    "hit"
+   ],
+   [
+    8,
+    "allowed",
+    "swell"
+   ],
+   [
+    10,
+    "them",
+    "pop"
+   ],
+   [
+    11,
+    "invented",
+    "hit"
+   ]
+  ],
+  "pics": [
+   "an Indian residential street at night with orange street lamps, wet road",
+   "a row of street lamps at night in an Indian city, looking up",
+   "an empty dark lane with one lamp on in the distance",
+   "a dim quiet residential lane at night, trees",
+   "a dark blurred street background at night",
+   "a dark tree canopy at night",
+   "many small glowing fireflies among trees beside a dark lane at night",
+   "dark green leaves at night, out of focus",
+   "Indian children with parents standing in a dark garden looking at fireflies, seen from behind",
+   "one bright street lamp at a corner at night",
+   "a quiet lane with warm house windows at night",
+   "a starry sky over dark trees"
+  ],
+  "art": "realistic night news photograph, no text, no letters, no watermark"
+ },
+ "l-chalkboard": {
+  "css": [
+   "Cabin Sketch:wght@700"
+  ],
+  "mood": "warm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Cabin Sketch",
+   "sty": "chalk",
+   "boil": 0,
+   "bg": "chalk",
+   "bgk": "#274b3c",
+   "ink": "#f4f3ea",
+   "ac": [
+    "#ffd98a",
+    "#ff9f9f",
+    "#9fd8ff"
+   ],
+   "on": "#274b3c",
+   "pan": null,
+   "ps": "#f4f3ea",
+   "fill": "rgba(0,0,0,0)",
+   "trans": "erase",
+   "td": 0.8,
+   "lw": 7,
+   "skin": "#274b3c",
+   "eye": "#f4f3ea",
+   "bub": "#274b3c",
+   "bubc": "#f4f3ea",
+   "wall": "#f4f3ea",
+   "tbg": "#1f3f31",
+   "tc": "#f4f3ea"
+  },
+  "lines": [
+   "Good morning. Today, a trick, for multiplying by eleven.",
+   "Take twenty-three.",
+   "Pull the two and the three apart, and leave a gap.",
+   "Now add them. Two and three is five. Put it in the gap.",
+   "Two hundred and fifty-three. That's the answer. You can check.",
+   "Try it. Forty-two. I'll wait.",
+   "Four, six, two. Yes, at the back. Well done.",
+   "But why? Eleven is ten and one.",
+   "So you write the number twice, with one of them pushed along.",
+   "In the middle, the two and the three meet. That's all it was.",
+   "What if the sum's more than nine? Carry the one, like always.",
+   "It isn't magic. But you may tell your brother that it is."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "× 11",
+    "hl": "11",
+    "size": 420
+   },
+   {
+    "k": "type",
+    "t": "23",
+    "size": 440
+   },
+   {
+    "k": "type",
+    "t": "2 _ 3",
+    "size": 400
+   },
+   {
+    "k": "type",
+    "t": "2 5 3",
+    "hl": "5",
+    "size": 400
+   },
+   {
+    "k": "type",
+    "t": "23 × 11|= 253",
+    "hl": "253"
+   },
+   {
+    "k": "clock",
+    "a": 3,
+    "b": 0,
+    "step": 1,
+    "lab": "42 × 11"
+   },
+   {
+    "k": "type",
+    "t": "4 6 2",
+    "hl": "6",
+    "size": 400
+   },
+   {
+    "k": "type",
+    "t": "11 = 10 + 1",
+    "hl": "1"
+   },
+   {
+    "k": "term",
+    "nobar": 1,
+    "size": 110,
+    "d": [
+     "$   2 3 0",
+     "$ +   2 3",
+     "$ -------",
+     "$   2 5 3"
+    ]
+   },
+   {
+    "k": "flow",
+    "still": 1,
+    "n": [
+     [
+      "dice-2",
+      "2"
+     ],
+     [
+      "plus",
+      "meet"
+     ],
+     [
+      "dice-3",
+      "3"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "78 × 11|= 858",
+    "hl": "858"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.35,
+      "cheer",
+      "MAGIC!"
+     ],
+     [
+      0.65,
+      "shrug",
+      "…"
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "morning",
+    "hit"
+   ],
+   [
+    1,
+    "take",
+    "hit"
+   ],
+   [
+    2,
+    "three",
+    "hit"
+   ],
+   [
+    4,
+    "answer",
+    "hit"
+   ],
+   [
+    5,
+    "wait",
+    "tick"
+   ],
+   [
+    7,
+    "eleven",
+    "hit"
+   ],
+   [
+    8,
+    "number",
+    "key"
+   ],
+   [
+    10,
+    "more",
+    "hit"
+   ],
+   [
+    11,
+    "tell",
+    "pop"
+   ]
+  ]
+ },
+ "l-circuit-board": {
+  "css": [
+   "Chakra Petch:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Chakra Petch",
+   "bg": "circuit",
+   "bgk": "#0b3d2a",
+   "gl": "rgba(210,255,190,.16)",
+   "ink": "#eafff0",
+   "ac": [
+    "#ffd24a",
+    "#ff7a59",
+    "#8cf5b0"
+   ],
+   "on": "#0b3d2a",
+   "sty": "glow",
+   "glow": 14,
+   "pan": "#08291d",
+   "ps": "#d9b45a",
+   "r": 8,
+   "trans": "fade",
+   "td": 0.5,
+   "lw": 6
+  },
+  "lines": [
+   "Press the doorbell. What happens, before the ding?",
+   "Under the button, there are two pieces of metal. They've been nearly touching, for years.",
+   "Your finger closes the gap. Now there's a road.",
+   "Nothing was travelling before. It isn't like water in a tap.",
+   "The push moves down the wire, at more than half of the speed of light.",
+   "But each electron walks. Slower than a snail.",
+   "They were already in the wire, all of them, waiting. So the ones at the end move at once.",
+   "The current reaches a coil, and the coil becomes a magnet.",
+   "It pulls a small hammer. Ding.",
+   "You let go. The road's gone. The hammer falls back. Dong.",
+   "That's it. Two notes. One road, open and shut.",
+   "And inside, somebody says, are you expecting anyone?"
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "bell",
+    "lab": "press"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "minus",
+     "metal"
+    ],
+    "b": [
+     "minus",
+     "metal"
+    ],
+    "lab": "gap"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "battery-full",
+      "battery"
+     ],
+     [
+      "pointer",
+      "your finger"
+     ],
+     [
+      "cable",
+      "a road"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "route-off",
+    "lab": "no road, no current"
+   },
+   {
+    "k": "num",
+    "b": 200000,
+    "suf": " km/s",
+    "lab": "the push, roughly"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "zap",
+     "the push",
+     "fast"
+    ],
+    "b": [
+     "snail",
+     "the electrons",
+     "slow"
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "circle-dot",
+    "n": 48,
+    "m": 48,
+    "c": 16,
+    "lab": "already there"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "zap",
+      "current"
+     ],
+     [
+      "magnet",
+      "coil"
+     ],
+     [
+      "hammer",
+      "tiny hammer"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Ding",
+    "hl": "ding",
+    "size": 460
+   },
+   {
+    "k": "type",
+    "t": "Dong",
+    "hl": "dong",
+    "size": 460
+   },
+   {
+    "k": "wave",
+    "w": [
+     [
+      1,
+      9,
+      2
+     ]
+    ],
+    "lab": "ding, dong"
+   },
+   {
+    "k": "icon",
+    "i": "door-open",
+    "lab": "no"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "doorbell",
+    "pop"
+   ],
+   [
+    1,
+    "button",
+    "hit"
+   ],
+   [
+    2,
+    "finger",
+    "pop"
+   ],
+   [
+    4,
+    "moves",
+    "coin"
+   ],
+   [
+    5,
+    "electron",
+    "hit"
+   ],
+   [
+    7,
+    "reaches",
+    "pop"
+   ],
+   [
+    8,
+    "small",
+    "hit"
+   ],
+   [
+    10,
+    "road",
+    "swell"
+   ],
+   [
+    11,
+    "somebody",
+    "pop"
+   ]
+  ]
+ }
+}

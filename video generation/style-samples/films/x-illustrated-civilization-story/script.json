@@ -1,0 +1,110 @@
+{
+ "css": [
+  "Alegreya:ital,wght@0,700;1,700",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.4,
+ "target": 55,
+ "art": "hand-drawn ink portrait and scene on pale cream paper, brown wash, ancient scholars, dry humour, history book illustration, no text, no letters, no watermark",
+ "look": {
+  "font": "Alegreya",
+  "w": 700,
+  "col": "#3a2412",
+  "sh": "rgba(250,240,220,.95)",
+  "sb": 22,
+  "title": "Who invented zero?",
+  "ts": 140,
+  "trans": "ink",
+  "td": 0.9,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.06,
+  "lab": "#4a3828",
+  "words": [
+   [
+    1,
+    "babylon",
+    "Babylon",
+    "b"
+   ],
+   [
+    2,
+    "maya",
+    "the Maya",
+    "b"
+   ],
+   [
+    5,
+    "628",
+    "628 CE",
+    "b"
+   ],
+   [
+    9,
+    "baghdad",
+    "Baghdad",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Who invented nothing?",
+  "In Babylon, writers left a gap in their numbers. Later, they put a small mark in it.",
+  "The Maya, far away, drew a shell. Nobody told anybody.",
+  "But these were empty chairs. They said, there's nothing here.",
+  "In India, somebody asked a stranger question. What if nothing is a number?",
+  "In 628, Brahmagupta wrote down rules for it.",
+  "Take a number from itself, and you get it. Add it to anything, and nothing happens.",
+  "Then he tried to divide by it, and got into trouble.",
+  "To be fair, so has everyone since.",
+  "The idea travelled with traders, to Baghdad, and then to Europe.",
+  "Some people in Europe didn't trust it. A number that can be made from air?",
+  "Now it's half of everything your phone knows."
+ ],
+ "pics": [
+  "an empty round clay bowl on a wooden table, ink drawing",
+  "a Babylonian scribe pressing marks into a clay tablet",
+  "a Maya scholar painting a shell symbol on a stone wall in the jungle",
+  "a row of wooden chairs, one of them empty, ink drawing",
+  "an ancient Indian scholar sitting under a tree thinking, palm leaf manuscripts",
+  "an ancient Indian mathematician writing with a stylus on a palm leaf",
+  "an ancient Indian teacher with students and small piles of pebbles",
+  "a confused ancient scholar surrounded by scattered palm leaves",
+  "a modern student with head on desk among papers, ink drawing",
+  "a camel caravan with books and scrolls crossing a desert toward a city with domes",
+  "medieval European merchants looking suspiciously at a round symbol on a table",
+  "a hand holding a modern phone drawn in brown ink"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "nothing",
+   "drop"
+  ],
+  [
+   4,
+   "nothing",
+   "tick"
+  ],
+  [
+   5,
+   "rules",
+   "marker"
+  ],
+  [
+   7,
+   "divide",
+   "hit"
+  ],
+  [
+   11,
+   "phone",
+   "pop"
+  ]
+ ]
+}

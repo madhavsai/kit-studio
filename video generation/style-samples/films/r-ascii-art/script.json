@@ -1,0 +1,198 @@
+{
+ "css": [
+  "Sixtyfour"
+ ],
+ "mood": "calm",
+ "speed": 0.94,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Sixtyfour",
+  "w": 400,
+  "f2": "Share Tech Mono",
+  "w2": 400,
+  "bgk": "#050308",
+  "ink": "#ffd9a0",
+  "ac": [
+   "#ff9a4d",
+   "#ffe08a",
+   "#7fb8ff"
+  ],
+  "fill": null,
+  "lw": 24,
+  "ilw": 2.4,
+  "trans": "fade",
+  "td": 0.6,
+  "fin": [
+   "ascii",
+   "scan"
+  ],
+  "sub": 1,
+  "subc": "#ffd9a0",
+  "box": {
+   "y1": 870
+  },
+  "tint": "rgba(0,0,0,0)"
+ },
+ "lines": [
+  "A candle, made of letters. Look closely. It's mostly the letter o.",
+  "It doesn't give any heat. But you leaned in a little.",
+  "Here's a face. There isn't one word in it.",
+  "Come closer, and it's gone. It's only punctuation.",
+  "Go back, and he's looking at you again.",
+  "A dark place gets nothing. A bright place gets an at sign.",
+  "That's the whole trick. Every picture's a list of how dark, how dark, how dark.",
+  "A hand.",
+  "A bird, for as long as the letters hold.",
+  "In the old days, people sent these to each other at night, one line at a time.",
+  "You had to wait for the bottom, to find out what it was.",
+  "Blow it out."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "p": 3
+  },
+  {
+   "k": "type",
+   "t": "@ % # :",
+   "hl": ""
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "bars",
+   "h": "Ink in each letter",
+   "d": [
+    [
+     "dot",
+     5
+    ],
+    [
+     "colon",
+     12
+    ],
+    [
+     "plus",
+     25
+    ],
+    [
+     "hash",
+     60
+    ],
+    [
+     "at",
+     85
+    ]
+   ],
+   "suf": "%"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "eye",
+     "look"
+    ],
+    [
+     "gauge",
+     "how dark?"
+    ],
+    [
+     "at-sign",
+     "a letter"
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "p": 9
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "made",
+   "swell"
+  ],
+  [
+   1,
+   "heat",
+   "swell"
+  ],
+  [
+   2,
+   "there",
+   "swell"
+  ],
+  [
+   4,
+   "looking",
+   "swell"
+  ],
+  [
+   5,
+   "place",
+   "tick"
+  ],
+  [
+   7,
+   "hand",
+   "swell"
+  ],
+  [
+   8,
+   "long",
+   "swell"
+  ],
+  [
+   10,
+   "bottom",
+   "swell"
+  ],
+  [
+   11,
+   "blow",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "a single burning candle in complete darkness, bright flame, high contrast",
+  "close-up of a bright candle flame on pure black, high contrast",
+  "strongly side-lit portrait of an old man on pure black background, high contrast",
+  "strongly lit portrait of an old man looking straight ahead, pure black background, high contrast",
+  "an open hand lit brightly against pure black, high contrast",
+  "a white dove with spread wings flying on pure black background, high contrast",
+  "a full bright moon on a pure black sky, high contrast",
+  "a bright white cat sitting on pure black background, high contrast",
+  "a thin wisp of white smoke rising from a candle wick on pure black, high contrast"
+ ],
+ "art": "very high contrast photograph, pure black background, no text, no letters, no watermark"
+}

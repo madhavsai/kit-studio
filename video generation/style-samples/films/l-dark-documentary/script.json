@@ -1,0 +1,117 @@
+{
+ "css": [
+  "Cormorant Garamond:wght@500",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.8,
+ "tail": 2.4,
+ "target": 55,
+ "art": "very dark underwater documentary photograph, faint light beam, deep black water, silt particles, barely visible ancient stone, minimal, cinematic, no text, no letters, no watermark",
+ "look": {
+  "font": "Cormorant Garamond",
+  "w": 500,
+  "col": "#cfe6e2",
+  "sb": 16,
+  "size": 72,
+  "title": "THE CITY UNDER THE LAKE",
+  "ts": 84,
+  "sp": 8,
+  "trans": "light",
+  "td": 1,
+  "fx": [
+   "dust",
+   "grain",
+   "vig"
+  ],
+  "gr": 0.12,
+  "vg": 0.7,
+  "words": [
+   [
+    5,
+    "wall",
+    "a wall",
+    "l"
+   ],
+   [
+    8,
+    "street",
+    "a street",
+    "l"
+   ],
+   [
+    10,
+    "valley",
+    "the valley, before",
+    "l"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   11,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "A farmer went fishing on the lake.",
+  "His net caught on something, and it didn't come free.",
+  "He pulled. It pulled back.",
+  "He thought it was a tree. The lake is full of drowned trees.",
+  "So a diver went down.",
+  "In the mud, there was a wall.",
+  "It was too straight for nature. It had a corner.",
+  "They switched on the sonar, and waited for the picture.",
+  "One line. Then another. Then a whole street.",
+  "Doorways. A well. Steps that go down, into the dark.",
+  "Once, this was a valley, with people in it. Then the water came.",
+  "This story is invented. Lakes that hide old streets are not."
+ ],
+ "pics": [
+  "a small wooden boat alone on a black lake at night, one lamp",
+  "a fishing net going down into dark green water",
+  "close-up of hands pulling a wet rope in the dark",
+  "a diver with a single torch descending into black water",
+  "a torch beam on a low ancient stone wall under water",
+  "the corner of an ancient stone building under dark water",
+  "a dim green sonar screen in a dark boat cabin, reflected on a face",
+  "an ancient submerged street between low stone walls, dark water",
+  "ancient stone steps under water leading down into blackness",
+  "a misty ancient village in a valley at dusk, faint lights",
+  "a still black lake at dawn with mountains and thin mist",
+  "dead drowned tree branches in dark green water"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "caught",
+   "tick"
+  ],
+  [
+   5,
+   "wall",
+   "hit"
+  ],
+  [
+   8,
+   "street",
+   "swell"
+  ],
+  [
+   10,
+   "water",
+   "drop"
+  ]
+ ]
+}

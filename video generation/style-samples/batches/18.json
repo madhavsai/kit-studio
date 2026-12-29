@@ -1,0 +1,6323 @@
+{
+ "l-isometric-picture-book": {
+  "css": [
+   "Andika:wght@700"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Andika",
+   "bgk": "#f3e3c3",
+   "ink": "#3b2c20",
+   "ac": [
+    "#d9573b",
+    "#2f7f79",
+    "#e8b23a"
+   ],
+   "tag": "#fffaf0",
+   "tagc": "#3b2c20",
+   "r": 30,
+   "trans": "fade",
+   "td": 0.8,
+   "lw": 6,
+   "ls": 46,
+   "lc": "#fffaf0"
+  },
+  "lines": [
+   "Here's a town square, at nine o'clock. Nobody's looking at the ground.",
+   "There's a coin by the fountain. One gold coin.",
+   "One person sees it. She stops.",
+   "When one person looks down, the person behind them looks down.",
+   "When five people look, everybody looks. They don't know at what.",
+   "A man at the back asks, who is it? Is he famous?",
+   "Somebody starts selling nuts.",
+   "By ten, there are two hundred people, and a band.",
+   "In the middle, there's no coin now. A pigeon took it at nine fifteen.",
+   "Nobody leaves. It's a very nice crowd.",
+   "They still meet there, every year. They call it Coin Day.",
+   "The woman in red never found out how much it was."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.62,
+      0.7,
+      0.35,
+      "the coin"
+     ]
+    ],
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "p": 5
+   },
+   {
+    "k": "pic",
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "p": 7
+   },
+   {
+    "k": "pic",
+    "p": 8
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.45,
+      0.7,
+      0.22,
+      "9:15"
+     ]
+    ],
+    "p": 9
+   },
+   {
+    "k": "pic",
+    "p": 10
+   },
+   {
+    "k": "pic",
+    "p": 11
+   },
+   {
+    "k": "pic",
+    "p": 12
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "square",
+    "swell"
+   ],
+   [
+    1,
+    "fountain",
+    "swell"
+   ],
+   [
+    2,
+    "sees",
+    "swell"
+   ],
+   [
+    4,
+    "five",
+    "swell"
+   ],
+   [
+    5,
+    "asks",
+    "swell"
+   ],
+   [
+    7,
+    "hundred",
+    "swell"
+   ],
+   [
+    8,
+    "coin",
+    "swell"
+   ],
+   [
+    10,
+    "still",
+    "swell"
+   ],
+   [
+    11,
+    "never",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "busy old town square with many tiny people, market stalls and a fountain",
+   "close view of a stone fountain edge with one shiny gold coin on the paving, tiny people walking past",
+   "a woman in a red coat standing still beside a fountain while a crowd walks around her",
+   "a red-coated woman looking at the ground and two people behind her looking at the ground too, crowd around",
+   "a tight circle of tiny people all looking at the same spot in the square, seen from above",
+   "a big ring-shaped crowd in a town square, a man on tiptoe at the back, seen from above",
+   "a nut seller with a small cart beside a big crowd in an old square, smoke from roasting nuts",
+   "a huge crowd, a small brass band and food carts in an old town square, flags, seen from above",
+   "a grey pigeon flying above rooftops with a gold coin in its beak, town square crowd far below",
+   "tiny people dancing and eating together in an old town square with lights at evening, from above",
+   "an old town square with long tables, lanterns and hundreds of tiny people at night, from above",
+   "a woman in a red coat sitting alone on a fountain edge smiling, empty square at dawn"
+  ],
+  "art": "isometric high-angle picture-book illustration, warm gouache colours, many small detailed figures, no text, no letters, no watermark"
+ },
+ "l-lidar-survey": {
+  "css": [
+   "Saira Semi Condensed:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Saira Semi Condensed",
+   "bg": "spot",
+   "bgc": [
+    "#0f2029",
+    "#04080b"
+   ],
+   "bgk": "#04080b",
+   "ink": "#e4f6ff",
+   "ac": [
+    "#59d6b2",
+    "#2c6e8f",
+    "#ffd58a"
+   ],
+   "trans": "fade",
+   "td": 0.8,
+   "lw": 5,
+   "dr": [
+    "hud"
+   ],
+   "hud": "SCAN 04",
+   "hudc": "#59d6b2",
+   "tag": "rgba(4,8,11,.9)",
+   "r": 4,
+   "pan": "rgba(255,255,255,.07)",
+   "ps": "#59d6b2"
+  },
+  "lines": [
+   "A plane flies over a jungle, and fires a laser at it.",
+   "Each shot comes back, and says how far it went. That's one dot.",
+   "Most hit a leaf. We don't want those.",
+   "But a few slip through, and touch the ground.",
+   "Keep the lowest dots. Throw the others away. The forest's gone.",
+   "And there's the ground, as it was. It's got corners.",
+   "Hills don't have corners. People do.",
+   "In Guatemala, one survey found about sixty thousand buildings that nobody knew were there.",
+   "Roads. Walls. Farms. A country, under the trees.",
+   "People had walked over it for years, with maps, looking up at the birds.",
+   "The laser doesn't know what it's found. It only knows how far.",
+   "Somebody has to look at the dots, and say, that's a door."
+  ],
+  "scenes": [
+   {
+    "k": "terrain",
+    "scan": 1,
+    "lab": "a hundred thousand shots a second, or more"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "plane",
+      "laser out"
+     ],
+     [
+      "timer",
+      "back"
+     ],
+     [
+      "dot",
+      "one dot"
+     ]
+    ]
+   },
+   {
+    "k": "terrain",
+    "seed": 2,
+    "pt": 4.6,
+    "p": [
+     [
+      0.6,
+      -0.4,
+      "leaves",
+      2
+     ]
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "dot",
+    "n": 100,
+    "m": 6,
+    "c": 20,
+    "lab": "a few in a hundred"
+   },
+   {
+    "k": "terrain",
+    "seed": 2,
+    "line": 1,
+    "scan": 1
+   },
+   {
+    "k": "terrain",
+    "seed": 2,
+    "p": [
+     [
+      -0.9,
+      1.1,
+      "a corner?",
+      1
+     ],
+     [
+      1.5,
+      1.2,
+      "another",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Hills don't|have corners",
+    "hl": "corners"
+   },
+   {
+    "k": "num",
+    "b": 60000,
+    "lab": "Maya structures, 2018"
+   },
+   {
+    "k": "terrain",
+    "seed": 5,
+    "path": [
+     [
+      -2.2,
+      1.6
+     ],
+     [
+      -1,
+      0.8
+     ],
+     [
+      0,
+      1.2
+     ],
+     [
+      1.4,
+      0.4
+     ],
+     [
+      2.2,
+      1.4
+     ]
+    ],
+    "p": [
+     [
+      -1,
+      0.8,
+      "farms",
+      1
+     ],
+     [
+      1.4,
+      0.4,
+      "town",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "binoculars",
+    "lab": "looking the wrong way"
+   },
+   {
+    "k": "terrain",
+    "seed": 5,
+    "scan": 1
+   },
+   {
+    "k": "icon",
+    "i": "door-open",
+    "lab": "somebody"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "flies",
+    "swell"
+   ],
+   [
+    1,
+    "shot",
+    "pop"
+   ],
+   [
+    2,
+    "leaf",
+    "swell"
+   ],
+   [
+    4,
+    "lowest",
+    "swell"
+   ],
+   [
+    5,
+    "corners",
+    "swell"
+   ],
+   [
+    7,
+    "survey",
+    "coin"
+   ],
+   [
+    8,
+    "walls",
+    "swell"
+   ],
+   [
+    10,
+    "know",
+    "swell"
+   ],
+   [
+    11,
+    "look",
+    "pop"
+   ]
+  ]
+ },
+ "l-map-explainer": {
+  "css": [
+   "Alegreya Sans:wght@800"
+  ],
+  "mood": "focus",
+  "speed": 0.96,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Alegreya Sans",
+   "w": 800,
+   "bgk": "#1a2418",
+   "ink": "#fff",
+   "ac": [
+    "#ffb02e",
+    "#ff5a3c",
+    "#ffffff"
+   ],
+   "sty": "glow",
+   "glow": 18,
+   "fill": "rgba(0,0,0,0)",
+   "tag": "rgba(12,18,12,.88)",
+   "r": 6,
+   "lc": "#ffb02e",
+   "trans": "fade",
+   "td": 0.8,
+   "lw": 9,
+   "ls": 50
+  },
+  "lines": [
+   "There's one good way through these mountains, and it's been used for two thousand years.",
+   "Go left, and you meet a wall of ice.",
+   "Go right, and there's a gorge that eats roads.",
+   "So everybody comes here. Traders. Armies. Monks. Goats.",
+   "Whoever holds this one hill can see all of it.",
+   "In summer, you can cross in nine days.",
+   "In winter, the snow closes it. Now the hill's worth nothing.",
+   "That's why every war here began in May.",
+   "Then somebody built a tunnel. It goes under everything.",
+   "Eight minutes, with the radio on.",
+   "The old path's still there. Goats use it.",
+   "This place is invented. But look at any border, and find the easy way through."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.12,
+      0.82,
+      0.52,
+      0.5,
+      0.15,
+      0
+     ],
+     [
+      0.52,
+      0.5,
+      0.86,
+      0.24,
+      -0.2,
+      0
+     ]
+    ],
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "o": [
+     [
+      0.5,
+      0.5,
+      230
+     ]
+    ],
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.2,
+      0.75,
+      0.5,
+      0.55,
+      0.1,
+      1
+     ]
+    ],
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.55,
+      0.7,
+      0.28,
+      "the pass"
+     ]
+    ],
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.42,
+      0.7,
+      0.22,
+      "the fort"
+     ]
+    ],
+    "o": [
+     [
+      0.5,
+      0.45,
+      190
+     ]
+    ],
+    "p": 5
+   },
+   {
+    "k": "num",
+    "b": 9,
+    "lab": "days, in summer",
+    "p": 6,
+    "pic": 1
+   },
+   {
+    "k": "pic",
+    "p": 7
+   },
+   {
+    "k": "type",
+    "t": "May",
+    "hl": "may",
+    "size": 420,
+    "p": 8,
+    "pic": 1
+   },
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.2,
+      0.8,
+      0.5,
+      0.58,
+      0.1,
+      0
+     ]
+    ],
+    "p": 9
+   },
+   {
+    "k": "clock",
+    "a": 8,
+    "b": 0,
+    "step": 1,
+    "lab": "minutes",
+    "p": 10,
+    "pic": 1
+   },
+   {
+    "k": "pic",
+    "p": 11
+   },
+   {
+    "k": "pic",
+    "o": [
+     [
+      0.5,
+      0.5,
+      160
+     ]
+    ],
+    "p": 12
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "through",
+    "swell"
+   ],
+   [
+    1,
+    "meet",
+    "swell"
+   ],
+   [
+    2,
+    "gorge",
+    "swell"
+   ],
+   [
+    4,
+    "holds",
+    "swell"
+   ],
+   [
+    5,
+    "cross",
+    "coin"
+   ],
+   [
+    7,
+    "here",
+    "hit"
+   ],
+   [
+    8,
+    "somebody",
+    "swell"
+   ],
+   [
+    10,
+    "there",
+    "swell"
+   ],
+   [
+    11,
+    "place",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "realistic 3D terrain of high snowy mountains with one deep green pass, aerial view, morning light",
+   "realistic aerial view of a huge glacier blocking a mountain valley",
+   "realistic aerial view of a deep narrow river gorge with cliffs and landslides",
+   "aerial view of a wide green mountain pass with a thin winding path and tiny caravans",
+   "aerial view of a stone fort on a hill above a green mountain pass",
+   "blurred green alpine valley in summer",
+   "the same mountain pass completely buried in deep snow, stone fort on hill, aerial view",
+   "melting snow in a mountain valley, aerial view, dark",
+   "aerial view of a modern road entering a tunnel portal at the base of a huge mountain",
+   "inside of a long modern road tunnel with yellow lights, blurred",
+   "a few goats on a narrow old stone path high in green mountains, evening light",
+   "realistic 3D relief of a mountain range at sunset from very high above, one gap in the middle"
+  ],
+  "art": "photorealistic aerial terrain render, natural colours, no text, no letters, no watermark"
+ },
+ "l-teardown": {
+  "css": [
+   "Sora:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Sora",
+   "bgk": "#000",
+   "ink": "#fff",
+   "ac": [
+    "#ffd60a",
+    "#5ac8fa",
+    "#ffffff"
+   ],
+   "tag": "rgba(20,20,22,.92)",
+   "r": 8,
+   "lc": "#ffd60a",
+   "trans": "fade",
+   "td": 0.7,
+   "lw": 6,
+   "ls": 44,
+   "pan": "rgba(255,255,255,.08)",
+   "ps": "rgba(255,255,255,.2)",
+   "ico": "#fff"
+  },
+  "lines": [
+   "This is a smoke alarm. It's been on your ceiling for nine years, saying nothing.",
+   "Lift off the lid. There's a battery, a horn, and one dark little room.",
+   "The room's black inside, and it's shaped so that light can't get in.",
+   "There's a tiny lamp in there. And an eye. They can't see each other.",
+   "Clean air? The light goes straight past. The eye sees nothing.",
+   "Now, smoke drifts in. The light hits it, and goes everywhere.",
+   "Some of it lands in the eye. And the eye screams.",
+   "It can't tell smoke from toast. That's you, waving the towel.",
+   "Steam does it too. So don't put one next to the shower.",
+   "The eye gets dusty. After ten years, it can't see. Look for the date on the back.",
+   "Press the button. Go on. It takes one second.",
+   "It's the only gadget you own that you hope is a waste of money."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.25,
+      0.72,
+      0.14,
+      "lid"
+     ],
+     [
+      0.5,
+      0.75,
+      0.72,
+      0.86,
+      "base"
+     ]
+    ],
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.72,
+      0.25,
+      "the dark room"
+     ]
+    ],
+    "p": 3
+   },
+   {
+    "k": "tac",
+    "u": [
+     [
+      1,
+      0.72,
+      0.66,
+      0.72,
+      0.66,
+      "",
+      "eye"
+     ]
+    ],
+    "l": [
+     [
+      [
+       0.3,
+       0.7
+      ],
+      [
+       0.5,
+       0.5
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.3,
+      0.7,
+      0.76,
+      0.24,
+      0,
+      0
+     ]
+    ],
+    "t": [
+     [
+      0.27,
+      0.8,
+      "lamp"
+     ],
+     [
+      0.74,
+      0.75,
+      "eye"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "eye-closed",
+    "lab": "all is well"
+   },
+   {
+    "k": "tac",
+    "u": [
+     [
+      2,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      "",
+      "cloud"
+     ],
+     [
+      1,
+      0.74,
+      0.7,
+      0.74,
+      0.7,
+      "",
+      "eye"
+     ]
+    ],
+    "l": [],
+    "a": [
+     [
+      0.24,
+      0.7,
+      0.5,
+      0.5,
+      0,
+      0
+     ],
+     [
+      0.5,
+      0.5,
+      0.72,
+      0.66,
+      0,
+      0
+     ],
+     [
+      0.5,
+      0.5,
+      0.6,
+      0.2,
+      0,
+      0
+     ],
+     [
+      0.5,
+      0.5,
+      0.4,
+      0.24,
+      0,
+      0
+     ]
+    ],
+    "t": []
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.72,
+      0.25,
+      "85 decibels"
+     ]
+    ],
+    "p": 4
+   },
+   {
+    "k": "icon",
+    "i": "sandwich",
+    "lab": "not a fire"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "shower-head",
+      "by the shower",
+      0
+     ],
+     [
+      "cooking-pot",
+      "over the cooker",
+      0
+     ],
+     [
+      "bed-double",
+      "outside bedrooms",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.72,
+      0.25,
+      "10 years"
+     ]
+    ],
+    "p": 5
+   },
+   {
+    "k": "button",
+    "t": "TEST",
+    "w": 760
+   },
+   {
+    "k": "pic",
+    "p": 6
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "smoke",
+    "swell"
+   ],
+   [
+    1,
+    "battery",
+    "swell"
+   ],
+   [
+    2,
+    "inside",
+    "swell"
+   ],
+   [
+    4,
+    "light",
+    "pop"
+   ],
+   [
+    5,
+    "drifts",
+    "whoosh.short"
+   ],
+   [
+    7,
+    "smoke",
+    "pop"
+   ],
+   [
+    8,
+    "does",
+    "pop"
+   ],
+   [
+    10,
+    "button",
+    "click"
+   ],
+   [
+    11,
+    "gadget",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "white round smoke detector floating on pure black background, studio light",
+   "exploded view of a round smoke detector: cover, circuit board, battery, horn, base, floating apart on pure black",
+   "macro of a round black plastic optical chamber with angled vanes on a circuit board, black background",
+   "macro of a round metal piezo horn on a green circuit board glowing slightly, black background",
+   "back side of a white round smoke detector with an empty white label, on pure black background",
+   "white round smoke detector on a dark ceiling with one tiny green light, black background"
+  ],
+  "art": "product photograph, pure black background, crisp studio light, no logos, no text, no letters, no watermark"
+ },
+ "l-telestrator": {
+  "css": [
+   "Sofia Sans Condensed:wght@900"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Sofia Sans Condensed",
+   "w": 900,
+   "up": 1,
+   "bgk": "#0b3d1e",
+   "ink": "#fff",
+   "ac": [
+    "#ffe600",
+    "#ffffff",
+    "#ff3b30"
+   ],
+   "tag": "#111",
+   "r": 0,
+   "trans": "cut",
+   "td": 0.3,
+   "lw": 11,
+   "lc": "#ffe600",
+   "ls": 48
+  },
+  "lines": [
+   "Everybody saw the goal. Watch the player who never touched the ball.",
+   "Here. She's number six. She's walking.",
+   "Look at her head. Left. Right. She's checking who's behind her.",
+   "The ball's over there. All of the white shirts are watching it.",
+   "Now she runs. Not to the ball. Away from it.",
+   "Two defenders have to follow her. They don't want to.",
+   "And see what they've left behind. A door.",
+   "Number nine walks through it.",
+   "One touch. Goal.",
+   "Number nine gets the cameras.",
+   "Number six is already walking back. Nobody's watching her. You are.",
+   "That's an assist. There isn't a box for it."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "o": [
+     [
+      0.62,
+      0.45,
+      120
+     ]
+    ],
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "o": [
+     [
+      0.5,
+      0.45,
+      260
+     ]
+    ],
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.5,
+      0.2,
+      0.25,
+      0.25,
+      -0.2,
+      0
+     ],
+     [
+      0.5,
+      0.2,
+      0.75,
+      0.25,
+      0.2,
+      0
+     ]
+    ],
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.75,
+      0.5,
+      0.3,
+      0.55,
+      0.1,
+      1
+     ]
+    ],
+    "o": [
+     [
+      0.24,
+      0.58,
+      110
+     ]
+    ],
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.45,
+      0.6,
+      0.88,
+      0.4,
+      -0.1,
+      0
+     ]
+    ],
+    "p": 5
+   },
+   {
+    "k": "pic",
+    "o": [
+     [
+      0.3,
+      0.5,
+      170
+     ],
+     [
+      0.68,
+      0.5,
+      170
+     ]
+    ],
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "o": [
+     [
+      0.5,
+      0.58,
+      250
+     ]
+    ],
+    "p": 7
+   },
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.25,
+      0.75,
+      0.6,
+      0.5,
+      0.1,
+      0
+     ]
+    ],
+    "p": 8
+   },
+   {
+    "k": "pic",
+    "p": 9
+   },
+   {
+    "k": "pic",
+    "p": 10
+   },
+   {
+    "k": "pic",
+    "o": [
+     [
+      0.5,
+      0.5,
+      250
+     ]
+    ],
+    "p": 11
+   },
+   {
+    "k": "type",
+    "t": "0 assists",
+    "hl": "0",
+    "p": 12,
+    "pic": 1
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "goal",
+    "swell"
+   ],
+   [
+    1,
+    "number",
+    "swell"
+   ],
+   [
+    2,
+    "head",
+    "swell"
+   ],
+   [
+    4,
+    "ball",
+    "swell"
+   ],
+   [
+    5,
+    "have",
+    "swell"
+   ],
+   [
+    7,
+    "nine",
+    "swell"
+   ],
+   [
+    8,
+    "goal",
+    "swell"
+   ],
+   [
+    10,
+    "already",
+    "swell"
+   ],
+   [
+    11,
+    "there",
+    "hit"
+   ]
+  ],
+  "pics": [
+   "wide TV camera view of a football match, red team attacking against white team, plain shirts, stadium",
+   "a female footballer in a plain red shirt walking near midfield, stadium, telephoto",
+   "close-up of a female footballer in a plain red shirt looking over her shoulder, stadium background",
+   "wide view of many white-shirt football defenders turned toward the ball on the left side",
+   "a female footballer in a plain red shirt sprinting into empty grass, motion blur, stadium",
+   "two white-shirt defenders chasing a red-shirt female footballer, side view",
+   "large empty patch of green grass in front of a football goal, players far at the sides",
+   "a female striker in plain red running alone at the goalkeeper through empty space",
+   "one football hitting the back of a goal net seen from behind the net, one single goalkeeper in green lying on the grass",
+   "a red-shirt female footballer seen from behind celebrating with arms out in front of photographers, plain shirt with no logo and no number",
+   "a lone female footballer in plain red walking back to the centre circle, seen from behind",
+   "empty football pitch at night under floodlights, blurred"
+  ],
+  "art": "realistic sports broadcast photograph, plain shirts without logos or numbers, no text, no letters, no watermark"
+ },
+ "l-text-flash-cuts": {
+  "css": [
+   "Rubik:wght@900"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.45,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Rubik",
+   "w": 900,
+   "up": 1,
+   "bgk": "#0a0a0a",
+   "ink": "#fff",
+   "ac": [
+    "#ff1e1e",
+    "#ffffff"
+   ],
+   "trans": "cut",
+   "hit": 1,
+   "in": "slam",
+   "lw": 12,
+   "sp": -6,
+   "cam": 2,
+   "lead": 0.98,
+   "pan": "#1b1b1b",
+   "r": 0
+  },
+  "lines": [
+   "You have nineteen tabs open.",
+   "One's a flight you didn't book.",
+   "One's playing music. Which one?",
+   "Six are the same article.",
+   "You're going to read it later.",
+   "There's no later.",
+   "Every tab's a small promise. And they're heavy.",
+   "Close one. Did it hurt?",
+   "Close five. You can't even remember what they were.",
+   "Keep one. The one that you're using.",
+   "Listen. The fan stopped.",
+   "So did something else.",
+   "Bookmark this. No. Don't."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "19|tabs",
+    "hl": "19"
+   },
+   {
+    "k": "type",
+    "t": "Not booked",
+    "hl": "not"
+   },
+   {
+    "k": "type",
+    "t": "Which|one",
+    "hl": "which"
+   },
+   {
+    "k": "crowd",
+    "i": "newspaper",
+    "n": 6,
+    "m": 6,
+    "c": 6
+   },
+   {
+    "k": "type",
+    "t": "Later",
+    "hl": "later"
+   },
+   {
+    "k": "type",
+    "t": "No|later",
+    "hl": "no"
+   },
+   {
+    "k": "type",
+    "t": "19|promises",
+    "hl": "19"
+   },
+   {
+    "k": "type",
+    "t": "Close it",
+    "hl": "close"
+   },
+   {
+    "k": "num",
+    "a": 19,
+    "b": 13,
+    "lab": "tabs"
+   },
+   {
+    "k": "type",
+    "t": "Keep 1",
+    "hl": "1"
+   },
+   {
+    "k": "icon",
+    "i": "fan"
+   },
+   {
+    "k": "type",
+    "t": "Quiet",
+    "hl": "quiet",
+    "size": 300
+   },
+   {
+    "k": "type",
+    "t": "Don't",
+    "hl": "don't"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "nineteen",
+    "hit"
+   ],
+   [
+    1,
+    "book",
+    "hit"
+   ],
+   [
+    2,
+    "music",
+    "hit"
+   ],
+   [
+    4,
+    "read",
+    "hit"
+   ],
+   [
+    5,
+    "later",
+    "hit"
+   ],
+   [
+    7,
+    "hurt",
+    "hit"
+   ],
+   [
+    8,
+    "five",
+    "coin"
+   ],
+   [
+    10,
+    "stopped",
+    "pop"
+   ],
+   [
+    11,
+    "else",
+    "hit"
+   ]
+  ]
+ },
+ "l-visual-investigation": {
+  "css": [
+   "Roboto Flex:wght@800"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Roboto Flex",
+   "w": 800,
+   "bgk": "#101214",
+   "ink": "#f2f2f2",
+   "ac": [
+    "#ffcc00",
+    "#ff5252",
+    "#7fc8ff"
+   ],
+   "tag": "#101214",
+   "tagc": "#ffcc00",
+   "r": 0,
+   "lc": "#ffcc00",
+   "trans": "fade",
+   "td": 0.5,
+   "lw": 6,
+   "ls": 44,
+   "pan": "rgba(255,255,255,.07)"
+  },
+  "lines": [
+   "This photo was posted at noon. It says, our picnic, today. Is that true?",
+   "First, the shadows. They're long. At noon, they'd be short.",
+   "Long shadows mean early, or late. So, which?",
+   "The tower's on the north side. So the shadow points east. The Sun's in the west.",
+   "It's evening. Not noon.",
+   "Next, the tree. It has flowers. That tree flowers in March.",
+   "It was posted in June.",
+   "Now look behind them. The crane.",
+   "That building was finished two years ago. The crane left.",
+   "So the picnic's real. It's just two years old.",
+   "Why say today? Look at who's in it. He's sitting at the end.",
+   "They miss him. That's all we found. We've closed the file."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.6,
+      0.72,
+      0.85,
+      "posted 12:00"
+     ]
+    ],
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.35,
+      0.35,
+      0.75,
+      0.75,
+      0,
+      0
+     ]
+    ],
+    "p": 2
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "sunrise",
+      "morning?"
+     ],
+     [
+      "sun",
+      "noon",
+      0
+     ],
+     [
+      "sunset",
+      "evening?"
+     ]
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "tower-control",
+      "north"
+     ],
+     [
+      "arrow-right",
+      "shadow: east"
+     ],
+     [
+      "sunset",
+      "Sun: west"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Evening",
+    "hl": "evening"
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.45,
+      0.4,
+      0.7,
+      0.2,
+      "March"
+     ]
+    ],
+    "p": 3
+   },
+   {
+    "k": "time",
+    "d": [
+     [
+      "Mar",
+      "flowers"
+     ],
+     [
+      "Jun",
+      "posted"
+     ]
+    ]
+   },
+   {
+    "k": "pic",
+    "o": [
+     [
+      0.6,
+      0.3,
+      170
+     ]
+    ],
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.35,
+      0.72,
+      0.18,
+      "no crane now"
+     ]
+    ],
+    "p": 5
+   },
+   {
+    "k": "num",
+    "b": 2,
+    "lab": "years ago, one March evening"
+   },
+   {
+    "k": "pic",
+    "o": [
+     [
+      0.5,
+      0.45,
+      260
+     ]
+    ],
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "p": 7
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "photo",
+    "swell"
+   ],
+   [
+    1,
+    "shadows",
+    "swell"
+   ],
+   [
+    2,
+    "shadows",
+    "pop"
+   ],
+   [
+    4,
+    "noon",
+    "hit"
+   ],
+   [
+    5,
+    "tree",
+    "swell"
+   ],
+   [
+    7,
+    "behind",
+    "swell"
+   ],
+   [
+    8,
+    "building",
+    "swell"
+   ],
+   [
+    10,
+    "look",
+    "swell"
+   ],
+   [
+    11,
+    "miss",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "family picnic on a park lawn beside a lone tree and a clock tower, photograph, long shadows",
+   "long shadow of a tree across grass, photograph from above",
+   "close-up of bright yellow blossoms on a tree branch, park behind",
+   "city park with a tall yellow construction crane in the distance behind trees, photograph",
+   "finished modern glass building above park trees, no crane, photograph",
+   "an elderly man smiling at the end of a picnic blanket, warm evening light, photograph",
+   "empty park lawn beside a lone tree at evening, photograph"
+  ],
+  "art": "realistic documentary photograph, no text, no letters, no watermark"
+ },
+ "l-white-model": {
+  "css": [
+   "Reddit Sans:wght@800"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.65,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Reddit Sans",
+   "w": 800,
+   "bgk": "#dfe3e6",
+   "ink": "#1d2a35",
+   "ac": [
+    "#0a84ff",
+    "#ff6b35",
+    "#19b38a"
+   ],
+   "tag": "rgba(29,42,53,.92)",
+   "r": 10,
+   "lc": "#0a84ff",
+   "trans": "fade",
+   "td": 0.9,
+   "lw": 9,
+   "ls": 46,
+   "tint": "rgba(238,242,245,.8)",
+   "ptint": "rgba(0,0,0,0)"
+  },
+  "lines": [
+   "A city, with all of the paint taken off.",
+   "Now, let's pour the morning into it.",
+   "Six o'clock. Bread vans, and nurses.",
+   "Half past eight. Everybody. All at once. Through four bridges.",
+   "Look at this bridge. It isn't too small. It's too popular.",
+   "So they built a fifth one.",
+   "It filled up in a year. More road brought more cars.",
+   "Then someone tried the opposite. They took one away from the cars.",
+   "They gave it to buses, bicycles, and shoes.",
+   "The orange went pale. People had other ways. They only needed a reason.",
+   "At night, the river has more light on it than the road."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.72,
+      0.25,
+      "6:00"
+     ]
+    ],
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.74,
+      0.22,
+      "8:30"
+     ]
+    ],
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "o": [
+     [
+      0.5,
+      0.5,
+      240
+     ]
+    ],
+    "p": 5
+   },
+   {
+    "k": "pic",
+    "p": 6
+   },
+   {
+    "k": "line",
+    "h": "Cars on the bridges (example)",
+    "d": [
+     100,
+     72,
+     85,
+     97,
+     108
+    ],
+    "x": [
+     "before",
+     "open",
+     "",
+     "",
+     "1 year"
+    ],
+    "nonum": 1,
+    "p": 7,
+    "pic": 1
+   },
+   {
+    "k": "pic",
+    "p": 8
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "bus",
+      "buses"
+     ],
+     [
+      "bike",
+      "bicycles"
+     ],
+     [
+      "footprints",
+      "shoes"
+     ]
+    ],
+    "p": 9,
+    "pic": 1
+   },
+   {
+    "k": "pic",
+    "p": 10
+   },
+   {
+    "k": "pic",
+    "p": 11
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "with",
+    "swell"
+   ],
+   [
+    1,
+    "morning",
+    "swell"
+   ],
+   [
+    2,
+    "vans",
+    "swell"
+   ],
+   [
+    4,
+    "this",
+    "swell"
+   ],
+   [
+    5,
+    "built",
+    "swell"
+   ],
+   [
+    7,
+    "someone",
+    "swell"
+   ],
+   [
+    8,
+    "gave",
+    "pop"
+   ],
+   [
+    10,
+    "river",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "white architectural scale model of a whole city, soft daylight, from above",
+   "white architectural city model with thin glowing blue light lines along its streets, from above",
+   "white city model with a few small blue light trails on dark streets, dawn light",
+   "white city model with a river and four bridges glowing bright orange with traffic light trails, from above",
+   "close view of one white model bridge glowing intense orange, others dim, from above",
+   "white city model with five bridges over a river, one new bridge highlighted in blue light",
+   "white architectural city model, very blurred, soft grey",
+   "white model bridge covered with small green trees and tiny white people walking, blue light",
+   "white architectural city model, very blurred, soft grey",
+   "white city model with calm thin blue and green light trails along streets and river, from above",
+   "white city model at night with softly glowing river and dim streets, blue tones, from above"
+  ],
+  "art": "matte white architectural scale model, projection mapped light, soft shadows, no text, no letters, no watermark"
+ },
+ "a-sims": {
+  "css": [
+   "Dosis:wght@800"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Dosis",
+   "w": 800,
+   "bgk": "#7ec8a5",
+   "ink": "#123",
+   "ac": [
+    "#36c25a",
+    "#ffb52e",
+    "#3aa0ff"
+   ],
+   "tag": "#1f5fa8",
+   "tagc": "#fff",
+   "r": 40,
+   "trans": "iris",
+   "td": 0.6,
+   "lw": 8,
+   "pan": "rgba(255,255,255,.85)",
+   "tint": "rgba(255,255,255,.35)",
+   "ptint": "rgba(0,0,0,0)"
+  },
+  "lines": [
+   "Dev has bought a house. It has a bed, a sofa, and no toilet. That's a mistake.",
+   "He's happy. He's sitting on the new sofa.",
+   "He could cook. He's never cooked. He'll be fine.",
+   "He's on fire.",
+   "A fireman's here. The fireman's staying for dinner.",
+   "The toilet bar's turning red.",
+   "There's money for one thing. He buys a fish tank.",
+   "Oh, Dev.",
+   "The neighbour comes to say hello. She sees the floor. She goes home.",
+   "He sells the sofa. He buys a toilet. He puts it where the sofa was.",
+   "The neighbour comes back. She laughs so much that she stays.",
+   "They paint the walls green. All of his bars are full."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Dev's needs",
+    "d": [
+     [
+      "fun",
+      90
+     ],
+     [
+      "food",
+      60
+     ],
+     [
+      "toilet",
+      40
+     ]
+    ],
+    "suf": "%",
+    "p": 2,
+    "pic": 1
+   },
+   {
+    "k": "pic",
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "p": 5
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Dev's needs",
+    "d": [
+     [
+      "fun",
+      70
+     ],
+     [
+      "food",
+      85
+     ],
+     [
+      "toilet",
+      4
+     ]
+    ],
+    "suf": "%",
+    "hl": 2,
+    "p": 6,
+    "pic": 1
+   },
+   {
+    "k": "pic",
+    "p": 7
+   },
+   {
+    "k": "icon",
+    "i": "droplets",
+    "lab": "oh, Dev"
+   },
+   {
+    "k": "pic",
+    "p": 8
+   },
+   {
+    "k": "pic",
+    "p": 9
+   },
+   {
+    "k": "pic",
+    "p": 10
+   },
+   {
+    "k": "pic",
+    "p": 11
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "house",
+    "swell"
+   ],
+   [
+    1,
+    "sitting",
+    "tick"
+   ],
+   [
+    2,
+    "cook",
+    "swell"
+   ],
+   [
+    4,
+    "staying",
+    "swell"
+   ],
+   [
+    5,
+    "turning",
+    "tick"
+   ],
+   [
+    8,
+    "comes",
+    "swell"
+   ],
+   [
+    10,
+    "comes",
+    "swell"
+   ],
+   [
+    11,
+    "paint",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "cutaway two-room house seen from above with a bed, a sofa and a confused young man, no roof",
+   "cutaway living room from above, bright colours, blurred",
+   "a young man at a stove with a smoking pan in a small kitchen, cutaway house from above",
+   "small kitchen with cartoon flames on the stove and a man waving his arms, cutaway house from above",
+   "a fireman and a young man eating at a small table in a slightly burnt kitchen, cutaway house from above",
+   "cutaway living room from above, bright colours, blurred",
+   "a proud young man beside a big glowing fish tank in a small living room, cutaway house from above",
+   "a woman at an open front door looking at a puddle on the floor, embarrassed man, cutaway house from above",
+   "a toilet standing alone in the middle of a living room facing a television, proud man, cutaway house from above",
+   "a man and a woman laughing in a cutaway living room beside a fish tank, seen from above",
+   "a cosy green cutaway house from above with a couple, plants and a fish tank, evening lights"
+  ],
+  "art": "early 2000s life simulation computer game look, isometric cutaway house, simple 3D models, no interface, no logos, no text, no letters, no watermark"
+ },
+ "a-roblox": {
+  "css": [
+   "Sigmar One"
+  ],
+  "mood": "driving",
+  "speed": 1.02,
+  "gap": 0.35,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Sigmar One",
+   "w": 400,
+   "up": 1,
+   "bgk": "#4aa3ff",
+   "ink": "#fff",
+   "ac": [
+    "#ffe14d",
+    "#ff4f4f",
+    "#52e07c"
+   ],
+   "sub": "word",
+   "subs": 88,
+   "subo": "#111",
+   "subh": "#ffe14d",
+   "trans": "cut",
+   "hit": 1,
+   "td": 0.3,
+   "lw": 10,
+   "tag": "#111",
+   "r": 14,
+   "pan": "#2563c9",
+   "f2": "Sigmar One",
+   "w2": 400
+  },
+  "lines": [
+   "I hid in a cupboard for a thousand hours.",
+   "Hour one. This is easy.",
+   "Hour nine. There's a bean in here. I've called him Greg.",
+   "Hour forty. My friends have stopped looking.",
+   "Hour ninety. They've sold the house.",
+   "New people. They seem nice. They have a dog.",
+   "The dog knows.",
+   "Hour four hundred. Greg's growing. He has a leaf.",
+   "Hour nine hundred. The dog brings me toast. We don't talk about it.",
+   "Hour nine hundred and ninety-nine. The door opens.",
+   "Found you, says my friend. He's got a beard now.",
+   "Your turn to count. Where's Greg going?"
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "p": 5
+   },
+   {
+    "k": "pic",
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "p": 7
+   },
+   {
+    "k": "pic",
+    "p": 8
+   },
+   {
+    "k": "pic",
+    "p": 9
+   },
+   {
+    "k": "pic",
+    "p": 10
+   },
+   {
+    "k": "pic",
+    "p": 11
+   },
+   {
+    "k": "pic",
+    "p": 12
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "thousand",
+    "swell"
+   ],
+   [
+    1,
+    "this",
+    "swell"
+   ],
+   [
+    2,
+    "nine",
+    "swell"
+   ],
+   [
+    4,
+    "ninety",
+    "swell"
+   ],
+   [
+    5,
+    "they",
+    "swell"
+   ],
+   [
+    7,
+    "four",
+    "swell"
+   ],
+   [
+    8,
+    "nine",
+    "swell"
+   ],
+   [
+    10,
+    "says",
+    "swell"
+   ],
+   [
+    11,
+    "turn",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "a blocky plastic toy person hiding inside a white cupboard in a bright room",
+   "a blocky plastic toy person giving a thumbs up inside a dark cupboard",
+   "a blocky plastic toy person looking at one green bean in a cupboard",
+   "blocky plastic toy people eating pizza on a sofa in a bright room",
+   "a yellow blocky toy house on a green lawn with an empty wooden sign, blocky people with boxes",
+   "a blocky plastic toy family with a blocky dog in a bright kitchen",
+   "a blocky plastic toy dog staring at a closed white cupboard door",
+   "a blocky plastic toy person beside a small green sprout inside a dark cupboard",
+   "a blocky plastic toy dog holding toast at the open door of a cupboard",
+   "bright light coming through an opening cupboard door, blocky toy person covering its eyes",
+   "a blocky plastic toy person with a long grey beard pointing and smiling",
+   "a giant green beanstalk breaking through the roof of a blocky toy house, blue sky"
+  ],
+  "art": "blocky plastic toy characters in a bright simple 3D game world, square heads, no logos, no text, no letters, no watermark"
+ },
+ "a-anthropic": {
+  "css": [
+   "Newsreader:wght@600"
+  ],
+  "mood": "calm",
+  "speed": 0.9,
+  "gap": 0.9,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Newsreader",
+   "w": 600,
+   "bgk": "#e9ded0",
+   "ink": "#2b2521",
+   "ac": [
+    "#c9653b",
+    "#2b2521",
+    "#7a8f7b"
+   ],
+   "sub": 1,
+   "subs": 50,
+   "subo": "rgba(0,0,0,.45)",
+   "subc": "#fff",
+   "trans": "fade",
+   "td": 1.3,
+   "lw": 5,
+   "cam": 0,
+   "box": {
+    "y1": 860
+   }
+  },
+  "lines": [
+   "Keep your eye on the line. It isn't going to move.",
+   "Somebody's walking along it. They've been walking for a while.",
+   "The world behind them changes. It does that, when you walk.",
+   "They've left a town where everybody knew the answer.",
+   "They've crossed a winter where nobody did.",
+   "Sometimes there's company. Then there isn't.",
+   "Sometimes there's weather.",
+   "They don't ask how far. It's the wrong question for a line.",
+   "They ask, is it kind? Is it true? Shall we go on?",
+   "And the line says nothing, very politely.",
+   "Morning. The same place. A different world."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "p": 5
+   },
+   {
+    "k": "pic",
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "p": 7
+   },
+   {
+    "k": "pic",
+    "p": 8
+   },
+   {
+    "k": "pic",
+    "p": 9
+   },
+   {
+    "k": "pic",
+    "p": 10
+   },
+   {
+    "k": "pic",
+    "p": 11
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "your",
+    "swell"
+   ],
+   [
+    1,
+    "along",
+    "swell"
+   ],
+   [
+    2,
+    "behind",
+    "swell"
+   ],
+   [
+    4,
+    "winter",
+    "swell"
+   ],
+   [
+    5,
+    "company",
+    "swell"
+   ],
+   [
+    7,
+    "wrong",
+    "swell"
+   ],
+   [
+    8,
+    "kind",
+    "swell"
+   ],
+   [
+    10,
+    "same",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "a wide flat desert at dawn, one person walking on the horizon, horizon exactly in the middle",
+   "a wide green grassland, one person walking on the horizon, horizon exactly in the middle, white sky",
+   "a wide calm sea with a wooden pier, one person walking on the horizon, horizon exactly in the middle",
+   "a small distant town on a flat plain, one person walking on the horizon, horizon exactly in the middle, dusk",
+   "a wide snow plain in fog, one person walking on the horizon, horizon exactly in the middle",
+   "a wide salt flat with mirror reflections, two people walking on the horizon, horizon exactly in the middle",
+   "a wide plain under huge dark storm clouds with rain, one person with an umbrella on the horizon, horizon exactly in the middle",
+   "a wide golden wheat field, one person walking on the horizon, horizon exactly in the middle, late sun",
+   "a wide field of red flowers, one person standing on the horizon, horizon exactly in the middle",
+   "a wide flat plain under a full sky of stars, one person with a lantern on the horizon, horizon exactly in the middle",
+   "a wide desert in bloom at sunrise, one person walking on the horizon, horizon exactly in the middle"
+  ],
+  "art": "wide cinematic landscape photograph, tiny figure, horizon perfectly level and centred, soft natural colours, no text, no letters, no watermark"
+ },
+ "a-minecraft": {
+  "css": [
+   "Handjet:wght@800"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Handjet",
+   "w": 800,
+   "bg": "sky",
+   "bgc": [
+    "#8ec5ff",
+    "#dff1ff"
+   ],
+   "bgk": "#8ec5ff",
+   "ink": "#1e2b18",
+   "ac": [
+    "#7bb661",
+    "#9a6b3f",
+    "#b9bdc4",
+    "#e0b13c",
+    "#5fa8e0"
+   ],
+   "isoS": "rgba(0,0,0,.28)",
+   "trans": "blocks",
+   "blk": "#7bb661",
+   "td": 0.45,
+   "lw": 9,
+   "cam": 1.6,
+   "tl": 0.8,
+   "pan": "#fff",
+   "r": 0
+  },
+  "lines": [
+   "First night. No house. Something's making a noise.",
+   "So, dirt. Four walls of dirt. It isn't pretty. It's quick.",
+   "You sit inside, in the dark, and listen until morning.",
+   "Day two. Wood. Now it has a floor, and a door.",
+   "Day three. A roof. Rain sounds different now.",
+   "Day five. A window. You didn't need it. You wanted to see the sheep.",
+   "Then a garden, a wall around it, and a path to nowhere.",
+   "The path needs somewhere to go. So you build a tower.",
+   "From the top, you can see your first house. The dirt one.",
+   "It's still there. You could knock it down. It'd take four seconds.",
+   "You put a lamp in it."
+  ],
+  "scenes": [
+   {
+    "k": "iso",
+    "size": 92,
+    "b": [
+     [
+      -3,
+      -3,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -3,
+      -2,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -3,
+      -1,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -3,
+      0,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -3,
+      1,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -3,
+      2,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -2,
+      -3,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -2,
+      -2,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -2,
+      -1,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -2,
+      0,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -2,
+      1,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -2,
+      2,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -1,
+      -3,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -1,
+      -2,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -1,
+      -1,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -1,
+      0,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -1,
+      1,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -1,
+      2,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      0,
+      -3,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      0,
+      -2,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      0,
+      -1,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      1,
+      -3,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      1,
+      -2,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      1,
+      -1,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      1,
+      2,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      2,
+      -3,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      2,
+      -2,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      2,
+      -1,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      2,
+      0,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      2,
+      1,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ],
+     [
+      2,
+      2,
+      -0.5,
+      1,
+      1,
+      0.5,
+      0,
+      0
+     ]
+    ],
+    "i": [
+     [
+      "moon",
+      2,
+      -2,
+      4,
+      150
+     ],
+     [
+      "ghost",
+      -1,
+      1,
+      1.2,
+      130
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "size": 92,
+    "b": [
+     [
+      -3,
+      -3,
+      -0.5,
+      6,
+      6,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -1.5,
+      -1.5,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      -0.5,
+      -1.5,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0.5,
+      -1.5,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      -1.5,
+      -1.5,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      -0.5,
+      -1.5,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0.5,
+      -1.5,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      -1.5,
+      -0.5,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      -1.5,
+      0.5,
+      0,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      -1.5,
+      -0.5,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      -1.5,
+      0.5,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "moon-star",
+    "lab": "don't open the door"
+   },
+   {
+    "k": "iso",
+    "size": 92,
+    "b": [
+     [
+      -3,
+      -3,
+      -0.5,
+      6,
+      6,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -1.7,
+      -1.7,
+      0,
+      3.4,
+      3.4,
+      0.3,
+      1
+     ],
+     [
+      -1.7,
+      -1.7,
+      0.3,
+      0.85,
+      0.85,
+      1.7,
+      1
+     ],
+     [
+      -0.85,
+      -1.7,
+      0.3,
+      0.85,
+      0.85,
+      1.7,
+      1
+     ],
+     [
+      0.0,
+      -1.7,
+      0.3,
+      0.85,
+      0.85,
+      1.7,
+      1
+     ],
+     [
+      0.8499999999999999,
+      -1.7,
+      0.3,
+      0.85,
+      0.85,
+      1.7,
+      1
+     ],
+     [
+      -1.7,
+      0.85,
+      0.3,
+      0.85,
+      0.85,
+      1.7,
+      1
+     ],
+     [
+      -0.85,
+      0.85,
+      0.3,
+      0.85,
+      0.85,
+      1.7,
+      1
+     ],
+     [
+      0.0,
+      0.85,
+      0.3,
+      0.85,
+      0.85,
+      1.7,
+      1
+     ],
+     [
+      0.8499999999999999,
+      0.85,
+      0.3,
+      0.85,
+      0.85,
+      1.7,
+      1
+     ]
+    ],
+    "i": [
+     [
+      "door-closed",
+      1.2,
+      1.7,
+      1.2,
+      140
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "size": 92,
+    "b": [
+     [
+      -3,
+      -3,
+      -0.5,
+      6,
+      6,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -1.7,
+      -1.7,
+      0,
+      3.4,
+      3.4,
+      2,
+      1
+     ],
+     [
+      -2.1,
+      -2.1,
+      2,
+      4.2,
+      4.2,
+      0.4,
+      2
+     ],
+     [
+      -1.4,
+      -1.4,
+      2.4,
+      2.8,
+      2.8,
+      0.4,
+      2
+     ],
+     [
+      -0.7,
+      -0.7,
+      2.8,
+      1.4,
+      1.4,
+      0.4,
+      2
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "app-window",
+    "lab": "for the sheep"
+   },
+   {
+    "k": "iso",
+    "size": 84,
+    "b": [
+     [
+      -3.5,
+      -3.5,
+      -0.5,
+      7,
+      7,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -2.8,
+      -2.8,
+      0,
+      2.8,
+      2.8,
+      2,
+      1
+     ],
+     [
+      -3.1,
+      -3.1,
+      2,
+      3.4,
+      3.4,
+      0.4,
+      2
+     ],
+     [
+      1,
+      -2.8,
+      0,
+      2,
+      2,
+      0.15,
+      3
+     ],
+     [
+      1.2,
+      0.6,
+      0,
+      0.7,
+      2.8,
+      0.06,
+      2
+     ],
+     [
+      -2.8,
+      1.2,
+      0,
+      3,
+      0.3,
+      0.5,
+      2
+     ]
+    ],
+    "i": [
+     [
+      "wheat",
+      2,
+      -1.8,
+      0.8,
+      110
+     ],
+     [
+      "sprout",
+      -1.4,
+      2.2,
+      0.7,
+      100
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "size": 70,
+    "b": [
+     [
+      -4,
+      -4,
+      -0.5,
+      8,
+      8,
+      0.5,
+      0,
+      0
+     ],
+     [
+      -3.4,
+      -3.4,
+      0,
+      2.6,
+      2.6,
+      1.8,
+      1
+     ],
+     [
+      1,
+      0.2,
+      0.0,
+      2,
+      2,
+      1.1,
+      2
+     ],
+     [
+      1,
+      0.2,
+      1.1,
+      2,
+      2,
+      1.1,
+      2
+     ],
+     [
+      1,
+      0.2,
+      2.2,
+      2,
+      2,
+      1.1,
+      2
+     ],
+     [
+      1,
+      0.2,
+      3.3000000000000003,
+      2,
+      2,
+      1.1,
+      2
+     ],
+     [
+      0.8,
+      0,
+      4.4,
+      2.4,
+      2.4,
+      0.5,
+      3
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "size": 130,
+    "b": [
+     [
+      -2,
+      -2,
+      -0.4,
+      4,
+      4,
+      0.4,
+      0,
+      0
+     ],
+     [
+      -0.9,
+      -0.9,
+      0,
+      1.8,
+      1.8,
+      1.3,
+      1
+     ]
+    ],
+    "i": [
+     [
+      "heart",
+      0,
+      0,
+      2.4,
+      120
+     ]
+    ]
+   },
+   {
+    "k": "clock",
+    "a": 4,
+    "b": 0,
+    "step": 1,
+    "lab": "seconds"
+   },
+   {
+    "k": "iso",
+    "size": 130,
+    "b": [
+     [
+      -2,
+      -2,
+      -0.4,
+      4,
+      4,
+      0.4,
+      0,
+      0
+     ],
+     [
+      -0.9,
+      -0.9,
+      0,
+      1.8,
+      1.8,
+      1.3,
+      1
+     ],
+     [
+      -0.2,
+      0.9,
+      0.3,
+      0.5,
+      0.12,
+      0.6,
+      3
+     ]
+    ],
+    "i": [
+     [
+      "lamp",
+      0,
+      0,
+      2.5,
+      130
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "night",
+    "land.light"
+   ],
+   [
+    1,
+    "four",
+    "land.light"
+   ],
+   [
+    2,
+    "dark",
+    "pop"
+   ],
+   [
+    4,
+    "roof",
+    "land.light"
+   ],
+   [
+    5,
+    "window",
+    "pop"
+   ],
+   [
+    7,
+    "needs",
+    "land.light"
+   ],
+   [
+    8,
+    "your",
+    "land.light"
+   ],
+   [
+    10,
+    "lamp",
+    "land.light"
+   ]
+  ]
+ },
+ "a-zach-d-films": {
+  "css": [
+   "Signika:wght@700"
+  ],
+  "mood": "driving",
+  "speed": 1.02,
+  "gap": 0.35,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Signika",
+   "bgk": "#1b2a44",
+   "ink": "#fff",
+   "ac": [
+    "#ffd23f",
+    "#ff5d5d",
+    "#4cc9f0"
+   ],
+   "sub": "word",
+   "subs": 92,
+   "subo": "#000",
+   "subh": "#ffd23f",
+   "trans": "cut",
+   "td": 0.25,
+   "lw": 9,
+   "tag": "#111",
+   "r": 14,
+   "lc": "#ffd23f"
+  },
+  "lines": [
+   "What would happen, if you swallowed your chewing gum?",
+   "You've been told that it stays inside you for seven years. It doesn't.",
+   "First, a muscle squeezes it down your throat, like toothpaste.",
+   "Then it falls into your stomach. A bath of acid.",
+   "The sugar melts. The mint melts. But the chewy part just floats there.",
+   "It's a kind of rubber. You can't break it down.",
+   "But you don't need to. Your gut just pushes it along.",
+   "Through seven metres of tube.",
+   "And in two or three days, it says goodbye.",
+   "Now, if a child swallows a lot of it, every day, it can make a plug. That's rare. It's real.",
+   "So one piece? You're fine. Just don't make it a hobby."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "p": 5
+   },
+   {
+    "k": "pic",
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "p": 7
+   },
+   {
+    "k": "pic",
+    "p": 8
+   },
+   {
+    "k": "pic",
+    "p": 9
+   },
+   {
+    "k": "pic",
+    "p": 10
+   },
+   {
+    "k": "pic",
+    "p": 11
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "would",
+    "swell"
+   ],
+   [
+    1,
+    "told",
+    "swell"
+   ],
+   [
+    2,
+    "muscle",
+    "swell"
+   ],
+   [
+    4,
+    "melts",
+    "swell"
+   ],
+   [
+    5,
+    "rubber",
+    "swell"
+   ],
+   [
+    7,
+    "seven",
+    "swell"
+   ],
+   [
+    8,
+    "days",
+    "swell"
+   ],
+   [
+    10,
+    "fine",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "glossy 3D cartoon man with wide eyes swallowing pink chewing gum, side view",
+   "glossy 3D cartoon cross-section of a man's body with a pink gum ball in the stomach",
+   "glossy 3D cartoon cross-section of a throat with a pink ball moving down a tube",
+   "glossy 3D cartoon pink gum ball splashing into green stomach acid",
+   "glossy 3D cartoon pink gum ball with sunglasses floating in green liquid",
+   "glossy 3D cartoon scissors bending against a pink rubber gum ball",
+   "glossy 3D cartoon pink ball travelling through a long winding pink intestine tunnel",
+   "glossy 3D cartoon intestine laid out straight along a street next to a bus, funny",
+   "glossy 3D cartoon white toilet in a bright clean bathroom, sparkle",
+   "glossy 3D cartoon worried doctor looking at an x-ray with a big pink lump",
+   "glossy 3D cartoon happy man relaxing on a sofa blowing a big pink bubble"
+  ],
+  "art": "glossy stylised 3D cartoon render, soft studio light, simple colourful background, clean and friendly, no text, no letters, no watermark"
+ },
+ "a-dan-koe": {
+  "css": [
+   "Libre Caslon Text:wght@700"
+  ],
+  "mood": "calm",
+  "speed": 0.92,
+  "gap": 0.8,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Libre Caslon Text",
+   "bgk": "#000",
+   "ink": "#fff",
+   "ac": [
+    "#ffffff",
+    "#ffffff",
+    "#8c8c8c"
+   ],
+   "fill": "rgba(0,0,0,0)",
+   "trans": "fade",
+   "td": 1,
+   "lw": 4,
+   "ilw": 0.7,
+   "wall": "#fff",
+   "in": "rise",
+   "f2": "Libre Caslon Text",
+   "w2": 700,
+   "vsc": "#000",
+   "sub": 1,
+   "subs": 44,
+   "box": {
+    "y1": 840
+   }
+  },
+  "lines": [
+   "You start as one line. Everybody's pleased with you.",
+   "Then somebody asks, what are you going to be? And you have to split.",
+   "You choose the left one. The right one doesn't disappear. It waits.",
+   "For years, you look at it. What if? What if?",
+   "But look closely. The left one splits, too.",
+   "And one of those bends back. It crosses the road that you didn't take.",
+   "The doctor who draws. The cook who counts. The driver who writes.",
+   "They didn't choose wrong. They chose first.",
+   "A life isn't a road with one turn in it.",
+   "It's a river. It finds the old places, by a long way round.",
+   "So draw the next line. Only that one."
+  ],
+  "scenes": [
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.5,
+       0.8
+      ],
+      [
+       0.5,
+       0.2
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.5,
+       0.8
+      ],
+      [
+       0.5,
+       0.5
+      ]
+     ],
+     [
+      [
+       0.5,
+       0.5
+      ],
+      [
+       0.36,
+       0.2
+      ]
+     ],
+     [
+      [
+       0.5,
+       0.5
+      ],
+      [
+       0.64,
+       0.2
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.5,
+       0.8
+      ],
+      [
+       0.5,
+       0.5
+      ],
+      [
+       0.36,
+       0.2
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.5,
+      0.5,
+      0.64,
+      0.2,
+      0,
+      2
+     ]
+    ],
+    "t": []
+   },
+   {
+    "k": "icon",
+    "i": "eye"
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.5,
+       0.84
+      ],
+      [
+       0.5,
+       0.6
+      ]
+     ],
+     [
+      [
+       0.5,
+       0.6
+      ],
+      [
+       0.4593670093567276,
+       0.4377543267226741
+      ]
+     ],
+     [
+      [
+       0.4593670093567276,
+       0.4377543267226741
+      ],
+      [
+       0.40442928498848574,
+       0.3498145059125675
+      ]
+     ],
+     [
+      [
+       0.40442928498848574,
+       0.3498145059125675
+      ],
+      [
+       0.35240151001099546,
+       0.31976144130570505
+      ]
+     ],
+     [
+      [
+       0.35240151001099546,
+       0.31976144130570505
+      ],
+      [
+       0.312141396372177,
+       0.32728412300475795
+      ]
+     ],
+     [
+      [
+       0.35240151001099546,
+       0.31976144130570505
+      ],
+      [
+       0.3223176121469462,
+       0.27160559543009066
+      ]
+     ],
+     [
+      [
+       0.40442928498848574,
+       0.3498145059125675
+      ],
+      [
+       0.3821786593122298,
+       0.26096877522590384
+      ]
+     ],
+     [
+      [
+       0.3821786593122298,
+       0.26096877522590384
+      ],
+      [
+       0.3520947614481805,
+       0.21281292935028945
+      ]
+     ],
+     [
+      [
+       0.3821786593122298,
+       0.26096877522590384
+      ],
+      [
+       0.3821786593122298,
+       0.18900099282590382
+      ]
+     ],
+     [
+      [
+       0.4593670093567276,
+       0.4377543267226741
+      ],
+      [
+       0.4593670093567276,
+       0.30633032672267413
+      ]
+     ],
+     [
+      [
+       0.4593670093567276,
+       0.30633032672267413
+      ],
+      [
+       0.4371163836804716,
+       0.21748459603601045
+      ]
+     ],
+     [
+      [
+       0.4371163836804716,
+       0.21748459603601045
+      ],
+      [
+       0.4070324858164224,
+       0.16932875016039606
+      ]
+     ],
+     [
+      [
+       0.4371163836804716,
+       0.21748459603601045
+      ],
+      [
+       0.4371163836804716,
+       0.14551681363601043
+      ]
+     ],
+     [
+      [
+       0.4593670093567276,
+       0.30633032672267413
+      ],
+      [
+       0.48161763503298355,
+       0.21748459603601045
+      ]
+     ],
+     [
+      [
+       0.48161763503298355,
+       0.21748459603601045
+      ],
+      [
+       0.48161763503298355,
+       0.14551681363601043
+      ]
+     ],
+     [
+      [
+       0.48161763503298355,
+       0.21748459603601045
+      ],
+      [
+       0.5117015328970328,
+       0.16932875016039609
+      ]
+     ],
+     [
+      [
+       0.5,
+       0.6
+      ],
+      [
+       0.5406329906432724,
+       0.4377543267226741
+      ]
+     ],
+     [
+      [
+       0.5406329906432724,
+       0.4377543267226741
+      ],
+      [
+       0.5406329906432724,
+       0.30633032672267413
+      ]
+     ],
+     [
+      [
+       0.5406329906432724,
+       0.30633032672267413
+      ],
+      [
+       0.5183823649670164,
+       0.21748459603601045
+      ]
+     ],
+     [
+      [
+       0.5183823649670164,
+       0.21748459603601045
+      ],
+      [
+       0.48829846710296715,
+       0.16932875016039606
+      ]
+     ],
+     [
+      [
+       0.5183823649670164,
+       0.21748459603601045
+      ],
+      [
+       0.5183823649670164,
+       0.14551681363601043
+      ]
+     ],
+     [
+      [
+       0.5406329906432724,
+       0.30633032672267413
+      ],
+      [
+       0.5628836163195284,
+       0.21748459603601045
+      ]
+     ],
+     [
+      [
+       0.5628836163195284,
+       0.21748459603601045
+      ],
+      [
+       0.5628836163195284,
+       0.14551681363601043
+      ]
+     ],
+     [
+      [
+       0.5628836163195284,
+       0.21748459603601045
+      ],
+      [
+       0.5929675141835776,
+       0.16932875016039609
+      ]
+     ],
+     [
+      [
+       0.5406329906432724,
+       0.4377543267226741
+      ],
+      [
+       0.5955707150115143,
+       0.3498145059125675
+      ]
+     ],
+     [
+      [
+       0.5955707150115143,
+       0.3498145059125675
+      ],
+      [
+       0.6178213406877703,
+       0.26096877522590384
+      ]
+     ],
+     [
+      [
+       0.6178213406877703,
+       0.26096877522590384
+      ],
+      [
+       0.6178213406877703,
+       0.18900099282590382
+      ]
+     ],
+     [
+      [
+       0.6178213406877703,
+       0.26096877522590384
+      ],
+      [
+       0.6479052385518195,
+       0.21281292935028948
+      ]
+     ],
+     [
+      [
+       0.5955707150115143,
+       0.3498145059125675
+      ],
+      [
+       0.6475984899890046,
+       0.31976144130570505
+      ]
+     ],
+     [
+      [
+       0.6475984899890046,
+       0.31976144130570505
+      ],
+      [
+       0.6776823878530538,
+       0.27160559543009066
+      ]
+     ],
+     [
+      [
+       0.6475984899890046,
+       0.31976144130570505
+      ],
+      [
+       0.687858603627823,
+       0.32728412300475795
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.5,
+       0.8
+      ],
+      [
+       0.5,
+       0.55
+      ],
+      [
+       0.36,
+       0.36
+      ],
+      [
+       0.46,
+       0.22
+      ],
+      [
+       0.7,
+       0.2
+      ]
+     ],
+     [
+      [
+       0.5,
+       0.55
+      ],
+      [
+       0.62,
+       0.12
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "stethoscope",
+      "who draws"
+     ],
+     [
+      "chef-hat",
+      "who counts"
+     ],
+     [
+      "car",
+      "who writes"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "They chose|first",
+    "hl": "first"
+   },
+   {
+    "k": "wave",
+    "w": [
+     [
+      1,
+      2,
+      0.4
+     ],
+     [
+      0.5,
+      5,
+      0.7
+     ]
+    ]
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.5,
+       0.12
+      ],
+      [
+       0.5315981109784921,
+       0.1275
+      ],
+      [
+       0.5618647569211699,
+       0.135
+      ],
+      [
+       0.5900469392305892,
+       0.1425
+      ],
+      [
+       0.6154577853300625,
+       0.15
+      ],
+      [
+       0.6374932507557419,
+       0.1575
+      ],
+      [
+       0.6556463979771896,
+       0.16499999999999998
+      ],
+      [
+       0.6695189166099085,
+       0.1725
+      ],
+      [
+       0.6788296272539887,
+       0.18
+      ],
+      [
+       0.6834197944154621,
+       0.1875
+      ],
+      [
+       0.6832551605576093,
+       0.195
+      ],
+      [
+       0.6784247009466673,
+       0.20249999999999999
+      ],
+      [
+       0.6691361852633585,
+       0.21
+      ],
+      [
+       0.6557087146788405,
+       0.2175
+      ],
+      [
+       0.6385624800982475,
+       0.22499999999999998
+      ],
+      [
+       0.6182060565964514,
+       0.23249999999999998
+      ],
+      [
+       0.595221608980702,
+       0.24
+      ],
+      [
+       0.5702484324603629,
+       0.2475
+      ],
+      [
+       0.5439652894423889,
+       0.255
+      ],
+      [
+       0.517072027696628,
+       0.26249999999999996
+      ],
+      [
+       0.4902709760954033,
+       0.27
+      ],
+      [
+       0.46424861173608234,
+       0.27749999999999997
+      ],
+      [
+       0.43965797677106877,
+       0.285
+      ],
+      [
+       0.41710229531082466,
+       0.2925
+      ],
+      [
+       0.3971202012713746,
+       0.3
+      ],
+      [
+       0.3801729382429114,
+       0.3075
+      ],
+      [
+       0.3666338338534266,
+       0.315
+      ],
+      [
+       0.35678028539790585,
+       0.3225
+      ],
+      [
+       0.35078842257214005,
+       0.32999999999999996
+      ],
+      [
+       0.3487305389757892,
+       0.3375
+      ],
+      [
+       0.3505753086746239,
+       0.345
+      ],
+      [
+       0.3561907295810184,
+       0.3525
+      ],
+      [
+       0.3653496637151742,
+       0.36
+      ],
+      [
+       0.3777377774308196,
+       0.3675
+      ],
+      [
+       0.3929636241556136,
+       0.375
+      ],
+      [
+       0.41057055963475453,
+       0.3825
+      ],
+      [
+       0.43005013636363365,
+       0.39
+      ],
+      [
+       0.45085659086832075,
+       0.39749999999999996
+      ],
+      [
+       0.47242201546332907,
+       0.40499999999999997
+      ],
+      [
+       0.4941717954968216,
+       0.4125
+      ],
+      [
+       0.5155398939800658,
+       0.42
+      ],
+      [
+       0.5359835776719735,
+       0.4275
+      ],
+      [
+       0.5549972016285896,
+       0.435
+      ],
+      [
+       0.5721247021239286,
+       0.4425
+      ],
+      [
+       0.5869704896363008,
+       0.44999999999999996
+      ],
+      [
+       0.5992084829811442,
+       0.45749999999999996
+      ],
+      [
+       0.6085890811782075,
+       0.46499999999999997
+      ],
+      [
+       0.6149439296448754,
+       0.4725
+      ],
+      [
+       0.6181884000885873,
+       0.48
+      ],
+      [
+       0.6183217672615104,
+       0.4875
+      ],
+      [
+       0.6154251287727279,
+       0.495
+      ],
+      [
+       0.6096571747098161,
+       0.5025
+      ],
+      [
+       0.6012479702817105,
+       0.51
+      ],
+      [
+       0.590490965576768,
+       0.5175
+      ],
+      [
+       0.5777334905309466,
+       0.5249999999999999
+      ],
+      [
+       0.5633660292299408,
+       0.5325
+      ],
+      [
+       0.5478105948736623,
+       0.54
+      ],
+      [
+       0.5315085445183337,
+       0.5475
+      ],
+      [
+       0.5149081807587805,
+       0.5549999999999999
+      ],
+      [
+       0.4984524857757128,
+       0.5625
+      ],
+      [
+       0.482567321877702,
+       0.57
+      ],
+      [
+       0.46765041230587784,
+       0.5774999999999999
+      ],
+      [
+       0.45406138737697127,
+       0.585
+      ],
+      [
+       0.4421131449739617,
+       0.5925
+      ],
+      [
+       0.43206473210069124,
+       0.6
+      ],
+      [
+       0.42411590700048174,
+       0.6074999999999999
+      ],
+      [
+       0.41840349061874016,
+       0.615
+      ],
+      [
+       0.41499956346042033,
+       0.6224999999999999
+      ],
+      [
+       0.41391151068132626,
+       0.63
+      ],
+      [
+       0.4150838660719888,
+       0.6375
+      ],
+      [
+       0.41840185590405693,
+       0.645
+      ],
+      [
+       0.4236964977765575,
+       0.6525
+      ],
+      [
+       0.43075106885534736,
+       0.66
+      ],
+      [
+       0.43930872331050036,
+       0.6675
+      ],
+      [
+       0.4490810111967927,
+       0.6749999999999999
+      ],
+      [
+       0.45975703114996735,
+       0.6825
+      ],
+      [
+       0.4710129375131333,
+       0.69
+      ],
+      [
+       0.48252151905061574,
+       0.6975
+      ],
+      [
+       0.4939615711961559,
+       0.705
+      ],
+      [
+       0.5050267965271387,
+       0.7125
+      ],
+      [
+       0.5154339883401026,
+       0.72
+      ],
+      [
+       0.5249302791018197,
+       0.7274999999999999
+      ],
+      [
+       0.533299268258259,
+       0.735
+      ],
+      [
+       0.5403658813399189,
+       0.7424999999999999
+      ],
+      [
+       0.545999853323952,
+       0.75
+      ],
+      [
+       0.5501177725332956,
+       0.7575
+      ],
+      [
+       0.5526836656551641,
+       0.765
+      ],
+      [
+       0.5537081484216914,
+       0.7725
+      ],
+      [
+       0.5532462088202585,
+       0.7799999999999999
+      ],
+      [
+       0.5513937291637137,
+       0.7875
+      ],
+      [
+       0.5482828888274639,
+       0.7949999999999999
+      ],
+      [
+       0.5440766199617463,
+       0.8025
+      ],
+      [
+       0.5389623131853564,
+       0.8099999999999999
+      ],
+      [
+       0.5331449885179004,
+       0.8175
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.5,
+       0.62
+      ],
+      [
+       0.5,
+       0.38
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "line",
+    "whoosh.short"
+   ],
+   [
+    1,
+    "somebody",
+    "whoosh.short"
+   ],
+   [
+    2,
+    "left",
+    "whoosh.short"
+   ],
+   [
+    4,
+    "closely",
+    "whoosh.short"
+   ],
+   [
+    5,
+    "bends",
+    "whoosh.short"
+   ],
+   [
+    7,
+    "choose",
+    "hit"
+   ],
+   [
+    8,
+    "road",
+    "swell"
+   ],
+   [
+    10,
+    "next",
+    "whoosh.short"
+   ]
+  ]
+ },
+ "a-stick-figure": {
+  "css": [
+   "Itim"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Itim",
+   "w": 400,
+   "bg": "sky",
+   "bgc": [
+    "#6fd0ff",
+    "#e6f8ff"
+   ],
+   "gnd": "#7fd069",
+   "bgk": "#6fd0ff",
+   "ink": "#1c1c1c",
+   "ac": [
+    "#ff5a4f",
+    "#ffcc33",
+    "#7b5cff",
+    "#22a06b"
+   ],
+   "skin": "#fff",
+   "hr": 88,
+   "lw": 11,
+   "trans": "push",
+   "td": 0.4,
+   "pan": "#fff",
+   "ps": "#1c1c1c",
+   "r": 22,
+   "dim": "rgba(0,0,0,.25)"
+  },
+  "lines": [
+   "In this village, everyone's afraid of the box.",
+   "It came in the night. Nobody ordered it.",
+   "The mayor makes a law. Don't look at the box.",
+   "So of course, everybody looks at the box.",
+   "They build a fence. Then a bigger fence. Then a wall.",
+   "Taxes go up. The school closes. It's all for the wall.",
+   "A girl climbs over it. She's lost her ball.",
+   "She opens the box.",
+   "It's hats.",
+   "There's a note. Sorry, wrong village. Keep them.",
+   "Now they've got a very big wall, and very good hats.",
+   "Something else came last night. It's a bag."
+  ],
+  "scenes": [
+   {
+    "k": "stick",
+    "z": 1,
+    "p": [
+     [
+      0.16,
+      "shrug"
+     ],
+     [
+      0.32,
+      "sad",
+      "Not me."
+     ],
+     [
+      0.84,
+      "sad"
+     ]
+    ],
+    "x": [
+     [
+      "package",
+      0.58,
+      0.66,
+      230
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.35,
+      "think",
+      "Hmm."
+     ]
+    ],
+    "x": [
+     [
+      "package",
+      0.62,
+      0.64,
+      260
+     ],
+     [
+      "moon",
+      0.85,
+      0.15,
+      140
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.4,
+      "point",
+      "No looking!",
+      "crown",
+      1
+     ]
+    ],
+    "x": [
+     [
+      "package",
+      0.68,
+      0.66,
+      220
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "z": 0.85,
+    "p": [
+     [
+      0.12,
+      "stand"
+     ],
+     [
+      0.26,
+      "stand"
+     ],
+     [
+      0.4,
+      "stand"
+     ],
+     [
+      0.74,
+      "stand"
+     ],
+     [
+      0.88,
+      "stand"
+     ]
+    ],
+    "x": [
+     [
+      "package",
+      0.57,
+      0.68,
+      200
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "h": "Height of the wall",
+    "d": [
+     [
+      "Mon",
+      1
+     ],
+     [
+      "Tue",
+      3
+     ],
+     [
+      "Wed",
+      9
+     ]
+    ],
+    "suf": " m"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "school",
+      "school",
+      0
+     ],
+     [
+      "bus",
+      "bus",
+      0
+     ],
+     [
+      "brick-wall",
+      "wall",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.4,
+      "jump",
+      "My ball!",
+      null,
+      2
+     ]
+    ],
+    "x": [
+     [
+      "brick-wall",
+      0.66,
+      0.62,
+      300
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.38,
+      "hold",
+      null,
+      null,
+      2
+     ]
+    ],
+    "x": [
+     [
+      "package-open",
+      0.55,
+      0.66,
+      260
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.4,
+      "cheer",
+      "HATS!",
+      "party-popper",
+      2
+     ]
+    ],
+    "x": [
+     [
+      "package-open",
+      0.6,
+      0.66,
+      260
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Sorry!|Wrong village.",
+    "hl": "sorry"
+   },
+   {
+    "k": "stick",
+    "z": 0.9,
+    "p": [
+     [
+      0.15,
+      "wave",
+      null,
+      "crown",
+      0
+     ],
+     [
+      0.32,
+      "cheer",
+      null,
+      "chef-hat",
+      1
+     ],
+     [
+      0.5,
+      "stand",
+      null,
+      "hat-glasses",
+      2
+     ],
+     [
+      0.68,
+      "wave",
+      null,
+      "hard-hat",
+      3
+     ],
+     [
+      0.86,
+      "cheer",
+      null,
+      "crown",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.35,
+      "think",
+      "Hmm."
+     ]
+    ],
+    "x": [
+     [
+      "shopping-bag",
+      0.62,
+      0.64,
+      240
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "village",
+    "pop"
+   ],
+   [
+    1,
+    "night",
+    "pop"
+   ],
+   [
+    2,
+    "makes",
+    "pop"
+   ],
+   [
+    4,
+    "build",
+    "tick"
+   ],
+   [
+    5,
+    "school",
+    "pop"
+   ],
+   [
+    7,
+    "opens",
+    "pop"
+   ],
+   [
+    8,
+    "hats",
+    "pop"
+   ],
+   [
+    10,
+    "wall",
+    "pop"
+   ],
+   [
+    11,
+    "else",
+    "pop"
+   ]
+  ]
+ },
+ "a-map-route": {
+  "css": [
+   "Plus Jakarta Sans:wght@800"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Plus Jakarta Sans",
+   "w": 800,
+   "bgk": "#e9eef2",
+   "ink": "#13233a",
+   "ac": [
+    "#1f6bff",
+    "#ff3b30",
+    "#13233a"
+   ],
+   "tag": "#13233a",
+   "r": 26,
+   "lc": "#ff3b30",
+   "trans": "fade",
+   "td": 0.6,
+   "lw": 13,
+   "ls": 48,
+   "pan": "#fff",
+   "tint": "rgba(238,242,245,.8)",
+   "ptint": "rgba(0,0,0,0)"
+  },
+  "lines": [
+   "She's going to post a letter. The box is two streets away.",
+   "But the cat on Mill Lane needs to be told that it's a good cat.",
+   "So that's a left. Then there's the bakery. The left was a mistake. Or it wasn't.",
+   "Now she's got a bun, so she needs a bench.",
+   "The bench has Mr Pinto on it. That's twenty minutes.",
+   "He says that they've painted the bridge. You can't not look at a painted bridge.",
+   "From the bridge, she can see the river. The river has ducks.",
+   "Home's just there. She goes in. She puts down her bag.",
+   "The letter's in it.",
+   "Two hundred metres. She walked two point six kilometres.",
+   "She'll go tomorrow. She's very much looking forward to it."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.2,
+      0.78,
+      0.56,
+      0.44,
+      0.12,
+      0
+     ]
+    ],
+    "l": [
+     [
+      0.56,
+      0.44,
+      0.72,
+      0.2,
+      "post box"
+     ]
+    ],
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.7,
+      0.25,
+      "good cat"
+     ]
+    ],
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.15,
+      0.7,
+      0.5,
+      0.52,
+      -0.2,
+      0
+     ]
+    ],
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.7,
+      0.25,
+      "bakery"
+     ]
+    ],
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.18,
+      0.8,
+      0.52,
+      0.5,
+      0.2,
+      0
+     ]
+    ],
+    "l": [
+     [
+      0.52,
+      0.5,
+      0.72,
+      0.28,
+      "bench"
+     ]
+    ],
+    "p": 4
+   },
+   {
+    "k": "clock",
+    "a": 20,
+    "b": 0,
+    "step": 1,
+    "lab": "Mr Pinto",
+    "p": 5,
+    "pic": 1
+   },
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.12,
+      0.3,
+      0.5,
+      0.5,
+      0.2,
+      0
+     ]
+    ],
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.7,
+      0.22,
+      "painted!"
+     ]
+    ],
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.6,
+      0.72,
+      0.3,
+      "ducks"
+     ]
+    ],
+    "p": 7
+   },
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.8,
+      0.25,
+      0.5,
+      0.52,
+      0.2,
+      0
+     ]
+    ],
+    "l": [
+     [
+      0.5,
+      0.52,
+      0.7,
+      0.78,
+      "home"
+     ]
+    ],
+    "p": 8
+   },
+   {
+    "k": "pic",
+    "p": 9
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Metres",
+    "d": [
+     [
+      "the plan",
+      200
+     ],
+     [
+      "the walk",
+      2600
+     ]
+    ],
+    "hl": 1,
+    "p": 10,
+    "pic": 1
+   },
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.2,
+      0.78,
+      0.4,
+      0.6,
+      0.3,
+      0
+     ],
+     [
+      0.4,
+      0.6,
+      0.35,
+      0.3,
+      -0.3,
+      0
+     ],
+     [
+      0.35,
+      0.3,
+      0.75,
+      0.3,
+      0.3,
+      0
+     ]
+    ],
+    "p": 11
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "post",
+    "swell"
+   ],
+   [
+    1,
+    "lane",
+    "swell"
+   ],
+   [
+    2,
+    "then",
+    "swell"
+   ],
+   [
+    4,
+    "pinto",
+    "tick"
+   ],
+   [
+    5,
+    "that",
+    "swell"
+   ],
+   [
+    7,
+    "there",
+    "swell"
+   ],
+   [
+    10,
+    "very",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "clean white 3D city map model with streets and tiny trees, high angle",
+   "white 3D city model corner with a small orange cat on a white wall, high angle",
+   "white 3D city model street with one warm glowing bakery shop, high angle",
+   "white 3D city model with a small green park, one bench and trees, high angle",
+   "white 3D city model, very blurred, soft light",
+   "white 3D city model with a river and one bright red bridge, high angle",
+   "white 3D city model river with tiny ducks beside a red bridge, high angle",
+   "white 3D city model with one small house with a blue door, high angle",
+   "a white envelope on top of a cloth bag on a table, bright soft light",
+   "white 3D city model, very blurred, soft light",
+   "clean white 3D city model at sunrise with long soft shadows, high angle"
+  ],
+  "art": "clean white 3D city map model, soft shadows, minimal, no text, no letters, no watermark"
+ },
+ "a-breakdown": {
+  "css": [
+   "Onest:wght@800"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Onest",
+   "w": 800,
+   "bg": "spot",
+   "bgc": [
+    "#ffffff",
+    "#cfd6dd"
+   ],
+   "bgk": "#dfe4e9",
+   "ink": "#141a21",
+   "ac": [
+    "#ff6a00",
+    "#2d3748",
+    "#0fa3b1",
+    "#e6b325"
+   ],
+   "trans": "fade",
+   "td": 0.6,
+   "lw": 6,
+   "side": "rgba(0,0,0,.25)",
+   "tag": "#141a21",
+   "r": 10,
+   "pan": "#fff",
+   "lc": "#ff6a00",
+   "ls": 46
+  },
+  "lines": [
+   "A power bank. It's a brick, and it's lying to you, a little.",
+   "Pull it apart. A shell. Then a board. Then the cells.",
+   "The cells are most of the weight. That's what you paid for.",
+   "It says ten thousand, on the box. Ten thousand what?",
+   "That's counted at three point seven volts. Your phone's fed at five.",
+   "So the board has to push it uphill. That costs something. It gets warm.",
+   "What comes out is closer to six and a half thousand.",
+   "They didn't lie. They measured it at the door, not at the table.",
+   "One more part. This tiny chip watches the heat, and says stop.",
+   "Very cheap ones leave that out. Don't buy those.",
+   "Heavy's good. Warm's normal. Fat isn't. If it swells, stop using it.",
+   "Put it back together. It's still a brick. You just know its number."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "stack",
+    "d": [
+     [
+      "shell",
+      "rectangle-vertical"
+     ],
+     [
+      "board",
+      "circuit-board"
+     ],
+     [
+      "cells",
+      "battery-full"
+     ],
+     [
+      "shell",
+      "rectangle-vertical"
+     ]
+    ]
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.6,
+      0.74,
+      0.82,
+      "cells"
+     ],
+     [
+      0.5,
+      0.3,
+      0.74,
+      0.16,
+      "board"
+     ]
+    ],
+    "p": 2
+   },
+   {
+    "k": "num",
+    "b": 10000,
+    "suf": " mAh",
+    "lab": "on the box"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "battery-full",
+     "cells",
+     "3.7 V"
+    ],
+    "b": [
+     "usb",
+     "cable",
+     "5 V"
+    ],
+    "lab": "→"
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.74,
+      0.24,
+      "warm = wasted"
+     ]
+    ],
+    "p": 3
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "mAh that reach your phone (rough)",
+    "d": [
+     [
+      "on the box",
+      10000
+     ],
+     [
+      "really",
+      6500
+     ]
+    ],
+    "hl": 1
+   },
+   {
+    "k": "type",
+    "t": "Measured|early",
+    "hl": "early"
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.72,
+      0.25,
+      "the guard"
+     ]
+    ],
+    "p": 4
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "shield-check",
+      "has a guard",
+      1
+     ],
+     [
+      "flame",
+      "hasn't",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "weight",
+      "heavy",
+      1
+     ],
+     [
+      "thermometer",
+      "warm",
+      1
+     ],
+     [
+      "triangle-alert",
+      "swollen",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "pic",
+    "p": 5
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "bank",
+    "swell"
+   ],
+   [
+    1,
+    "apart",
+    "land.light"
+   ],
+   [
+    2,
+    "most",
+    "swell"
+   ],
+   [
+    4,
+    "three",
+    "hit"
+   ],
+   [
+    5,
+    "push",
+    "swell"
+   ],
+   [
+    7,
+    "they",
+    "hit"
+   ],
+   [
+    8,
+    "part",
+    "swell"
+   ],
+   [
+    10,
+    "normal",
+    "pop"
+   ],
+   [
+    11,
+    "together",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "a plain dark grey power bank brick on a light grey studio background",
+   "exploded view of a power bank: grey shell halves, green circuit board and two silver battery cells floating apart, light background",
+   "macro of a small green circuit board with a coil and chips glowing slightly warm, light background",
+   "macro of one tiny black chip on a green circuit board, shallow focus, light background",
+   "a plain dark grey power bank brick standing upright on a light grey studio background"
+  ],
+  "art": "clean product render, soft studio light, no logos, no text, no letters, no watermark"
+ },
+ "a-graph": {
+  "css": [
+   "Anybody:wght@800"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Anybody",
+   "w": 800,
+   "bg": "grid",
+   "gl": "rgba(0,0,0,.06)",
+   "bgk": "#f5fbf4",
+   "ink": "#0f2417",
+   "ac": [
+    "#0aa84f",
+    "#ff5a5f",
+    "#0f2417"
+   ],
+   "area": 1,
+   "trans": "fade",
+   "td": 0.35,
+   "lw": 12,
+   "dim": "rgba(15,36,23,.14)",
+   "pan": "#fff",
+   "r": 16,
+   "box": {
+    "y1": 950
+   }
+  },
+  "lines": [
+   "Fold a piece of paper once. It's two sheets thick. Obviously.",
+   "Again. Four. Again. Eight. It's still nothing.",
+   "At seven, your hands give up. A hundred and twenty-eight.",
+   "But let's say that you've got very strong hands.",
+   "Ten folds. As thick as your hand is wide.",
+   "Twenty. A thirty-storey building.",
+   "Twenty-three. A kilometre up.",
+   "Thirty, and it's in space. A hundred and seven kilometres.",
+   "Look at the line. It was flat for so long. It wasn't resting.",
+   "Forty-two folds. You've reached the Moon.",
+   "Nothing happened, and nothing happened, and then the Moon.",
+   "Be careful with things that double. They look like nothing, until lunch."
+  ],
+  "scenes": [
+   {
+    "k": "line",
+    "d": [
+     1,
+     2
+    ],
+    "x": [
+     "0",
+     "1 fold"
+    ]
+   },
+   {
+    "k": "line",
+    "d": [
+     1,
+     2,
+     4,
+     8
+    ],
+    "x": [
+     "0",
+     "1",
+     "2",
+     "3 folds"
+    ]
+   },
+   {
+    "k": "line",
+    "d": [
+     1,
+     2,
+     4,
+     8,
+     16,
+     32,
+     64,
+     128
+    ],
+    "x": [
+     "0",
+     "7 folds"
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "biceps-flexed",
+    "lab": "go on"
+   },
+   {
+    "k": "num",
+    "b": 10,
+    "suf": " cm",
+    "lab": "10 folds"
+   },
+   {
+    "k": "num",
+    "b": 105,
+    "suf": " m",
+    "lab": "20 folds"
+   },
+   {
+    "k": "line",
+    "h": "Height in metres",
+    "d": [
+     1.6384,
+     3.2768,
+     6.5536,
+     13.1072,
+     26.2144,
+     52.4288,
+     104.8576,
+     209.7152,
+     419.4304,
+     838.8608
+    ],
+    "x": [
+     "14",
+     "23 folds"
+    ]
+   },
+   {
+    "k": "num",
+    "b": 107,
+    "suf": " km",
+    "lab": "30 folds"
+   },
+   {
+    "k": "line",
+    "h": "Height in km",
+    "d": [
+     1e-07,
+     2e-07,
+     4e-07,
+     8e-07,
+     1.6e-06,
+     3.2e-06,
+     6.4e-06,
+     1.28e-05,
+     2.56e-05,
+     5.12e-05,
+     0.0001024,
+     0.0002048,
+     0.0004096,
+     0.0008192,
+     0.0016384,
+     0.0032768,
+     0.0065536,
+     0.0131072,
+     0.0262144,
+     0.0524288,
+     0.1048576,
+     0.2097152,
+     0.4194304,
+     0.8388608,
+     1.6777216,
+     3.3554432,
+     6.7108864,
+     13.4217728,
+     26.8435456,
+     53.6870912,
+     107.3741824
+    ],
+    "x": [
+     "0",
+     "10",
+     "20",
+     "30"
+    ]
+   },
+   {
+    "k": "num",
+    "b": 440000,
+    "suf": " km",
+    "lab": "42 folds"
+   },
+   {
+    "k": "type",
+    "t": "then the|Moon",
+    "hl": "moon"
+   },
+   {
+    "k": "type",
+    "t": "× 2",
+    "hl": "2",
+    "size": 460
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "piece",
+    "riser"
+   ],
+   [
+    1,
+    "four",
+    "riser"
+   ],
+   [
+    2,
+    "your",
+    "riser"
+   ],
+   [
+    4,
+    "thick",
+    "coin"
+   ],
+   [
+    5,
+    "building",
+    "coin"
+   ],
+   [
+    7,
+    "space",
+    "coin"
+   ],
+   [
+    8,
+    "line",
+    "riser"
+   ],
+   [
+    10,
+    "happened",
+    "hit"
+   ],
+   [
+    11,
+    "with",
+    "hit"
+   ]
+  ]
+ },
+ "a-minimalistic-graphics": {
+  "css": [
+   "Questrial"
+  ],
+  "mood": "calm",
+  "speed": 0.92,
+  "gap": 0.8,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Questrial",
+   "w": 400,
+   "bgk": "#000",
+   "ink": "#fff",
+   "ac": [
+    "#ffffff",
+    "#ffffff",
+    "#777777"
+   ],
+   "trans": "fade",
+   "td": 0.8,
+   "lw": 3,
+   "wall": "#fff",
+   "fill": "rgba(0,0,0,0)",
+   "ilw": 0.6,
+   "on": "#000",
+   "f2": "Questrial",
+   "w2": 400,
+   "vsc": "#000",
+   "dim": "#555"
+  },
+  "lines": [
+   "There's a dot. There are some stairs.",
+   "The dot would like to be at the top. It looks at all of them at once.",
+   "That's a wall.",
+   "So it goes and lies down.",
+   "In the morning, it looks at one step.",
+   "One step's as high as a shoe.",
+   "It does one. It has some tea.",
+   "The next day, one more. Then a day when it slips.",
+   "Slipping one step isn't falling down the stairs.",
+   "It never looked at the top again. It just got bored of the bottom.",
+   "One evening, there wasn't a next one.",
+   "It sat down. There was a very good view of some more stairs."
+  ],
+  "scenes": [
+   {
+    "k": "tac",
+    "u": [
+     [
+      0,
+      0.24,
+      0.72,
+      0.24,
+      0.72,
+      "",
+      "ball"
+     ]
+    ],
+    "l": [
+     [
+      [
+       0.2,
+       0.75
+      ],
+      [
+       0.32,
+       0.75
+      ],
+      [
+       0.32,
+       0.65
+      ],
+      [
+       0.44,
+       0.65
+      ],
+      [
+       0.44,
+       0.55
+      ],
+      [
+       0.56,
+       0.55
+      ],
+      [
+       0.56,
+       0.45
+      ],
+      [
+       0.68,
+       0.45
+      ],
+      [
+       0.68,
+       0.35
+      ],
+      [
+       0.8,
+       0.35
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [
+     [
+      0,
+      0.24,
+      0.72,
+      0.24,
+      0.72,
+      "",
+      "ball"
+     ]
+    ],
+    "l": [
+     [
+      [
+       0.2,
+       0.75
+      ],
+      [
+       0.32,
+       0.75
+      ],
+      [
+       0.32,
+       0.65
+      ],
+      [
+       0.44,
+       0.65
+      ],
+      [
+       0.44,
+       0.55
+      ],
+      [
+       0.56,
+       0.55
+      ],
+      [
+       0.56,
+       0.45
+      ],
+      [
+       0.68,
+       0.45
+      ],
+      [
+       0.68,
+       0.35
+      ],
+      [
+       0.8,
+       0.35
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.25,
+      0.68,
+      0.74,
+      0.28,
+      -0.1,
+      2
+     ]
+    ],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [
+     [
+      0,
+      0.34,
+      0.77,
+      0.44,
+      0.77,
+      "",
+      "ball"
+     ]
+    ],
+    "l": [
+     [
+      [
+       0.5,
+       0.15
+      ],
+      [
+       0.5,
+       0.8
+      ]
+     ],
+     [
+      [
+       0.2,
+       0.8
+      ],
+      [
+       0.8,
+       0.8
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [
+     [
+      0,
+      0.6,
+      0.72,
+      0.4,
+      0.72,
+      "",
+      "ball"
+     ]
+    ],
+    "l": [
+     [
+      [
+       0.2,
+       0.75
+      ],
+      [
+       0.8,
+       0.75
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [
+     [
+      0,
+      0.42,
+      0.67,
+      0.42,
+      0.67,
+      "",
+      "ball"
+     ]
+    ],
+    "l": [
+     [
+      [
+       0.3,
+       0.7
+      ],
+      [
+       0.5,
+       0.7
+      ],
+      [
+       0.5,
+       0.5
+      ],
+      [
+       0.7,
+       0.5
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [
+     [
+      0,
+      0.42,
+      0.67,
+      0.56,
+      0.47,
+      "",
+      "ball"
+     ]
+    ],
+    "l": [
+     [
+      [
+       0.3,
+       0.7
+      ],
+      [
+       0.5,
+       0.7
+      ],
+      [
+       0.5,
+       0.5
+      ],
+      [
+       0.7,
+       0.5
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.42,
+      0.6,
+      0.56,
+      0.42,
+      -0.4,
+      2
+     ]
+    ],
+    "t": []
+   },
+   {
+    "k": "icon",
+    "i": "coffee",
+    "size": 300
+   },
+   {
+    "k": "tac",
+    "u": [
+     [
+      0,
+      0.56,
+      0.42,
+      0.42,
+      0.57,
+      "",
+      "ball"
+     ]
+    ],
+    "l": [
+     [
+      [
+       0.2,
+       0.75
+      ],
+      [
+       0.35,
+       0.75
+      ],
+      [
+       0.35,
+       0.6
+      ],
+      [
+       0.5,
+       0.6
+      ],
+      [
+       0.5,
+       0.45
+      ],
+      [
+       0.65,
+       0.45
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "type",
+    "t": "one step",
+    "hl": "one",
+    "size": 200
+   },
+   {
+    "k": "tac",
+    "u": [
+     [
+      0,
+      0.5,
+      0.52,
+      0.74,
+      0.32,
+      "",
+      "ball"
+     ]
+    ],
+    "l": [
+     [
+      [
+       0.2,
+       0.75
+      ],
+      [
+       0.32,
+       0.75
+      ],
+      [
+       0.32,
+       0.65
+      ],
+      [
+       0.44,
+       0.65
+      ],
+      [
+       0.44,
+       0.55
+      ],
+      [
+       0.56,
+       0.55
+      ],
+      [
+       0.56,
+       0.45
+      ],
+      [
+       0.68,
+       0.45
+      ],
+      [
+       0.68,
+       0.35
+      ],
+      [
+       0.8,
+       0.35
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [
+     [
+      0,
+      0.4,
+      0.62,
+      0.57,
+      0.62,
+      "",
+      "ball"
+     ]
+    ],
+    "l": [
+     [
+      [
+       0.2,
+       0.65
+      ],
+      [
+       0.62,
+       0.65
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [
+     [
+      0,
+      0.26,
+      0.67,
+      0.26,
+      0.67,
+      "",
+      "ball"
+     ]
+    ],
+    "l": [
+     [
+      [
+       0.1,
+       0.7
+      ],
+      [
+       0.3,
+       0.7
+      ]
+     ],
+     [
+      [
+       0.55,
+       0.8
+      ],
+      [
+       0.63,
+       0.8
+      ],
+      [
+       0.63,
+       0.68
+      ],
+      [
+       0.71,
+       0.68
+      ],
+      [
+       0.71,
+       0.56
+      ],
+      [
+       0.79,
+       0.56
+      ],
+      [
+       0.79,
+       0.44
+      ],
+      [
+       0.87,
+       0.44
+      ],
+      [
+       0.87,
+       0.32
+      ],
+      [
+       0.95,
+       0.32
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "some",
+    "whoosh.short"
+   ],
+   [
+    1,
+    "like",
+    "whoosh.short"
+   ],
+   [
+    2,
+    "wall",
+    "whoosh.short"
+   ],
+   [
+    4,
+    "looks",
+    "whoosh.short"
+   ],
+   [
+    5,
+    "shoe",
+    "whoosh.short"
+   ],
+   [
+    7,
+    "more",
+    "whoosh.short"
+   ],
+   [
+    8,
+    "step",
+    "hit"
+   ],
+   [
+    10,
+    "there",
+    "whoosh.short"
+   ],
+   [
+    11,
+    "there",
+    "whoosh.short"
+   ]
+  ]
+ },
+ "s-parallax-doc": {
+  "css": [
+   "Libre Bodoni:wght@700"
+  ],
+  "mood": "warm",
+  "speed": 0.92,
+  "gap": 0.8,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Libre Bodoni",
+   "bgk": "#17120d",
+   "ink": "#f3e7d2",
+   "ac": [
+    "#d9a45b",
+    "#f3e7d2"
+   ],
+   "fin": [
+    "grain",
+    "vig"
+   ],
+   "tag": "rgba(20,14,8,.85)",
+   "tagc": "#f3e7d2",
+   "r": 2,
+   "trans": "fade",
+   "td": 1.4,
+   "cam": 2.2,
+   "lw": 5,
+   "ls": 54
+  },
+  "lines": [
+   "There's only one photograph of the ferry.",
+   "It was taken by a man who'd come to photograph a bird.",
+   "This is Hari. He pulled the rope. He's the only one who isn't looking at the camera.",
+   "He'd never seen one. He thought that the man was measuring the river.",
+   "Those two are going to a wedding. The girl's holding a cage. There's a parrot in it.",
+   "This man's a judge. He's sitting on a sack of onions.",
+   "Forty minutes each way. Everybody had to talk to somebody.",
+   "Three marriages were arranged on it. One was ended.",
+   "In nineteen fifty-eight, they opened the bridge.",
+   "It takes two minutes. Nobody's spoken on it since.",
+   "The rope's still there. If you know where to look."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "lab": "about 1934 (imagined)",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "p": 5
+   },
+   {
+    "k": "pic",
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "p": 7
+   },
+   {
+    "k": "pic",
+    "p": 8
+   },
+   {
+    "k": "pic",
+    "lab": "1958",
+    "p": 9
+   },
+   {
+    "k": "pic",
+    "p": 10
+   },
+   {
+    "k": "pic",
+    "p": 11
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "photograph",
+    "swell"
+   ],
+   [
+    1,
+    "come",
+    "swell"
+   ],
+   [
+    2,
+    "hari",
+    "swell"
+   ],
+   [
+    4,
+    "going",
+    "swell"
+   ],
+   [
+    5,
+    "judge",
+    "swell"
+   ],
+   [
+    7,
+    "marriages",
+    "swell"
+   ],
+   [
+    8,
+    "they",
+    "swell"
+   ],
+   [
+    10,
+    "there",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "old sepia photograph of a wooden river ferry with people in 1930s Indian clothes on deck",
+   "old sepia photograph of a man with a wooden box camera on a tripod on a riverbank, 1930s",
+   "old sepia photograph of a strong Indian ferryman pulling a thick rope, looking away, 1930s",
+   "old sepia photograph of a wide calm river with a rope stretched across it, 1930s India",
+   "old sepia photograph of two Indian girls in saris on a boat, one holding a bird cage, 1930s",
+   "old sepia photograph of a stern Indian man in a coat sitting on a sack on a ferry, 1930s",
+   "old sepia photograph of a crowd of Indian villagers talking close together on a wooden boat deck, 1930s",
+   "old sepia photograph of an Indian couple standing apart at a boat railing, 1930s",
+   "old black and white photograph of a new steel bridge over a wide river with a crowd, 1950s India",
+   "old photograph of a few cars crossing a long steel bridge over a misty river, 1950s",
+   "old photograph of a thick frayed rope tied to a wooden post at a misty riverbank"
+  ],
+  "art": "authentic aged vintage photograph, film grain, scratches, sepia, no text, no letters, no watermark"
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "css": [
+  "Saira:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.93,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Saira",
+  "bgk": "#05080f",
+  "ink": "#fff",
+  "ac": [
+   "#ffd166",
+   "#58c7ff",
+   "#ff6b6b"
+  ],
+  "trans": "zoom",
+  "td": 1,
+  "sub": 1,
+  "subs": 42,
+  "subo": "rgba(0,0,0,.8)",
+  "tag": "rgba(5,10,20,.85)",
+  "r": 4,
+  "ls": 44,
+  "lw": 5,
+  "box": {
+   "y1": 840
+  }
+ },
+ "lines": [
+  "From six hundred kilometres up, there's no noise.",
+  "This is the edge of a desert. Those green circles are fields.",
+  "They're round, because one long arm of water walks around a well.",
+  "Follow the river. Everything alive is near it.",
+  "Here's its end. It doesn't stop. It spreads its fingers.",
+  "Ice, next. It moves too. A metre a day, in some places.",
+  "That line in the sea's a ship. Only its wake shows.",
+  "Now, wait for the night side.",
+  "You can see where people live. You can see where they've got light. That isn't the same map.",
+  "A storm looks soft from here.",
+  "In ninety minutes, we'll have been everywhere once.",
+  "There are no names written on it. We checked."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.45,
+     0.7,
+     0.25,
+     "one field"
+    ]
+   ],
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.72,
+     0.3,
+     "the well"
+    ]
+   ],
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.6,
+     0.72,
+     0.35,
+     "the delta"
+    ]
+   ],
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.72,
+     0.3,
+     "the ship"
+    ]
+   ],
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.7,
+     0.25,
+     "the eye"
+    ]
+   ],
+   "p": 10
+  },
+  {
+   "k": "pic",
+   "p": 11
+  },
+  {
+   "k": "pic",
+   "p": 12
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "hundred",
+   "swell"
+  ],
+  [
+   1,
+   "edge",
+   "swell"
+  ],
+  [
+   2,
+   "because",
+   "swell"
+  ],
+  [
+   4,
+   "spreads",
+   "swell"
+  ],
+  [
+   5,
+   "moves",
+   "swell"
+  ],
+  [
+   7,
+   "night",
+   "swell"
+  ],
+  [
+   8,
+   "people",
+   "swell"
+  ],
+  [
+   10,
+   "minutes",
+   "swell"
+  ],
+  [
+   11,
+   "names",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "planet Earth's curved horizon from orbit at sunrise, thin blue atmosphere, city lights",
+  "satellite view straight down of perfect green circular irrigated fields in an orange desert",
+  "aerial view straight down of one green circular field with a long irrigation arm from the centre",
+  "satellite view straight down of a winding river with green banks through brown dry land",
+  "satellite view straight down of a river delta fanning out into the sea, brown and turquoise water",
+  "satellite view straight down of a huge blue-white glacier with crevasses flowing between dark mountains",
+  "satellite view straight down of dark blue ocean with one tiny ship and a long white wake",
+  "dark side of Earth from orbit with golden city lights in webs, aurora on the horizon",
+  "night satellite view straight down of glowing city lights web beside a large dark area",
+  "huge white spiral hurricane over dark blue ocean seen from orbit",
+  "satellite with solar panels above blue Earth, sun flare",
+  "whole planet Earth from deep space, blue marble, black background"
+ ],
+ "art": "photorealistic satellite photograph, natural colours, no text, no letters, no watermark"
+}

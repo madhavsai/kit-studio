@@ -1,0 +1,109 @@
+{
+ "css": [
+  "Silkscreen:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 1.02,
+ "gap": 0.4,
+ "tail": 2.4,
+ "target": 55,
+ "art": "original voxel world made of small cubes with noisy colours, blocky character in an orange hoodie, torch light, video game screenshot without interface, no text, no letters, no watermark",
+ "look": {
+  "font": "Silkscreen",
+  "w": 700,
+  "col": "#fff",
+  "out": "#111",
+  "size": 96,
+  "title": "A DOOR IN MY BASEMENT",
+  "ts": 108,
+  "trans": "flash",
+  "flash": "#000",
+  "td": 0.25,
+  "cut": 1,
+  "fps": 20,
+  "fx": [],
+  "words": [
+   [
+    2,
+    "door",
+    "NEW DOOR FOUND",
+    "b"
+   ],
+   [
+    5,
+    "torches",
+    "TORCHES: 2",
+    "tl"
+   ],
+   [
+    8,
+    "torch",
+    "TORCHES: 1",
+    "tl"
+   ],
+   [
+    11,
+    "basement",
+    "TO BE CONTINUED",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "I built this house. I dug this basement myself.",
+  "So why is there a door I've never seen?",
+  "It wasn't here yesterday. I'm sure. The door's older than the house.",
+  "I opened it. Obviously I opened it.",
+  "Stairs. Going down. For a really long time.",
+  "I had two torches and half a sandwich.",
+  "Then I heard digging. It wasn't me. I'd stopped.",
+  "The wall opened, and a light came through.",
+  "It was a person, with one torch, and half a sandwich.",
+  "He said, what are you doing in my basement?",
+  "We looked up. There were two ladders.",
+  "Tonight, we're digging down together. Under both our basements, there's another door."
+ ],
+ "pics": [
+  "a cosy small voxel house on a green hill at sunset",
+  "a dark voxel basement with chests and one strange iron door",
+  "close-up of an old voxel door covered in moss, torch light",
+  "a blocky character in an orange hoodie opening a dark door",
+  "an endless voxel staircase going down into darkness",
+  "a blocky character in an orange hoodie holding a torch in a dark tunnel",
+  "a dark voxel tunnel with fresh cracks in the wall, dust",
+  "bright light coming through a hole in a voxel stone wall",
+  "a blocky character with bright green hair and a long red coat holding a torch in a hole in a wall",
+  "two blocky characters facing each other in a tunnel, one in an orange hoodie with the hood up, one with bright green hair and a long red coat",
+  "two wooden voxel ladders side by side going up to two bright holes",
+  "a giant ancient voxel door deep underground, two small characters in front"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "door",
+   "hit"
+  ],
+  [
+   4,
+   "stairs",
+   "drop"
+  ],
+  [
+   6,
+   "digging",
+   "tick"
+  ],
+  [
+   7,
+   "light",
+   "riser"
+  ],
+  [
+   11,
+   "door",
+   "hit"
+  ]
+ ]
+}

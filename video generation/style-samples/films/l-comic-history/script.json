@@ -1,0 +1,124 @@
+{
+ "css": [
+  "Bangers",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "funny satirical history cartoon, thick black outlines, flat colours, big heads, exaggerated faces, 18th century France, comic style, no text, no letters, no watermark",
+ "look": {
+  "font": "Bangers",
+  "w": 400,
+  "col": "#ffe14a",
+  "out": "#1a1a1a",
+  "title": "THE POTATO PLOT",
+  "trans": "push",
+  "td": 0.4,
+  "cut": 1,
+  "fx": [
+   "dots"
+  ],
+  "words": [
+   [
+    2,
+    "potato",
+    "POTATO",
+    "b"
+   ],
+   [
+    7,
+    "guards",
+    "GUARDS!",
+    "b"
+   ],
+   [
+    11,
+    "steal",
+    "IT WORKED",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   11,
+   4,
+   5,
+   6,
+   7,
+   12,
+   8,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "France, the seventeen hundreds. Everybody's hungry.",
+  "One man has the answer. His name is Parmentier.",
+  "His answer is the potato.",
+  "People hate it. It grows underground. It must be for pigs.",
+  "In one region, they said it gave you terrible diseases. It didn't.",
+  "He gives dinners. He gives the king a flower from the plant.",
+  "Still nothing. So, the story goes, he tries a trick.",
+  "He plants a field of them, and he puts guards around it.",
+  "Now everybody wants to know what's in the field.",
+  "If the king is guarding it, it must be delicious!",
+  "And at night, the guards go home.",
+  "So people come, and they steal the potatoes. All of them.",
+  "Historians aren't sure it happened like that. But chips did."
+ ],
+ "pics": [
+  "hungry French peasants looking at an empty cooking pot",
+  "a proud 18th century French pharmacist in a wig holding up a potato like a jewel",
+  "a single lumpy potato on a velvet cushion, everyone staring at it",
+  "disgusted French villagers backing away from a potato, a happy pig beside them",
+  "a French king with a tall wig wearing a small purple potato flower, a pharmacist bowing",
+  "an 18th century pharmacist in a wig smiling slyly, rubbing his hands",
+  "soldiers with muskets guarding an ordinary potato field very seriously",
+  "curious villagers peeking over a wooden fence at guarded soldiers",
+  "an empty potato field at night with a moon, a guard walking away yawning",
+  "villagers sneaking out of a field at night with sacks full of potatoes",
+  "a joyful crowd of 18th century people eating potatoes at a long table",
+  "a doctor in a black cloak pointing in horror at a small potato",
+  "a villager whispering to another villager with big excited eyes"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "potato",
+   "title"
+  ],
+  [
+   3,
+   "hate",
+   "hit"
+  ],
+  [
+   7,
+   "guards",
+   "hit"
+  ],
+  [
+   10,
+   "night",
+   "whoosh.short"
+  ],
+  [
+   11,
+   "steal",
+   "coin"
+  ],
+  [
+   12,
+   "chips",
+   "pop"
+  ]
+ ]
+}

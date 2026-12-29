@@ -1,0 +1,233 @@
+{
+ "css": [
+  "Oxanium:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Oxanium",
+  "bg": [
+   "spot",
+   "grid"
+  ],
+  "bgc": [
+   "#06263d",
+   "#01060c"
+  ],
+  "gl": "rgba(70,200,255,.1)",
+  "bgk": "#01060c",
+  "ink": "#c9f3ff",
+  "ac": [
+   "#4fd8ff",
+   "#ffb04f",
+   "#8affd0"
+  ],
+  "sty": "glow",
+  "glow": 30,
+  "fill": "rgba(79,216,255,.1)",
+  "pan": "rgba(79,216,255,.08)",
+  "ps": "#4fd8ff",
+  "r": 4,
+  "on": "#01060c",
+  "trans": "flash",
+  "flash": "#4fd8ff",
+  "td": 0.4,
+  "lw": 4,
+  "ilw": 0.8,
+  "dr": [
+   "hud"
+  ],
+  "hud": "SUBJECT: BEE",
+  "fin": [
+   "scan",
+   "bloom",
+   "vig"
+  ],
+  "sp": 2
+ },
+ "lines": [
+  "Subject, one honey bee. Beginning the scan.",
+  "Weight, a tenth of a gram. She can carry almost half of that.",
+  "Wings, four. They're hooked together in flight, so they work like two.",
+  "Eyes, five. Two big ones, and three small ones on the top.",
+  "She sees ultraviolet. To her, a yellow flower has a target painted on it.",
+  "Navigation. She uses the Sun, and she corrects for the time.",
+  "When she gets home, she dances. It's a map.",
+  "The angle says which way. The length says how far.",
+  "Her sisters copy it, in the dark, and fly straight there.",
+  "Range, five kilometres, sometimes more. Fuel, nectar.",
+  "Life, in summer, about six weeks.",
+  "Honey made by one bee. One twelfth of a teaspoon. Scan complete. Say thank you."
+ ],
+ "scenes": [
+  {
+   "k": "parts",
+   "a": "bug",
+   "b": "bug"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Milligrams (typical)",
+   "d": [
+    [
+     "the bee",
+     100
+    ],
+    [
+     "her load",
+     40
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 230,
+   "lab": "beats each second"
+  },
+  {
+   "k": "crowd",
+   "i": "eye",
+   "n": 5,
+   "m": 5,
+   "c": 5,
+   "lab": "five"
+  },
+  {
+   "k": "icon",
+   "i": "target",
+   "lab": "land here"
+  },
+  {
+   "k": "net",
+   "i": "bug",
+   "o": [
+    [
+     "sun",
+     "Sun"
+    ],
+    [
+     "clock",
+     "time"
+    ],
+    [
+     "trees",
+     "landmarks"
+    ],
+    [
+     "flower-2",
+     "smell"
+    ]
+   ]
+  },
+  {
+   "k": "wave",
+   "w": [
+    [
+     1,
+     3,
+     1.2
+    ]
+   ],
+   "lab": "the waggle dance"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "compass",
+     "angle: which way"
+    ],
+    [
+     "ruler",
+     "length: how far"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "bug",
+     "dance"
+    ],
+    [
+     "bug",
+     "copy"
+    ],
+    [
+     "flower-2",
+     "there"
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 5,
+   "suf": " km",
+   "lab": "from home"
+  },
+  {
+   "k": "clock",
+   "a": 42,
+   "b": 0,
+   "step": 1,
+   "lab": "days"
+  },
+  {
+   "k": "parts",
+   "a": "bug",
+   "b": "1/12"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "honey",
+   "swell"
+  ],
+  [
+   1,
+   "tenth",
+   "tick"
+  ],
+  [
+   2,
+   "four",
+   "coin"
+  ],
+  [
+   4,
+   "ultraviolet",
+   "pop"
+  ],
+  [
+   5,
+   "uses",
+   "pop"
+  ],
+  [
+   7,
+   "says",
+   "pop"
+  ],
+  [
+   8,
+   "copy",
+   "pop"
+  ],
+  [
+   10,
+   "summer",
+   "tick"
+  ],
+  [
+   11,
+   "made",
+   "swell"
+  ]
+ ]
+}

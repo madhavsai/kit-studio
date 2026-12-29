@@ -1,0 +1,254 @@
+{
+ "css": [
+  "Bricolage Grotesque:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Bricolage Grotesque",
+  "w": 800,
+  "bg": "desk",
+  "bgk": "#c99a66",
+  "ink": "#2b1a0e",
+  "ac": [
+   "#1d6b57",
+   "#e4572e",
+   "#f3b61f"
+  ],
+  "pan": "#fffdf7",
+  "pshadow": "rgba(40,15,0,.45)",
+  "r": 26,
+  "trans": "zoom",
+  "td": 0.7,
+  "lw": 8,
+  "tl": 1.4,
+  "cam": 2.2,
+  "fin": [
+   "tilt"
+  ],
+  "on": "#fff"
+ },
+ "lines": [
+  "Everything for the wedding is on this table.",
+  "The phone, with the guest list. Four hundred names, and eleven Priyas.",
+  "The menu. It's version nine.",
+  "The seating plan. Uncle Dev can't sit near uncle Raj.",
+  "Why? A tractor. In nineteen ninety-four.",
+  "The money. We don't look at that one for long.",
+  "The weather. It's in June. We'll need a tent.",
+  "Everyone sees the same table, on their own phone. Even aunty.",
+  "So when the cook changes the soup, nobody calls eleven people.",
+  "They still call. But now they call to talk.",
+  "On the day, nobody will open this app.",
+  "That's how we'll know that it worked."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "On this|table",
+   "hl": "table"
+  },
+  {
+   "k": "ui",
+   "dev": "phone",
+   "t": "Guests",
+   "d": [
+    [
+     "user-round",
+     "Priya (Pune)",
+     "yes"
+    ],
+    [
+     "user-round",
+     "Priya (loud)",
+     "yes"
+    ],
+    [
+     "user-round",
+     "Priya (?)",
+     "who?"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "soup",
+     "tomato soup",
+     1
+    ],
+    [
+     "fish",
+     "fish",
+     0
+    ],
+    [
+     "cake",
+     "cake, bigger",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "still": 1,
+   "n": [
+    [
+     "user-round",
+     "uncle Dev"
+    ],
+    [
+     "wheat",
+     "six tables"
+    ],
+    [
+     "user-round",
+     "uncle Raj"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "tractor",
+   "lab": "1994"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Budget (example)",
+   "d": [
+    [
+     "plan",
+     100
+    ],
+    [
+     "now",
+     163
+    ]
+   ],
+   "suf": "%"
+  },
+  {
+   "k": "icon",
+   "i": "cloud-rain",
+   "lab": "60% in June",
+   "x": [
+    [
+     "tent",
+     420,
+     60,
+     200
+    ]
+   ]
+  },
+  {
+   "k": "net",
+   "i": "table",
+   "o": [
+    [
+     "smartphone",
+     "aunty"
+    ],
+    [
+     "smartphone",
+     "bride"
+    ],
+    [
+     "smartphone",
+     "cook"
+    ],
+    [
+     "smartphone",
+     "band"
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "phone-call",
+    "before",
+    "11 calls"
+   ],
+   "b": [
+    "check-check",
+    "now",
+    "0"
+   ]
+  },
+  {
+   "k": "chat",
+   "d": [
+    [
+     "it",
+     "Did you eat?"
+    ],
+    [
+     "me",
+     "Yes, Aunty."
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "smartphone",
+   "lab": "face down"
+  },
+  {
+   "k": "type",
+   "t": "It worked",
+   "hl": "worked"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "wedding",
+   "hit"
+  ],
+  [
+   1,
+   "with",
+   "click"
+  ],
+  [
+   2,
+   "version",
+   "pop"
+  ],
+  [
+   4,
+   "nineteen",
+   "pop"
+  ],
+  [
+   5,
+   "look",
+   "tick"
+  ],
+  [
+   7,
+   "sees",
+   "pop"
+  ],
+  [
+   8,
+   "cook",
+   "hit"
+  ],
+  [
+   10,
+   "will",
+   "pop"
+  ],
+  [
+   11,
+   "that",
+   "hit"
+  ]
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "css": [
+  "Dosis:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Dosis",
+  "w": 800,
+  "bgk": "#7ec8a5",
+  "ink": "#123",
+  "ac": [
+   "#36c25a",
+   "#ffb52e",
+   "#3aa0ff"
+  ],
+  "tag": "#1f5fa8",
+  "tagc": "#fff",
+  "r": 40,
+  "trans": "iris",
+  "td": 0.6,
+  "lw": 8,
+  "pan": "rgba(255,255,255,.85)",
+  "tint": "rgba(255,255,255,.35)",
+  "ptint": "rgba(0,0,0,0)"
+ },
+ "lines": [
+  "Dev has bought a house. It has a bed, a sofa, and no toilet. That's a mistake.",
+  "He's happy. He's sitting on the new sofa.",
+  "He could cook. He's never cooked. He'll be fine.",
+  "He's on fire.",
+  "A fireman's here. The fireman's staying for dinner.",
+  "The toilet bar's turning red.",
+  "There's money for one thing. He buys a fish tank.",
+  "Oh, Dev.",
+  "The neighbour comes to say hello. She sees the floor. She goes home.",
+  "He sells the sofa. He buys a toilet. He puts it where the sofa was.",
+  "The neighbour comes back. She laughs so much that she stays.",
+  "They paint the walls green. All of his bars are full."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Dev's needs",
+   "d": [
+    [
+     "fun",
+     90
+    ],
+    [
+     "food",
+     60
+    ],
+    [
+     "toilet",
+     40
+    ]
+   ],
+   "suf": "%",
+   "p": 2,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "p": 5
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Dev's needs",
+   "d": [
+    [
+     "fun",
+     70
+    ],
+    [
+     "food",
+     85
+    ],
+    [
+     "toilet",
+     4
+    ]
+   ],
+   "suf": "%",
+   "hl": 2,
+   "p": 6,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "icon",
+   "i": "droplets",
+   "lab": "oh, Dev"
+  },
+  {
+   "k": "pic",
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "p": 10
+  },
+  {
+   "k": "pic",
+   "p": 11
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "house",
+   "swell"
+  ],
+  [
+   1,
+   "sitting",
+   "tick"
+  ],
+  [
+   2,
+   "cook",
+   "swell"
+  ],
+  [
+   4,
+   "staying",
+   "swell"
+  ],
+  [
+   5,
+   "turning",
+   "tick"
+  ],
+  [
+   8,
+   "comes",
+   "swell"
+  ],
+  [
+   10,
+   "comes",
+   "swell"
+  ],
+  [
+   11,
+   "paint",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "cutaway two-room house seen from above with a bed, a sofa and a confused young man, no roof",
+  "cutaway living room from above, bright colours, blurred",
+  "a young man at a stove with a smoking pan in a small kitchen, cutaway house from above",
+  "small kitchen with cartoon flames on the stove and a man waving his arms, cutaway house from above",
+  "a fireman and a young man eating at a small table in a slightly burnt kitchen, cutaway house from above",
+  "cutaway living room from above, bright colours, blurred",
+  "a proud young man beside a big glowing fish tank in a small living room, cutaway house from above",
+  "a woman at an open front door looking at a puddle on the floor, embarrassed man, cutaway house from above",
+  "a toilet standing alone in the middle of a living room facing a television, proud man, cutaway house from above",
+  "a man and a woman laughing in a cutaway living room beside a fish tank, seen from above",
+  "a cosy green cutaway house from above with a couple, plants and a fish tank, evening lights"
+ ],
+ "art": "early 2000s life simulation computer game look, isometric cutaway house, simple 3D models, no interface, no logos, no text, no letters, no watermark"
+}

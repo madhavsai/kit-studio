@@ -1,0 +1,169 @@
+{
+ "css": [
+  "Playfair Display:wght@900"
+ ],
+ "mood": "driving",
+ "speed": 0.93,
+ "gap": 0.75,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Playfair Display",
+  "w": 900,
+  "up": 1,
+  "bgk": "#000000",
+  "ink": "#ffffff",
+  "ac": [
+   "#e8001d",
+   "#ff9400",
+   "#ffffff"
+  ],
+  "trans": "cut",
+  "lw": 10,
+  "sp": -4,
+  "in": "slam",
+  "size": 460,
+  "lead": 0.95,
+  "pan": "#111",
+  "r": 0,
+  "sx": 0,
+  "tl": 1
+ },
+ "lines": [
+  "Tomorrow.",
+  "Ten o'clock.",
+  "The results come out.",
+  "You've done nothing wrong. You feel as though you have.",
+  "The papers were marked three weeks ago. A stranger did it, with a cold cup of tea.",
+  "So it's already decided. It was decided on a Thursday.",
+  "You can't change it by staying awake.",
+  "You can't change it by refreshing the page at two in the morning. The page is asleep.",
+  "Your mother says that it doesn't matter. She's cleaned the kitchen twice.",
+  "Whatever it says, there'll be lunch.",
+  "People have failed this one, and built bridges. People have passed it, and lost their keys.",
+  "Ten o'clock. It's one number.",
+  "Sleep."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Tomorrow",
+   "hl": "",
+   "size": 460
+  },
+  {
+   "k": "type",
+   "t": "10:00",
+   "hl": "10:00",
+   "size": 640
+  },
+  {
+   "k": "type",
+   "t": "The|results",
+   "hl": "results",
+   "size": 440
+  },
+  {
+   "k": "type",
+   "t": "Nothing|wrong",
+   "hl": "wrong",
+   "size": 440
+  },
+  {
+   "k": "type",
+   "t": "Three weeks|ago",
+   "hl": "ago",
+   "size": 360
+  },
+  {
+   "k": "type",
+   "t": "Already|decided",
+   "hl": "decided",
+   "size": 420
+  },
+  {
+   "k": "type",
+   "t": "Awake?",
+   "hl": "awake?",
+   "size": 460
+  },
+  {
+   "k": "type",
+   "t": "The page|is asleep",
+   "hl": "asleep",
+   "size": 400
+  },
+  {
+   "k": "type",
+   "t": "Twice",
+   "hl": "twice",
+   "size": 560
+  },
+  {
+   "k": "type",
+   "t": "Lunch",
+   "hl": "lunch",
+   "size": 600
+  },
+  {
+   "k": "type",
+   "t": "Bridges|keys",
+   "hl": "bridges",
+   "size": 440
+  },
+  {
+   "k": "type",
+   "t": "One|number",
+   "hl": "one",
+   "size": 440
+  },
+  {
+   "k": "type",
+   "t": "Sleep",
+   "hl": "sleep",
+   "size": 640
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "tomorrow",
+   "hit"
+  ],
+  [
+   2,
+   "come",
+   "hit"
+  ],
+  [
+   4,
+   "were",
+   "hit"
+  ],
+  [
+   5,
+   "decided",
+   "hit"
+  ],
+  [
+   7,
+   "refreshing",
+   "hit"
+  ],
+  [
+   8,
+   "mother",
+   "hit"
+  ],
+  [
+   10,
+   "have",
+   "hit"
+  ],
+  [
+   11,
+   "number",
+   "hit"
+  ]
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "css": [
+  "Saira Semi Condensed:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Saira Semi Condensed",
+  "bg": "spot",
+  "bgc": [
+   "#0f2029",
+   "#04080b"
+  ],
+  "bgk": "#04080b",
+  "ink": "#e4f6ff",
+  "ac": [
+   "#59d6b2",
+   "#2c6e8f",
+   "#ffd58a"
+  ],
+  "trans": "fade",
+  "td": 0.8,
+  "lw": 5,
+  "dr": [
+   "hud"
+  ],
+  "hud": "SCAN 04",
+  "hudc": "#59d6b2",
+  "tag": "rgba(4,8,11,.9)",
+  "r": 4,
+  "pan": "rgba(255,255,255,.07)",
+  "ps": "#59d6b2"
+ },
+ "lines": [
+  "A plane flies over a jungle, and fires a laser at it.",
+  "Each shot comes back, and says how far it went. That's one dot.",
+  "Most hit a leaf. We don't want those.",
+  "But a few slip through, and touch the ground.",
+  "Keep the lowest dots. Throw the others away. The forest's gone.",
+  "And there's the ground, as it was. It's got corners.",
+  "Hills don't have corners. People do.",
+  "In Guatemala, one survey found about sixty thousand buildings that nobody knew were there.",
+  "Roads. Walls. Farms. A country, under the trees.",
+  "People had walked over it for years, with maps, looking up at the birds.",
+  "The laser doesn't know what it's found. It only knows how far.",
+  "Somebody has to look at the dots, and say, that's a door."
+ ],
+ "scenes": [
+  {
+   "k": "terrain",
+   "scan": 1,
+   "lab": "a hundred thousand shots a second, or more"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "plane",
+     "laser out"
+    ],
+    [
+     "timer",
+     "back"
+    ],
+    [
+     "dot",
+     "one dot"
+    ]
+   ]
+  },
+  {
+   "k": "terrain",
+   "seed": 2,
+   "pt": 4.6,
+   "p": [
+    [
+     0.6,
+     -0.4,
+     "leaves",
+     2
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "dot",
+   "n": 100,
+   "m": 6,
+   "c": 20,
+   "lab": "a few in a hundred"
+  },
+  {
+   "k": "terrain",
+   "seed": 2,
+   "line": 1,
+   "scan": 1
+  },
+  {
+   "k": "terrain",
+   "seed": 2,
+   "p": [
+    [
+     -0.9,
+     1.1,
+     "a corner?",
+     1
+    ],
+    [
+     1.5,
+     1.2,
+     "another",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Hills don't|have corners",
+   "hl": "corners"
+  },
+  {
+   "k": "num",
+   "b": 60000,
+   "lab": "Maya structures, 2018"
+  },
+  {
+   "k": "terrain",
+   "seed": 5,
+   "path": [
+    [
+     -2.2,
+     1.6
+    ],
+    [
+     -1,
+     0.8
+    ],
+    [
+     0,
+     1.2
+    ],
+    [
+     1.4,
+     0.4
+    ],
+    [
+     2.2,
+     1.4
+    ]
+   ],
+   "p": [
+    [
+     -1,
+     0.8,
+     "farms",
+     1
+    ],
+    [
+     1.4,
+     0.4,
+     "town",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "binoculars",
+   "lab": "looking the wrong way"
+  },
+  {
+   "k": "terrain",
+   "seed": 5,
+   "scan": 1
+  },
+  {
+   "k": "icon",
+   "i": "door-open",
+   "lab": "somebody"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "flies",
+   "swell"
+  ],
+  [
+   1,
+   "shot",
+   "pop"
+  ],
+  [
+   2,
+   "leaf",
+   "swell"
+  ],
+  [
+   4,
+   "lowest",
+   "swell"
+  ],
+  [
+   5,
+   "corners",
+   "swell"
+  ],
+  [
+   7,
+   "survey",
+   "coin"
+  ],
+  [
+   8,
+   "walls",
+   "swell"
+  ],
+  [
+   10,
+   "know",
+   "swell"
+  ],
+  [
+   11,
+   "look",
+   "pop"
+  ]
+ ]
+}

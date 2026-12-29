@@ -1572,7 +1572,7 @@
  },
  "f-37-tokyo-risograph-zine": {
   "css": [
-   "DotGothic16",
+   "Workbench",
    "Inter:wght@500"
   ],
   "mood": "focus",
@@ -1582,7 +1582,7 @@
   "target": 55,
   "art": "two-colour risograph print, fluorescent pink and blue ink, grainy misregistered texture, narrow Tokyo alley at night, tiny ramen bar, no text, no letters, no watermark",
   "look": {
-   "font": "DotGothic16",
+   "font": "Workbench",
    "w": 400,
    "col": "#fff",
    "out": "#1d2f8f",
@@ -1634,7 +1634,7 @@
   ],
   "pics": [
    "a tiny Japanese ramen bar with six empty stools, night",
-   "a very narrow Tokyo alley at night with small lanterns",
+   "a very narrow Tokyo alley at night with small lanterns, picture fills the whole frame, no border",
    "a serious Japanese cook with a headband behind a counter, steam",
    "a taxi driver with a cap eating noodles at a counter",
    "a tired nurse eating soup at a small counter, night",
@@ -1718,8 +1718,8 @@
     ],
     [
      7,
-     "wanted",
-     "TIME 02:10",
+     "left",
+     "TIME 02:00",
      "tr"
     ],
     [
@@ -1746,7 +1746,7 @@
    "They eat it with their hands. Mission passed."
   ],
   "pics": [
-   "a yellow taxi parked under a neon sign in the rain, low polygon city",
+   "a yellow taxi parked under a neon sign in the rain, low polygon city, street with plain coloured lights and no signs",
    "an old man with a big cake box in the back seat of a taxi, low polygon",
    "a taxi driver looking in the mirror at an old man with a cake",
    "a wet low polygon city street with neon reflections and rain",

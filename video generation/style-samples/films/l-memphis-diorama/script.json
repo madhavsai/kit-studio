@@ -1,0 +1,115 @@
+{
+ "css": [
+  "Rubik Mono One",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 0.95,
+ "gap": 0.4,
+ "tail": 2.4,
+ "target": 55,
+ "art": "playful 3D pastel diorama in 1980s Memphis design, squiggles, stripes, pink stairs, yellow balls, terrazzo, soft studio light, toy-like, no text, no letters, no watermark",
+ "look": {
+  "font": "Rubik Mono One",
+  "w": 400,
+  "col": "#fff",
+  "out": "#ff4f8b",
+  "size": 92,
+  "title": "SUMMER SALE",
+  "ts": 140,
+  "trans": "push",
+  "td": 0.45,
+  "fx": [],
+  "words": [
+   [
+    6,
+    "fan",
+    "TINY FAN",
+    "b"
+   ],
+   [
+    13,
+    "friday",
+    "STARTS FRIDAY",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   11,
+   5,
+   6,
+   12,
+   7,
+   8,
+   13,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "Our shop window was boring. So we built a town in it.",
+  "It has pink stairs that don't go anywhere.",
+  "It has a yellow ball that never stops.",
+  "Down the slide, round the squiggle, and back up again.",
+  "There's a swimming pool for sunglasses.",
+  "We have a palm tree. It's a triangle on a stick. It's doing its best.",
+  "There's a tiny fan, for the tiny heat.",
+  "A cat came to look. The cat stayed.",
+  "Everything's plastic, everything's pink, and nobody's sorry.",
+  "Children stop first. Then the people who are holding their hands.",
+  "Is it art? No. It's shirts. But they're good shirts.",
+  "One man stood here for twenty minutes. He said he was waiting for a bus.",
+  "Half the price, while the ball is still rolling.",
+  "It starts on Friday. Come and say hello to the cat."
+ ],
+ "pics": [
+  "a colourful miniature town of simple shapes inside a shop window",
+  "pink stairs leading to nowhere with striped columns",
+  "a yellow ball rolling along a curved striped track",
+  "a yellow ball on a spiral slide with squiggle shapes",
+  "a tiny turquoise swimming pool with sunglasses floating in it",
+  "a tiny pastel electric fan next to a palm tree made of shapes",
+  "a real white cat sitting among pastel geometric toy buildings",
+  "small colourful toy figures of children and parents looking at a pastel display",
+  "colourful patterned summer shirts hanging on a pastel striped rail",
+  "a big yellow ball between two giant pastel arches with checker floor",
+  "a white cat sleeping on pink stairs in a pastel miniature town",
+  "a palm tree made of a green triangle and a striped stick, pastel background",
+  "a crowd of pink and turquoise geometric shapes and arches",
+  "a small toy man in a suit standing in front of a colourful pastel display"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "stairs",
+   "pop"
+  ],
+  [
+   2,
+   "ball",
+   "pop"
+  ],
+  [
+   3,
+   "slide",
+   "whoosh.short"
+  ],
+  [
+   7,
+   "cat",
+   "coin"
+  ],
+  [
+   13,
+   "friday",
+   "title"
+  ]
+ ]
+}

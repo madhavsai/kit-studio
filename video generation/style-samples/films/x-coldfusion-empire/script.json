@@ -1,37 +1,179 @@
 {
  "css": [
-  "Montserrat:wght@300;500"
+  "Saira:wght@600"
  ],
  "mood": "calm",
- "speed": 0.92,
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Saira",
+  "w": 600,
+  "bgk": "#07111e",
+  "ink": "#fefefe",
+  "ac": [
+   "#ffc728",
+   "#83bdd1",
+   "#cdcdce"
+  ],
+  "trans": "fade",
+  "td": 1.0,
+  "lw": 6,
+  "cam": 1.8,
+  "tag": "rgba(7,17,30,.85)",
+  "tagc": "#fefefe",
+  "ls": 66,
+  "pan": "rgba(131,189,209,.12)",
+  "fin": [
+   "vig"
+  ],
+  "r": 4,
+  "on": "#07111e",
+  "land": "#17304a",
+  "coast": "#2d5272"
+ },
  "lines": [
-  "In eighteen sixty-five, it was a paper mill beside a river in Finland.",
-  "Later, the name was on rubber boots. Then on cables.",
-  "And then, on the phone in everybody's pocket.",
-  "At its peak, about four of every ten phones sold were Nokias.",
-  "In two thousand seven, a phone arrived with almost no buttons.",
-  "Six years later, Nokia agreed to sell its phone business."
+  "In eighteen sixty-five, it was a paper mill, beside a river, in Finland.",
+  "Then it made rubber boots. Very good ones. And car tyres. And cable.",
+  "It bought, it sold, and it nearly died. In nineteen ninety-two, it bet everything on one thing.",
+  "Small telephones.",
+  "In ninety-eight, it was the biggest phone maker in the world. In two thousand and seven, it sold about four in every ten.",
+  "You had one. It fell down the stairs, and you apologised to the stairs.",
+  "That same year, somebody showed a phone with no buttons.",
+  "Inside the company, engineers had seen it coming. They were scared to tell the people upstairs. The people upstairs were scared, too.",
+  "Six years later, the phone part was sold.",
+  "But the mill's still running, in a way. Today it builds the networks that the other phones talk through.",
+  "Eighteen sixty-five. It's outlived every phone that it ever made."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "lab": "1865",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "lab": "1992",
+   "p": 3
+  },
+  {
+   "k": "type",
+   "t": "Small|telephones",
+   "hl": "telephones"
+  },
+  {
+   "k": "ring",
+   "p": 0.4,
+   "lab": "of new phones, 2007"
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "lab": "2007",
+   "p": 5
+  },
+  {
+   "k": "stack",
+   "d": [
+    [
+     "the top: worried",
+     "user-round"
+    ],
+    [
+     "the middle: quiet",
+     "user-round"
+    ],
+    [
+     "the engineers: knew",
+     "user-round"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    23,
+    31,
+    38,
+    40,
+    38,
+    29,
+    18,
+    14
+   ],
+   "h": "Share of phones (%, rough)",
+   "x": [
+    "2000",
+    "2013"
+   ]
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "type",
+   "t": "Still here",
+   "hl": "here"
+  }
  ],
  "fx": [
   [
-   2,
-   "phone",
-   "pop"
+   0,
+   "paper",
+   "swell"
   ],
   [
-   3,
-   "four",
+   1,
+   "made",
+   "swell"
+  ],
+  [
+   2,
+   "sold",
    "swell"
   ],
   [
    4,
-   "buttons",
-   "hit"
+   "phone",
+   "riser"
   ],
   [
    5,
-   "sell",
-   "drop"
+   "down",
+   "swell"
+  ],
+  [
+   7,
+   "company",
+   "land.light"
+  ],
+  [
+   8,
+   "later",
+   "riser"
+  ],
+  [
+   10,
+   "outlived",
+   "hit"
   ]
- ]
+ ],
+ "pics": [
+  "a small nineteenth century wooden paper mill beside a dark river in a snowy forest at dawn",
+  "a row of tall black rubber boots on an old wooden factory shelf, blue light, dust",
+  "an empty corporate boardroom at night with one lamp on over a long table, city lights outside",
+  "a plain small dark blue keypad mobile phone lying on concrete stairs, one beam of light",
+  "a silhouette of a person on a dark stage holding up a glowing blank rectangle, audience silhouettes",
+  "a tall mobile network mast on a snowy hill under northern lights, dark blue sky"
+ ],
+ "art": "cinematic photograph, dark blue night tones, single amber light, slow documentary mood, no text, no letters, no watermark"
 }

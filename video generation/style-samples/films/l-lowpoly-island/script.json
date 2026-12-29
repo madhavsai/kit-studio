@@ -1,0 +1,103 @@
+{
+ "css": [
+  "Nunito:wght@800",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.75,
+ "tail": 2.4,
+ "target": 55,
+ "art": "low-poly isometric 3D diorama, small floating island in a calm turquoise sea, simple facets, soft glow, pastel colours, clean background, no text, no letters, no watermark",
+ "look": {
+  "font": "Nunito",
+  "w": 800,
+  "col": "#fff",
+  "sh": "rgba(10,50,80,.8)",
+  "title": "An island that runs on wind",
+  "ts": 110,
+  "trans": "fade",
+  "td": 0.9,
+  "fx": [],
+  "words": [
+   [
+    2,
+    "nine",
+    "1 turbine, 9 houses",
+    "b"
+   ],
+   [
+    9,
+    "early",
+    "dinner at five",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   11,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "This is a very small island.",
+  "It has one hill, and on the hill, one wind turbine.",
+  "Below it, nine houses, a school, and a boat that needs paint.",
+  "When the wind blows, everything's on. Lights. Fridges. One very loud radio.",
+  "The teacher is also the postman. On Sundays, he's the ferry.",
+  "The extra power goes into a battery, in a shed behind the school.",
+  "But some days, the sea is flat, and the blades stop.",
+  "Then a small light in each kitchen turns yellow.",
+  "Nobody complains. They know what it means.",
+  "Everybody cooks early, and they eat together, outside.",
+  "The battery sleeps. The radio sleeps. The stars are very good.",
+  "And at four in the morning, one blade moves."
+ ],
+ "pics": [
+  "a tiny green island with one hill",
+  "a white wind turbine on a green hill of a small island",
+  "nine small houses with coloured roofs, a tiny school and a boat at a pier",
+  "a small island village at dusk with all windows glowing, turbine turning",
+  "a small shed with battery boxes beside a tiny school, glowing cables",
+  "a still turbine on a small island, flat mirror sea, no wind",
+  "a cosy low-poly kitchen with a small yellow light on the wall",
+  "villagers standing outside small houses talking, calm evening",
+  "people eating at one long table on a small island at sunset",
+  "a dark small island under a huge starry sky",
+  "a wind turbine on a small island at first dawn light, soft clouds",
+  "a man with a post bag and a small boat at the pier of a tiny island"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   3,
+   "on",
+   "pop"
+  ],
+  [
+   6,
+   "stop",
+   "drop"
+  ],
+  [
+   7,
+   "yellow",
+   "tick"
+  ],
+  [
+   11,
+   "moves",
+   "swell"
+  ]
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "css": [
+  "Roboto Condensed:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Roboto Condensed",
+  "bgk": "#ffffff",
+  "ink": "#20262d",
+  "ac": [
+   "#d9782b",
+   "#2f6fbf",
+   "#3fa35b"
+  ],
+  "tag": "#20262d",
+  "r": 4,
+  "trans": "fade",
+  "td": 0.6,
+  "pan": "#f0f3f6",
+  "ps": "#c5cdd6",
+  "lw": 8,
+  "lab": "#20262d"
+ },
+ "lines": [
+  "Inside a ceiling fan, there's nothing that touches. So what makes it turn?",
+  "Start with a coil of copper. Send current through it, and it becomes a magnet.",
+  "Turn the current round, and north and south change places.",
+  "The electricity in your wall does that by itself, fifty times a second.",
+  "Put many coils in a circle, and fire them one after another.",
+  "The magnet seems to run around the ring. But nothing's moved yet.",
+  "Now, around it, put a plain ring of metal. It isn't connected to anything.",
+  "The running magnet makes a current in that ring. And a current makes a magnet.",
+  "So the ring's a magnet too, and it chases the first one. It never quite catches it.",
+  "If it did catch it, there'd be no current, and it would slow down.",
+  "Screw the blades onto the ring, and that's a fan.",
+  "The little can on the side only tells it which way to start."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "lab": "a ceiling fan, opened",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "lab": "coil + current = magnet",
+   "p": 2
+  },
+  {
+   "k": "vs",
+   "a": [
+    "magnet",
+    "this way",
+    "N  S"
+   ],
+   "b": [
+    "magnet",
+    "that way",
+    "S  N"
+   ],
+   "lab": "↔"
+  },
+  {
+   "k": "wave",
+   "w": [
+    [
+     1,
+     3,
+     1
+    ]
+   ],
+   "lab": "50 times a second"
+  },
+  {
+   "k": "pic",
+   "lab": "the stator",
+   "p": 3
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "magnet",
+     "coil 1"
+    ],
+    [
+     "magnet",
+     "coil 2"
+    ],
+    [
+     "magnet",
+     "coil 3"
+    ],
+    [
+     "magnet",
+     "coil 4"
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "lab": "the rotor: no wires",
+   "p": 4
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "magnet",
+     "moving magnet"
+    ],
+    [
+     "zap",
+     "current"
+    ],
+    [
+     "magnet",
+     "second magnet"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "h": "Speed",
+   "d": [
+    0,
+    20,
+    38,
+    50,
+    57,
+    60,
+    61
+   ],
+   "d2": [
+    66,
+    66,
+    66,
+    66,
+    66,
+    66,
+    66
+   ],
+   "n": [
+    "ring",
+    "magnet"
+   ],
+   "nonum": 1
+  },
+  {
+   "k": "type",
+   "t": "It must be|a little late",
+   "hl": "late"
+  },
+  {
+   "k": "pic",
+   "lab": "done",
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "lab": "the capacitor",
+   "p": 6
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "ceiling",
+   "swell"
+  ],
+  [
+   1,
+   "with",
+   "swell"
+  ],
+  [
+   2,
+   "current",
+   "hit"
+  ],
+  [
+   4,
+   "coils",
+   "swell"
+  ],
+  [
+   5,
+   "seems",
+   "pop"
+  ],
+  [
+   7,
+   "magnet",
+   "pop"
+  ],
+  [
+   8,
+   "chases",
+   "riser"
+  ],
+  [
+   10,
+   "blades",
+   "swell"
+  ],
+  [
+   11,
+   "side",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "a ceiling fan on white with its motor housing opened, copper coils visible, cutaway",
+  "a copper wire coil around a grey steel core on white, 3D",
+  "a ring of many copper coils in a round steel stator on white, 3D view from above",
+  "a plain round aluminium and steel rotor ring lifted off a motor on white, 3D",
+  "a complete white ceiling fan with three blades on white background, 3D",
+  "a small cylindrical capacitor with two wires on white, 3D"
+ ],
+ "art": "clean engineering 3D render on pure white background, soft shadow, precise, no text, no letters, no watermark"
+}

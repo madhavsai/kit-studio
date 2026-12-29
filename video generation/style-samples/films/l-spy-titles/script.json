@@ -1,0 +1,114 @@
+{
+ "css": [
+  "Limelight",
+  "Inter:wght@500"
+ ],
+ "mood": "driving",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.4,
+ "target": 55,
+ "art": "1960s spy film title sequence graphic, flat red and black, silhouettes, spirals, gun-barrel circles, elegant women and men in suits, minimal poster shapes, no text, no letters, no watermark",
+ "look": {
+  "font": "Limelight",
+  "w": 400,
+  "col": "#fff",
+  "sb": 0,
+  "sh": "rgba(0,0,0,.6)",
+  "size": 110,
+  "box": "#0a0a0a",
+  "title": "THE ACCOUNTANT",
+  "ts": 150,
+  "trans": "iris",
+  "td": 0.6,
+  "fx": [],
+  "words": [
+   [
+    3,
+    "calculator",
+    "A CALCULATOR",
+    "b"
+   ],
+   [
+    5,
+    "receipts",
+    "HE HAD THE RECEIPTS",
+    "b",
+    96
+   ],
+   [
+    8,
+    "lunch",
+    "“LUNCH”",
+    "b"
+   ],
+   [
+    11,
+    "april",
+    "IN APRIL",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "They sent soldiers. They sent spies. Nobody came back.",
+  "So they sent an accountant.",
+  "He has no car. He came by bus. He kept the ticket.",
+  "He isn't armed. That's a calculator.",
+  "The villain has an island, a white cat, and forty-one companies.",
+  "Our man has a pencil. And he has the receipts.",
+  "She was sent to distract him. She asked him to dance.",
+  "He said, is this for business, or personal?",
+  "Page nine. Fourteen million, for lunch.",
+  "The villain put down the cat.",
+  "Explosions followed. He stood behind a door, and finished adding.",
+  "The Accountant. In April, everybody pays."
+ ],
+ "pics": [
+  "black silhouettes of men in suits falling through red spirals",
+  "black silhouette of a thin man in a suit with a briefcase in a white circle on red",
+  "black silhouette of a man standing at a bus stop on red background",
+  "black silhouette of a hand holding a small calculator like a gun on red",
+  "black silhouette of a man in a big chair holding a white cat on red",
+  "a long white strip of paper curling through black and red shapes",
+  "black silhouettes of a woman in a long dress and a thin man dancing on red",
+  "black silhouette of a thin man adjusting his glasses on red background",
+  "black silhouette of a magnifying glass over white squares on red",
+  "black silhouette of a white cat jumping from a chair on red",
+  "black silhouette of a man writing calmly while flames rise on red",
+  "black silhouette of a thin man walking away with a briefcase, long shadow on red"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "accountant",
+   "title"
+  ],
+  [
+   3,
+   "calculator",
+   "hit"
+  ],
+  [
+   5,
+   "receipts",
+   "riser"
+  ],
+  [
+   9,
+   "cat",
+   "drop"
+  ],
+  [
+   10,
+   "explosions",
+   "hit"
+  ],
+  [
+   11,
+   "pays",
+   "coin"
+  ]
+ ]
+}

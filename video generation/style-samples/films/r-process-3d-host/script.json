@@ -1,0 +1,108 @@
+{
+ "css": [
+  "Rubik:wght@800",
+  "Inter:wght@500"
+ ],
+ "mood": "driving",
+ "speed": 1.0,
+ "gap": 0.45,
+ "tail": 2.4,
+ "target": 55,
+ "art": "3D render of a dark steel factory line, metal parts glowing orange with heat, sparks, a small friendly yellow robot guide with a hard hat, cinematic, no text, no letters, no watermark",
+ "look": {
+  "font": "Rubik",
+  "w": 800,
+  "col": "#fff",
+  "sh": "rgba(0,0,0,.9)",
+  "title": "How a steel plate is pressed",
+  "ts": 108,
+  "trans": "push",
+  "td": 0.5,
+  "cut": 1,
+  "fx": [
+   "embers"
+  ],
+  "words": [
+   [
+    1,
+    "disc",
+    "a flat disc",
+    "l"
+   ],
+   [
+    4,
+    "press",
+    "the press",
+    "l"
+   ],
+   [
+    7,
+    "trim",
+    "the trim",
+    "l"
+   ],
+   [
+    9,
+    "polish",
+    "the polish",
+    "l"
+   ]
+  ]
+ },
+ "lines": [
+  "Your dinner plate began as a very long roll of steel.",
+  "First, a cutter punches out a flat disc. Mind your fingers.",
+  "What's left looks like cheese. It gets melted, and used again.",
+  "The disc gets a little oil, so it can slide.",
+  "Now the press. A heavy steel shape comes down, once.",
+  "The metal doesn't break. It stretches, and takes the shape.",
+  "Go too fast, and it tears. Too slow, and lunch is late.",
+  "Next, a trim. The rough edge comes off in one long curl.",
+  "Then the rim is rolled over, so it won't cut your hand.",
+  "And a polish, until you can see your own face.",
+  "The robot checks one last thing. Does it ring?",
+  "Good. Now it only needs dinner."
+ ],
+ "pics": [
+  "a giant shiny roll of steel sheet in a dark factory, small yellow robot beside it",
+  "a machine punching round steel discs out of a sheet, sparks",
+  "a steel sheet full of round holes, a small yellow robot looking through one",
+  "a shiny round steel disc with oil on a conveyor belt",
+  "a huge hydraulic press coming down on a steel disc, orange light",
+  "close-up of steel bending into a plate shape inside a press, cutaway",
+  "a cracked steel plate held by a sad small yellow robot",
+  "a spinning steel plate being trimmed, a long curl of metal",
+  "close-up of the smooth rolled edge of a steel plate",
+  "a spinning polishing wheel on a steel plate, sparks, mirror shine",
+  "a small yellow robot tapping a shiny steel plate with a spoon",
+  "a stack of shiny steel plates with warm light, one filled with Indian food"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "punches",
+   "hit"
+  ],
+  [
+   4,
+   "down",
+   "hit"
+  ],
+  [
+   7,
+   "trim",
+   "marker"
+  ],
+  [
+   10,
+   "ring",
+   "bell"
+  ],
+  [
+   11,
+   "good",
+   "title"
+  ]
+ ]
+}

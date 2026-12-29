@@ -1,0 +1,197 @@
+{
+ "css": [
+  "Albert Sans:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Albert Sans",
+  "w": 800,
+  "bgk": "#f1f0ee",
+  "ink": "#1d1d1f",
+  "ac": [
+   "#ff7a59",
+   "#3d7eff",
+   "#22b07d",
+   "#f5b700"
+  ],
+  "pan": "#ffffff",
+  "r": 48,
+  "pshadow": "rgba(0,0,0,.09)",
+  "trans": "up",
+  "td": 0.6,
+  "lw": 7
+ },
+ "lines": [
+  "One lunch box. Six rooms.",
+  "In the big one, rice. It's boring, on purpose. Everything else leans on it.",
+  "Next to it, something sour, so that you wake up.",
+  "Something crunchy. You eat with your ears, a little.",
+  "Something green. It's mostly for the colour. And for your mother.",
+  "Here's the clever part. The walls.",
+  "Without them, it's one brown lunch. With them, it's six decisions.",
+  "And that's why every phone company shows you its new phone like this.",
+  "You don't read it. You pick.",
+  "The biggest box is what they want you to buy.",
+  "The smallest is what they'd rather that you didn't ask about.",
+  "Eat the crunchy one first. It doesn't stay crunchy."
+ ],
+ "scenes": [
+  {
+   "k": "crowd",
+   "i": "square",
+   "n": 6,
+   "m": 6,
+   "c": 3
+  },
+  {
+   "k": "icon",
+   "i": "wheat",
+   "lab": "the calm one"
+  },
+  {
+   "k": "icon",
+   "i": "citrus",
+   "lab": "the loud one"
+  },
+  {
+   "k": "icon",
+   "i": "carrot",
+   "lab": "the noisy one"
+  },
+  {
+   "k": "icon",
+   "i": "leafy-green",
+   "lab": "for mum"
+  },
+  {
+   "k": "type",
+   "t": "The|walls",
+   "hl": "walls"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "soup",
+    "no walls",
+    "one lunch"
+   ],
+   "b": [
+    "layout-grid",
+    "walls",
+    "six"
+   ]
+  },
+  {
+   "k": "flow",
+   "still": 1,
+   "n": [
+    [
+     "camera",
+     "camera"
+    ],
+    [
+     "battery-full",
+     "battery"
+    ],
+    [
+     "cpu",
+     "chip"
+    ],
+    [
+     "palette",
+     "colours"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "pointer",
+   "lab": "pick one"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "camera",
+     10,
+     "box",
+     1.2
+    ],
+    [
+     "battery",
+     4,
+     "box",
+     1
+    ],
+    [
+     "chip",
+     4,
+     "box",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "badge-indian-rupee",
+   "lab": "(the price)",
+   "size": 200
+  },
+  {
+   "k": "type",
+   "t": "Crunchy|first",
+   "hl": "crunchy"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "rooms",
+   "tick"
+  ],
+  [
+   1,
+   "boring",
+   "pop"
+  ],
+  [
+   2,
+   "something",
+   "pop"
+  ],
+  [
+   4,
+   "green",
+   "pop"
+  ],
+  [
+   5,
+   "part",
+   "hit"
+  ],
+  [
+   7,
+   "phone",
+   "pop"
+  ],
+  [
+   8,
+   "pick",
+   "pop"
+  ],
+  [
+   10,
+   "what",
+   "pop"
+  ],
+  [
+   11,
+   "first",
+   "hit"
+  ]
+ ]
+}

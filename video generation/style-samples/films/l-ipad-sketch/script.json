@@ -1,0 +1,238 @@
+{
+ "css": [
+  "Playpen Sans:wght@800"
+ ],
+ "mood": "warm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Playpen Sans",
+  "w": 800,
+  "sty": "hand",
+  "j": 1.6,
+  "boil": 2,
+  "bg": "dots",
+  "bgk": "#fff7ea",
+  "gl": "rgba(180,130,80,.22)",
+  "ink": "#3a2b27",
+  "ac": [
+   "#ff7f50",
+   "#3f9c8f",
+   "#f4b942",
+   "#7c6bd6"
+  ],
+  "pan": "#ffffff",
+  "r": 26,
+  "trans": "erase",
+  "td": 0.6,
+  "lw": 9,
+  "skin": "#fff7ea",
+  "hf": 1
+ },
+ "lines": [
+  "Can I show you how I stopped being late?",
+  "I used to ask, how long does the drive take? Twenty minutes. Easy.",
+  "But look at what I forgot to draw.",
+  "Finding my keys. Three minutes. The lift. Two.",
+  "Parking. Six. Walking in from the car. Five.",
+  "So the drive's only this bit.",
+  "I wasn't slow. I was drawing half a picture.",
+  "So now, I start from the end, and go backwards.",
+  "Sit down at nine. Walk at eight fifty-five. Leave at, oh. Eight twenty-four.",
+  "Then I add ten. For the lorry. There's always a lorry.",
+  "Last week, I was early. Every day. It was very strange.",
+  "I sat there, and drew this."
+ ],
+ "scenes": [
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.45,
+     "wave",
+     "Me, 9:20"
+    ]
+   ],
+   "x": [
+    [
+     "clock-9",
+     0.7,
+     0.45,
+     200
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "house",
+     "home"
+    ],
+    [
+     "car",
+     "20 min"
+    ],
+    [
+     "building-2",
+     "work"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Look here",
+   "hl": "here"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "key-round",
+     "keys: 3 min"
+    ],
+    [
+     "arrow-up-down",
+     "lift: 2 min"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "circle-parking",
+     "parking: 6 min"
+    ],
+    [
+     "footprints",
+     "walking: 5 min"
+    ]
+   ]
+  },
+  {
+   "k": "ring",
+   "d": [
+    [
+     "the drive",
+     0.56
+    ],
+    [
+     "everything else",
+     0.44
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Half|a picture",
+   "hl": "half"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "building-2",
+     "9:00"
+    ],
+    [
+     "footprints",
+     "8:55"
+    ],
+    [
+     "circle-parking",
+     "8:49"
+    ],
+    [
+     "house",
+     "8:24"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "8:24",
+   "hl": "8:24",
+   "no": "not 8:40!"
+  },
+  {
+   "k": "icon",
+   "i": "truck",
+   "lab": "+10"
+  },
+  {
+   "k": "crowd",
+   "i": "smile",
+   "n": 5,
+   "m": 5,
+   "c": 5,
+   "lab": "Mon to Fri"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "sit"
+    ]
+   ],
+   "x": [
+    [
+     "tablet",
+     0.56,
+     0.6,
+     150
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "stopped",
+   "pop"
+  ],
+  [
+   1,
+   "long",
+   "pop"
+  ],
+  [
+   2,
+   "what",
+   "hit"
+  ],
+  [
+   4,
+   "walking",
+   "pop"
+  ],
+  [
+   5,
+   "this",
+   "riser"
+  ],
+  [
+   7,
+   "from",
+   "pop"
+  ],
+  [
+   8,
+   "nine",
+   "hit"
+  ],
+  [
+   10,
+   "week",
+   "tick"
+  ],
+  [
+   11,
+   "drew",
+   "pop"
+  ]
+ ]
+}

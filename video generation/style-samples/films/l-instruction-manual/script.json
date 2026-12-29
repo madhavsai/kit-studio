@@ -1,0 +1,248 @@
+{
+ "css": [
+  "Work Sans:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Work Sans",
+  "w": 800,
+  "bgk": "#fdfdfb",
+  "ink": "#111",
+  "ac": [
+   "#111111",
+   "#8d8d8d",
+   "#ffcc00"
+  ],
+  "fill": "rgba(0,0,0,0)",
+  "pan": "#fdfdfb",
+  "ps": "#111",
+  "r": 0,
+  "trans": "cut",
+  "lw": 6,
+  "skin": "#fdfdfb",
+  "hr": 60,
+  "dim": "rgba(0,0,0,.25)",
+  "dr": [
+   "frame"
+  ],
+  "fw": 5,
+  "j": 0,
+  "ok": "#111",
+  "no": "#111"
+ },
+ "lines": [
+  "Welcome to your new baby. Please read all of this first.",
+  "Check that you have all the parts. Two arms. Two legs. One voice.",
+  "You'll need two people. Don't try this alone.",
+  "Step one. Put milk in the top.",
+  "Step two. Wait.",
+  "Step three. You already know about step three.",
+  "Step four. Turn it slowly, until it goes quiet.",
+  "If it makes a noise, try milk, sleep, or a different person.",
+  "Don't press here. Nobody knows why. It just wakes up.",
+  "There'll be one screw left over. That's normal.",
+  "The product changes every day. This page is already wrong.",
+  "Keep this manual. In thirty years, give it to the baby."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "baby",
+   "lab": "BÄBY",
+   "ls": 130
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "hand",
+     "2 ×"
+    ],
+    [
+     "footprints",
+     "2 ×"
+    ],
+    [
+     "volume-2",
+     "1 ×  (no off switch)"
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "stand"
+    ],
+    [
+     0.62,
+     "stand"
+    ]
+   ],
+   "x": [
+    [
+     "baby",
+     0.48,
+     0.72,
+     190
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "milk",
+     "milk"
+    ],
+    [
+     "arrow-right",
+     "top"
+    ],
+    [
+     "baby",
+     "baby"
+    ]
+   ]
+  },
+  {
+   "k": "clock",
+   "a": 60,
+   "b": 0,
+   "lab": "minutes, maybe"
+  },
+  {
+   "k": "icon",
+   "i": "toilet",
+   "lab": "3",
+   "ls": 110
+  },
+  {
+   "k": "icon",
+   "i": "rotate-cw",
+   "lab": "slowly"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "milk",
+     "milk",
+     1
+    ],
+    [
+     "bed",
+     "sleep",
+     1
+    ],
+    [
+     "user-round",
+     "somebody else",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.36,
+     "point",
+     "No!"
+    ]
+   ],
+   "x": [
+    [
+     "baby",
+     0.62,
+     0.6,
+     300
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "bolt",
+   "lab": "normal"
+  },
+  {
+   "k": "type",
+   "t": "Page 1|of ∞",
+   "hl": "∞"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.32,
+     "hold"
+    ],
+    [
+     0.6,
+     "hold",
+     "Thanks."
+    ]
+   ],
+   "x": [
+    [
+     "book-open",
+     0.46,
+     0.55,
+     150
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "your",
+   "pop"
+  ],
+  [
+   1,
+   "that",
+   "pop"
+  ],
+  [
+   2,
+   "people",
+   "pop"
+  ],
+  [
+   4,
+   "wait",
+   "tick"
+  ],
+  [
+   5,
+   "three",
+   "pop"
+  ],
+  [
+   7,
+   "noise",
+   "pop"
+  ],
+  [
+   8,
+   "here",
+   "pop"
+  ],
+  [
+   10,
+   "changes",
+   "hit"
+  ],
+  [
+   11,
+   "this",
+   "pop"
+  ]
+ ]
+}

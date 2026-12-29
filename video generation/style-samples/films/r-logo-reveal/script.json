@@ -1,0 +1,187 @@
+{
+ "css": [
+  "Cormorant Garamond:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.93,
+ "gap": 0.75,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Cormorant Garamond",
+  "bg": "spot",
+  "bgc": [
+   "#1d1a16",
+   "#050403"
+  ],
+  "bgk": "#050403",
+  "ink": "#f3e6c8",
+  "ac": [
+   "#e5b769",
+   "#f3e6c8",
+   "#8f6b34"
+  ],
+  "trans": "fade",
+  "td": 1,
+  "lw": 5,
+  "ilw": 1,
+  "fill": "rgba(229,183,105,.1)",
+  "sp": 4,
+  "in": "rise",
+  "fin": [
+   "vig"
+  ],
+  "pan": "rgba(255,255,255,.05)"
+ },
+ "lines": [
+  "Every sign was a promise, first.",
+  "A baker who couldn't read hung up a wheat stalk.",
+  "A boot. A key. A fish. You could shop without one word.",
+  "Then there were two bakers on the street.",
+  "So one of them put a crown on his wheat.",
+  "That's it. That's the whole history of branding.",
+  "Everything after that's been smaller crowns.",
+  "A good mark's easy to draw with a stick, in sand.",
+  "It works very small. It works in one colour.",
+  "But it means nothing, on its own. The bread does that.",
+  "So this one's for a bakery that doesn't exist.",
+  "You can nearly smell it."
+ ],
+ "scenes": [
+  {
+   "k": "logo",
+   "i": "feather",
+   "t": ""
+  },
+  {
+   "k": "logo",
+   "i": "wheat",
+   "t": "Bread"
+  },
+  {
+   "k": "crowd",
+   "i": "key",
+   "n": 3,
+   "m": 3,
+   "c": 3
+  },
+  {
+   "k": "vs",
+   "a": [
+    "wheat",
+    "baker"
+   ],
+   "b": [
+    "wheat",
+    "baker"
+   ],
+   "nv": 1
+  },
+  {
+   "k": "logo",
+   "i": "crown",
+   "t": "Better bread"
+  },
+  {
+   "k": "type",
+   "t": "The end",
+   "hl": "end"
+  },
+  {
+   "k": "crowd",
+   "i": "crown",
+   "n": 36,
+   "m": 36,
+   "c": 12
+  },
+  {
+   "k": "logo",
+   "i": "fish",
+   "t": "",
+   "size": 460
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "sign",
+     100,
+     "anchor"
+    ],
+    [
+     "bag",
+     40,
+     "anchor"
+    ],
+    [
+     "button",
+     10,
+     "anchor"
+    ]
+   ],
+   "suf": "%"
+  },
+  {
+   "k": "type",
+   "t": "The bread|does that",
+   "hl": "bread"
+  },
+  {
+   "k": "logo",
+   "i": "moon",
+   "t": "Midnight Loaf"
+  },
+  {
+   "k": "logo",
+   "i": "croissant",
+   "t": "Midnight Loaf"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "sign",
+   "riser"
+  ],
+  [
+   1,
+   "read",
+   "riser"
+  ],
+  [
+   2,
+   "fish",
+   "tick"
+  ],
+  [
+   4,
+   "crown",
+   "riser"
+  ],
+  [
+   5,
+   "history",
+   "hit"
+  ],
+  [
+   7,
+   "easy",
+   "riser"
+  ],
+  [
+   8,
+   "very",
+   "land.light"
+  ],
+  [
+   10,
+   "bakery",
+   "riser"
+  ],
+  [
+   11,
+   "smell",
+   "riser"
+  ]
+ ]
+}

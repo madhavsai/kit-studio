@@ -1,0 +1,91 @@
+{
+ "css": [
+  "Unbounded:wght@600",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.55,
+ "tail": 2.4,
+ "target": 55,
+ "art": "glossy 3D render, chrome and pearl planets, glass rings, toy-like space station hotel, deep purple to blue gradient background, soft reflections, no text, no letters, no watermark",
+ "look": {
+  "font": "Unbounded",
+  "w": 600,
+  "col": "#fff",
+  "sh": "rgba(30,10,80,.8)",
+  "size": 80,
+  "title": "16 SUNRISES",
+  "ts": 130,
+  "trans": "light",
+  "td": 0.7,
+  "fx": [
+   "dust"
+  ],
+  "words": [
+   [
+    2,
+    "sixteen",
+    "16 a day",
+    "b"
+   ],
+   [
+    4,
+    "ninety",
+    "90 minutes",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Good morning. And in forty-five minutes, good night.",
+  "Welcome to a hotel that doesn't exist yet.",
+  "From here, you'd see about sixteen sunrises a day.",
+  "That part is real. Astronauts on the space station see it now.",
+  "They go around the Earth once in about ninety minutes.",
+  "So the kitchen has a question. When is breakfast?",
+  "The tea comes in a bag. The biscuits must not make crumbs.",
+  "Your bed is on the wall. All walls are the floor.",
+  "Put your phone down, and it stays in the air.",
+  "The pool was a bad idea. We don't talk about the pool.",
+  "Checkout is at eleven. Which eleven? Nobody knows.",
+  "But stay for one more. Look. Here it comes again."
+ ],
+ "pics": [
+  "a glossy toy-like space hotel above a blue planet at sunrise",
+  "a glossy round space hotel with glass windows and a ring",
+  "sunrise over the curved edge of a glossy blue planet",
+  "a glossy astronaut floating at a round window looking at a planet",
+  "a glowing ring orbit around a pearl blue planet",
+  "a floating breakfast in space, toast, eggs and a cup, glossy 3D",
+  "a floating silver drink bag and round biscuits, glossy 3D",
+  "a cosy sleeping bag fixed to the wall of a glossy space room",
+  "a smartphone floating in a glossy purple space room",
+  "giant wobbly blobs of water floating in a glossy space room, a rubber duck",
+  "a confused glossy robot receptionist with many clocks",
+  "bright sunrise glowing through a glass ring above a pearl planet"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "morning",
+   "title"
+  ],
+  [
+   8,
+   "stays",
+   "pop"
+  ],
+  [
+   9,
+   "pool",
+   "hit"
+  ],
+  [
+   11,
+   "comes",
+   "swell"
+  ]
+ ]
+}

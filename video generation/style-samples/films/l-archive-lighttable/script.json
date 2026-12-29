@@ -1,0 +1,115 @@
+{
+ "css": [
+  "Special Elite",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "old family photograph print lying on a glowing white light table, magnifying loupe and tweezers beside it, seen from above, archive room, soft shadows, no text, no letters, no watermark",
+ "look": {
+  "font": "Special Elite",
+  "w": 400,
+  "col": "#2a2118",
+  "box": "rgba(250,246,236,.94)",
+  "size": 74,
+  "title": "One counter, three generations",
+  "ts": 92,
+  "trans": "light",
+  "td": 0.8,
+  "fx": [
+   "dust",
+   "grain"
+  ],
+  "gr": 0.06,
+  "lab": "#2a2118",
+  "words": [
+   [
+    1,
+    "nineteen",
+    "1962",
+    "l"
+   ],
+   [
+    4,
+    "eighty",
+    "1987",
+    "l"
+   ],
+   [
+    8,
+    "this",
+    "Today",
+    "l"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   11,
+   7,
+   8,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "Put the first photograph on the light table.",
+  "It's from nineteen sixty-two. A young man stands behind a wooden counter.",
+  "Look closer. A brass scale. Three trays of sweets. No fan.",
+  "He isn't smiling. Cameras were serious things.",
+  "Now the next one. Nineteen eighty-seven, and the colours have gone orange.",
+  "The same counter. The same scale. The son has his father's ears.",
+  "Someone's thumb is in the corner. They kept the picture anyway.",
+  "On the back, in blue ink, it says, the day the new sign came.",
+  "And this one was taken last week.",
+  "She has a card machine, and a queue out of the door.",
+  "Slide all three together, and line up the counter.",
+  "Everything around it has changed. The wood has only become darker."
+ ],
+ "pics": [
+  "a black and white 1960s photograph of a small Indian sweet shop front",
+  "a black and white 1960s photograph of a young Indian man behind a wooden sweet shop counter",
+  "a black and white close photograph of a brass weighing scale and trays of Indian sweets",
+  "a black and white portrait photograph of a serious young Indian shopkeeper",
+  "a faded orange 1980s colour photograph of an Indian man with a moustache behind the same wooden sweet shop counter",
+  "a faded 1980s colour photograph of a smiling Indian shopkeeper with big ears beside a brass scale",
+  "a faded 1980s colour photograph of an Indian family in front of a sweet shop, a blurred thumb covering one corner",
+  "a sharp modern colour photograph of a young Indian woman in an apron behind an old wooden sweet shop counter",
+  "a modern colour photograph of a long queue of customers outside a small Indian sweet shop in the evening",
+  "three photographs from different years overlapped in a row, all showing the same wooden shop counter",
+  "a close photograph of a dark worn wooden shop counter with an old brass scale on it",
+  "the back of an old photograph with faded blue handwriting scribbles and a yellow stain"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "photograph",
+   "tick"
+  ],
+  [
+   4,
+   "next",
+   "tick"
+  ],
+  [
+   8,
+   "last",
+   "tick"
+  ],
+  [
+   10,
+   "slide",
+   "whoosh.short"
+  ]
+ ]
+}

@@ -1,0 +1,430 @@
+{
+ "css": [
+  "Bebas Neue",
+  "Barlow:wght@600"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Bebas Neue",
+  "w": 400,
+  "f2": "Barlow",
+  "w2": 600,
+  "bgk": "#0c2340",
+  "ink": "#eaf2ff",
+  "ac": [
+   "#ffd23f",
+   "#e8533f",
+   "#7fd0ff"
+  ],
+  "on": "#0c2340",
+  "dim": "rgba(160,200,255,.16)",
+  "trans": "push",
+  "td": 0.5,
+  "lw": 6,
+  "fin": [
+   "vig"
+  ],
+  "dash": [
+   16,
+   12
+  ]
+ },
+ "lines": [
+  "In May nineteen forty-one, one ship frightened the whole Atlantic.",
+  "She leaves Norway, and heads for the gap between Iceland and Greenland.",
+  "Two British ships meet her there. One's the Hood, the pride of the navy.",
+  "After about ten minutes, there's no Hood.",
+  "But the Bismarck's hurt, too. She's leaking oil, and turns for France.",
+  "Then she does something clever. She circles behind the ships that follow her, and disappears.",
+  "For thirty-one hours, nobody knows where she is.",
+  "A flying boat finds her by following a line of oil.",
+  "That evening, old biplanes, made partly of cloth, attack her with torpedoes.",
+  "One hits her rudder. She can only turn in circles.",
+  "By morning, the whole fleet's around her.",
+  "The biggest battleship in Europe was stopped by the smallest, slowest plane."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Bismarck|May 1941",
+   "hl": "bismarck"
+  },
+  {
+   "k": "map",
+   "c": [
+    -12,
+    63,
+    26
+   ],
+   "p": [
+    [
+     5,
+     60.4,
+     "Bergen"
+    ],
+    [
+     -27,
+     67,
+     "Denmark Strait",
+     2
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1,
+     -0.2
+    ]
+   ],
+   "v": "ship"
+  },
+  {
+   "k": "tac",
+   "f": "sea",
+   "u": [
+    [
+     1,
+     0.3,
+     0.3,
+     0.4,
+     0.62,
+     "Bismarck",
+     "ship"
+    ],
+    [
+     0,
+     0.8,
+     0.3,
+     0.62,
+     0.42,
+     "Hood",
+     "ship"
+    ],
+    [
+     0,
+     0.86,
+     0.4,
+     0.68,
+     0.52,
+     "Prince of Wales",
+     "ship"
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "n": 71,
+   "m": 71,
+   "c": 18,
+   "lab": "1,418 men aboard. 3 lived."
+  },
+  {
+   "k": "map",
+   "c": [
+    -22,
+    55,
+    22
+   ],
+   "p": [
+    [
+     -31,
+     63,
+     ""
+    ],
+    [
+     -4.5,
+     48.4,
+     "Brest",
+     0
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1,
+     0.22
+    ]
+   ],
+   "v": "ship"
+  },
+  {
+   "k": "tac",
+   "f": "sea",
+   "u": [
+    [
+     0,
+     0.3,
+     0.3,
+     0.5,
+     0.75,
+     "hunters",
+     "ship"
+    ],
+    [
+     1,
+     0.55,
+     0.2,
+     0.85,
+     0.5,
+     "Bismarck",
+     "ship"
+    ]
+   ],
+   "a": [
+    [
+     0.55,
+     0.24,
+     0.85,
+     0.46,
+     -0.35,
+     1
+    ],
+    [
+     0.3,
+     0.34,
+     0.48,
+     0.7,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "clock",
+   "a": 31,
+   "b": 0,
+   "lab": "hours, lost"
+  },
+  {
+   "k": "tac",
+   "f": "sea",
+   "u": [
+    [
+     0,
+     0.15,
+     0.25,
+     0.5,
+     0.5,
+     "Catalina",
+     "plane"
+    ],
+    [
+     1,
+     0.6,
+     0.6,
+     0.68,
+     0.66,
+     "Bismarck",
+     "ship"
+    ]
+   ],
+   "a": [
+    [
+     0.44,
+     0.48,
+     0.58,
+     0.6,
+     0,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "f": "sea",
+   "u": [
+    [
+     0,
+     0.12,
+     0.2,
+     0.44,
+     0.42,
+     "",
+     "plane"
+    ],
+    [
+     0,
+     0.1,
+     0.36,
+     0.42,
+     0.54,
+     "Swordfish",
+     "plane"
+    ],
+    [
+     0,
+     0.18,
+     0.1,
+     0.5,
+     0.32,
+     "",
+     "plane"
+    ],
+    [
+     1,
+     0.66,
+     0.56,
+     0.72,
+     0.52,
+     "Bismarck",
+     "ship"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "f": "sea",
+   "wait": 0,
+   "u": [
+    [
+     1,
+     0.5,
+     0.5,
+     0.52,
+     0.48,
+     "rudder jammed",
+     "ship"
+    ]
+   ],
+   "a": [
+    [
+     0.38,
+     0.55,
+     0.62,
+     0.55,
+     0.7,
+     1
+    ],
+    [
+     0.62,
+     0.45,
+     0.38,
+     0.45,
+     0.7,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "f": "sea",
+   "u": [
+    [
+     1,
+     0.5,
+     0.5,
+     null,
+     null,
+     "Bismarck",
+     "ship"
+    ],
+    [
+     0,
+     0.2,
+     0.25,
+     0.32,
+     0.36,
+     "",
+     "ship"
+    ],
+    [
+     0,
+     0.8,
+     0.22,
+     0.68,
+     0.34,
+     "",
+     "ship"
+    ],
+    [
+     0,
+     0.18,
+     0.8,
+     0.32,
+     0.66,
+     "",
+     "ship"
+    ],
+    [
+     0,
+     0.85,
+     0.75,
+     0.68,
+     0.64,
+     "",
+     "ship"
+    ]
+   ],
+   "z": [
+    [
+     0.5,
+     0.5,
+     230,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "ship",
+    "Bismarck"
+   ],
+   "b": [
+    "plane",
+    "Swordfish"
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "ship",
+   "hit"
+  ],
+  [
+   1,
+   "norway",
+   "swell"
+  ],
+  [
+   2,
+   "ships",
+   "whoosh.short"
+  ],
+  [
+   4,
+   "leaking",
+   "swell"
+  ],
+  [
+   5,
+   "does",
+   "whoosh.short"
+  ],
+  [
+   7,
+   "boat",
+   "whoosh.short"
+  ],
+  [
+   8,
+   "evening",
+   "whoosh.short"
+  ],
+  [
+   10,
+   "whole",
+   "whoosh.short"
+  ],
+  [
+   11,
+   "battleship",
+   "hit"
+  ]
+ ]
+}

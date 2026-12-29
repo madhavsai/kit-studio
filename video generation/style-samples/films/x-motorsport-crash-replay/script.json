@@ -1,0 +1,260 @@
+{
+ "css": [
+  "Kanit:wght@800"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Kanit",
+  "w": 800,
+  "st": "italic",
+  "bgk": "#101418",
+  "bg": "spot",
+  "bgc": [
+   "#2a323b",
+   "#0b0e11"
+  ],
+  "ink": "#fff",
+  "ac": [
+   "#ff3b30",
+   "#ffd60a",
+   "#30b0ff"
+  ],
+  "r": 0,
+  "trans": "flash",
+  "td": 0.35,
+  "tag": "#ff3b30",
+  "tagc": "#fff",
+  "pan": "rgba(255,255,255,.1)",
+  "dr": [
+   "hud"
+  ],
+  "hud": "REPLAY",
+  "hudc": "#ffd60a",
+  "lw": 8
+ },
+ "lines": [
+  "One lap from the end. Three cars, and one corner.",
+  "The red one's leading. Yellow has better tyres. Blue has nothing to lose.",
+  "Freeze it there. This is the braking point.",
+  "At three hundred kilometres an hour, you've got about a hundred metres to slow down.",
+  "Yellow brakes late. Very late.",
+  "His front wheel stops turning. A tyre that isn't turning can't steer.",
+  "So watch his line. He wants to go there. He's going here.",
+  "Red sees him in the mirror, and opens the steering. He gives up the corner, on purpose.",
+  "Yellow slides past, and off, into the gravel.",
+  "Nobody's hurt. Two cars, stuck, wide, looking at each other.",
+  "And here comes blue, on the inside. Who braked at exactly the normal place.",
+  "He wins, by doing nothing special, at the right moment."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "lab": "Lap 49 of 50",
+   "p": 1
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "car",
+     "red: leading"
+    ],
+    [
+     "car",
+     "yellow: fresh tyres"
+    ],
+    [
+     "car",
+     "blue: nothing to lose"
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "lab": "freeze",
+   "p": 2
+  },
+  {
+   "k": "num",
+   "a": 300,
+   "b": 80,
+   "suf": " km/h",
+   "lab": "in about two seconds"
+  },
+  {
+   "k": "pic",
+   "lab": "yellow: late",
+   "p": 3
+  },
+  {
+   "k": "icon",
+   "i": "loader",
+   "lab": "locked wheel = no steering"
+  },
+  {
+   "k": "tac",
+   "u": [
+    [
+     1,
+     0.2,
+     0.8,
+     0.62,
+     0.34,
+     "",
+     "dot"
+    ]
+   ],
+   "l": [
+    [
+     [
+      0.1,
+      0.62
+     ],
+     [
+      0.5,
+      0.62
+     ],
+     [
+      0.62,
+      0.5
+     ],
+     [
+      0.62,
+      0.08
+     ]
+    ],
+    [
+     [
+      0.1,
+      0.95
+     ],
+     [
+      0.7,
+      0.95
+     ],
+     [
+      0.9,
+      0.75
+     ],
+     [
+      0.9,
+      0.08
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.2,
+     0.8,
+     0.72,
+     0.2,
+     0.35,
+     2
+    ],
+    [
+     0.2,
+     0.82,
+     0.86,
+     0.5,
+     0.1,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "lab": "red: moves away",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "lab": "yellow: gravel",
+   "p": 5
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "shrug",
+     "Really?"
+    ],
+    [
+     0.65,
+     "shrug",
+     "Sorry."
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "lab": "blue: normal",
+   "p": 6
+  },
+  {
+   "k": "type",
+   "t": "Nothing|special",
+   "hl": "nothing"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "three",
+   "swell"
+  ],
+  [
+   1,
+   "yellow",
+   "pop"
+  ],
+  [
+   2,
+   "there",
+   "swell"
+  ],
+  [
+   4,
+   "brakes",
+   "swell"
+  ],
+  [
+   5,
+   "wheel",
+   "pop"
+  ],
+  [
+   7,
+   "mirror",
+   "swell"
+  ],
+  [
+   8,
+   "slides",
+   "swell"
+  ],
+  [
+   10,
+   "comes",
+   "swell"
+  ],
+  [
+   11,
+   "doing",
+   "hit"
+  ]
+ ],
+ "pics": [
+  "three low-poly 3D race cars side by side on a race track straight, red, yellow and blue",
+  "low-poly 3D race cars seen from above before a tight corner with red and white kerbs",
+  "a yellow low-poly 3D race car with smoking front tyres braking into a corner",
+  "a red low-poly 3D race car turning wide at a corner, a yellow car sliding beside it",
+  "a yellow low-poly 3D race car stopped in a gravel trap with dust, no people",
+  "a blue low-poly 3D race car driving neatly through the inside of a corner alone"
+ ],
+ "art": "low-poly 3D sports replay graphics, television angle, daylight, no brand names, no logos, no text, no letters, no watermark"
+}

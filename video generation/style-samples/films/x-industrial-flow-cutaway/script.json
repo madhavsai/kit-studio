@@ -1,0 +1,119 @@
+{
+ "css": [
+  "Barlow Condensed:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "driving",
+ "speed": 1.02,
+ "gap": 0.4,
+ "tail": 2.4,
+ "target": 55,
+ "art": "clean industrial 3D cutaway illustration of a sugar factory, transparent machines with flowing golden liquid, steel tanks, pipes, technical, no text, no letters, no watermark",
+ "look": {
+  "font": "Barlow Condensed",
+  "w": 700,
+  "col": "#fff",
+  "box": "#0f5c8a",
+  "size": 84,
+  "title": "From sugarcane to sugar",
+  "ts": 112,
+  "trans": "push",
+  "td": 0.5,
+  "cut": 1,
+  "fx": [],
+  "words": [
+   [
+    1,
+    "sugarcane",
+    "1  CANE",
+    "l"
+   ],
+   [
+    2,
+    "crushed",
+    "2  CRUSH",
+    "l"
+   ],
+   [
+    4,
+    "lime",
+    "3  CLEAN",
+    "l"
+   ],
+   [
+    5,
+    "boils",
+    "4  BOIL",
+    "l"
+   ],
+   [
+    7,
+    "crystals",
+    "5  CRYSTALS",
+    "l"
+   ],
+   [
+    8,
+    "spins",
+    "6  SPIN",
+    "l"
+   ]
+  ]
+ },
+ "lines": [
+  "There's a spoon of sugar in your tea. A few weeks ago, it was grass.",
+  "Sugarcane is a giant grass. Once it's cut, it starts to lose sugar, so the lorries hurry.",
+  "The cane is chopped, and crushed between heavy rollers.",
+  "Out comes a grey-green juice. It doesn't look like anything you'd want.",
+  "They warm it, and add a little lime, the mineral, not the fruit. The dirt sinks.",
+  "Then the juice boils, in one tank after another, until it's a thick syrup.",
+  "The dry cane that's left is burned, to make the steam for the boiling. The plant cooks itself.",
+  "In the last pan, tiny crystals begin to grow, like frost.",
+  "A drum spins them, very fast, and the dark syrup flies off.",
+  "That syrup is molasses. Somebody else is waiting for it.",
+  "What stays behind is washed, dried, and poured into sacks.",
+  "One stalk, crushed, boiled and spun. Two spoons, please."
+ ],
+ "pics": [
+  "a spoon of white sugar above a cup of tea, sugarcane leaves behind",
+  "a lorry loaded very high with sugarcane arriving at a factory",
+  "huge steel rollers crushing sugarcane, green juice pouring out, cutaway",
+  "a tank of cloudy green juice with foam, cutaway",
+  "a tall settling tank with clear golden juice above and dark mud below, cutaway",
+  "a row of tall steel evaporator tanks with golden syrup and steam, cutaway",
+  "a big furnace burning dry sugarcane fibre, orange fire, pipes of steam",
+  "close-up of golden sugar crystals growing in dark syrup",
+  "a fast spinning steel drum separating brown syrup from pale crystals, cutaway",
+  "thick dark molasses pouring into a barrel",
+  "white sugar pouring from a pipe into big sacks on a conveyor",
+  "one tall sugarcane stalk beside a small bowl of white sugar"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "crushed",
+   "hit"
+  ],
+  [
+   4,
+   "sinks",
+   "drop"
+  ],
+  [
+   5,
+   "boils",
+   "riser"
+  ],
+  [
+   8,
+   "spins",
+   "whoosh.long"
+  ],
+  [
+   11,
+   "two",
+   "coin"
+  ]
+ ]
+}

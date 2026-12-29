@@ -1,0 +1,107 @@
+{
+ "css": [
+  "Pixelify Sans:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "HD-2D pixel art game scene, detailed pixel characters in a 3D diorama world, tilt shift depth of field, soft volumetric light, bloom, night, no text, no letters, no watermark",
+ "look": {
+  "font": "Pixelify Sans",
+  "col": "#ffe9b0",
+  "out": "#1c1530",
+  "title": "The Lamp Keeper's Daughter",
+  "ts": 100,
+  "size": 84,
+  "trans": "light",
+  "td": 0.8,
+  "fps": 15,
+  "fx": [
+   "embers",
+   "vig"
+  ],
+  "vg": 0.35,
+  "words": [
+   [
+    11,
+    "smallest",
+    "CHAPTER ONE: COMPLETE",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   11,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "The village lamps were going out, one by one.",
+  "The old keeper was too ill to climb his ladder.",
+  "So his daughter took the smallest lamp, and walked into the forest.",
+  "The fire has a mother, he had told her. Find the first flame.",
+  "The path asked her to be afraid. She said, maybe later.",
+  "She crossed the bridge that sings.",
+  "In the middle, a plank was missing. She jumped. She didn't tell anyone about that part.",
+  "She gave half of her bread to a fox. He knew the way.",
+  "And under the mountain, there it was. Older than the village.",
+  "It didn't ask what she wanted. It just leaned over.",
+  "By morning, every lamp was lit.",
+  "And the smallest one, she kept."
+ ],
+ "pics": [
+  "a small medieval village at night with a few street lamps, most of them dark",
+  "an old lamp keeper in bed, a ladder leaning on the wall, a dim room",
+  "a small girl with a long scarf and braids carrying a tiny glowing lamp entering a huge dark forest",
+  "an old man telling a story to a small girl beside a fireplace",
+  "a small girl with a long scarf and braids carrying a tiny glowing lamp on a narrow path between giant twisted trees with glowing eyes",
+  "a small girl with a long scarf and braids carrying a tiny glowing lamp crossing an old rope bridge over a misty gorge",
+  "a small girl with a long scarf and braids carrying a tiny glowing lamp sitting beside a small red fox, sharing bread",
+  "a giant ancient flame burning in a stone temple inside a cave",
+  "a small girl with a long scarf and braids carrying a tiny glowing lamp holding up her lamp to a giant gentle flame",
+  "a small medieval village at dawn with all street lamps glowing gold",
+  "a small girl with a long scarf and braids carrying a tiny glowing lamp sitting on a roof at sunrise with a red fox",
+  "a small girl with a long scarf and braids carrying a tiny glowing lamp jumping over a gap in a rope bridge"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "out",
+   "drop"
+  ],
+  [
+   2,
+   "forest",
+   "whoosh.short"
+  ],
+  [
+   7,
+   "bread",
+   "coin"
+  ],
+  [
+   8,
+   "mountain",
+   "swell"
+  ],
+  [
+   11,
+   "kept",
+   "title"
+  ]
+ ]
+}

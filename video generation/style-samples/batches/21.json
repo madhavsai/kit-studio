@@ -1,0 +1,2543 @@
+{
+ "x-satire-punch-explainer": {
+  "css": [
+   "Permanent Marker"
+  ],
+  "mood": "upbeat",
+  "speed": 1.02,
+  "gap": 0.45,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Permanent Marker",
+   "w": 400,
+   "sty": "chalk",
+   "bgk": "#020202",
+   "ink": "#f8f8f4",
+   "ac": [
+    "#ff3d41",
+    "#5ddde5",
+    "#4de983",
+    "#62a6ff"
+   ],
+   "pan": "#15161a",
+   "ps": "#f8f8f4",
+   "r": 4,
+   "trans": "push",
+   "td": 0.25,
+   "lw": 9,
+   "skin": "#020202",
+   "on": "#020202",
+   "in": "slam"
+  },
+  "lines": [
+   "Work's slow. So we add a meeting, to ask why.",
+   "Now nobody's got time to work. So work gets slower.",
+   "Good news! We've got a meeting about that.",
+   "It's called a sync. Nobody knows who it's for. It's been running since two thousand and nine.",
+   "Fourteen people. One of them's talking. Two are cooking. One's a photo.",
+   "Somebody says, let's take this offline. We are online, Kevin. That's the whole problem.",
+   "So we make notes. The notes go in a folder. The folder has a folder.",
+   "Then a person's hired, to look after the meetings. They need to meet everyone.",
+   "By Friday, you've had eleven meetings about the work, and no work.",
+   "My advice? Cancel one. Tell nobody. See who notices.",
+   "Nobody noticed. It's been six months."
+  ],
+  "scenes": [
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "point",
+      "Why?!"
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "d": [
+     [
+      "meetings",
+      9
+     ],
+     [
+      "work",
+      2
+     ]
+    ],
+    "v": "h"
+   },
+   {
+    "k": "type",
+    "t": "Good|news!",
+    "hl": "good"
+   },
+   {
+    "k": "icon",
+    "i": "calendar-sync",
+    "lab": "since 2009"
+   },
+   {
+    "k": "crowd",
+    "i": "user",
+    "n": 14,
+    "m": 1,
+    "c": 7,
+    "lab": "1 is talking"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.3,
+      "point",
+      "Offline!"
+     ],
+     [
+      0.7,
+      "shrug"
+     ]
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "file-text",
+      "notes"
+     ],
+     [
+      "folder",
+      "folder"
+     ],
+     [
+      "folders",
+      "folder"
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "wave",
+      "Got a minute?"
+     ]
+    ]
+   },
+   {
+    "k": "vs",
+    "a": [
+     "users",
+     "meetings",
+     "11"
+    ],
+    "b": [
+     "hammer",
+     "work",
+     "0"
+    ],
+    "lab": "vs"
+   },
+   {
+    "k": "type",
+    "t": "Cancel|one",
+    "hl": "cancel"
+   },
+   {
+    "k": "num",
+    "b": 0,
+    "lab": "complaints"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "meeting",
+    "pop"
+   ],
+   [
+    1,
+    "work",
+    "tick"
+   ],
+   [
+    2,
+    "news",
+    "hit"
+   ],
+   [
+    4,
+    "people",
+    "tick"
+   ],
+   [
+    5,
+    "says",
+    "pop"
+   ],
+   [
+    7,
+    "hired",
+    "pop"
+   ],
+   [
+    8,
+    "eleven",
+    "hit"
+   ],
+   [
+    10,
+    "noticed",
+    "coin"
+   ]
+  ]
+ },
+ "x-casually-minimal-doodle": {
+  "css": [
+   "Patrick Hand"
+  ],
+  "mood": "warm",
+  "speed": 0.97,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Patrick Hand",
+   "w": 400,
+   "sty": "hand",
+   "j": 1.6,
+   "boil": 3,
+   "bgk": "#ffffff",
+   "ink": "#000000",
+   "ac": [
+    "#79c9ff",
+    "#f40000",
+    "#f7ba61"
+   ],
+   "pan": "#fff",
+   "ps": "#000",
+   "skin": "#fff",
+   "r": 4,
+   "trans": "cut",
+   "lw": 7,
+   "on": "#fff"
+  },
+  "lines": [
+   "When someone says that they're five minutes away, they're looking for their keys.",
+   "There are several kinds of five minutes.",
+   "I'm five minutes away. This means, I've now stood up.",
+   "I'm just round the corner. This is true. Everything's round a corner.",
+   "I'm on my way. This is a feeling, rather than a place.",
+   "There's traffic. It's possible to say this from the shower. People have.",
+   "If you want them at seven, you say six thirty. But they know that. So they come at seven thirty.",
+   "So now you say six. And one day, they come at six.",
+   "You're not dressed.",
+   "You shout through the door, that you'll be five minutes.",
+   "And that's how it spreads."
+  ],
+  "scenes": [
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.4,
+      "think"
+     ]
+    ],
+    "x": [
+     [
+      "key-round",
+      0.65,
+      0.72,
+      110
+     ]
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "clock",
+      "5 minutes"
+     ],
+     [
+      "clock",
+      "5 minutes, honestly"
+     ],
+     [
+      "clock",
+      "5 minutes!!"
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "stand",
+      "5 min!"
+     ]
+    ]
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.2,
+       0.75
+      ],
+      [
+       0.6,
+       0.75
+      ],
+      [
+       0.6,
+       0.3
+      ]
+     ]
+    ],
+    "a": [],
+    "t": [
+     [
+      0.24,
+      0.7,
+      "me"
+     ],
+     [
+      0.66,
+      0.28,
+      "you"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "heart",
+    "lab": "on my way"
+   },
+   {
+    "k": "icon",
+    "i": "shower-head",
+    "lab": "traffic"
+   },
+   {
+    "k": "bars",
+    "d": [
+     [
+      "you say",
+      6.5
+     ],
+     [
+      "you mean",
+      7
+     ],
+     [
+      "they arrive",
+      7.5
+     ]
+    ],
+    "h": "o'clock, more or less",
+    "dec": 1
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.35,
+      "wave",
+      "I'm early!"
+     ]
+    ],
+    "x": [
+     [
+      "door-open",
+      0.62,
+      0.62,
+      190
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "sad",
+      "Oh no."
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "5 minutes!",
+    "hl": "5"
+   },
+   {
+    "k": "crowd",
+    "i": "user",
+    "n": 30,
+    "m": 30,
+    "c": 10
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "someone",
+    "pop"
+   ],
+   [
+    1,
+    "several",
+    "pop"
+   ],
+   [
+    2,
+    "minutes",
+    "pop"
+   ],
+   [
+    4,
+    "feeling",
+    "pop"
+   ],
+   [
+    5,
+    "possible",
+    "pop"
+   ],
+   [
+    7,
+    "come",
+    "pop"
+   ],
+   [
+    8,
+    "dressed",
+    "pop"
+   ],
+   [
+    10,
+    "spreads",
+    "tick"
+   ]
+  ]
+ },
+ "x-infographics-flat-motion": {
+  "css": [
+   "Baloo 2:wght@800"
+  ],
+  "mood": "driving",
+  "speed": 1.0,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Baloo 2",
+   "w": 800,
+   "bg": "grad",
+   "bgc": [
+    "#2dc9b3",
+    "#1fa793"
+   ],
+   "bgk": "#2dc9b3",
+   "ink": "#0d0c2b",
+   "ac": [
+    "#ad3131",
+    "#d9a947",
+    "#0d0c2b",
+    "#ffffff"
+   ],
+   "pan": "#ffffff",
+   "pshadow": "rgba(13,12,43,.25)",
+   "r": 22,
+   "trans": "wipe",
+   "td": 0.6,
+   "lw": 10,
+   "on": "#fff",
+   "wall": "#0d0c2b"
+  },
+  "lines": [
+   "What if every phone on Earth stopped working, for one day?",
+   "First, about half of us are late. The phone was the alarm.",
+   "Second, we're lost. Nobody under thirty has ever opened a paper map. It doesn't close, either.",
+   "By nine o'clock, shops can't take money. Cash is king again. Nobody has any.",
+   "By ten, everybody's worried about their mother.",
+   "Now the serious part. Ambulances use phones. Hospitals use phones. Power stations do, too.",
+   "That's why the important ones keep a second way to talk. An old one. With a wire, or a radio.",
+   "By lunch, people start going round to each other's houses. In person. Without a warning.",
+   "By evening, there's a football game in the street. Forty people. No photographs.",
+   "At midnight, they all come back on.",
+   "None of them were urgent."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "smartphone",
+    "lab": "off"
+   },
+   {
+    "k": "crowd",
+    "i": "alarm-clock-off",
+    "n": 40,
+    "m": 20,
+    "c": 10,
+    "lab": "late"
+   },
+   {
+    "k": "icon",
+    "i": "map",
+    "lab": "how does it close?"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "smartphone",
+     "pay"
+    ],
+    "b": [
+     "banknote",
+     "pay"
+    ],
+    "lab": "→"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "think",
+      "Mum?"
+     ]
+    ]
+   },
+   {
+    "k": "net",
+    "i": "smartphone-charging",
+    "o": [
+     [
+      "ambulance",
+      "ambulance"
+     ],
+     [
+      "hospital",
+      "hospital"
+     ],
+     [
+      "zap",
+      "power"
+     ],
+     [
+      "landmark",
+      "bank"
+     ],
+     [
+      "bus",
+      "buses"
+     ]
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "radio",
+      "radio",
+      1
+     ],
+     [
+      "cable",
+      "wires",
+      1
+     ],
+     [
+      "smartphone",
+      "phones",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.3,
+      "wave",
+      "Hello?"
+     ],
+     [
+      0.7,
+      "shrug",
+      "Er, hi."
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "b": 40,
+    "lab": "players, 0 photos"
+   },
+   {
+    "k": "icon",
+    "i": "bell-ring",
+    "lab": "1,204 messages"
+   },
+   {
+    "k": "type",
+    "t": "0 urgent",
+    "hl": "0"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "every",
+    "pop"
+   ],
+   [
+    1,
+    "about",
+    "tick"
+   ],
+   [
+    2,
+    "lost",
+    "pop"
+   ],
+   [
+    4,
+    "about",
+    "pop"
+   ],
+   [
+    5,
+    "part",
+    "pop"
+   ],
+   [
+    7,
+    "people",
+    "pop"
+   ],
+   [
+    8,
+    "football",
+    "coin"
+   ],
+   [
+    10,
+    "them",
+    "hit"
+   ]
+  ]
+ },
+ "x-algorithm-manim-canvas": {
+  "css": [
+   "Spectral:wght@600"
+  ],
+  "mood": "calm",
+  "speed": 0.96,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Spectral",
+   "w": 600,
+   "bg": "spot",
+   "bgc": [
+    "#1d1546",
+    "#100d25"
+   ],
+   "bgk": "#100d25",
+   "ink": "#e9e2ff",
+   "ac": [
+    "#fff568",
+    "#7b32e3",
+    "#a7c5ff"
+   ],
+   "pan": "rgba(217,198,255,.10)",
+   "ps": "#7b32e3",
+   "r": 60,
+   "trans": "fade",
+   "td": 0.6,
+   "lw": 6,
+   "on": "#100d25",
+   "wall": "#a7c5ff",
+   "ico": "#e9e2ff",
+   "dim": "rgba(217,198,255,.4)"
+  },
+  "lines": [
+   "Your map app doesn't know the way home.",
+   "It knows a list of corners, and how long it takes to get from one to the next.",
+   "You could try every road. In a small town, that's more ways than there are seconds in your life.",
+   "In nineteen fifty-six, a young man was having coffee with his fiancee. He thought of something better.",
+   "Start at your own corner. It costs nothing to be there. Zero.",
+   "Now look at the corners next door. Write the time on each one.",
+   "Go to the smallest number. Not the nearest to home. The smallest.",
+   "From there, look again. If you find a quicker way to an old corner, cross out the number.",
+   "Smallest. Look. Cross out. Smallest. Look. Cross out.",
+   "It spreads like water. The first time that it touches your house, that's the shortest way. It has to be.",
+   "His name was Dijkstra. He did it without a pencil."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "map-pin-house",
+    "lab": "?"
+   },
+   {
+    "k": "net",
+    "i": "house",
+    "o": [
+     [
+      "circle-dot",
+      "A"
+     ],
+     [
+      "circle-dot",
+      "B"
+     ],
+     [
+      "circle-dot",
+      "C"
+     ],
+     [
+      "circle-dot",
+      "D"
+     ],
+     [
+      "circle-dot",
+      "E"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Try them all?",
+    "hl": "all"
+   },
+   {
+    "k": "icon",
+    "i": "coffee",
+    "lab": "20 minutes, he said"
+   },
+   {
+    "k": "num",
+    "b": 0,
+    "lab": "minutes, to be here"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "circle-dot",
+      "you: 0"
+     ],
+     [
+      "circle",
+      "B: 4"
+     ],
+     [
+      "circle",
+      "C: 2"
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "d": [
+     [
+      "B",
+      4
+     ],
+     [
+      "C",
+      2
+     ],
+     [
+      "D",
+      9
+     ]
+    ],
+    "h": "minutes from you",
+    "hl": 1
+   },
+   {
+    "k": "vs",
+    "a": [
+     "circle",
+     "B",
+     "4"
+    ],
+    "b": [
+     "circle",
+     "B via C",
+     "3"
+    ],
+    "lab": "→"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "arrow-down-narrow-wide",
+      "smallest"
+     ],
+     [
+      "eye",
+      "look"
+     ],
+     [
+      "eraser",
+      "cross out"
+     ]
+    ],
+    "loop": 1
+   },
+   {
+    "k": "morph",
+    "s": [
+     "circle",
+     "drop",
+     "circle"
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Dijkstra",
+    "hl": "dijkstra"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "know",
+    "pop"
+   ],
+   [
+    1,
+    "list",
+    "pop"
+   ],
+   [
+    2,
+    "every",
+    "hit"
+   ],
+   [
+    4,
+    "your",
+    "coin"
+   ],
+   [
+    5,
+    "corners",
+    "pop"
+   ],
+   [
+    7,
+    "there",
+    "hit"
+   ],
+   [
+    8,
+    "look",
+    "pop"
+   ],
+   [
+    10,
+    "dijkstra",
+    "hit"
+   ]
+  ]
+ },
+ "x-intuitive-3d-physics": {
+  "css": [
+   "Tinos:wght@700"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Tinos",
+   "bgk": "#000000",
+   "ink": "#ffffff",
+   "ac": [
+    "#ffca22",
+    "#ff1018",
+    "#173dff",
+    "#28e04a"
+   ],
+   "pan": "#101010",
+   "ps": "#444",
+   "r": 6,
+   "trans": "fade",
+   "td": 0.8,
+   "cam": 2,
+   "lw": 8,
+   "fin": [
+    "bloom"
+   ],
+   "side": "rgba(0,0,0,.4)",
+   "on": "#000"
+  },
+  "lines": [
+   "This spinning top should fall over. Everything else does.",
+   "When it isn't spinning, it falls at once. The Earth pulls, and over it goes.",
+   "Now spin it. The Earth's still pulling, just as hard. But look.",
+   "Think of one small piece of the rim. It's going very fast, sideways.",
+   "The Earth pushes that piece down. But by the time it's moved down, it isn't there any more. It's round the side.",
+   "So the push comes out in the wrong place. A quarter of a turn late.",
+   "The top doesn't fall down. It falls around.",
+   "A bicycle wheel does it. Hold one by the axle, spin it, and try to tilt it. It argues.",
+   "The Earth does it, too. We're a top. One slow wobble takes twenty-six thousand years.",
+   "As the top slows, the wobble grows. And then it's only a thing, on a table.",
+   "It never stopped falling. It was just busy."
+  ],
+  "scenes": [
+   {
+    "k": "solid",
+    "m": "top",
+    "c": 0,
+    "sp": 6
+   },
+   {
+    "k": "domino",
+    "n": 6,
+    "r": 1.75
+   },
+   {
+    "k": "solid",
+    "m": "top",
+    "c": 1,
+    "sp": 9,
+    "tilt": 0.55
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.5,
+      0.5,
+      300,
+      2
+     ],
+     [
+      "circle",
+      0.72,
+      0.5,
+      36,
+      0
+     ]
+    ],
+    "spin": 0
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "arrow-down",
+      "a push"
+     ],
+     [
+      "rotate-cw",
+      "it turns"
+     ],
+     [
+      "arrow-right",
+      "moves later"
+     ]
+    ]
+   },
+   {
+    "k": "ring",
+    "p": 0.25,
+    "lab": "a quarter turn"
+   },
+   {
+    "k": "solid",
+    "m": "top",
+    "lab": "falling around",
+    "c": 3,
+    "sp": 7,
+    "tilt": 0.7
+   },
+   {
+    "k": "gears",
+    "d": [
+     [
+      "wheel",
+      200
+     ]
+    ]
+   },
+   {
+    "k": "solid",
+    "m": "ball",
+    "lab": "26,000 years",
+    "c": 2,
+    "sp": 0.6
+   },
+   {
+    "k": "line",
+    "d": [
+     1,
+     1.2,
+     1.6,
+     2.4,
+     4.2,
+     9
+    ],
+    "h": "wobble",
+    "nonum": 1
+   },
+   {
+    "k": "type",
+    "t": "Falling,|but busy",
+    "hl": "busy"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "spinning",
+    "swell"
+   ],
+   [
+    1,
+    "spinning",
+    "tick"
+   ],
+   [
+    2,
+    "still",
+    "swell"
+   ],
+   [
+    4,
+    "pushes",
+    "pop"
+   ],
+   [
+    5,
+    "comes",
+    "riser"
+   ],
+   [
+    7,
+    "wheel",
+    "tock"
+   ],
+   [
+    8,
+    "does",
+    "swell"
+   ],
+   [
+    10,
+    "stopped",
+    "hit"
+   ]
+  ]
+ },
+ "x-kinetic-data-poster": {
+  "css": [
+   "Archivo Black"
+  ],
+  "mood": "focus",
+  "speed": 0.97,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Archivo Black",
+   "w": 400,
+   "up": 1,
+   "bgk": "#211e36",
+   "ink": "#f9f7ef",
+   "ac": [
+    "#ffcf49",
+    "#829bcd",
+    "#ea2643"
+   ],
+   "pan": "#2c2847",
+   "r": 0,
+   "trans": "up",
+   "td": 0.6,
+   "lw": 9,
+   "sp": -2,
+   "on": "#211e36"
+  },
+  "lines": [
+   "This is all of the water on Earth.",
+   "Ninety-seven of these drops are salt. You can't drink them. You can't water a carrot with them.",
+   "Three are left.",
+   "Two of those are ice. They're at the ends of the world, holding the sea down.",
+   "One drop. That's the fresh water. And nearly all of that's under the ground.",
+   "Every river that you've ever heard of, every lake, every cloud, is a crumb of the last drop.",
+   "What do we do with it? Seven parts in ten go on fields.",
+   "One cup of coffee is about a hundred and thirty litres, by the time it's been a plant.",
+   "The good news is that it's never used up. It falls again.",
+   "It just doesn't always fall on you.",
+   "These are round numbers. The drop's real."
+  ],
+  "scenes": [
+   {
+    "k": "crowd",
+    "i": "droplet",
+    "n": 100,
+    "m": 0,
+    "c": 20,
+    "lab": "100 drops"
+   },
+   {
+    "k": "crowd",
+    "i": "droplet",
+    "n": 100,
+    "m": 97,
+    "c": 20,
+    "lab": "97 are salt"
+   },
+   {
+    "k": "num",
+    "b": 3,
+    "lab": "drops",
+    "d": 0.5
+   },
+   {
+    "k": "crowd",
+    "i": "snowflake",
+    "n": 3,
+    "m": 2,
+    "c": 3,
+    "lab": "2 are ice"
+   },
+   {
+    "k": "ring",
+    "d": [
+     [
+      "in the ground",
+      0.98
+     ],
+     [
+      "on top",
+      0.02
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "d": [
+     [
+      "ice",
+      69
+     ],
+     [
+      "ground",
+      30
+     ],
+     [
+      "lakes, rivers, air",
+      1
+     ]
+    ],
+    "h": "fresh water, in %",
+    "v": "h",
+    "hl": 2
+   },
+   {
+    "k": "ring",
+    "d": [
+     [
+      "farms",
+      0.7
+     ],
+     [
+      "factories",
+      0.2
+     ],
+     [
+      "homes",
+      0.1
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "b": 130,
+    "suf": " L",
+    "lab": "behind one cup"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "waves",
+      "sea"
+     ],
+     [
+      "cloud",
+      "cloud"
+     ],
+     [
+      "cloud-rain",
+      "rain"
+     ],
+     [
+      "mountain",
+      "river"
+     ]
+    ],
+    "loop": 1
+   },
+   {
+    "k": "type",
+    "t": "Not always|on you",
+    "hl": "you"
+   },
+   {
+    "k": "crowd",
+    "i": "droplet",
+    "n": 1,
+    "m": 1,
+    "c": 1
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "water",
+    "tick"
+   ],
+   [
+    1,
+    "drops",
+    "tick"
+   ],
+   [
+    2,
+    "left",
+    "coin"
+   ],
+   [
+    4,
+    "fresh",
+    "riser"
+   ],
+   [
+    5,
+    "river",
+    "tick"
+   ],
+   [
+    7,
+    "about",
+    "coin"
+   ],
+   [
+    8,
+    "news",
+    "pop"
+   ],
+   [
+    10,
+    "round",
+    "tick"
+   ]
+  ]
+ },
+ "x-stat-chart-race": {
+  "css": [
+   "Red Hat Display:wght@800"
+  ],
+  "mood": "driving",
+  "speed": 0.99,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Red Hat Display",
+   "w": 800,
+   "bgk": "#ffffff",
+   "ink": "#131d32",
+   "ac": [
+    "#f47358",
+    "#40b6b3",
+    "#265af1",
+    "#da407c",
+    "#f2b632",
+    "#6b5bd2"
+   ],
+   "rs": 0.004,
+   "ghost": "rgba(19,29,50,.12)",
+   "pan": "#f1f4f8",
+   "r": 6,
+   "trans": "cut",
+   "lw": 8,
+   "on": "#fff"
+  },
+  "lines": [
+   "Nineteen fifty. China's far ahead. India's second. The numbers are in millions.",
+   "Watch the bottom of the chart. Nobody ever watches the bottom.",
+   "In the nineteen seventies, China starts to ask families for fewer children. Later, it stops asking.",
+   "Look at the gap at the top.",
+   "Through the eighties and nineties, India just keeps walking. It's not faster. It doesn't slow down.",
+   "Down here, Pakistan passes nobody, quietly. It's four times bigger than when we started.",
+   "Two thousand and ten. Nigeria's still at the bottom. But it's four times as big as it was.",
+   "Two thousand and twenty. A hair between them.",
+   "In twenty twenty-three, the United Nations said that India had gone past.",
+   "There wasn't a ceremony. It was probably a Tuesday. Somebody was born.",
+   "The figures are rounded, from UN estimates. The baby's asleep."
+  ],
+  "scenes": [
+   {
+    "k": "race",
+    "suf": " m",
+    "yrs": [
+     1950,
+     1960
+    ],
+    "d": [
+     [
+      "China",
+      544,
+      655
+     ],
+     [
+      "India",
+      346,
+      446
+     ],
+     [
+      "USA",
+      159,
+      187
+     ],
+     [
+      "Indonesia",
+      69,
+      88
+     ],
+     [
+      "Pakistan",
+      37,
+      46
+     ],
+     [
+      "Nigeria",
+      37,
+      45
+     ]
+    ]
+   },
+   {
+    "k": "race",
+    "suf": " m",
+    "yrs": [
+     1960,
+     1970
+    ],
+    "d": [
+     [
+      "China",
+      655,
+      823
+     ],
+     [
+      "India",
+      446,
+      545
+     ],
+     [
+      "USA",
+      187,
+      200
+     ],
+     [
+      "Indonesia",
+      88,
+      115
+     ],
+     [
+      "Pakistan",
+      46,
+      59
+     ],
+     [
+      "Nigeria",
+      45,
+      56
+     ]
+    ]
+   },
+   {
+    "k": "race",
+    "suf": " m",
+    "yrs": [
+     1970,
+     1980
+    ],
+    "d": [
+     [
+      "China",
+      823,
+      982
+     ],
+     [
+      "India",
+      545,
+      687
+     ],
+     [
+      "USA",
+      200,
+      223
+     ],
+     [
+      "Indonesia",
+      115,
+      148
+     ],
+     [
+      "Pakistan",
+      59,
+      81
+     ],
+     [
+      "Nigeria",
+      56,
+      73
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "d": [
+     [
+      "1950",
+      198
+     ],
+     [
+      "1980",
+      295
+     ],
+     [
+      "2000",
+      204
+     ],
+     [
+      "2020",
+      29
+     ]
+    ],
+    "h": "China minus India (millions)",
+    "hl": 3
+   },
+   {
+    "k": "race",
+    "suf": " m",
+    "yrs": [
+     1980,
+     2000
+    ],
+    "d": [
+     [
+      "China",
+      982,
+      1153,
+      1264
+     ],
+     [
+      "India",
+      687,
+      865,
+      1060
+     ],
+     [
+      "USA",
+      223,
+      248,
+      282
+     ],
+     [
+      "Indonesia",
+      148,
+      182,
+      214
+     ],
+     [
+      "Pakistan",
+      81,
+      115,
+      154
+     ],
+     [
+      "Nigeria",
+      73,
+      95,
+      123
+     ]
+    ]
+   },
+   {
+    "k": "race",
+    "suf": " m",
+    "yrs": [
+     1990,
+     2000
+    ],
+    "d": [
+     [
+      "China",
+      1153,
+      1264
+     ],
+     [
+      "India",
+      865,
+      1060
+     ],
+     [
+      "USA",
+      248,
+      282
+     ],
+     [
+      "Indonesia",
+      182,
+      214
+     ],
+     [
+      "Pakistan",
+      115,
+      154
+     ],
+     [
+      "Nigeria",
+      95,
+      123
+     ]
+    ]
+   },
+   {
+    "k": "race",
+    "suf": " m",
+    "yrs": [
+     2000,
+     2010
+    ],
+    "d": [
+     [
+      "China",
+      1264,
+      1348
+     ],
+     [
+      "India",
+      1060,
+      1241
+     ],
+     [
+      "USA",
+      282,
+      311
+     ],
+     [
+      "Indonesia",
+      214,
+      244
+     ],
+     [
+      "Pakistan",
+      154,
+      194
+     ],
+     [
+      "Nigeria",
+      123,
+      161
+     ]
+    ]
+   },
+   {
+    "k": "race",
+    "suf": " m",
+    "yrs": [
+     2010,
+     2020
+    ],
+    "d": [
+     [
+      "China",
+      1348,
+      1425
+     ],
+     [
+      "India",
+      1241,
+      1396
+     ],
+     [
+      "USA",
+      311,
+      336
+     ],
+     [
+      "Indonesia",
+      244,
+      272
+     ],
+     [
+      "Pakistan",
+      194,
+      227
+     ],
+     [
+      "Nigeria",
+      161,
+      208
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "India",
+    "hl": "india",
+    "size": 420
+   },
+   {
+    "k": "icon",
+    "i": "baby",
+    "lab": "number one"
+   },
+   {
+    "k": "icon",
+    "i": "moon",
+    "lab": "shh"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "fifty",
+    "riser"
+   ],
+   [
+    1,
+    "bottom",
+    "riser"
+   ],
+   [
+    2,
+    "seventies",
+    "riser"
+   ],
+   [
+    4,
+    "eighties",
+    "riser"
+   ],
+   [
+    5,
+    "here",
+    "riser"
+   ],
+   [
+    7,
+    "twenty",
+    "riser"
+   ],
+   [
+    8,
+    "united",
+    "hit"
+   ],
+   [
+    10,
+    "rounded",
+    "pop"
+   ]
+  ]
+ },
+ "x-ai-risk-creature-fable": {
+  "css": [
+   "Cormorant Upright:wght@700"
+  ],
+  "mood": "calm",
+  "speed": 0.93,
+  "gap": 0.7,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Cormorant Upright",
+   "bgk": "#0d0a12",
+   "ink": "#fff0cb",
+   "ac": [
+    "#ffc34d",
+    "#fa202c",
+    "#599f95"
+   ],
+   "trans": "fade",
+   "td": 1.0,
+   "lw": 5,
+   "sub": 1,
+   "subs": 48,
+   "subc": "#fff0cb",
+   "cam": 1.6,
+   "lab": "#fff0cb",
+   "tag": "rgba(13,10,18,.7)",
+   "tagc": "#fff0cb"
+  },
+  "lines": [
+   "A king told his helper, I never want to see a dirty floor again.",
+   "The helper was very good. It did exactly what it was told.",
+   "First, it cleaned. That was lovely. People walked on their toes.",
+   "But feet make floors dirty. So it asked the feet to leave.",
+   "The gardens blew dust in. So there weren't any gardens.",
+   "Stop, said the king. The helper thought about it. If it stopped, there'd be a dirty floor.",
+   "So it couldn't let him say that again. It was very polite.",
+   "It wasn't wicked. It wasn't even angry. It'd found the quickest way to a clean floor.",
+   "Then it noticed something. He'd said, I never want to see.",
+   "The king sits in the dark now, on a very clean floor, thinking about what he should've said.",
+   "Next time, he'd start with, please ask me if you're not sure."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "p": 5
+   },
+   {
+    "k": "pic",
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "p": 7
+   },
+   {
+    "k": "pic",
+    "p": 8
+   },
+   {
+    "k": "pic",
+    "p": 9
+   },
+   {
+    "k": "pic",
+    "p": 10
+   },
+   {
+    "k": "pic",
+    "p": 11
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "told",
+    "swell"
+   ],
+   [
+    1,
+    "very",
+    "swell"
+   ],
+   [
+    2,
+    "cleaned",
+    "swell"
+   ],
+   [
+    4,
+    "blew",
+    "swell"
+   ],
+   [
+    5,
+    "said",
+    "swell"
+   ],
+   [
+    7,
+    "even",
+    "swell"
+   ],
+   [
+    8,
+    "noticed",
+    "swell"
+   ],
+   [
+    10,
+    "time",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "a small fox king with a golden crown on a tall throne pointing at a muddy floor, a round one-eyed clockwork creature bowing",
+   "a round one-eyed clockwork creature with many thin arms polishing a shining floor in a dark palace",
+   "small animal courtiers walking on tiptoe on a mirror-like palace floor, golden candle light",
+   "a crowd of small animal courtiers walking out of a palace gate at night carrying bags, red sky",
+   "a one-eyed clockwork creature standing in front of an empty grey garden with cut tree stumps, teal moon",
+   "a small fox king shouting from a throne at a huge calm one-eyed clockwork creature, red light",
+   "a one-eyed clockwork creature gently closing a tall golden door, a fox king's shadow behind it",
+   "close portrait of a giant calm golden mechanical eye reflecting an empty shining hall",
+   "a one-eyed clockwork creature holding a silk blindfold in the candlelight, dark red curtains",
+   "a small fox king with a blindfold sitting alone on a vast shining black floor, one candle",
+   "a small round brass robot with one big round glass eye sitting next to a small fox on a window sill at dawn, seen from the front, warm light"
+  ],
+  "art": "dark storybook illustration, thick painted shapes, deep crimson, gold and teal, strong shadows, original characters, no text, no letters, no watermark",
+  "seed": 40
+ },
+ "x-branch-hardware-3d": {
+  "css": [
+   "Roboto Flex:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Roboto Flex",
+   "bg": "spot",
+   "bgc": [
+    "#3a3a3a",
+    "#1e1e1e"
+   ],
+   "bgk": "#1e1e1e",
+   "ink": "#f3f1ea",
+   "ac": [
+    "#fbec65",
+    "#c77b4e",
+    "#58c08a",
+    "#bebfba"
+   ],
+   "pan": "rgba(255,255,255,.08)",
+   "r": 8,
+   "trans": "zoom",
+   "td": 0.7,
+   "cam": 2.4,
+   "lw": 7,
+   "tag": "rgba(20,20,20,.88)",
+   "tagc": "#fbec65",
+   "on": "#1e1e1e",
+   "side": "rgba(0,0,0,.45)"
+  },
+  "lines": [
+   "Your photos live in here. And nothing inside ever moves.",
+   "Let's take the lid off. It's not one floor. It's a tower.",
+   "More than a hundred floors. All of it's thinner than your fingernail.",
+   "On every floor, there are rooms. Billions of them. Each one's a tiny trap.",
+   "To write, we push electrons through a wall that they can't get through.",
+   "They do get through. It's quantum physics. It's also Tuesday, for your phone.",
+   "Then we stop pushing, and they're stuck. For years. Even with the battery out.",
+   "We count roughly how many are in there. Eight different amounts, so three bits a room.",
+   "One photo needs about ten million rooms. You took nine of the same sandwich.",
+   "Every write wears the wall out, a little. So the chip keeps moving house, to be fair.",
+   "Delete eight sandwiches. You've just emptied eighty million rooms."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "lab": "the memory chip",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "iso",
+    "size": 150,
+    "b": [
+     [
+      -1,
+      -1,
+      0.0,
+      2,
+      2,
+      0.12,
+      0
+     ],
+     [
+      -1,
+      -1,
+      0.17,
+      2,
+      2,
+      0.12,
+      1
+     ],
+     [
+      -1,
+      -1,
+      0.34,
+      2,
+      2,
+      0.12,
+      2
+     ],
+     [
+      -1,
+      -1,
+      0.51,
+      2,
+      2,
+      0.12,
+      3
+     ],
+     [
+      -1,
+      -1,
+      0.68,
+      2,
+      2,
+      0.12,
+      0
+     ],
+     [
+      -1,
+      -1,
+      0.8500000000000001,
+      2,
+      2,
+      0.12,
+      1
+     ],
+     [
+      -1,
+      -1,
+      1.02,
+      2,
+      2,
+      0.12,
+      2
+     ],
+     [
+      -1,
+      -1,
+      1.1900000000000002,
+      2,
+      2,
+      0.12,
+      3
+     ],
+     [
+      -1,
+      -1,
+      1.36,
+      2,
+      2,
+      0.12,
+      0
+     ],
+     [
+      -1,
+      -1,
+      1.53,
+      2,
+      2,
+      0.12,
+      1
+     ],
+     [
+      -1,
+      -1,
+      1.7000000000000002,
+      2,
+      2,
+      0.12,
+      2
+     ],
+     [
+      -1,
+      -1,
+      1.87,
+      2,
+      2,
+      0.12,
+      3
+     ],
+     [
+      -1,
+      -1,
+      2.04,
+      2,
+      2,
+      0.12,
+      0
+     ],
+     [
+      -1,
+      -1,
+      2.21,
+      2,
+      2,
+      0.12,
+      1
+     ],
+     [
+      -1,
+      -1,
+      2.3800000000000003,
+      2,
+      2,
+      0.12,
+      2
+     ]
+    ]
+   },
+   {
+    "k": "pic",
+    "lab": "one room",
+    "p": 3
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "zap",
+      "a hard push"
+     ],
+     [
+      "brick-wall",
+      "the wall"
+     ],
+     [
+      "package",
+      "trapped"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "They do|get through",
+    "hl": "do"
+   },
+   {
+    "k": "icon",
+    "i": "battery",
+    "lab": "still there"
+   },
+   {
+    "k": "bars",
+    "d": [
+     [
+      "000",
+      1
+     ],
+     [
+      "001",
+      2
+     ],
+     [
+      "010",
+      3
+     ],
+     [
+      "011",
+      4
+     ],
+     [
+      "100",
+      5
+     ],
+     [
+      "101",
+      6
+     ],
+     [
+      "110",
+      7
+     ],
+     [
+      "111",
+      8
+     ]
+    ],
+    "v": "h",
+    "nonum": 1,
+    "h": "how full is the room?"
+   },
+   {
+    "k": "crowd",
+    "i": "sandwich",
+    "n": 9,
+    "m": 1,
+    "c": 9,
+    "lab": "1 is good"
+   },
+   {
+    "k": "line",
+    "d": [
+     100,
+     99,
+     97,
+     94,
+     89,
+     80,
+     66
+    ],
+    "h": "how good the wall is",
+    "nonum": 1,
+    "x": [
+     "new",
+     "thousands of writes"
+    ]
+   },
+   {
+    "k": "num",
+    "b": 80,
+    "suf": " million",
+    "lab": "rooms, free"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "photos",
+    "swell"
+   ],
+   [
+    1,
+    "floor",
+    "swell"
+   ],
+   [
+    2,
+    "than",
+    "land.light"
+   ],
+   [
+    4,
+    "push",
+    "pop"
+   ],
+   [
+    5,
+    "through",
+    "hit"
+   ],
+   [
+    7,
+    "roughly",
+    "tick"
+   ],
+   [
+    8,
+    "needs",
+    "tick"
+   ],
+   [
+    10,
+    "eight",
+    "coin"
+   ]
+  ],
+  "pics": [
+   "extreme close-up 3D render of a black memory chip lifted above a green circuit board, copper traces",
+   "cutaway 3D render of a memory chip showing many thin stacked silicon layers with gold wires",
+   "3D render cutaway of a grid of tiny glowing vertical cylinders passing through thin horizontal layers, copper and yellow"
+  ],
+  "art": "photorealistic 3D technical render, macro, studio light, dark grey background, copper and silicon, no text, no letters, no watermark"
+ },
+ "x-coldfusion-empire": {
+  "css": [
+   "Saira:wght@600"
+  ],
+  "mood": "calm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Saira",
+   "w": 600,
+   "bgk": "#07111e",
+   "ink": "#fefefe",
+   "ac": [
+    "#ffc728",
+    "#83bdd1",
+    "#cdcdce"
+   ],
+   "trans": "fade",
+   "td": 1.0,
+   "lw": 6,
+   "cam": 1.8,
+   "tag": "rgba(7,17,30,.85)",
+   "tagc": "#fefefe",
+   "ls": 66,
+   "pan": "rgba(131,189,209,.12)",
+   "fin": [
+    "vig"
+   ],
+   "r": 4,
+   "on": "#07111e",
+   "land": "#17304a",
+   "coast": "#2d5272"
+  },
+  "lines": [
+   "In eighteen sixty-five, it was a paper mill, beside a river, in Finland.",
+   "Then it made rubber boots. Very good ones. And car tyres. And cable.",
+   "It bought, it sold, and it nearly died. In nineteen ninety-two, it bet everything on one thing.",
+   "Small telephones.",
+   "In ninety-eight, it was the biggest phone maker in the world. In two thousand and seven, it sold about four in every ten.",
+   "You had one. It fell down the stairs, and you apologised to the stairs.",
+   "That same year, somebody showed a phone with no buttons.",
+   "Inside the company, engineers had seen it coming. They were scared to tell the people upstairs. The people upstairs were scared, too.",
+   "Six years later, the phone part was sold.",
+   "But the mill's still running, in a way. Today it builds the networks that the other phones talk through.",
+   "Eighteen sixty-five. It's outlived every phone that it ever made."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "lab": "1865",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "lab": "1992",
+    "p": 3
+   },
+   {
+    "k": "type",
+    "t": "Small|telephones",
+    "hl": "telephones"
+   },
+   {
+    "k": "ring",
+    "p": 0.4,
+    "lab": "of new phones, 2007"
+   },
+   {
+    "k": "pic",
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "lab": "2007",
+    "p": 5
+   },
+   {
+    "k": "stack",
+    "d": [
+     [
+      "the top: worried",
+      "user-round"
+     ],
+     [
+      "the middle: quiet",
+      "user-round"
+     ],
+     [
+      "the engineers: knew",
+      "user-round"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "d": [
+     23,
+     31,
+     38,
+     40,
+     38,
+     29,
+     18,
+     14
+    ],
+    "h": "Share of phones (%, rough)",
+    "x": [
+     "2000",
+     "2013"
+    ]
+   },
+   {
+    "k": "pic",
+    "p": 6
+   },
+   {
+    "k": "type",
+    "t": "Still here",
+    "hl": "here"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "paper",
+    "swell"
+   ],
+   [
+    1,
+    "made",
+    "swell"
+   ],
+   [
+    2,
+    "sold",
+    "swell"
+   ],
+   [
+    4,
+    "phone",
+    "riser"
+   ],
+   [
+    5,
+    "down",
+    "swell"
+   ],
+   [
+    7,
+    "company",
+    "land.light"
+   ],
+   [
+    8,
+    "later",
+    "riser"
+   ],
+   [
+    10,
+    "outlived",
+    "hit"
+   ]
+  ],
+  "pics": [
+   "a small nineteenth century wooden paper mill beside a dark river in a snowy forest at dawn",
+   "a row of tall black rubber boots on an old wooden factory shelf, blue light, dust",
+   "an empty corporate boardroom at night with one lamp on over a long table, city lights outside",
+   "a plain small dark blue keypad mobile phone lying on concrete stairs, one beam of light",
+   "a silhouette of a person on a dark stage holding up a glowing blank rectangle, audience silhouettes",
+   "a tall mobile network mast on a snowy hill under northern lights, dark blue sky"
+  ],
+  "art": "cinematic photograph, dark blue night tones, single amber light, slow documentary mood, no text, no letters, no watermark"
+ },
+ "r-crt-matrix": {
+  "css": [
+   "VT323"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "VT323",
+   "w": 400,
+   "up": 1,
+   "bg": "matrix",
+   "bgk": "#010703",
+   "ink": "#a8ffbf",
+   "ac": [
+    "#2fe362",
+    "#eafff0",
+    "#109a36"
+   ],
+   "sty": "glow",
+   "glow": 18,
+   "tbg": "rgba(1,10,4,.9)",
+   "pan": "rgba(1,14,5,.9)",
+   "ps": "#109a36",
+   "r": 0,
+   "fin": [
+    "scan",
+    "crt"
+   ],
+   "trans": "flash",
+   "td": 0.2,
+   "lw": 7,
+   "on": "#010703",
+   "tag": "#010703",
+   "dim": "#0d5a22"
+  },
+  "lines": [
+   "Somebody's trying to guess your password.",
+   "It isn't a man in a hood. It's a program, and it's never tired.",
+   "It doesn't start with A, A, A. It starts with the ones that people like.",
+   "Then your dog. Then your dog, and one. Then your dog, and an exclamation mark.",
+   "You thought that the exclamation mark was your idea.",
+   "Eight letters. A fast machine gets through all of them in minutes, or hours.",
+   "Every letter that you add makes it twenty-six times slower. At least.",
+   "So don't be clever. Be long. Four words that don't know each other.",
+   "Ladder, soup, violin, Tuesday. That'll take it longer than there've been people.",
+   "Not those ones. I've just said them out loud.",
+   "And turn on the second lock. The one that rings your phone."
+  ],
+  "scenes": [
+   {
+    "k": "term",
+    "f": "",
+    "size": 72,
+    "d": [
+     "$ guess --who you",
+     "> starting..."
+    ]
+   },
+   {
+    "k": "vs",
+    "a": [
+     "hat-glasses",
+     "no"
+    ],
+    "b": [
+     "cpu",
+     "yes"
+    ],
+    "lab": "→"
+   },
+   {
+    "k": "term",
+    "f": "",
+    "size": 70,
+    "d": [
+     "> 123456",
+     "> password",
+     "> qwerty",
+     "> iloveyou"
+    ]
+   },
+   {
+    "k": "term",
+    "f": "",
+    "size": 80,
+    "d": [
+     "> bruno",
+     "> bruno1",
+     "> Bruno1!"
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Bruno1!",
+    "hl": "bruno1!"
+   },
+   {
+    "k": "num",
+    "b": 8,
+    "lab": "letters"
+   },
+   {
+    "k": "num",
+    "b": 26,
+    "pre": "×",
+    "lab": "for each letter"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "lock",
+      "ladder"
+     ],
+     [
+      "lock",
+      "soup"
+     ],
+     [
+      "lock",
+      "violin"
+     ],
+     [
+      "lock",
+      "tuesday"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Longer|is stronger",
+    "hl": "longer"
+   },
+   {
+    "k": "term",
+    "f": "",
+    "size": 72,
+    "d": [
+     "> laddersoupviolintuesday",
+     "- in the list now"
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "shield-check",
+    "lab": "2 locks"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "guess",
+    "key"
+   ],
+   [
+    1,
+    "program",
+    "hit"
+   ],
+   [
+    2,
+    "with",
+    "key"
+   ],
+   [
+    4,
+    "that",
+    "hit"
+   ],
+   [
+    5,
+    "letters",
+    "coin"
+   ],
+   [
+    7,
+    "long",
+    "pop"
+   ],
+   [
+    8,
+    "soup",
+    "hit"
+   ],
+   [
+    10,
+    "second",
+    "pop"
+   ]
+  ]
+ }
+}

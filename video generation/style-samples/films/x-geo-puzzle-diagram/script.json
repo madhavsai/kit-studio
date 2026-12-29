@@ -1,0 +1,367 @@
+{
+ "css": [
+  "Baloo 2:wght@800"
+ ],
+ "mood": "warm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Baloo 2",
+  "w": 800,
+  "bg": "dots",
+  "bgk": "#d8eef2",
+  "gl": "rgba(30,90,110,.12)",
+  "ink": "#14424f",
+  "ac": [
+   "#f08a4b",
+   "#2f9e8f",
+   "#f6cf57",
+   "#d95d5d"
+  ],
+  "trans": "drop",
+  "td": 0.6,
+  "r": 20,
+  "pan": "#fff",
+  "ph": "rgba(20,66,79,.2)",
+  "isoS": "rgba(20,66,79,.25)",
+  "lw": 8,
+  "land": "#ffffff"
+ },
+ "lines": [
+  "Here's a puzzle. Why is this side of the mountain a forest, and that side a desert?",
+  "They're thirty kilometres apart. They have the same sun.",
+  "Start at the sea. The sun lifts water up into the air.",
+  "The wind pushes it towards the land. So far, so good.",
+  "Then it meets a mountain, and there's only one way to go. Up.",
+  "Up high, it's cold. And cold air can't hold much water.",
+  "So it lets go. It rains, and it rains, on this side.",
+  "By the time that the wind's over the top, its pockets are empty.",
+  "It rolls down the other side, dry, and getting warmer.",
+  "They call it a rain shadow. A shadow that the sun doesn't make.",
+  "You can see it here. The coast of India's green. Behind the hills, it's dry.",
+  "So if you're ever lost, and very thirsty, walk towards the wind."
+ ],
+ "scenes": [
+  {
+   "k": "iso",
+   "b": [
+    [
+     -4,
+     -3,
+     0,
+     8,
+     6,
+     0.4,
+     1
+    ],
+    [
+     -1,
+     -3,
+     0.4,
+     2,
+     6,
+     1.4,
+     "#8c7a66"
+    ],
+    [
+     -0.5,
+     -3,
+     1.8,
+     1,
+     6,
+     1.2,
+     "#a99580"
+    ],
+    [
+     1,
+     -3,
+     0.4,
+     3,
+     6,
+     0.05,
+     2
+    ]
+   ],
+   "i": [
+    [
+     "trees",
+     -3,
+     1,
+     1.6,
+     150
+    ],
+    [
+     "sun",
+     3,
+     0,
+     1.8,
+     130
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "trees",
+    "this side",
+    "wet"
+   ],
+   "b": [
+    "sun",
+    "that side",
+    "dry"
+   ],
+   "lab": "?"
+  },
+  {
+   "k": "iso",
+   "b": [
+    [
+     -4,
+     -3,
+     0,
+     4,
+     6,
+     0.3,
+     "#5fb7d4"
+    ],
+    [
+     0,
+     -3,
+     0,
+     4,
+     6,
+     0.5,
+     1
+    ]
+   ],
+   "i": [
+    [
+     "droplets",
+     -2,
+     0,
+     2,
+     130
+    ],
+    [
+     "arrow-up",
+     -3,
+     1,
+     2.6,
+     110
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "waves",
+     "sea"
+    ],
+    [
+     "wind",
+     "wind"
+    ],
+    [
+     "mountain",
+     "mountain"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Up",
+   "hl": "up",
+   "size": 520
+  },
+  {
+   "k": "bars",
+   "h": "Water that air can hold",
+   "d": [
+    [
+     "30°",
+     30
+    ],
+    [
+     "20°",
+     17
+    ],
+    [
+     "10°",
+     9
+    ],
+    [
+     "0°",
+     5
+    ]
+   ],
+   "suf": " g"
+  },
+  {
+   "k": "icon",
+   "i": "cloud-rain",
+   "lab": "all of it, here",
+   "x": [
+    [
+     "trees",
+     -430,
+     60
+    ],
+    [
+     "trees",
+     430,
+     60
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "shrug",
+     "Nothing left."
+    ]
+   ],
+   "x": [
+    [
+     "wind",
+     0.2,
+     0.4,
+     220
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "wind",
+   "lab": "dry and warm"
+  },
+  {
+   "k": "type",
+   "t": "Rain|shadow",
+   "hl": "shadow"
+  },
+  {
+   "k": "map",
+   "c": [
+    76,
+    16,
+    46
+   ],
+   "a": [
+    [
+     74,
+     14,
+     1.6,
+     1
+    ],
+    [
+     74,
+     17.5,
+     1.6,
+     1
+    ],
+    [
+     75.6,
+     11,
+     1.4,
+     1
+    ],
+    [
+     77,
+     16,
+     2.4,
+     0
+    ],
+    [
+     77,
+     18.5,
+     2,
+     0
+    ]
+   ],
+   "p": [
+    [
+     73.8,
+     15.6,
+     "Goa",
+     3
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "walk"
+    ]
+   ],
+   "x": [
+    [
+     "wind",
+     0.8,
+     0.4,
+     240
+    ],
+    [
+     "cloud-rain",
+     0.7,
+     0.3,
+     200
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "this",
+   "land.light"
+  ],
+  [
+   1,
+   "kilometres",
+   "hit"
+  ],
+  [
+   2,
+   "lifts",
+   "land.light"
+  ],
+  [
+   4,
+   "meets",
+   "hit"
+  ],
+  [
+   5,
+   "cold",
+   "tick"
+  ],
+  [
+   7,
+   "that",
+   "pop"
+  ],
+  [
+   8,
+   "down",
+   "pop"
+  ],
+  [
+   10,
+   "coast",
+   "swell"
+  ],
+  [
+   11,
+   "lost",
+   "pop"
+  ]
+ ]
+}

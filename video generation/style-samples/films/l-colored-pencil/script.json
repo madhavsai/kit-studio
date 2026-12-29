@@ -1,0 +1,104 @@
+{
+ "css": [
+  "Patrick Hand",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "soft coloured pencil science illustration on white paper, visible pencil strokes, cross-section, gentle natural colours, nature field guide, no text, no letters, no watermark",
+ "look": {
+  "font": "Patrick Hand",
+  "w": 400,
+  "col": "#2f4a3a",
+  "sh": "rgba(255,255,255,.95)",
+  "sb": 20,
+  "title": "What a tree does in winter",
+  "ts": 110,
+  "size": 88,
+  "trans": "brush",
+  "td": 1,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.05,
+  "lab": "#456",
+  "words": [
+   [
+    3,
+    "buds",
+    "next year's leaves",
+    "b"
+   ],
+   [
+    8,
+    "fungi",
+    "threads of fungi",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   11,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "In winter, a tree looks as if it's sleeping.",
+  "It dropped its leaves on purpose. Leaves lose water, and frozen ground gives none back.",
+  "Before each leaf fell, the tree closed the door behind it.",
+  "Next year's leaves are already packed, inside these little buds.",
+  "Under the bark, the living cells get ready for the cold.",
+  "Some water moves out of them, and sugar builds up inside. Sugar helps stop ice.",
+  "Now look below the snow.",
+  "The soil down here is warmer than the air. On mild days, roots may still grow.",
+  "Thin threads of fungi are wrapped around them, trading food for minerals.",
+  "One spoon of this soil can hold more living things than there are people on Earth.",
+  "A tree can't walk to a warmer place. So it prepares.",
+  "And one morning, the door opens again."
+ ],
+ "pics": [
+  "a large bare oak tree on a snowy field, quiet winter sky",
+  "brown autumn leaves falling from a branch onto the first snow",
+  "close-up of a twig showing the small scar where a leaf fell off",
+  "cross-section of a winter tree bud with tiny folded green leaves inside",
+  "cross-section of a tree trunk showing bark, inner bark and rings",
+  "enlarged plant cells in a row, some with small ice crystals between them",
+  "cutaway of a tree in snow showing wide roots spreading under the soil",
+  "tree roots in brown soil with a sleeping beetle and an earthworm",
+  "fine white fungal threads around the tips of tree roots, close-up",
+  "a bare tree in heavy snowfall with a small bird on a branch",
+  "fresh green leaves opening from a bud in spring sunlight",
+  "a spoon of dark soil with many tiny creatures and threads drawn around it"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "closed",
+   "tick"
+  ],
+  [
+   6,
+   "below",
+   "whoosh.short"
+  ],
+  [
+   11,
+   "opens",
+   "swell"
+  ]
+ ]
+}

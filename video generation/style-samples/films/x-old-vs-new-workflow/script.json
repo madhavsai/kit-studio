@@ -1,0 +1,230 @@
+{
+ "css": [
+  "Cabin:wght@700"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Cabin",
+  "bg": "half",
+  "bgc": [
+   "#efe3d3",
+   "#d8ecf5"
+  ],
+  "bgk": "#efe3d3",
+  "ink": "#22303a",
+  "ac": [
+   "#c4662d",
+   "#1677a8",
+   "#eebb3c"
+  ],
+  "pan": "#fff",
+  "r": 18,
+  "trans": "bars",
+  "blk": "#1677a8",
+  "td": 0.7,
+  "lw": 9
+ },
+ "lines": [
+  "Two people have the same job today. Turn a one-hour meeting into notes.",
+  "Tom plays the recording. He types. He goes back. He types.",
+  "Tara gives the recording to a tool, and makes tea.",
+  "After ten minutes, Tom's at minute six.",
+  "Tara has all of it. But she doesn't send it.",
+  "She reads it, because it's written, we'll fire the budget. They'd said, file.",
+  "She fixes nine words, and cuts it down to one page.",
+  "Tom finishes after lunch. His notes are very complete. Eleven pages.",
+  "Nobody reads eleven pages.",
+  "The tool didn't win. Reading it did.",
+  "Fast on the boring bit. Slow on the bit that matters.",
+  "Tom's using it tomorrow. He's already asked her how."
+ ],
+ "scenes": [
+  {
+   "k": "vs",
+   "a": [
+    "user-round",
+    "Tom"
+   ],
+   "b": [
+    "user-round",
+    "Tara"
+   ]
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "play",
+     "play"
+    ],
+    [
+     "keyboard",
+     "type"
+    ],
+    [
+     "rewind",
+     "go back"
+    ],
+    [
+     "pause",
+     "stop"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "audio-lines",
+     "recording"
+    ],
+    [
+     "bot",
+     "tool"
+    ],
+    [
+     "coffee",
+     "tea"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "After 10 minutes",
+   "d": [
+    [
+     "Tom",
+     6
+    ],
+    [
+     "Tara",
+     60
+    ]
+   ],
+   "suf": " min"
+  },
+  {
+   "k": "icon",
+   "i": "hand",
+   "lab": "not yet"
+  },
+  {
+   "k": "type",
+   "t": "fire ≠ file",
+   "hl": "fire"
+  },
+  {
+   "k": "num",
+   "b": 9,
+   "lab": "words fixed"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Tara",
+     1,
+     "file-text"
+    ],
+    [
+     "Tom",
+     11,
+     "file-text"
+    ]
+   ],
+   "suf": " pages"
+  },
+  {
+   "k": "icon",
+   "i": "file-x",
+   "lab": "unread"
+  },
+  {
+   "k": "type",
+   "t": "Reading it|won",
+   "hl": "won"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "fast-forward",
+    "typing",
+    "fast"
+   ],
+   "b": [
+    "eye",
+    "checking",
+    "slow"
+   ],
+   "lab": "+"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "wave",
+     "Show me?"
+    ],
+    [
+     0.62,
+     "point",
+     "Sure."
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "have",
+   "hit"
+  ],
+  [
+   1,
+   "recording",
+   "pop"
+  ],
+  [
+   2,
+   "gives",
+   "pop"
+  ],
+  [
+   4,
+   "send",
+   "pop"
+  ],
+  [
+   5,
+   "because",
+   "hit"
+  ],
+  [
+   7,
+   "after",
+   "land.light"
+  ],
+  [
+   8,
+   "reads",
+   "pop"
+  ],
+  [
+   10,
+   "boring",
+   "hit"
+  ],
+  [
+   11,
+   "tomorrow",
+   "pop"
+  ]
+ ]
+}

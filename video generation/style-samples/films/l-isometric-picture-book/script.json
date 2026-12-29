@@ -1,0 +1,172 @@
+{
+ "css": [
+  "Andika:wght@700"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Andika",
+  "bgk": "#f3e3c3",
+  "ink": "#3b2c20",
+  "ac": [
+   "#d9573b",
+   "#2f7f79",
+   "#e8b23a"
+  ],
+  "tag": "#fffaf0",
+  "tagc": "#3b2c20",
+  "r": 30,
+  "trans": "fade",
+  "td": 0.8,
+  "lw": 6,
+  "ls": 46,
+  "lc": "#fffaf0"
+ },
+ "lines": [
+  "Here's a town square, at nine o'clock. Nobody's looking at the ground.",
+  "There's a coin by the fountain. One gold coin.",
+  "One person sees it. She stops.",
+  "When one person looks down, the person behind them looks down.",
+  "When five people look, everybody looks. They don't know at what.",
+  "A man at the back asks, who is it? Is he famous?",
+  "Somebody starts selling nuts.",
+  "By ten, there are two hundred people, and a band.",
+  "In the middle, there's no coin now. A pigeon took it at nine fifteen.",
+  "Nobody leaves. It's a very nice crowd.",
+  "They still meet there, every year. They call it Coin Day.",
+  "The woman in red never found out how much it was."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.62,
+     0.7,
+     0.35,
+     "the coin"
+    ]
+   ],
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.45,
+     0.7,
+     0.22,
+     "9:15"
+    ]
+   ],
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "p": 10
+  },
+  {
+   "k": "pic",
+   "p": 11
+  },
+  {
+   "k": "pic",
+   "p": 12
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "square",
+   "swell"
+  ],
+  [
+   1,
+   "fountain",
+   "swell"
+  ],
+  [
+   2,
+   "sees",
+   "swell"
+  ],
+  [
+   4,
+   "five",
+   "swell"
+  ],
+  [
+   5,
+   "asks",
+   "swell"
+  ],
+  [
+   7,
+   "hundred",
+   "swell"
+  ],
+  [
+   8,
+   "coin",
+   "swell"
+  ],
+  [
+   10,
+   "still",
+   "swell"
+  ],
+  [
+   11,
+   "never",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "busy old town square with many tiny people, market stalls and a fountain",
+  "close view of a stone fountain edge with one shiny gold coin on the paving, tiny people walking past",
+  "a woman in a red coat standing still beside a fountain while a crowd walks around her",
+  "a red-coated woman looking at the ground and two people behind her looking at the ground too, crowd around",
+  "a tight circle of tiny people all looking at the same spot in the square, seen from above",
+  "a big ring-shaped crowd in a town square, a man on tiptoe at the back, seen from above",
+  "a nut seller with a small cart beside a big crowd in an old square, smoke from roasting nuts",
+  "a huge crowd, a small brass band and food carts in an old town square, flags, seen from above",
+  "a grey pigeon flying above rooftops with a gold coin in its beak, town square crowd far below",
+  "tiny people dancing and eating together in an old town square with lights at evening, from above",
+  "an old town square with long tables, lanterns and hundreds of tiny people at night, from above",
+  "a woman in a red coat sitting alone on a fountain edge smiling, empty square at dawn"
+ ],
+ "art": "isometric high-angle picture-book illustration, warm gouache colours, many small detailed figures, no text, no letters, no watermark"
+}

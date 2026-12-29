@@ -1,0 +1,148 @@
+{
+ "css": [
+  "Libre Bodoni:wght@700"
+ ],
+ "mood": "warm",
+ "speed": 0.92,
+ "gap": 0.8,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Libre Bodoni",
+  "bgk": "#17120d",
+  "ink": "#f3e7d2",
+  "ac": [
+   "#d9a45b",
+   "#f3e7d2"
+  ],
+  "fin": [
+   "grain",
+   "vig"
+  ],
+  "tag": "rgba(20,14,8,.85)",
+  "tagc": "#f3e7d2",
+  "r": 2,
+  "trans": "fade",
+  "td": 1.4,
+  "cam": 2.2,
+  "lw": 5,
+  "ls": 54
+ },
+ "lines": [
+  "There's only one photograph of the ferry.",
+  "It was taken by a man who'd come to photograph a bird.",
+  "This is Hari. He pulled the rope. He's the only one who isn't looking at the camera.",
+  "He'd never seen one. He thought that the man was measuring the river.",
+  "Those two are going to a wedding. The girl's holding a cage. There's a parrot in it.",
+  "This man's a judge. He's sitting on a sack of onions.",
+  "Forty minutes each way. Everybody had to talk to somebody.",
+  "Three marriages were arranged on it. One was ended.",
+  "In nineteen fifty-eight, they opened the bridge.",
+  "It takes two minutes. Nobody's spoken on it since.",
+  "The rope's still there. If you know where to look."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "lab": "about 1934 (imagined)",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "lab": "1958",
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "p": 10
+  },
+  {
+   "k": "pic",
+   "p": 11
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "photograph",
+   "swell"
+  ],
+  [
+   1,
+   "come",
+   "swell"
+  ],
+  [
+   2,
+   "hari",
+   "swell"
+  ],
+  [
+   4,
+   "going",
+   "swell"
+  ],
+  [
+   5,
+   "judge",
+   "swell"
+  ],
+  [
+   7,
+   "marriages",
+   "swell"
+  ],
+  [
+   8,
+   "they",
+   "swell"
+  ],
+  [
+   10,
+   "there",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "old sepia photograph of a wooden river ferry with people in 1930s Indian clothes on deck",
+  "old sepia photograph of a man with a wooden box camera on a tripod on a riverbank, 1930s",
+  "old sepia photograph of a strong Indian ferryman pulling a thick rope, looking away, 1930s",
+  "old sepia photograph of a wide calm river with a rope stretched across it, 1930s India",
+  "old sepia photograph of two Indian girls in saris on a boat, one holding a bird cage, 1930s",
+  "old sepia photograph of a stern Indian man in a coat sitting on a sack on a ferry, 1930s",
+  "old sepia photograph of a crowd of Indian villagers talking close together on a wooden boat deck, 1930s",
+  "old sepia photograph of an Indian couple standing apart at a boat railing, 1930s",
+  "old black and white photograph of a new steel bridge over a wide river with a crowd, 1950s India",
+  "old photograph of a few cars crossing a long steel bridge over a misty river, 1950s",
+  "old photograph of a thick frayed rope tied to a wooden post at a misty riverbank"
+ ],
+ "art": "authentic aged vintage photograph, film grain, scratches, sepia, no text, no letters, no watermark"
+}

@@ -1,0 +1,120 @@
+{
+ "css": [
+  "Bangers",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 1.06,
+ "gap": 0.35,
+ "tail": 2.4,
+ "target": 55,
+ "art": "1960s pop art print, thick black outlines, halftone dots, repeated panels in bright red, yellow, cyan and pink, bold comic look, no speech bubbles, no text, no letters, no watermark",
+ "look": {
+  "font": "Bangers",
+  "w": 400,
+  "col": "#ffe600",
+  "out": "#101010",
+  "size": 170,
+  "title": "THE SAFETY PIN!",
+  "ts": 190,
+  "trans": "slice",
+  "td": 0.35,
+  "cut": 1,
+  "fx": [
+   "dots"
+  ],
+  "words": [
+   [
+    1,
+    "1849",
+    "1849!",
+    "b"
+   ],
+   [
+    2,
+    "fifteen",
+    "$15!",
+    "b"
+   ],
+   [
+    4,
+    "spring",
+    "SPROING!",
+    "b"
+   ],
+   [
+    7,
+    "four",
+    "$400!",
+    "b"
+   ],
+   [
+    10,
+    "never",
+    "NO UPDATES!",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Look at it! It holds! It bends! It doesn't stab you!",
+  "New York, 1849! A man called Walter Hunt has a problem!",
+  "He owes a friend fifteen dollars!",
+  "So he sits down, with one piece of wire, and twists it!",
+  "He makes a coil at the end! It's a spring! It wants to open!",
+  "And a little cap at the top! It says, no, you stay here!",
+  "It takes him a few hours! He's invented the safety pin!",
+  "He sells the idea for four hundred dollars! He pays his friend!",
+  "Other people make a fortune! He makes other things!",
+  "Babies! Brides! Punks! Everybody needs one!",
+  "It's never needed an update! It has no password!",
+  "There's one in your house right now! You can't find it!"
+ ],
+ "pics": [
+  "one giant safety pin in pop art style, bright yellow background",
+  "a worried 19th century man with a beard in pop art style",
+  "a hand with coins and dollar notes in pop art style",
+  "two hands twisting a piece of wire in pop art style",
+  "a coiled metal spring in pop art style, four coloured panels",
+  "close-up of the cap of a safety pin in pop art style",
+  "a triumphant 19th century man holding up a safety pin in pop art style",
+  "two men shaking hands with money in pop art style",
+  "a rich man with a cigar on a pile of safety pins in pop art style",
+  "a baby, a bride and a punk with a mohawk in three pop art panels",
+  "nine safety pins in a grid of bright colours, pop art",
+  "a woman looking desperately inside a drawer in pop art style"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "holds",
+   "pop"
+  ],
+  [
+   1,
+   "1849",
+   "hit"
+  ],
+  [
+   4,
+   "spring",
+   "pop"
+  ],
+  [
+   6,
+   "invented",
+   "title"
+  ],
+  [
+   7,
+   "four",
+   "coin"
+  ],
+  [
+   11,
+   "find",
+   "hit"
+  ]
+ ]
+}

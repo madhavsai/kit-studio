@@ -1,0 +1,104 @@
+{
+ "css": [
+  "Press Start 2P",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 0.95,
+ "gap": 0.45,
+ "tail": 2.4,
+ "target": 55,
+ "art": "16-bit pixel art game scene, limited palette, ordered dithering, a small paper boy with a red cap and a bicycle, medieval castle, side view, no text, no letters, no watermark",
+ "look": {
+  "font": "Press Start 2P",
+  "w": 400,
+  "col": "#ffe08a",
+  "out": "#1a1030",
+  "size": 54,
+  "title": "NEWS FOR THE CASTLE",
+  "ts": 70,
+  "trans": "push",
+  "td": 0.35,
+  "fps": 12,
+  "fx": [
+   "scan"
+  ],
+  "words": [
+   [
+    3,
+    "level",
+    "LEVEL 1: THE BRIDGE",
+    "t"
+   ],
+   [
+    5,
+    "level",
+    "LEVEL 2: THE GUARD",
+    "t"
+   ],
+   [
+    8,
+    "level",
+    "LEVEL 3: THE DRAGON",
+    "t"
+   ],
+   [
+    11,
+    "seven",
+    "SEE YOU AT 7",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Six in the morning. One bicycle. One newspaper left.",
+  "The address says, the castle.",
+  "Nobody's delivered there for two hundred years. He doesn't know that.",
+  "Level one. The bridge. It has a hole. He has a bicycle. Jump!",
+  "Behind him, the skeletons are clapping.",
+  "Level two. The guard. Password? Newspaper, he says. Correct.",
+  "Inside, it's dark, and there are nine hundred stairs. He carries the bicycle.",
+  "There's a door with smoke coming out.",
+  "Level three. The dragon is in bed. She has reading glasses.",
+  "At last, says the dragon. What happened with the war?",
+  "Which one? says the boy. He sits down. It takes all day.",
+  "She pays him with one gold coin. Tomorrow at seven?"
+ ],
+ "pics": [
+  "a small paper boy with a red cap on a bicycle at dawn in a pixel village",
+  "a big dark pixel castle on a high rock, dawn sky",
+  "a paper boy with a red cap riding a bicycle toward a castle on a hill",
+  "a paper boy on a bicycle jumping over a broken wooden bridge",
+  "pixel skeletons clapping beside a broken bridge",
+  "a huge pixel armoured guard at a gate looking down at a small boy",
+  "a tiny boy carrying a bicycle up a giant pixel castle staircase",
+  "a huge pixel wooden door with smoke and red light around it",
+  "a big green pixel dragon in a huge bed wearing small reading glasses",
+  "a green pixel dragon looking eagerly at a small paper boy",
+  "a small paper boy with a red cap reading a newspaper to a green pixel dragon",
+  "a paper boy with a red cap riding home at sunset holding a gold coin"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   3,
+   "jump",
+   "pop"
+  ],
+  [
+   5,
+   "correct",
+   "click.confirm"
+  ],
+  [
+   8,
+   "dragon",
+   "hit"
+  ],
+  [
+   11,
+   "coin",
+   "coin"
+  ]
+ ]
+}

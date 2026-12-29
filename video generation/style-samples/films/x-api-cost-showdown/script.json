@@ -1,0 +1,231 @@
+{
+ "css": [
+  "Bitter:wght@800"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Bitter",
+  "w": 800,
+  "bg": "spot",
+  "bgc": [
+   "#f4ead5",
+   "#d4bf97"
+  ],
+  "bgk": "#d4bf97",
+  "ink": "#3b2a14",
+  "ac": [
+   "#b8862b",
+   "#7a3b2e",
+   "#4f7a5b"
+  ],
+  "trans": "push",
+  "td": 0.6,
+  "pan": "#fffaf0",
+  "ps": "#b8862b",
+  "r": 8,
+  "lw": 8,
+  "wall": "#7a5a1f"
+ },
+ "lines": [
+  "On this side, you rent. On that side, you own.",
+  "Renting software costs a little, each month, for each person.",
+  "With three people, that's nothing. Tip it over. Rent wins.",
+  "Owning is free. That's what people say.",
+  "But somebody has to install it. And update it. And wake up when it breaks.",
+  "That somebody has a salary.",
+  "So free has a floor. It's flat, but it isn't zero.",
+  "Rent has no floor. But it climbs, with every person.",
+  "Where the two lines cross, that's your answer. Here, it's about twenty people.",
+  "Before that, rent, and don't feel bad.",
+  "After that, do the sum again. With the somebody in it.",
+  "The scales don't lie. People just forget to put things on them."
+ ],
+ "scenes": [
+  {
+   "k": "vs",
+   "a": [
+    "key-round",
+    "rent"
+   ],
+   "b": [
+    "house",
+    "own"
+   ],
+   "lab": "or"
+  },
+  {
+   "k": "num",
+   "b": 1000,
+   "pre": "₹",
+   "lab": "per person, per month (example)"
+  },
+  {
+   "k": "bars",
+   "h": "3 people, one year",
+   "d": [
+    [
+     "rent",
+     36
+    ],
+    [
+     "own",
+     240
+    ]
+   ],
+   "pre": "₹",
+   "suf": "k",
+   "hl": 0
+  },
+  {
+   "k": "type",
+   "t": "“It's free”",
+   "hl": "free"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "wrench",
+     "install"
+    ],
+    [
+     "refresh-cw",
+     "update"
+    ],
+    [
+     "moon",
+     "wake up at 3"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "user-cog",
+   "lab": "a somebody"
+  },
+  {
+   "k": "line",
+   "h": "Cost of owning",
+   "d": [
+    240,
+    242,
+    245,
+    248,
+    252,
+    256
+   ],
+   "suf": "k",
+   "pre": "₹",
+   "max": 700
+  },
+  {
+   "k": "line",
+   "h": "Rent, and own",
+   "d": [
+    36,
+    120,
+    240,
+    360,
+    480,
+    600
+   ],
+   "d2": [
+    240,
+    242,
+    245,
+    248,
+    252,
+    256
+   ],
+   "suf": "k",
+   "pre": "₹",
+   "x": [
+    "3",
+    "20",
+    "50 people"
+   ],
+   "n": [
+    "rent",
+    "own"
+   ]
+  },
+  {
+   "k": "num",
+   "b": 20,
+   "lab": "people, in this example"
+  },
+  {
+   "k": "icon",
+   "i": "key-round",
+   "lab": "under 20"
+  },
+  {
+   "k": "icon",
+   "i": "calculator",
+   "lab": "over 20"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "scale",
+    "what it costs"
+   ],
+   "b": [
+    "user-cog",
+    "who fixes it"
+   ],
+   "lab": "+"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "side",
+   "hit"
+  ],
+  [
+   1,
+   "software",
+   "coin"
+  ],
+  [
+   2,
+   "three",
+   "tick"
+  ],
+  [
+   4,
+   "install",
+   "pop"
+  ],
+  [
+   5,
+   "somebody",
+   "pop"
+  ],
+  [
+   7,
+   "floor",
+   "riser"
+  ],
+  [
+   8,
+   "lines",
+   "coin"
+  ],
+  [
+   10,
+   "that",
+   "pop"
+  ],
+  [
+   11,
+   "people",
+   "hit"
+  ]
+ ]
+}

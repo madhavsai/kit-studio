@@ -1,0 +1,389 @@
+{
+ "css": [
+  "Fira Sans:wght@700"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Fira Sans",
+  "bgk": "#a9c4d6",
+  "ink": "#1d2a36",
+  "land": "#e8e2d3",
+  "coast": "#8f9aa3",
+  "cw": 2,
+  "ac": [
+   "#2f64b5",
+   "#c0332c",
+   "#f0b72f"
+  ],
+  "aa": 0.55,
+  "tag": "#1d2a36",
+  "tagc": "#fff",
+  "trans": "fade",
+  "td": 0.5,
+  "lw": 9,
+  "pan": "#fff"
+ },
+ "lines": [
+  "June, eighteen twelve. Napoleon walks into Russia, with more than four hundred thousand men.",
+  "He wants one big battle. The Russians won't give him one.",
+  "They go back, and back. They take the food, and burn the rest.",
+  "So every day, he wins. And every day, his army's smaller.",
+  "In September, he finally gets his battle. Borodino. It decides nothing.",
+  "A week later, he's in Moscow. It's empty. That night, it burns.",
+  "He waits for a letter that says, we give up. He waits for five weeks.",
+  "Then he turns back, on the same road, where everything's already been eaten.",
+  "Snow comes in November. But hunger got there first.",
+  "At one small river, the Berezina, he loses thousands more.",
+  "In December, a few tens of thousands walk out.",
+  "Russia never beat him in a battle. It just let him walk."
+ ],
+ "scenes": [
+  {
+   "k": "map",
+   "h": "24 June 1812",
+   "c": [
+    30,
+    54,
+    42
+   ],
+   "a": [
+    [
+     14,
+     52,
+     9,
+     0
+    ]
+   ],
+   "p": [
+    [
+     23.9,
+     54.9,
+     "Kaunas",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "July",
+   "c": [
+    30,
+    54,
+    42
+   ],
+   "a": [
+    [
+     14,
+     52,
+     9,
+     0
+    ],
+    [
+     24,
+     54,
+     5,
+     0
+    ],
+    [
+     40,
+     56,
+     9,
+     1
+    ]
+   ],
+   "p": [
+    [
+     30.2,
+     55.2,
+     "Vitebsk",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "August",
+   "c": [
+    31,
+    54.5,
+    42
+   ],
+   "a": [
+    [
+     14,
+     52,
+     9,
+     0
+    ],
+    [
+     25,
+     54,
+     6,
+     0
+    ],
+    [
+     31,
+     54.7,
+     3,
+     0
+    ],
+    [
+     42,
+     56,
+     8,
+     1
+    ]
+   ],
+   "p": [
+    [
+     32,
+     54.8,
+     "Smolensk",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "h": "Men with Napoleon (rough)",
+   "d": [
+    420,
+    300,
+    200,
+    150,
+    130,
+    100
+   ],
+   "suf": "k",
+   "x": [
+    "June",
+    "Aug",
+    "Oct"
+   ],
+   "area": 1
+  },
+  {
+   "k": "map",
+   "h": "7 September",
+   "c": [
+    34,
+    55,
+    46
+   ],
+   "a": [
+    [
+     25,
+     54,
+     6,
+     0
+    ],
+    [
+     32,
+     55,
+     3.6,
+     0
+    ],
+    [
+     42,
+     56,
+     6,
+     1
+    ]
+   ],
+   "p": [
+    [
+     35.8,
+     55.5,
+     "Borodino",
+     2
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "14 September",
+   "c": [
+    35,
+    55,
+    46
+   ],
+   "a": [
+    [
+     25,
+     54,
+     6,
+     0
+    ],
+    [
+     34,
+     55.4,
+     4.4,
+     0
+    ]
+   ],
+   "p": [
+    [
+     37.6,
+     55.7,
+     "Moscow",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "clock",
+   "a": 35,
+   "b": 0,
+   "lab": "days, no letter"
+  },
+  {
+   "k": "map",
+   "h": "October",
+   "c": [
+    33,
+    54.8,
+    44
+   ],
+   "a": [
+    [
+     42,
+     56,
+     7,
+     1
+    ]
+   ],
+   "p": [
+    [
+     37.6,
+     55.7,
+     "Moscow",
+     1
+    ],
+    [
+     32,
+     54.8,
+     "Smolensk",
+     0
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1,
+     -0.1
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "snowflake",
+    "snow",
+    "November"
+   ],
+   "b": [
+    "utensils-crossed",
+    "hunger",
+    "July"
+   ],
+   "lab": "&"
+  },
+  {
+   "k": "map",
+   "h": "26 November",
+   "c": [
+    29,
+    54.5,
+    54
+   ],
+   "a": [
+    [
+     38,
+     55.5,
+     8,
+     1
+    ]
+   ],
+   "p": [
+    [
+     28.4,
+     54.3,
+     "Berezina",
+     2
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "June",
+     420
+    ],
+    [
+     "December",
+     30
+    ]
+   ],
+   "suf": "k",
+   "hl": 1,
+   "h": "Rough numbers"
+  },
+  {
+   "k": "type",
+   "t": "It let him|walk",
+   "hl": "walk"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "eighteen",
+   "swell"
+  ],
+  [
+   1,
+   "battle",
+   "swell"
+  ],
+  [
+   2,
+   "back",
+   "swell"
+  ],
+  [
+   4,
+   "finally",
+   "swell"
+  ],
+  [
+   5,
+   "later",
+   "swell"
+  ],
+  [
+   7,
+   "turns",
+   "swell"
+  ],
+  [
+   8,
+   "comes",
+   "hit"
+  ],
+  [
+   10,
+   "tens",
+   "tick"
+  ],
+  [
+   11,
+   "never",
+   "hit"
+  ]
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "css": [
+  "Abril Fatface",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.7,
+ "tail": 2.4,
+ "target": 55,
+ "art": "vintage paper collage, black ink engraving figures on white paper, one bright orange shape, minimal, thoughtful, editorial, no text, no letters, no watermark",
+ "look": {
+  "font": "Abril Fatface",
+  "w": 400,
+  "col": "#111",
+  "sh": "rgba(255,255,255,.95)",
+  "sb": 22,
+  "title": "Why we're rude at home",
+  "ts": 130,
+  "size": 88,
+  "trans": "tear",
+  "td": 0.7,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.05,
+  "lab": "#333",
+  "words": [
+   [
+    4,
+    "safe",
+    "because it's safe",
+    "b"
+   ],
+   [
+    10,
+    "tired",
+    "“I'm tired. It isn't you.”",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "All day, you were charming.",
+  "You smiled at a man who sent the wrong file, twice.",
+  "Then you came home, and you were cruel about a spoon.",
+  "Why do we give strangers our best, and family what's left?",
+  "One reason is almost sweet. We do it because it's safe.",
+  "The man with the wrong file might leave. The person with the spoon won't.",
+  "So all the things we couldn't say at work come out in the kitchen.",
+  "It isn't really about the spoon. It's hardly ever about the spoon.",
+  "But safe isn't the same as made of stone.",
+  "They keep count, quietly. Everybody does.",
+  "So try one small sentence, at the door. I'm tired. It isn't you.",
+  "And wash the spoon."
+ ],
+ "pics": [
+  "a polite engraved gentleman bowing, orange circle behind him",
+  "an engraved office worker smiling at a pile of papers, orange square",
+  "a single large engraved spoon with an orange sun behind it",
+  "an engraved couple sitting far apart at a long table, orange shape between them",
+  "an engraved house with an orange door",
+  "an engraved open door and a person waiting inside, orange light",
+  "an engraved kettle with black smoke filling a room, orange flame",
+  "many engraved spoons falling like rain, one orange",
+  "an engraved cracked heart-shaped stone with an orange line",
+  "an engraved old woman knitting with orange thread",
+  "an engraved tired man at a doorway holding his hat, orange light behind",
+  "an engraved hand holding a shining spoon above water, orange circle"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "spoon",
+   "hit"
+  ],
+  [
+   4,
+   "safe",
+   "tick"
+  ],
+  [
+   7,
+   "spoon",
+   "coin"
+  ],
+  [
+   11,
+   "wash",
+   "pop"
+  ]
+ ]
+}

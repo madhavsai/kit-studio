@@ -1,0 +1,154 @@
+{
+ "css": [
+  "Sorts Mill Goudy"
+ ],
+ "mood": "calm",
+ "speed": 0.9,
+ "gap": 0.9,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Sorts Mill Goudy",
+  "w": 400,
+  "bgk": "#fffdf8",
+  "ink": "#3b3a45",
+  "ac": [
+   "#5f8fbf",
+   "#e08a7a",
+   "#e6b85c"
+  ],
+  "fin": [
+   [
+    "led",
+    200
+   ]
+  ],
+  "ledb": "#fffdf8",
+  "tag": "rgba(255,253,248,.0)",
+  "trans": "fade",
+  "td": 1.4,
+  "sub": 1,
+  "subs": 50,
+  "subc": "#3b3a45",
+  "box": {
+   "y1": 860
+  },
+  "cam": 1.4,
+  "lab": "#3b3a45"
+ },
+ "lines": [
+  "When she forgot his name, he told her again.",
+  "I'm Joseph, he said. I live here too.",
+  "That's nice, she said. It's a nice house.",
+  "Some days, she thought that he was the gardener. So he gardened.",
+  "Some days, he was somebody she'd just met, on a train. So he told her where he was going.",
+  "She still knew all of the songs.",
+  "She still knew that she took no sugar.",
+  "One evening, she looked at him for a long time.",
+  "I don't know who you are, she said. But I'm always glad when it's you.",
+  "He's kept that. It's better than his name.",
+  "Good evening, he says. I'm Joseph."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "p": 10
+  },
+  {
+   "k": "pic",
+   "p": 11
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "forgot",
+   "swell"
+  ],
+  [
+   1,
+   "said",
+   "swell"
+  ],
+  [
+   2,
+   "said",
+   "swell"
+  ],
+  [
+   4,
+   "days",
+   "swell"
+  ],
+  [
+   5,
+   "knew",
+   "swell"
+  ],
+  [
+   7,
+   "looked",
+   "swell"
+  ],
+  [
+   8,
+   "said",
+   "swell"
+  ],
+  [
+   10,
+   "evening",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "watercolour of an elderly couple sitting on a bench under a pale blue tree",
+  "watercolour portrait of a kind old man with white hair, warm orange light",
+  "watercolour of a small house with a garden full of coloured flowers",
+  "watercolour of an old man planting red flowers in a garden",
+  "watercolour of an old couple facing each other in a train by a window with green hills",
+  "watercolour of an old woman singing at a window, yellow morning light",
+  "watercolour of a blue teacup on a table with steam and a small spoon",
+  "watercolour close portrait of an old woman with gentle blue eyes looking closely",
+  "watercolour of two old hands holding each other, warm colours",
+  "watercolour of an old man smiling by a window at sunset, orange and violet",
+  "watercolour of an elderly couple walking together down a path under orange trees"
+ ],
+ "art": "loose bright watercolour painting on white paper, soft edges, saturated colours, no text, no letters, no watermark"
+}

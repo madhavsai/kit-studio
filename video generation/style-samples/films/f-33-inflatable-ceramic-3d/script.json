@@ -1,0 +1,95 @@
+{
+ "css": [
+  "Fredoka:wght@600",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.55,
+ "tail": 2.4,
+ "target": 55,
+ "art": "soft puffy inflatable 3D characters, matte ceramic finish, pastel seamless background, rounded shapes, studio light, minimal, no text, no letters, no watermark",
+ "look": {
+  "font": "Fredoka",
+  "w": 600,
+  "col": "#fff",
+  "sh": "rgba(180,60,60,.55)",
+  "sb": 26,
+  "title": "The balloon who feared corners",
+  "ts": 108,
+  "trans": "push",
+  "td": 0.45,
+  "fx": [],
+  "words": [
+   [
+    3,
+    "corner",
+    "CORNER!",
+    "b"
+   ],
+   [
+    8,
+    "pop",
+    "pop?",
+    "c",
+    220
+   ]
+  ]
+ },
+ "lines": [
+  "This is Bo. Bo is round, and careful.",
+  "Bo is afraid of pins. That's normal.",
+  "But Bo is also afraid of tables, and books, and triangles.",
+  "Anything with a corner.",
+  "So he lived in the middle of the room.",
+  "One day, a cube moved in. She had eight corners. She said hello.",
+  "Bo rolled away. She waited. Bo rolled back, a little.",
+  "She said, I'm afraid of stairs. I go down them very badly.",
+  "He laughed so much that he bumped right into her. And nothing went pop.",
+  "It turns out that she was soft, too.",
+  "Now he sits on her, to look out of the window.",
+  "There's a cactus outside. They're thinking about it."
+ ],
+ "pics": [
+  "a puffy inflatable red balloon character with small eyes and tiny feet standing alone looking worried",
+  "a puffy inflatable red balloon character with small eyes and tiny feet hiding from a giant soft puffy pin",
+  "a puffy inflatable red balloon character with small eyes and tiny feet surrounded by a puffy table, a puffy book and a puffy triangle",
+  "a puffy inflatable red balloon character with small eyes and tiny feet looking up at a huge soft puffy cube",
+  "a puffy inflatable red balloon character with small eyes and tiny feet standing exactly in the middle of an empty pastel room",
+  "a friendly puffy pink cube character with small eyes and tiny feet waving",
+  "a puffy inflatable red balloon character with small eyes and tiny feet peeking at a puffy pink cube character from far away",
+  "a puffy pink cube character tumbling down soft puffy stairs",
+  "a puffy inflatable red balloon character with small eyes and tiny feet bumping into a puffy pink cube character, both surprised",
+  "a puffy inflatable red balloon character with small eyes and tiny feet hugging a puffy pink cube character",
+  "a puffy inflatable red balloon character with small eyes and tiny feet sitting on top of a puffy pink cube character beside a round window",
+  "a round puffy green cactus character with small eyes outside a round window, waving"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "pins",
+   "tick"
+  ],
+  [
+   3,
+   "corner",
+   "hit"
+  ],
+  [
+   5,
+   "hello",
+   "pop"
+  ],
+  [
+   8,
+   "bumped",
+   "land"
+  ],
+  [
+   11,
+   "cactus",
+   "coin"
+  ]
+ ]
+}

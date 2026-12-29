@@ -1,0 +1,101 @@
+{
+ "css": [
+  "Reenie Beanie",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 1.0,
+ "tail": 2.4,
+ "target": 55,
+ "art": "abstract scratched film art, glowing coloured scratches on black film emulsion, cave paintings of animals, fire light, raw, handmade, no text, no letters, no watermark",
+ "look": {
+  "font": "Reenie Beanie",
+  "w": 400,
+  "col": "#ffcf6e",
+  "sb": 20,
+  "size": 130,
+  "title": "The match",
+  "ts": 220,
+  "trans": "burn",
+  "td": 0.6,
+  "fps": 10,
+  "fx": [
+   "scratch",
+   "embers",
+   "grain"
+  ],
+  "gr": 0.18,
+  "words": [
+   [
+    3,
+    "four",
+    "four seconds",
+    "b"
+   ],
+   [
+    11,
+    "dark",
+    "dark",
+    "c",
+    200
+   ]
+  ]
+ },
+ "lines": [
+  "Dark. Wet stone. Breathing.",
+  "A hand looks for a box, in a pocket.",
+  "Scratch.",
+  "A flame. You've got about four seconds.",
+  "One. There's a horse. It's running.",
+  "Two. There's another, behind it. And a bull, bigger than you are.",
+  "Three. There are hands. Small ones. All over the wall.",
+  "Somebody stood here, with a light like yours, twenty thousand years ago.",
+  "They held a hand to the rock, and blew colour around it.",
+  "Four. It burns your fingers.",
+  "But you saw it. The horse saw you.",
+  "Dark again. You've got two matches left."
+ ],
+ "pics": [
+  "almost black rough cave wall with a few glowing scratches",
+  "a hand drawn in rough glowing orange scratches on black",
+  "one bright glowing scratch across black film with sparks",
+  "a small match flame drawn in raw glowing scratches on black",
+  "a running horse cave painting drawn in glowing scratches, fire light",
+  "a huge bull cave painting in glowing red and orange scratches",
+  "many small hand prints on a cave wall, glowing outlines",
+  "a human silhouette holding a torch in a cave drawn in glowing scratches",
+  "one hand print with sprayed red colour around it on a cave wall",
+  "a burning match close to fingers, glowing scratches on black",
+  "close-up of a painted horse's eye on a cave wall, glowing scratches",
+  "almost black cave with one tiny red ember"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "scratch",
+   "marker"
+  ],
+  [
+   3,
+   "flame",
+   "swell"
+  ],
+  [
+   6,
+   "hands",
+   "tick"
+  ],
+  [
+   9,
+   "burns",
+   "hit"
+  ],
+  [
+   11,
+   "dark",
+   "drop"
+  ]
+ ]
+}

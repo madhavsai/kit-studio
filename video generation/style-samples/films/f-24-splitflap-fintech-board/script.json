@@ -1,0 +1,186 @@
+{
+ "css": [
+  "Oswald:wght@600"
+ ],
+ "mood": "focus",
+ "speed": 0.97,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Oswald",
+  "up": 1,
+  "bgk": "#f4f2f0",
+  "ink": "#141413",
+  "ac": [
+   "#e4f222",
+   "#1a1919",
+   "#8a857c"
+  ],
+  "pan": "#1a1919",
+  "fc": "#f6f2e4",
+  "r": 6,
+  "trans": "cut",
+  "lw": 7,
+  "on": "#141413"
+ },
+ "lines": [
+  "Every day at six, the board by the kitchen tells everyone where the money went.",
+  "Rent. Nobody looks up.",
+  "Lunch. A small cheer.",
+  "Travel. Two people went to Pune, to look at a chair.",
+  "Software. Eleven things that we pay for. We use four.",
+  "And then the board slows down. And it says, unknown.",
+  "Now everybody's looking.",
+  "Twelve thousand. It isn't much. But it's got no name.",
+  "A hand goes up at the back. It was the cake. For Priya. It was supposed to be a surprise.",
+  "It was a very large cake.",
+  "That's all the board does. It doesn't say no. It just says it out loud."
+ ],
+ "scenes": [
+  {
+   "k": "flap",
+   "d": [
+    "MONEY OUT",
+    "TODAY"
+   ],
+   "hl": 1
+  },
+  {
+   "k": "flap",
+   "d": [
+    "RENT     8,000",
+    "OFFICE"
+   ]
+  },
+  {
+   "k": "flap",
+   "d": [
+    "LUNCH    3,150",
+    "18 PEOPLE"
+   ],
+   "hl": 0
+  },
+  {
+   "k": "flap",
+   "d": [
+    "TRAVEL   9,400",
+    "PUNE",
+    "ONE CHAIR"
+   ]
+  },
+  {
+   "k": "flap",
+   "d": [
+    "SOFTWARE 6,720",
+    "PAID FOR  11",
+    "USED       4"
+   ],
+   "hl": 2
+  },
+  {
+   "k": "flap",
+   "d": [
+    "UNKNOWN 12,000",
+    "?"
+   ],
+   "hl": 0
+  },
+  {
+   "k": "type",
+   "t": "Unknown?",
+   "hl": ""
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Today, in rupees",
+   "d": [
+    [
+     "unknown",
+     12000
+    ],
+    [
+     "travel",
+     9400
+    ],
+    [
+     "rent",
+     8000
+    ],
+    [
+     "software",
+     6720
+    ],
+    [
+     "lunch",
+     3150
+    ]
+   ],
+   "hl": 0
+  },
+  {
+   "k": "flap",
+   "d": [
+    "CAKE    12,000",
+    "SORRY PRIYA"
+   ],
+   "hl": 0
+  },
+  {
+   "k": "icon",
+   "i": "cake",
+   "lab": "very large"
+  },
+  {
+   "k": "flap",
+   "d": [
+    "SEE YOU",
+    "TOMORROW",
+    "18:00"
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "board",
+   "tick"
+  ],
+  [
+   1,
+   "nobody",
+   "tick"
+  ],
+  [
+   2,
+   "small",
+   "tick"
+  ],
+  [
+   4,
+   "eleven",
+   "tick"
+  ],
+  [
+   5,
+   "board",
+   "tick"
+  ],
+  [
+   7,
+   "thousand",
+   "tick"
+  ],
+  [
+   8,
+   "goes",
+   "tick"
+  ],
+  [
+   10,
+   "does",
+   "tick"
+  ]
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "css": [
+  "Plus Jakarta Sans:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Plus Jakarta Sans",
+  "w": 800,
+  "bgk": "#e9eef2",
+  "ink": "#13233a",
+  "ac": [
+   "#1f6bff",
+   "#ff3b30",
+   "#13233a"
+  ],
+  "tag": "#13233a",
+  "r": 26,
+  "lc": "#ff3b30",
+  "trans": "fade",
+  "td": 0.6,
+  "lw": 13,
+  "ls": 48,
+  "pan": "#fff",
+  "tint": "rgba(238,242,245,.8)",
+  "ptint": "rgba(0,0,0,0)"
+ },
+ "lines": [
+  "She's going to post a letter. The box is two streets away.",
+  "But the cat on Mill Lane needs to be told that it's a good cat.",
+  "So that's a left. Then there's the bakery. The left was a mistake. Or it wasn't.",
+  "Now she's got a bun, so she needs a bench.",
+  "The bench has Mr Pinto on it. That's twenty minutes.",
+  "He says that they've painted the bridge. You can't not look at a painted bridge.",
+  "From the bridge, she can see the river. The river has ducks.",
+  "Home's just there. She goes in. She puts down her bag.",
+  "The letter's in it.",
+  "Two hundred metres. She walked two point six kilometres.",
+  "She'll go tomorrow. She's very much looking forward to it."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.2,
+     0.78,
+     0.56,
+     0.44,
+     0.12,
+     0
+    ]
+   ],
+   "l": [
+    [
+     0.56,
+     0.44,
+     0.72,
+     0.2,
+     "post box"
+    ]
+   ],
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.7,
+     0.25,
+     "good cat"
+    ]
+   ],
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.15,
+     0.7,
+     0.5,
+     0.52,
+     -0.2,
+     0
+    ]
+   ],
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.7,
+     0.25,
+     "bakery"
+    ]
+   ],
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.18,
+     0.8,
+     0.52,
+     0.5,
+     0.2,
+     0
+    ]
+   ],
+   "l": [
+    [
+     0.52,
+     0.5,
+     0.72,
+     0.28,
+     "bench"
+    ]
+   ],
+   "p": 4
+  },
+  {
+   "k": "clock",
+   "a": 20,
+   "b": 0,
+   "step": 1,
+   "lab": "Mr Pinto",
+   "p": 5,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.12,
+     0.3,
+     0.5,
+     0.5,
+     0.2,
+     0
+    ]
+   ],
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.7,
+     0.22,
+     "painted!"
+    ]
+   ],
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.6,
+     0.72,
+     0.3,
+     "ducks"
+    ]
+   ],
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.8,
+     0.25,
+     0.5,
+     0.52,
+     0.2,
+     0
+    ]
+   ],
+   "l": [
+    [
+     0.5,
+     0.52,
+     0.7,
+     0.78,
+     "home"
+    ]
+   ],
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "p": 9
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Metres",
+   "d": [
+    [
+     "the plan",
+     200
+    ],
+    [
+     "the walk",
+     2600
+    ]
+   ],
+   "hl": 1,
+   "p": 10,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.2,
+     0.78,
+     0.4,
+     0.6,
+     0.3,
+     0
+    ],
+    [
+     0.4,
+     0.6,
+     0.35,
+     0.3,
+     -0.3,
+     0
+    ],
+    [
+     0.35,
+     0.3,
+     0.75,
+     0.3,
+     0.3,
+     0
+    ]
+   ],
+   "p": 11
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "post",
+   "swell"
+  ],
+  [
+   1,
+   "lane",
+   "swell"
+  ],
+  [
+   2,
+   "then",
+   "swell"
+  ],
+  [
+   4,
+   "pinto",
+   "tick"
+  ],
+  [
+   5,
+   "that",
+   "swell"
+  ],
+  [
+   7,
+   "there",
+   "swell"
+  ],
+  [
+   10,
+   "very",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "clean white 3D city map model with streets and tiny trees, high angle",
+  "white 3D city model corner with a small orange cat on a white wall, high angle",
+  "white 3D city model street with one warm glowing bakery shop, high angle",
+  "white 3D city model with a small green park, one bench and trees, high angle",
+  "white 3D city model, very blurred, soft light",
+  "white 3D city model with a river and one bright red bridge, high angle",
+  "white 3D city model river with tiny ducks beside a red bridge, high angle",
+  "white 3D city model with one small house with a blue door, high angle",
+  "a white envelope on top of a cloth bag on a table, bright soft light",
+  "white 3D city model, very blurred, soft light",
+  "clean white 3D city model at sunrise with long soft shadows, high angle"
+ ],
+ "art": "clean white 3D city map model, soft shadows, minimal, no text, no letters, no watermark"
+}

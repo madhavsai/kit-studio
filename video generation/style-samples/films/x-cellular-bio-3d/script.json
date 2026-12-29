@@ -1,0 +1,92 @@
+{
+ "css": [
+  "Comfortaa:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.4,
+ "target": 55,
+ "art": "bioluminescent microscopic 3D world inside a living cell, deep blue, glowing filaments and round vesicles, underwater light, scientific but dreamy, no text, no letters, no watermark",
+ "look": {
+  "font": "Comfortaa",
+  "w": 700,
+  "col": "#bff6ff",
+  "sh": "rgba(0,20,60,.95)",
+  "size": 76,
+  "title": "The little walker",
+  "ts": 130,
+  "trans": "iris",
+  "td": 0.8,
+  "fx": [
+   "dust"
+  ],
+  "words": [
+   [
+    2,
+    "kinesin",
+    "kinesin",
+    "b"
+   ],
+   [
+    4,
+    "eight",
+    "8 nanometres a step",
+    "b"
+   ],
+   [
+    6,
+    "hundred",
+    "about 100 steps a second",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Right now, inside you, something is walking.",
+  "It has two feet, a long thin body, and no head at all.",
+  "It's a protein. Its name is kinesin.",
+  "It walks along a thin track, like a rope through a dark sea.",
+  "Each step is eight nanometres. That's eight millionths of a millimetre.",
+  "And for every step, it spends one tiny packet of energy.",
+  "When it's in a hurry, it can take about a hundred steps in a second.",
+  "On its back, it pulls a bag much bigger than itself.",
+  "Inside the bag, there may be a message, for the far end of a nerve.",
+  "That nerve can be a metre long. For the walker, it's a journey of days.",
+  "There are crowds of them in there. Nobody gives directions.",
+  "You're sitting still. But you've never been empty, or quiet."
+ ],
+ "pics": [
+  "a glowing blue cell interior with long filaments, wide view",
+  "a glowing two-legged molecular motor protein walking on a filament",
+  "close-up of a glowing protein with two rounded feet on a tube",
+  "a long glowing microtubule stretching through blue darkness",
+  "close-up of a protein foot touching a beaded glowing track",
+  "a small bright spark of light beside a glowing protein foot",
+  "a glowing motor protein moving fast with light trails on a filament",
+  "a small two-legged protein pulling a huge glowing round bubble along a filament",
+  "a translucent glowing sphere filled with tiny bright particles",
+  "a very long glowing nerve fibre going into the distance",
+  "many small glowing motor proteins carrying bubbles on many crossing filaments",
+  "a silhouette of a sitting person filled with glowing blue filaments"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "kinesin",
+   "tick"
+  ],
+  [
+   5,
+   "energy",
+   "pop"
+  ],
+  [
+   7,
+   "bag",
+   "swell"
+  ]
+ ]
+}

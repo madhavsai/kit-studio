@@ -1,0 +1,289 @@
+{
+ "css": [
+  "Archivo:wght@800",
+  "Sometype Mono:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Archivo",
+  "w": 800,
+  "f2": "Sometype Mono",
+  "bgk": "#ffffff",
+  "ink": "#111",
+  "ac": [
+   "#ff5a00",
+   "#111111",
+   "#9a9a9a"
+  ],
+  "fill": "rgba(0,0,0,0)",
+  "dim": "rgba(0,0,0,.2)",
+  "pan": "#fff",
+  "ps": "#111",
+  "r": 0,
+  "trans": "fade",
+  "td": 0.4,
+  "lw": 4,
+  "ilw": 0.7,
+  "wall": "#111"
+ },
+ "lines": [
+  "A ballpoint pen. It costs less than a biscuit.",
+  "Cut it open. There's a tube of ink, a spring, and one very small ball.",
+  "The ball's about seven tenths of a millimetre wide.",
+  "It sits in a cup. The gap around it's thinner than a hair.",
+  "On one side, it touches the ink. On the other, it touches your paper.",
+  "As you write, it rolls, and carries the ink out.",
+  "It's made of tungsten carbide. That's what they put on drills.",
+  "The ink's thick, like honey. That's the clever bit. Thin ink would leak.",
+  "Before nineteen thirty-eight, people had tried this for fifty years. Theirs leaked.",
+  "Then a newspaper man called Bíró saw how quickly printing ink dries.",
+  "One pen writes for about two kilometres.",
+  "Yours will be lost after ninety metres."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "pen",
+   "size": 640
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.1,
+      0.42
+     ],
+     [
+      0.72,
+      0.42
+     ],
+     [
+      0.86,
+      0.5
+     ],
+     [
+      0.72,
+      0.58
+     ],
+     [
+      0.1,
+      0.58
+     ],
+     [
+      0.1,
+      0.42
+     ]
+    ],
+    [
+     [
+      0.2,
+      0.47
+     ],
+     [
+      0.68,
+      0.47
+     ],
+     [
+      0.68,
+      0.53
+     ],
+     [
+      0.2,
+      0.53
+     ],
+     [
+      0.2,
+      0.47
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.92,
+     0.3,
+     0.865,
+     0.48,
+     0.1,
+     0
+    ]
+   ],
+   "t": [
+    [
+     0.44,
+     0.36,
+     "ink"
+    ],
+    [
+     0.92,
+     0.26,
+     "the ball"
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 0.7,
+   "dec": 1,
+   "suf": " mm",
+   "lab": "ball diameter, typical"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Width, in thousandths of a mm (rough)",
+   "d": [
+    [
+     "a hair",
+     70
+    ],
+    [
+     "the gap",
+     5
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "droplet",
+     "ink"
+    ],
+    [
+     "circle",
+     "ball"
+    ],
+    [
+     "file",
+     "paper"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "rotate-cw",
+   "lab": "it rolls"
+  },
+  {
+   "k": "bars",
+   "h": "Hardness (Mohs)",
+   "d": [
+    [
+     "fingernail",
+     2.5
+    ],
+    [
+     "steel",
+     6.5
+    ],
+    [
+     "the ball",
+     9
+    ],
+    [
+     "diamond",
+     10
+    ]
+   ],
+   "dec": 1,
+   "hl": 2
+  },
+  {
+   "k": "vs",
+   "a": [
+    "droplets",
+    "thin",
+    "leaks"
+   ],
+   "b": [
+    "droplet",
+    "thick",
+    "waits"
+   ]
+  },
+  {
+   "k": "time",
+   "d": [
+    [
+     "1888",
+     "first try"
+    ],
+    [
+     "1938",
+     "one that works"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "newspaper",
+   "lab": "László Bíró"
+  },
+  {
+   "k": "num",
+   "b": 2,
+   "suf": " km",
+   "lab": "of line, roughly"
+  },
+  {
+   "k": "icon",
+   "i": "sofa",
+   "lab": "it's in here",
+   "col": 0
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "costs",
+   "pop"
+  ],
+  [
+   1,
+   "tube",
+   "whoosh.short"
+  ],
+  [
+   2,
+   "seven",
+   "coin"
+  ],
+  [
+   4,
+   "touches",
+   "pop"
+  ],
+  [
+   5,
+   "rolls",
+   "pop"
+  ],
+  [
+   7,
+   "like",
+   "hit"
+  ],
+  [
+   8,
+   "nineteen",
+   "tick"
+  ],
+  [
+   10,
+   "about",
+   "coin"
+  ],
+  [
+   11,
+   "will",
+   "pop"
+  ]
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "css": [
+  "Inter Tight:wght@900"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.55,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Inter Tight",
+  "w": 900,
+  "bgk": "#f2ede1",
+  "ink": "#111",
+  "ac": [
+   "#e30613",
+   "#111111",
+   "#f2ede1"
+  ],
+  "al": "left",
+  "trans": "push",
+  "td": 0.4,
+  "in": "rise",
+  "lw": 12,
+  "r": 0,
+  "pan": "#dcd5c4",
+  "on": "#f2ede1",
+  "sp": -4,
+  "lead": 0.98
+ },
+ "lines": [
+  "A street sign has less than a second.",
+  "You're in a car. It's raining. You need one word.",
+  "So take out the beautiful letters.",
+  "Take out the frame, the shadow, and the small tree.",
+  "What's left is a word, and the space around it.",
+  "In the nineteen fifties, some people in Zurich and Basel made this into a rule.",
+  "A grid that you can't see.",
+  "One typeface. Two sizes. Everything lines up on the left.",
+  "People called it cold.",
+  "But when your train leaves in two minutes, cold is kind.",
+  "The best design is the one that you didn't notice.",
+  "You were already on the train."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Less than|a second",
+   "hl": "second"
+  },
+  {
+   "k": "type",
+   "t": "One|word",
+   "hl": "one"
+  },
+  {
+   "k": "type",
+   "t": "No curls.",
+   "hl": "no"
+  },
+  {
+   "k": "list",
+   "al": "l",
+   "d": [
+    [
+     "frame",
+     "frame",
+     0
+    ],
+    [
+     "layers-2",
+     "shadow",
+     0
+    ],
+    [
+     "tree-pine",
+     "small tree",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.72,
+     0.5,
+     300,
+     0
+    ]
+   ],
+   "t": "space",
+   "tx": 0.09,
+   "al": "left",
+   "size": 190
+  },
+  {
+   "k": "type",
+   "t": "Zurich.|Basel.",
+   "hl": "zurich"
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.2,
+     0.28,
+     95,
+     0
+    ],
+    [
+     "square",
+     0.2,
+     0.52,
+     95,
+     1
+    ],
+    [
+     "square",
+     0.2,
+     0.76,
+     95,
+     1
+    ],
+    [
+     "square",
+     0.4,
+     0.28,
+     95,
+     1
+    ],
+    [
+     "square",
+     0.4,
+     0.52,
+     95,
+     1
+    ],
+    [
+     "square",
+     0.4,
+     0.76,
+     95,
+     1
+    ],
+    [
+     "square",
+     0.6000000000000001,
+     0.28,
+     95,
+     1
+    ],
+    [
+     "square",
+     0.6000000000000001,
+     0.52,
+     95,
+     1
+    ],
+    [
+     "square",
+     0.6000000000000001,
+     0.76,
+     95,
+     0
+    ],
+    [
+     "square",
+     0.8,
+     0.28,
+     95,
+     1
+    ],
+    [
+     "square",
+     0.8,
+     0.52,
+     95,
+     0
+    ],
+    [
+     "square",
+     0.8,
+     0.76,
+     95,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "One face.|Two sizes.",
+   "hl": "two"
+  },
+  {
+   "k": "type",
+   "t": "Cold?",
+   "hl": "cold",
+   "size": 400
+  },
+  {
+   "k": "clock",
+   "a": 120,
+   "b": 0,
+   "f": "hm",
+   "lab": "platform 9"
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "circle",
+     0.72,
+     0.5,
+     310,
+     0
+    ]
+   ],
+   "t": "Didn't notice",
+   "tx": 0.09,
+   "al": "left",
+   "size": 170,
+   "tw": 800
+  },
+  {
+   "k": "type",
+   "t": "Already|gone",
+   "hl": "gone"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "sign",
+   "hit"
+  ],
+  [
+   1,
+   "need",
+   "hit"
+  ],
+  [
+   2,
+   "beautiful",
+   "hit"
+  ],
+  [
+   4,
+   "word",
+   "pop"
+  ],
+  [
+   5,
+   "fifties",
+   "hit"
+  ],
+  [
+   7,
+   "sizes",
+   "hit"
+  ],
+  [
+   8,
+   "called",
+   "hit"
+  ],
+  [
+   10,
+   "design",
+   "pop"
+  ],
+  [
+   11,
+   "already",
+   "hit"
+  ]
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "css": [
+  "Baloo 2:wght@800",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "macro photograph of a scene built entirely from small plastic toy building bricks with studs, toy minifigure people, bright colours, shallow depth of field, studio light, no text, no letters, no watermark",
+ "look": {
+  "font": "Baloo 2",
+  "w": 800,
+  "col": "#fff",
+  "out": "#b3261e",
+  "title": "A petrol pump in 30 bricks",
+  "ts": 104,
+  "trans": "push",
+  "td": 0.45,
+  "fps": 12,
+  "cut": 1,
+  "fx": [],
+  "words": [
+   [
+    11,
+    "thirty",
+    "THIRTY-ONE",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   11,
+   5,
+   6,
+   7,
+   12,
+   8,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "Let's build a petrol pump. You get thirty bricks.",
+  "Click. Four grey ones for the ground.",
+  "Click, click. Two white posts.",
+  "Now the roof. Red, because it should be seen from far away.",
+  "One brick is the pump. One tiny black hose. Careful.",
+  "Every good building needs a sign. Ours is just one yellow brick. Use your imagination.",
+  "And here comes our first customer, in a very small lorry.",
+  "He waits.",
+  "He's still waiting. We forgot something.",
+  "He has turned off his engine. He's reading a very small newspaper.",
+  "Nobody works here!",
+  "Click. A person. That's brick number thirty-one, but we won't tell.",
+  "Full tank. Off he goes. Now, who's building the tea stall?"
+ ],
+ "pics": [
+  "a pile of colourful loose toy bricks on a white table",
+  "a small flat grey base plate made of toy bricks, a few loose bricks around",
+  "two white toy brick posts standing on a grey base",
+  "a small toy brick petrol station with a red roof, no people",
+  "close-up of a toy brick fuel pump with a black hose",
+  "a toy brick yellow lorry arriving at a toy brick petrol station",
+  "a toy minifigure lorry driver sitting in a yellow toy lorry, waiting",
+  "an empty toy brick petrol station with a lorry, nobody serving",
+  "a toy minifigure driver standing with arms raised in an empty toy petrol station",
+  "a smiling toy minifigure worker in a red cap standing at a toy fuel pump",
+  "a toy yellow lorry driving away on a toy brick road, a small toy tea stall half built",
+  "a tall toy brick pole with one yellow brick on top beside a toy petrol station",
+  "a toy minifigure driver reading a tiny newspaper leaning on a yellow toy lorry"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "click",
+   "pop"
+  ],
+  [
+   2,
+   "click",
+   "pop"
+  ],
+  [
+   3,
+   "roof",
+   "pop"
+  ],
+  [
+   6,
+   "lorry",
+   "whoosh.short"
+  ],
+  [
+   10,
+   "nobody",
+   "hit"
+  ],
+  [
+   11,
+   "click",
+   "pop"
+  ],
+  [
+   12,
+   "full",
+   "coin"
+  ]
+ ]
+}

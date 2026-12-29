@@ -1,0 +1,167 @@
+{
+ "css": [
+  "Instrument Serif"
+ ],
+ "mood": "calm",
+ "speed": 0.92,
+ "gap": 0.9,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Instrument Serif",
+  "w": 400,
+  "bg": "aurora",
+  "bgc": [
+   "#efeaf6",
+   "#ffb7a5",
+   "#a9c7ff",
+   "#f7dfa0"
+  ],
+  "bgk": "#efeaf6",
+  "ink": "#2d2540",
+  "ac": [
+   "#7a5cff",
+   "#ff7d66",
+   "#3a9bdc"
+  ],
+  "trans": "fade",
+  "td": 1.2,
+  "in": "rise",
+  "pan": "rgba(255,255,255,.55)",
+  "ps": "rgba(255,255,255,.9)",
+  "r": 200,
+  "lw": 4,
+  "trail": 1
+ },
+ "lines": [
+  "We'd like to make fewer things.",
+  "Not better versions of the same thing, each September.",
+  "One lamp. It should outlive the table that it's standing on.",
+  "When it breaks, there'll be four screws. Not glue.",
+  "And a drawing, inside the base, for somebody that we'll never meet.",
+  "It'll have one switch. You'll find it in the dark.",
+  "The light should be the colour of late afternoon.",
+  "It won't know your name. It won't ask for your email.",
+  "Some people will say, it's only a lamp.",
+  "Yes. That was the hard part.",
+  "Leave it to somebody."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Fewer|things",
+   "hl": "fewer"
+  },
+  {
+   "k": "crowd",
+   "i": "circle",
+   "n": 36,
+   "m": 1,
+   "c": 12
+  },
+  {
+   "k": "icon",
+   "i": "lamp",
+   "lab": "one lamp"
+  },
+  {
+   "k": "crowd",
+   "i": "bolt",
+   "n": 4,
+   "m": 4,
+   "c": 4,
+   "lab": "four screws"
+  },
+  {
+   "k": "icon",
+   "i": "drafting-compass",
+   "lab": "for a stranger"
+  },
+  {
+   "k": "morph",
+   "s": [
+    "circle",
+    "square",
+    "circle"
+   ]
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "circle",
+     0.5,
+     0.5,
+     330,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "It won't ask",
+   "hl": "won't"
+  },
+  {
+   "k": "type",
+   "t": "Only|a lamp",
+   "hl": "lamp"
+  },
+  {
+   "k": "type",
+   "t": "Yes.",
+   "hl": "yes",
+   "size": 420
+  },
+  {
+   "k": "morph",
+   "s": [
+    "drop",
+    "heart",
+    "circle"
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "make",
+   "hit"
+  ],
+  [
+   1,
+   "versions",
+   "tick"
+  ],
+  [
+   2,
+   "should",
+   "pop"
+  ],
+  [
+   4,
+   "inside",
+   "pop"
+  ],
+  [
+   5,
+   "switch",
+   "whoosh.short"
+  ],
+  [
+   7,
+   "your",
+   "hit"
+  ],
+  [
+   8,
+   "people",
+   "hit"
+  ],
+  [
+   10,
+   "somebody",
+   "whoosh.short"
+  ]
+ ]
+}

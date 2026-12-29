@@ -1,0 +1,96 @@
+{
+ "css": [
+  "Philosopher:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.4,
+ "target": 55,
+ "art": "clean 3D architectural reconstruction of the ancient Indus city of Mohenjo-daro, brick streets, great bath with colonnade, clear sky, soft daylight, no text, no letters, no watermark",
+ "look": {
+  "font": "Philosopher",
+  "w": 700,
+  "col": "#fff",
+  "sh": "rgba(70,30,10,.85)",
+  "title": "A day at the Great Bath",
+  "ts": 120,
+  "trans": "push",
+  "td": 0.7,
+  "fx": [
+   "dust"
+  ],
+  "words": [
+   [
+    3,
+    "twelve",
+    "12 m × 7 m",
+    "b"
+   ],
+   [
+    5,
+    "bitumen",
+    "bitumen: natural tar",
+    "b"
+   ],
+   [
+    10,
+    "read",
+    "not yet read",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "It's morning in Mohenjo-daro, about four and a half thousand years ago.",
+  "The streets are straight. The drains are covered.",
+  "At the high end of the city, there's a pool.",
+  "It's about twelve metres long, and seven wide. Deeper than you are tall.",
+  "There are steps at both ends. The bricks fit so well that you can't push a knife between them.",
+  "Behind them, there's a layer of bitumen, a natural tar, to keep the water in.",
+  "A well fills it. A big drain empties it.",
+  "Small rooms stand around the sides. Someone's waiting in one.",
+  "Why did they come? To wash? To pray? We think it was important. We don't know.",
+  "There's no palace here that we're sure of. No giant king in stone.",
+  "They left writing, very small, on seals. Nobody has read it yet.",
+  "But the pool, we understand. It's hot. The water is cool."
+ ],
+ "pics": [
+  "aerial view of an ancient brick city with straight streets beside a river, morning",
+  "an ancient brick street with a covered drain along the side",
+  "a large rectangular ancient brick pool in a courtyard with columns",
+  "an ancient brick pool seen from above, still clear water",
+  "close-up of very precise ancient brickwork and steps going into water",
+  "cutaway of an ancient brick wall with a black tar layer",
+  "a tall arched ancient brick drain, a person standing inside for scale",
+  "a small ancient brick room with a doorway, soft light",
+  "people in simple cotton clothes standing around an ancient pool",
+  "a small ancient stone sculpture of a bearded man, museum light",
+  "an ancient square stone seal with an animal carving",
+  "sunlight on rippling water in an ancient brick pool, columns reflected"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "pool",
+   "tick"
+  ],
+  [
+   6,
+   "well",
+   "drop"
+  ],
+  [
+   10,
+   "seals",
+   "tock"
+  ],
+  [
+   11,
+   "water",
+   "swell"
+  ]
+ ]
+}

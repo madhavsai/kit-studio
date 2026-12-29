@@ -1,0 +1,193 @@
+{
+ "css": [
+  "Raleway:wght@600"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Raleway",
+  "w": 600,
+  "bgk": "#03040a",
+  "bg": "stars",
+  "ink": "#fff",
+  "ac": [
+   "#8fc7ff",
+   "#ffcf8f",
+   "#c9a0ff"
+  ],
+  "trans": "out",
+  "td": 1.1,
+  "sp": 4,
+  "tag": "rgba(3,4,10,.6)",
+  "r": 40,
+  "pan": "rgba(255,255,255,.07)",
+  "lw": 5,
+  "dim": "rgba(255,255,255,.2)"
+ },
+ "lines": [
+  "This is a grain of sand. It's half a millimetre wide.",
+  "Let's say that it's the sun.",
+  "Then the earth would be a speck, five centimetres away. You couldn't see it.",
+  "The last planet would be about a metre and a half from the sand. You could still touch it.",
+  "So where's the next grain of sand? The nearest star?",
+  "Not across the room. Not across the street. About fourteen kilometres away.",
+  "And between them, almost nothing.",
+  "That's how empty it is. Now fill a room, with sand.",
+  "That's roughly how many stars are in our galaxy. A hundred billion, or more.",
+  "But spread them out, fourteen kilometres apart, each one.",
+  "And there are more galaxies than there are grains in that room.",
+  "Brush the sand off your hand. That was a few hundred suns."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "lab": "0.5 mm",
+   "p": 1
+  },
+  {
+   "k": "type",
+   "t": "the sun",
+   "hl": "sun"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "sun",
+     109,
+     "ball",
+     1
+    ],
+    [
+     "earth",
+     1,
+     "ball",
+     1
+    ]
+   ],
+   "suf": "x"
+  },
+  {
+   "k": "time",
+   "d": [
+    [
+     "0",
+     "sun"
+    ],
+    [
+     "5 cm",
+     "earth"
+    ],
+    [
+     "28 cm",
+     "Jupiter"
+    ],
+    [
+     "1.6 m",
+     "Neptune"
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "lab": "the next grain",
+   "p": 2
+  },
+  {
+   "k": "num",
+   "b": 14,
+   "suf": " km",
+   "lab": "to the next grain of sand"
+  },
+  {
+   "k": "type",
+   "t": "nothing",
+   "size": 200
+  },
+  {
+   "k": "pic",
+   "lab": "a galaxy, in grains",
+   "p": 3
+  },
+  {
+   "k": "parts",
+   "a": "spiral",
+   "b": "spiral",
+   "lab": "100,000,000,000+"
+  },
+  {
+   "k": "crowd",
+   "i": "dot",
+   "n": 60,
+   "m": 0
+  },
+  {
+   "k": "pic",
+   "lab": "galaxies",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "lab": "a few hundred suns",
+   "p": 5
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "grain",
+   "swell"
+  ],
+  [
+   1,
+   "that",
+   "hit"
+  ],
+  [
+   2,
+   "earth",
+   "land.light"
+  ],
+  [
+   4,
+   "grain",
+   "swell"
+  ],
+  [
+   5,
+   "room",
+   "coin"
+  ],
+  [
+   7,
+   "fill",
+   "swell"
+  ],
+  [
+   8,
+   "many",
+   "swell"
+  ],
+  [
+   10,
+   "more",
+   "swell"
+  ],
+  [
+   11,
+   "sand",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "macro of a single golden grain of sand on black",
+  "a wide dark empty desert at night with one tiny light far away",
+  "a room filled with golden sand up to the windows, dramatic light",
+  "deep space full of thousands of tiny galaxies of different colours",
+  "a hand brushing off golden sand against black, backlit"
+ ],
+ "art": "cinematic realistic, black background, soft light, no text, no letters, no watermark"
+}

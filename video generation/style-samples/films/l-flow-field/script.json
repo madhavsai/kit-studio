@@ -1,0 +1,256 @@
+{
+ "css": [
+  "Forum"
+ ],
+ "mood": "calm",
+ "speed": 0.92,
+ "gap": 0.8,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Forum",
+  "w": 400,
+  "bg": "flow",
+  "bgk": "#0c1b22",
+  "ink": "#f2f7f5",
+  "ac": [
+   "#7fe0d2",
+   "#f7c66b",
+   "#4a90c2"
+  ],
+  "fn": 760,
+  "trans": "fade",
+  "td": 1.4,
+  "in": "rise",
+  "pan": "rgba(12,27,34,.75)",
+  "ps": "#7fe0d2",
+  "r": 60,
+  "lw": 4,
+  "on": "#0c1b22",
+  "land": "rgba(242,247,245,.13)",
+  "coast": "rgba(242,247,245,.6)",
+  "cw": 2
+ },
+ "lines": [
+  "You can't see the wind. You can only see what it touches.",
+  "So let's draw it.",
+  "Every line here is the path of one small piece of air.",
+  "In summer, the land gets hot faster than the sea.",
+  "Hot air climbs, and leaves a space behind.",
+  "And the wet air over the ocean comes in to fill it.",
+  "It arrives in Kerala around the first of June. Farmers have been waiting since March.",
+  "Then it meets the mountains, and it has to go up, and cool, and let go.",
+  "One month later, the same wind's in Delhi.",
+  "In winter, it turns round, and goes home.",
+  "The word monsoon comes from an old word, for season.",
+  "All of this, and we only ever say, it's windy."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "the wind",
+   "hl": "wind"
+  },
+  {
+   "k": "icon",
+   "i": "wind"
+  },
+  {
+   "k": "type",
+   "t": "one line|one breath",
+   "hl": "breath"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "sun",
+    "land",
+    "hot"
+   ],
+   "b": [
+    "waves",
+    "sea",
+    "cool"
+   ],
+   "nv": 1
+  },
+  {
+   "k": "icon",
+   "i": "arrow-up",
+   "lab": "an empty place"
+  },
+  {
+   "k": "map",
+   "c": [
+    72,
+    10,
+    16
+   ],
+   "c2": [
+    76,
+    14,
+    21
+   ],
+   "p": [
+    [
+     62,
+     3,
+     "sea air",
+     0
+    ],
+    [
+     76,
+     11,
+     "Kerala",
+     1
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 1,
+   "suf": " June",
+   "lab": "usually, more or less"
+  },
+  {
+   "k": "icon",
+   "i": "cloud-rain",
+   "lab": "rain"
+  },
+  {
+   "k": "map",
+   "c": [
+    77,
+    17,
+    19
+   ],
+   "c2": [
+    77,
+    20,
+    22
+   ],
+   "p": [
+    [
+     76,
+     11,
+     "June",
+     0
+    ],
+    [
+     73,
+     19,
+     "Mumbai",
+     0
+    ],
+    [
+     77.2,
+     28.6,
+     "July",
+     1
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "c": [
+    75,
+    17,
+    19
+   ],
+   "p": [
+    [
+     77.2,
+     28.6,
+     "cold land",
+     2
+    ],
+    [
+     66,
+     8,
+     "warm sea",
+     0
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "mausim",
+   "hl": "mausim",
+   "size": 360
+  },
+  {
+   "k": "type",
+   "t": "it's windy",
+   "hl": "windy"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "only",
+   "hit"
+  ],
+  [
+   1,
+   "draw",
+   "pop"
+  ],
+  [
+   2,
+   "line",
+   "hit"
+  ],
+  [
+   4,
+   "leaves",
+   "pop"
+  ],
+  [
+   5,
+   "ocean",
+   "swell"
+  ],
+  [
+   7,
+   "meets",
+   "pop"
+  ],
+  [
+   8,
+   "later",
+   "swell"
+  ],
+  [
+   10,
+   "monsoon",
+   "hit"
+  ],
+  [
+   11,
+   "only",
+   "hit"
+  ]
+ ]
+}

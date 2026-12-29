@@ -1,0 +1,231 @@
+{
+ "css": [
+  "Chakra Petch:wght@600"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Chakra Petch",
+  "up": 1,
+  "bg": "grid",
+  "gl": "rgba(255,152,0,.07)",
+  "bgk": "#040507",
+  "ink": "#ffb74d",
+  "ac": [
+   "#ff9800",
+   "#00e676",
+   "#ff5252"
+  ],
+  "pan": "#0d121a",
+  "ps": "#3a2a10",
+  "tbg": "#0a0d12",
+  "r": 2,
+  "trans": "cut",
+  "lw": 5,
+  "sty": "glow",
+  "glow": 10,
+  "fin": [
+   "scan"
+  ],
+  "on": "#040507"
+ },
+ "lines": [
+  "Nine fifteen. The market opens. Gold is quiet.",
+  "This is a pretend day. The numbers are made up. The people aren't.",
+  "Eleven oh two. Somebody says that somebody's selling.",
+  "Eleven oh three. Everybody's selling.",
+  "Nobody's checked. There isn't time to check. That's what everybody says to everybody.",
+  "One desk does nothing. She's having a sandwich.",
+  "Eleven forty. It was a typing mistake. One zero too many.",
+  "Now everybody's buying it back, a little higher than they sold it.",
+  "Half past three. It closes almost where it began.",
+  "On the chart, one small cut. In a hundred pockets, a real one.",
+  "Not advice. Just lunch."
+ ],
+ "scenes": [
+  {
+   "k": "line",
+   "d": [
+    50,
+    51,
+    50,
+    50,
+    51,
+    50
+   ],
+   "h": "GOLD  09:15",
+   "nonum": 1
+  },
+  {
+   "k": "type",
+   "t": "Pretend day",
+   "hl": "pretend"
+  },
+  {
+   "k": "term",
+   "f": "messages",
+   "size": 56,
+   "d": [
+    "$ 11:02:07",
+    "> is someone selling?",
+    "> who told you",
+    "> someone"
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    50,
+    51,
+    50,
+    49,
+    42,
+    31,
+    24
+   ],
+   "h": "GOLD  11:03",
+   "nonum": 1
+  },
+  {
+   "k": "net",
+   "i": "megaphone",
+   "o": [
+    [
+     "user-round",
+     "sell"
+    ],
+    [
+     "user-round",
+     "sell"
+    ],
+    [
+     "user-round",
+     "sell"
+    ],
+    [
+     "user-round",
+     "sell"
+    ],
+    [
+     "user-round",
+     "why?"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "sandwich",
+   "lab": "desk 14"
+  },
+  {
+   "k": "term",
+   "f": "order 5521",
+   "size": 64,
+   "d": [
+    "- sell 1,000",
+    "+ sell 100"
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    24,
+    29,
+    37,
+    41,
+    46,
+    49
+   ],
+   "h": "GOLD  13:10",
+   "nonum": 1
+  },
+  {
+   "k": "line",
+   "d": [
+    50,
+    51,
+    50,
+    31,
+    24,
+    37,
+    46,
+    49
+   ],
+   "h": "GOLD  one day",
+   "x": [
+    "09:15",
+    "15:30"
+   ],
+   "nonum": 1
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Points lost",
+   "d": [
+    [
+     "gold",
+     1
+    ],
+    [
+     "the people",
+     26
+    ],
+    [
+     "the sandwich",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Not advice.|Lunch.",
+   "hl": "lunch"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "fifteen",
+   "riser"
+  ],
+  [
+   1,
+   "pretend",
+   "hit"
+  ],
+  [
+   2,
+   "somebody",
+   "key"
+  ],
+  [
+   4,
+   "there",
+   "pop"
+  ],
+  [
+   5,
+   "does",
+   "pop"
+  ],
+  [
+   7,
+   "back",
+   "riser"
+  ],
+  [
+   8,
+   "past",
+   "riser"
+  ],
+  [
+   10,
+   "just",
+   "hit"
+  ]
+ ]
+}

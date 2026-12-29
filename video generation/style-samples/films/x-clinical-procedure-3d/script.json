@@ -1,0 +1,199 @@
+{
+ "css": [
+  "Quicksand:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Quicksand",
+  "bgk": "#f7ece8",
+  "bg": "grad",
+  "bgc": [
+   "#fbf3ef",
+   "#efd9d2"
+  ],
+  "ink": "#5a3a3e",
+  "ac": [
+   "#d9788a",
+   "#6aa8b8",
+   "#e9b872"
+  ],
+  "trans": "fade",
+  "td": 0.8,
+  "tag": "rgba(255,255,255,.92)",
+  "tagc": "#5a3a3e",
+  "r": 40,
+  "pan": "#fff",
+  "lw": 7,
+  "lab": "#5a3a3e"
+ },
+ "lines": [
+  "If you're having a tooth filled tomorrow, here's all of it. Nothing's hidden.",
+  "There's a small soft spot in the hard outside of the tooth.",
+  "First, a gel that tastes of fruit. It makes the gum sleepy.",
+  "Then, a small pinch. That's the worst part, and it's about ten seconds long.",
+  "Now you wait. Your lip will feel huge. It isn't.",
+  "Next, the soft part's cleaned away. You'll hear it, and you'll feel water, but it shouldn't hurt.",
+  "If it does, raise your hand. They'll stop. That's the rule.",
+  "Then it's dried, and painted with something sticky.",
+  "The filling goes in soft. A blue light makes it hard, in about twenty seconds.",
+  "You bite on some paper. It shows the high places, and they're smoothed.",
+  "That's it. About half an hour.",
+  "Don't bite your cheek on the way home. Everyone does."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "lab": "one tooth",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "lab": "the soft spot",
+   "p": 2
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "cherry",
+     "gel"
+    ],
+    [
+     "syringe",
+     "small pinch"
+    ],
+    [
+     "moon",
+     "numb"
+    ]
+   ]
+  },
+  {
+   "k": "clock",
+   "a": 10,
+   "b": 0,
+   "lab": "seconds"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "shrug",
+     "Ith it big?"
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "lab": "cleaned out",
+   "p": 3
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "wave",
+     "Stop, please."
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "wind",
+     "dried"
+    ],
+    [
+     "paintbrush",
+     "painted"
+    ],
+    [
+     "layers",
+     "filled, in thin layers"
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "lab": "20 seconds of blue light",
+   "p": 4
+  },
+  {
+   "k": "icon",
+   "i": "smile",
+   "lab": "bite, please"
+  },
+  {
+   "k": "num",
+   "b": 30,
+   "suf": " min",
+   "lab": "often less"
+  },
+  {
+   "k": "type",
+   "t": "Eat soup.",
+   "hl": "soup"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "tooth",
+   "swell"
+  ],
+  [
+   1,
+   "soft",
+   "swell"
+  ],
+  [
+   2,
+   "that",
+   "pop"
+  ],
+  [
+   4,
+   "your",
+   "pop"
+  ],
+  [
+   5,
+   "soft",
+   "swell"
+  ],
+  [
+   7,
+   "dried",
+   "pop"
+  ],
+  [
+   8,
+   "goes",
+   "swell"
+  ],
+  [
+   10,
+   "half",
+   "coin"
+  ],
+  [
+   11,
+   "your",
+   "hit"
+  ]
+ ],
+ "pics": [
+  "a clean 3D model of a single white molar tooth on a soft pink background",
+  "a clean 3D molar tooth with a small dark spot on top, soft pink background",
+  "cutaway of a 3D molar tooth with a clean small hollow, soft pink background",
+  "a small blue light shining on top of a 3D molar tooth, soft pink background"
+ ],
+ "art": "gentle clean dental 3D illustration, pastel, educational, no blood, no text, no letters, no watermark"
+}

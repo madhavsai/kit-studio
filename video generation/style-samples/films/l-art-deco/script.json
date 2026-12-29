@@ -1,0 +1,103 @@
+{
+ "css": [
+  "Limelight",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "1920s art deco poster illustration, black and gold, geometric sunburst lines, elegant symmetry, stylised figures, metallic gold on black lacquer, no text, no letters, no watermark",
+ "look": {
+  "font": "Limelight",
+  "w": 400,
+  "col": "#f0cf7a",
+  "sh": "rgba(0,0,0,.95)",
+  "sb": 24,
+  "title": "OPENING NIGHT",
+  "trans": "door",
+  "td": 0.8,
+  "fx": [
+   "dust",
+   "vig"
+  ],
+  "words": [
+   [
+    11,
+    "serious",
+    "DOORS AT EIGHT",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   11,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "Tonight, the hotel opens.",
+  "For two years, it was a hole in the ground, and an argument.",
+  "Now the brass is polished. The floor is like water.",
+  "The lift boy has practised one word all week. Up.",
+  "The carpet arrived this morning. It was the wrong red. It has been forgiven.",
+  "In the kitchen, forty plates wait in a line, like dancers.",
+  "The band is nervous. The trumpet player checks his shoes.",
+  "Outside, the first car stops.",
+  "A woman in silver steps out, and doesn't look at anybody.",
+  "The owner looks at the clock. He looks at the door.",
+  "Somebody straightens a flower that was already straight.",
+  "Doors at eight. Dress like it matters. Someone was very serious.",
+  "The doors open. And the band forgets to be afraid."
+ ],
+ "pics": [
+  "a grand art deco hotel tower at night with golden light rays behind it",
+  "construction workers on steel beams high above a city, golden sun behind",
+  "a huge empty hotel lobby with a shining black floor and golden columns",
+  "a young lift attendant in a neat uniform standing beside golden lift doors",
+  "chefs in tall white hats in a perfect row behind rows of plates",
+  "a jazz band in black suits with trumpets and a piano on a golden stage",
+  "a long 1920s car arriving at a hotel entrance at night, a doorman with an umbrella",
+  "an elegant woman in a silver 1920s dress and headband walking up a red carpet",
+  "a nervous man in a tuxedo looking at a huge golden art deco clock",
+  "giant golden hotel doors opening with light coming out, tiny guests in front",
+  "couples dancing in a grand golden ballroom, jazz band playing, confetti",
+  "workers rolling out a long red carpet on golden stairs",
+  "a maid carefully arranging tall white lilies in a black vase"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "hotel",
+   "title"
+  ],
+  [
+   3,
+   "up",
+   "pop"
+  ],
+  [
+   7,
+   "car",
+   "whoosh.short"
+  ],
+  [
+   12,
+   "open",
+   "swell"
+  ]
+ ]
+}

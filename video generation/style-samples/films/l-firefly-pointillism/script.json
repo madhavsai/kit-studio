@@ -1,0 +1,97 @@
+{
+ "css": [
+  "Quicksand:wght@600",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.8,
+ "tail": 2.4,
+ "target": 55,
+ "art": "picture made only of thousands of tiny glowing yellow-green dots of light on black, firefly pointillism, dark night, magical, sparse, no text, no letters, no watermark",
+ "look": {
+  "font": "Quicksand",
+  "w": 600,
+  "col": "#e6ff9a",
+  "sh": "#7bd10a",
+  "sb": 34,
+  "title": "One light, then a thousand",
+  "ts": 104,
+  "trans": "ink",
+  "td": 1.4,
+  "fx": [
+   "embers",
+   "vig"
+  ],
+  "vg": 0.3,
+  "words": [
+   [
+    8,
+    "tree",
+    "the whole tree",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   11,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "It's dark by the river.",
+  "One firefly blinks.",
+  "Nobody answers.",
+  "He waits, and he blinks again. It's the only word he knows.",
+  "The frogs aren't listening. The moon isn't listening.",
+  "Far away, across the water, one answers.",
+  "Then two. Then ten.",
+  "At first, they're all out of time, like people clapping.",
+  "Then something happens. The whole tree blinks at once.",
+  "In some places, fireflies really do this. No one is counting for them.",
+  "Each one just watches its neighbours, and moves a little closer to their time.",
+  "It started with one, who didn't stop when nobody answered."
+ ],
+ "pics": [
+  "a wide dark river with trees on both banks drawn in faint glowing dots",
+  "one single bright glowing firefly in complete darkness above grass",
+  "a dark empty forest drawn in very few faint glowing dots",
+  "close-up of a firefly with a glowing belly, drawn in dots of light",
+  "two small lights on opposite sides of a dark river, reflections in the water",
+  "ten glowing fireflies above a dark river bank",
+  "many fireflies scattered at different brightness around a large dark tree",
+  "a huge tree glowing brightly with thousands of fireflies, reflected in the river",
+  "a row of trees along a river all glowing with fireflies",
+  "two fireflies face to face, glowing, drawn in dots",
+  "one bright firefly in front, a glowing forest far behind",
+  "a frog on a leaf and a thin moon drawn in faint glowing dots"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "blinks",
+   "pop"
+  ],
+  [
+   5,
+   "answers",
+   "pop"
+  ],
+  [
+   8,
+   "whole",
+   "swell"
+  ]
+ ]
+}

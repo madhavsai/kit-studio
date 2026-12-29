@@ -1,0 +1,122 @@
+{
+ "css": [
+  "Chewy",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 1.04,
+ "gap": 0.45,
+ "tail": 2.4,
+ "target": 55,
+ "art": "goofy adult sci-fi sitcom cartoon, wobbly thin outlines, flat bright colours, messy space laboratory, neon green portals, silly aliens, no text, no letters, no watermark",
+ "look": {
+  "font": "Chewy",
+  "w": 400,
+  "col": "#b8ff5a",
+  "out": "#14233a",
+  "title": "SUPPORT CALL",
+  "trans": "push",
+  "td": 0.35,
+  "cut": 1,
+  "fx": [
+   "dots"
+  ],
+  "words": [
+   [
+    5,
+    "off",
+    "OFF. AND ON.",
+    "b"
+   ],
+   [
+    9,
+    "two",
+    "TWO OF HIM",
+    "b"
+   ],
+   [
+    13,
+    "nine",
+    "9 IN THE QUEUE",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   11,
+   4,
+   12,
+   5,
+   6,
+   7,
+   8,
+   13,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "Hello, Dimension Twelve support. How can I ruin your day?",
+  "Hi. My universe has stopped.",
+  "Stopped how? Is it frozen, or is it just quiet?",
+  "There's a bird outside. It's been in the same place since Tuesday.",
+  "Birds do that sometimes. Did you spill anything on the universe?",
+  "Okay. Have you tried turning it off, and on again?",
+  "Only soup.",
+  "The universe? I can do that?",
+  "Behind the fridge.",
+  "Okay. I did it. It works! But now there are two of me.",
+  "Is the other one nicer?",
+  "He has better hair, too. Neither of us has any hair, but his is better.",
+  "Yes. He's already done the washing up.",
+  "Then keep that one. Please hold. There are nine of you in the queue."
+ ],
+ "pics": [
+  "a tired purple alien with a headset at a messy call centre desk in space",
+  "a goofy bald scientist with huge round glasses and a green lab coat holding a phone, a frozen spaceship behind him",
+  "a purple alien with a headset rolling its three eyes",
+  "a bird frozen in mid-air outside a round space window",
+  "a giant red switch on a wall labelled with a planet picture, alien hand pointing",
+  "a goofy bald scientist with huge round glasses and a green lab coat looking shocked at a giant red switch",
+  "a dirty fridge pulled away from the wall, a glowing cosmic switch behind it",
+  "a goofy bald scientist with huge round glasses and a green lab coat standing next to an identical copy of himself, both surprised",
+  "a purple alien with a headset leaning forward with interest",
+  "two identical bald scientists, one happily washing dishes, the other jealous",
+  "nine identical bald scientists with green lab coats standing in a line holding phones",
+  "a suspicious purple alien with a headset looking at a form",
+  "a goofy bald scientist with huge round glasses and a green lab coat looking guilty with an empty soup bowl, green soup on a glowing machine",
+  "two identical bald scientists comparing their shiny heads in a mirror"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "stopped",
+   "hit"
+  ],
+  [
+   5,
+   "off",
+   "tick"
+  ],
+  [
+   9,
+   "works",
+   "pop"
+  ],
+  [
+   9,
+   "two",
+   "coin"
+  ],
+  [
+   13,
+   "nine",
+   "title"
+  ]
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "css": [
+  "Fredoka:wght@600",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.7,
+ "tail": 2.4,
+ "target": 55,
+ "art": "3D paper pop-up book photograph, folded card layers standing up from an open book, paper craft, soft shadows, bright colours, children's book, no text, no letters, no watermark",
+ "look": {
+  "font": "Fredoka",
+  "w": 600,
+  "col": "#fff",
+  "out": "#2b6a5a",
+  "title": "The dragon who could not fold",
+  "ts": 100,
+  "trans": "page",
+  "td": 1,
+  "fps": 12,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.04,
+  "words": [
+   [
+    10,
+    "wing",
+    "one wing out",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   11,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "Open the page, and he stands up.",
+  "He's a very good dragon. He has forty teeth, and all of them are paper.",
+  "Every night, the book closes. All the dragons fold down flat.",
+  "Except him. He has one wing that will not fold.",
+  "They tried to push it. They tried to ask nicely.",
+  "So the book never closed properly. There was always a little gap.",
+  "The pirates on page nine said they could hear wind.",
+  "The princess was angry. There's a draught, she said.",
+  "Then one evening, a small girl was looking for something to read.",
+  "Hundreds of books, all shut. All the same.",
+  "And one, with a red wing, waving.",
+  "She opened the page. And he stood up."
+ ],
+ "pics": [
+  "a green paper dragon standing up from an open pop-up book",
+  "close-up of a green paper dragon with many paper teeth smiling",
+  "a half-closed pop-up book with paper dragons folding down",
+  "a green paper dragon looking worried at his large red paper wing",
+  "small paper knights pushing a big red paper dragon wing",
+  "an old book on a shelf not fully closed, a red paper wing sticking out",
+  "a cross paper princess in a paper castle tower wrapped in a blanket",
+  "a small girl looking up at a tall bookshelf at bedtime",
+  "a tall shelf full of closed plain books",
+  "one book on a shelf with a red paper wing sticking out like a wave",
+  "a small girl in bed, delighted, a green paper dragon rising from an open book",
+  "two paper pirates in a pop-up book ship looking up nervously"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "stands",
+   "pop"
+  ],
+  [
+   2,
+   "closes",
+   "whoosh.short"
+  ],
+  [
+   3,
+   "wing",
+   "tick"
+  ],
+  [
+   10,
+   "wing",
+   "coin"
+  ],
+  [
+   11,
+   "stood",
+   "swell"
+  ]
+ ]
+}

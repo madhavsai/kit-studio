@@ -1,0 +1,191 @@
+{
+ "css": [
+  "Geologica:wght@800"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Geologica",
+  "w": 800,
+  "bgk": "#101114",
+  "ink": "#f5f5f0",
+  "ac": [
+   "#5ef2c2",
+   "#5a8cff",
+   "#ffd35a"
+  ],
+  "bright": false,
+  "pr": 5,
+  "trans": "fade",
+  "td": 0.5,
+  "lw": 6,
+  "pan": "rgba(255,255,255,.08)",
+  "r": 14,
+  "dim": "rgba(255,255,255,.18)",
+  "box": {
+   "y0": 130,
+   "y1": 960
+  }
+ },
+ "lines": [
+  "Drop one ball. Left or right? Nobody can say.",
+  "Drop ten. Still no idea.",
+  "Now, don't stop.",
+  "Look at that. Nobody told them to make a hill.",
+  "Each ball's free. The crowd isn't.",
+  "To land at the edge, you need ten lefts in a row. That's one in a thousand.",
+  "To land in the middle, five of each will do, in any order. There are hundreds of ways.",
+  "So the middle isn't special. It just has more roads to it.",
+  "That's heights. That's exam marks. That's how long the bus takes.",
+  "But not everything. Money isn't a hill. It's got one very long tail.",
+  "And the next ball? Left or right? Still nobody can say."
+ ],
+ "scenes": [
+  {
+   "k": "galton",
+   "n": 1
+  },
+  {
+   "k": "galton",
+   "n": 10
+  },
+  {
+   "k": "galton",
+   "n": 300
+  },
+  {
+   "k": "galton",
+   "n": 420,
+   "lab": "a hill"
+  },
+  {
+   "k": "type",
+   "t": "The crowd|isn't",
+   "hl": "crowd"
+  },
+  {
+   "k": "num",
+   "b": 1024,
+   "lab": "1 in …"
+  },
+  {
+   "k": "bars",
+   "h": "Ways to land there",
+   "d": [
+    [
+     "edge",
+     1
+    ],
+    [
+     "next",
+     10
+    ],
+    [
+     "",
+     45
+    ],
+    [
+     "",
+     120
+    ],
+    [
+     "",
+     210
+    ],
+    [
+     "middle",
+     252
+    ]
+   ],
+   "hl": 5
+  },
+  {
+   "k": "type",
+   "t": "More roads",
+   "hl": "roads"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "ruler",
+     "heights"
+    ],
+    [
+     "pencil",
+     "exam marks"
+    ],
+    [
+     "bus",
+     "the bus"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    2,
+    10,
+    7,
+    4.5,
+    3,
+    2.1,
+    1.5,
+    1.1,
+    0.9,
+    0.8
+   ],
+   "nonum": 1,
+   "h": "How money's shared (a sketch)"
+  },
+  {
+   "k": "galton",
+   "n": 1
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "ball",
+   "tick"
+  ],
+  [
+   1,
+   "still",
+   "tick"
+  ],
+  [
+   2,
+   "stop",
+   "tick"
+  ],
+  [
+   4,
+   "free",
+   "hit"
+  ],
+  [
+   5,
+   "edge",
+   "coin"
+  ],
+  [
+   7,
+   "special",
+   "hit"
+  ],
+  [
+   8,
+   "exam",
+   "pop"
+  ],
+  [
+   10,
+   "ball",
+   "tick"
+  ]
+ ]
+}

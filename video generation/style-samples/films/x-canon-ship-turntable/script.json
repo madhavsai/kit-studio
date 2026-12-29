@@ -1,0 +1,195 @@
+{
+ "css": [
+  "Michroma"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Michroma",
+  "w": 400,
+  "bgk": "#080a0f",
+  "bg": "stars",
+  "ink": "#dfe8f2",
+  "ac": [
+   "#e8b04b",
+   "#6fa8dc",
+   "#d95f4c"
+  ],
+  "trans": "fade",
+  "td": 0.9,
+  "tag": "rgba(8,10,15,.7)",
+  "r": 0,
+  "pan": "rgba(255,255,255,.06)",
+  "ps": "rgba(255,255,255,.25)",
+  "lw": 5,
+  "ls": 36,
+  "dr": [
+   "hud"
+  ],
+  "hud": "SURVEY SHIP",
+  "hudc": "rgba(232,176,75,.8)"
+ },
+ "lines": [
+  "She was never fast. Let's start with that.",
+  "Four hundred and twelve metres, from the dish to the engine bells.",
+  "Most of that's fuel. People live in this ring, and nowhere else.",
+  "It turns twice a minute, so that soup stays in the bowl.",
+  "Look underneath. Those black panels aren't armour. They're for getting rid of heat.",
+  "In space, you can't open a window. Heat's the thing that kills ships.",
+  "The front's full of small holes. That's ice, in front of everything, taking the hits.",
+  "And here, one panel's a different white.",
+  "It was replaced in her ninth year. The crew painted their names underneath.",
+  "The designers don't know. It isn't in the drawings.",
+  "She was built to last for twenty years. She did fifty-one.",
+  "I made all of this up. But I know that ship."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "lab": "Survey ship, side view",
+   "p": 1
+  },
+  {
+   "k": "num",
+   "b": 412,
+   "suf": " m",
+   "lab": "end to end"
+  },
+  {
+   "k": "pic",
+   "lab": "the ring: 40 people",
+   "p": 2
+  },
+  {
+   "k": "clock",
+   "a": 30,
+   "b": 0,
+   "lab": "seconds per turn"
+  },
+  {
+   "k": "pic",
+   "lab": "radiators",
+   "p": 3
+  },
+  {
+   "k": "type",
+   "t": "Heat,|not cold",
+   "hl": "heat"
+  },
+  {
+   "k": "pic",
+   "lab": "ice shield",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "lab": "panel 7",
+   "p": 5
+  },
+  {
+   "k": "icon",
+   "i": "pen-line",
+   "lab": "forty names"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "ruler",
+     "length",
+     1
+    ],
+    [
+     "thermometer",
+     "radiators",
+     1
+    ],
+    [
+     "pen-line",
+     "names",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "d": [
+    [
+     "planned",
+     20
+    ],
+    [
+     "flown",
+     51
+    ]
+   ],
+   "suf": " yrs",
+   "hl": 1
+  },
+  {
+   "k": "pic",
+   "lab": "imagined",
+   "p": 6
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "fast",
+   "swell"
+  ],
+  [
+   1,
+   "hundred",
+   "coin"
+  ],
+  [
+   2,
+   "fuel",
+   "swell"
+  ],
+  [
+   4,
+   "underneath",
+   "swell"
+  ],
+  [
+   5,
+   "open",
+   "hit"
+  ],
+  [
+   7,
+   "different",
+   "swell"
+  ],
+  [
+   8,
+   "ninth",
+   "pop"
+  ],
+  [
+   10,
+   "last",
+   "tick"
+  ],
+  [
+   11,
+   "this",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "side view of a long industrial spaceship with a spinning ring section, grey panels, in space",
+  "a rotating ring habitat section of an industrial spaceship with small lit windows",
+  "large dark radiator panels under a long spaceship, faint red glow",
+  "close-up of a pitted ice and metal shield at the front of a spaceship",
+  "a spaceship hull with one panel slightly brighter white than the others",
+  "a long industrial spaceship drifting away towards a distant orange planet"
+ ],
+ "art": "original spaceship design, cinematic 3D render, realistic scale model lighting, deep space, no text, no letters, no watermark"
+}

@@ -1,0 +1,246 @@
+{
+ "css": [
+  "Alegreya Sans:wght@800"
+ ],
+ "mood": "focus",
+ "speed": 0.96,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Alegreya Sans",
+  "w": 800,
+  "bgk": "#1a2418",
+  "ink": "#fff",
+  "ac": [
+   "#ffb02e",
+   "#ff5a3c",
+   "#ffffff"
+  ],
+  "sty": "glow",
+  "glow": 18,
+  "fill": "rgba(0,0,0,0)",
+  "tag": "rgba(12,18,12,.88)",
+  "r": 6,
+  "lc": "#ffb02e",
+  "trans": "fade",
+  "td": 0.8,
+  "lw": 9,
+  "ls": 50
+ },
+ "lines": [
+  "There's one good way through these mountains, and it's been used for two thousand years.",
+  "Go left, and you meet a wall of ice.",
+  "Go right, and there's a gorge that eats roads.",
+  "So everybody comes here. Traders. Armies. Monks. Goats.",
+  "Whoever holds this one hill can see all of it.",
+  "In summer, you can cross in nine days.",
+  "In winter, the snow closes it. Now the hill's worth nothing.",
+  "That's why every war here began in May.",
+  "Then somebody built a tunnel. It goes under everything.",
+  "Eight minutes, with the radio on.",
+  "The old path's still there. Goats use it.",
+  "This place is invented. But look at any border, and find the easy way through."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.12,
+     0.82,
+     0.52,
+     0.5,
+     0.15,
+     0
+    ],
+    [
+     0.52,
+     0.5,
+     0.86,
+     0.24,
+     -0.2,
+     0
+    ]
+   ],
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "o": [
+    [
+     0.5,
+     0.5,
+     230
+    ]
+   ],
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.2,
+     0.75,
+     0.5,
+     0.55,
+     0.1,
+     1
+    ]
+   ],
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.55,
+     0.7,
+     0.28,
+     "the pass"
+    ]
+   ],
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.42,
+     0.7,
+     0.22,
+     "the fort"
+    ]
+   ],
+   "o": [
+    [
+     0.5,
+     0.45,
+     190
+    ]
+   ],
+   "p": 5
+  },
+  {
+   "k": "num",
+   "b": 9,
+   "lab": "days, in summer",
+   "p": 6,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "type",
+   "t": "May",
+   "hl": "may",
+   "size": 420,
+   "p": 8,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.2,
+     0.8,
+     0.5,
+     0.58,
+     0.1,
+     0
+    ]
+   ],
+   "p": 9
+  },
+  {
+   "k": "clock",
+   "a": 8,
+   "b": 0,
+   "step": 1,
+   "lab": "minutes",
+   "p": 10,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "p": 11
+  },
+  {
+   "k": "pic",
+   "o": [
+    [
+     0.5,
+     0.5,
+     160
+    ]
+   ],
+   "p": 12
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "through",
+   "swell"
+  ],
+  [
+   1,
+   "meet",
+   "swell"
+  ],
+  [
+   2,
+   "gorge",
+   "swell"
+  ],
+  [
+   4,
+   "holds",
+   "swell"
+  ],
+  [
+   5,
+   "cross",
+   "coin"
+  ],
+  [
+   7,
+   "here",
+   "hit"
+  ],
+  [
+   8,
+   "somebody",
+   "swell"
+  ],
+  [
+   10,
+   "there",
+   "swell"
+  ],
+  [
+   11,
+   "place",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "realistic 3D terrain of high snowy mountains with one deep green pass, aerial view, morning light",
+  "realistic aerial view of a huge glacier blocking a mountain valley",
+  "realistic aerial view of a deep narrow river gorge with cliffs and landslides",
+  "aerial view of a wide green mountain pass with a thin winding path and tiny caravans",
+  "aerial view of a stone fort on a hill above a green mountain pass",
+  "blurred green alpine valley in summer",
+  "the same mountain pass completely buried in deep snow, stone fort on hill, aerial view",
+  "melting snow in a mountain valley, aerial view, dark",
+  "aerial view of a modern road entering a tunnel portal at the base of a huge mountain",
+  "inside of a long modern road tunnel with yellow lights, blurred",
+  "a few goats on a narrow old stone path high in green mountains, evening light",
+  "realistic 3D relief of a mountain range at sunset from very high above, one gap in the middle"
+ ],
+ "art": "photorealistic aerial terrain render, natural colours, no text, no letters, no watermark"
+}

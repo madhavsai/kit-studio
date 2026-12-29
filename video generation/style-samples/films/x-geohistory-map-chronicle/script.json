@@ -1,0 +1,383 @@
+{
+ "css": [
+  "PT Sans:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "PT Sans",
+  "bgk": "#ffffff",
+  "ink": "#333",
+  "land": "#f0f0ee",
+  "coast": "#b9bcc0",
+  "cw": 2,
+  "ac": [
+   "#e58a3c",
+   "#5b8fc9",
+   "#77b255",
+   "#c25b8a"
+  ],
+  "aa": 0.75,
+  "tag": "#333",
+  "tagc": "#fff",
+  "trans": "fade",
+  "td": 0.6,
+  "lw": 7,
+  "pan": "#f4f4f4"
+ },
+ "lines": [
+  "Coffee begins on a hill in Ethiopia.",
+  "There's a story about a goatherd, whose goats wouldn't sleep. It's probably not true.",
+  "In the fourteen hundreds, monks in Yemen drink it, to stay awake and pray.",
+  "By fifteen fifty, it's in Istanbul, and people are sitting around, talking politics.",
+  "Sultans ban it. That works about as well as you'd think.",
+  "Yemen guards the beans. Around sixteen seventy, a traveller called Baba Budan takes seven to India.",
+  "The Dutch plant it in Java.",
+  "One plant goes to a glasshouse in Paris. Its children cross the Atlantic.",
+  "From there, it reaches Brazil. And the price of that coffee is paid by enslaved people.",
+  "Today, Brazil grows about a third of the world's coffee.",
+  "Vietnam's second. Coffee came there with the French.",
+  "So your morning cup is six hundred years of people not being able to sleep."
+ ],
+ "scenes": [
+  {
+   "k": "map",
+   "h": "Before 1400",
+   "c": [
+    45,
+    15,
+    14
+   ],
+   "a": [
+    [
+     38,
+     8,
+     4,
+     2
+    ]
+   ],
+   "p": [
+    [
+     36.8,
+     7.7,
+     "Kaffa",
+     2
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "moon-star",
+   "lab": "wide-awake goats"
+  },
+  {
+   "k": "map",
+   "h": "1450",
+   "c": [
+    45,
+    16,
+    22
+   ],
+   "a": [
+    [
+     38,
+     8,
+     4,
+     2
+    ],
+    [
+     45,
+     15,
+     3,
+     0
+    ]
+   ],
+   "p": [
+    [
+     43.2,
+     13.3,
+     "Mocha",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "1555",
+   "c": [
+    38,
+    28,
+    13
+   ],
+   "a": [
+    [
+     38,
+     8,
+     4,
+     2
+    ],
+    [
+     45,
+     15,
+     3,
+     0
+    ],
+    [
+     36,
+     39,
+     6,
+     0
+    ],
+    [
+     31,
+     28,
+     4,
+     0
+    ],
+    [
+     44,
+     33,
+     4,
+     0
+    ]
+   ],
+   "p": [
+    [
+     29,
+     41,
+     "Istanbul",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "ban",
+   "lab": "banned (again)"
+  },
+  {
+   "k": "map",
+   "h": "about 1670",
+   "c": [
+    60,
+    16,
+    22
+   ],
+   "p": [
+    [
+     43.2,
+     13.3,
+     "Mocha",
+     0
+    ],
+    [
+     75.7,
+     13.4,
+     "Chikmagalur",
+     2
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1,
+     -0.15
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "1699",
+   "c": [
+    85,
+    5,
+    12
+   ],
+   "a": [
+    [
+     75.7,
+     13,
+     2.4,
+     2
+    ],
+    [
+     107,
+     -7,
+     4,
+     1
+    ]
+   ],
+   "p": [
+    [
+     107,
+     -7,
+     "Java",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "1723",
+   "c": [
+    -28,
+    30,
+    12
+   ],
+   "p": [
+    [
+     2.3,
+     48.8,
+     "Paris",
+     1
+    ],
+    [
+     -61,
+     14.6,
+     "Martinique",
+     3
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1,
+     -0.15
+    ]
+   ],
+   "v": "sprout"
+  },
+  {
+   "k": "map",
+   "h": "1800s",
+   "c": [
+    -40,
+    -5,
+    12
+   ],
+   "a": [
+    [
+     -46,
+     -19,
+     9,
+     3
+    ]
+   ],
+   "p": [
+    [
+     -46,
+     -20,
+     "Brazil",
+     3
+    ]
+   ]
+  },
+  {
+   "k": "ring",
+   "p": 0.35,
+   "lab": "Brazil"
+  },
+  {
+   "k": "map",
+   "h": "Today",
+   "c": [
+    20,
+    8,
+    5.4
+   ],
+   "a": [
+    [
+     -46,
+     -19,
+     9,
+     3
+    ],
+    [
+     107,
+     14,
+     4,
+     1
+    ],
+    [
+     -74,
+     5,
+     4,
+     0
+    ],
+    [
+     38,
+     8,
+     4,
+     2
+    ],
+    [
+     107,
+     -5,
+     5,
+     1
+    ],
+    [
+     76,
+     13,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "coffee",
+   "lab": "600 years"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "begins",
+   "swell"
+  ],
+  [
+   1,
+   "about",
+   "pop"
+  ],
+  [
+   2,
+   "hundreds",
+   "swell"
+  ],
+  [
+   4,
+   "that",
+   "pop"
+  ],
+  [
+   5,
+   "guards",
+   "swell"
+  ],
+  [
+   7,
+   "goes",
+   "swell"
+  ],
+  [
+   8,
+   "there",
+   "swell"
+  ],
+  [
+   10,
+   "coffee",
+   "swell"
+  ],
+  [
+   11,
+   "morning",
+   "pop"
+  ]
+ ]
+}

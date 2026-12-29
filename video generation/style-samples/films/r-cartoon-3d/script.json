@@ -1,0 +1,100 @@
+{
+ "css": [
+  "Baloo 2:wght@800",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 1.0,
+ "gap": 0.4,
+ "tail": 2.4,
+ "target": 55,
+ "art": "cute toon-shaded 3D cartoon render, thick ink outline, rim light, chibi proportions, bright kitchen, glossy, no text, no letters, no watermark",
+ "look": {
+  "font": "Baloo 2",
+  "w": 800,
+  "col": "#fff",
+  "out": "#1e3a6e",
+  "title": "Why your milk boils over",
+  "ts": 120,
+  "trans": "push",
+  "td": 0.4,
+  "cut": 1,
+  "fx": [],
+  "words": [
+   [
+    3,
+    "skin",
+    "a skin on top",
+    "b"
+   ],
+   [
+    5,
+    "bubbles",
+    "steam, trapped",
+    "b"
+   ],
+   [
+    9,
+    "spoon",
+    "a wooden spoon",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "You looked away for three seconds.",
+  "Now there's milk on the stove, the floor, and somehow, the cat.",
+  "Water doesn't do this. So what's wrong with milk?",
+  "Milk has fat and protein. When it heats up, they make a thin skin on top.",
+  "At the bottom, the water in the milk is turning into steam.",
+  "The bubbles race up, and hit the skin. There's no way out.",
+  "More bubbles come. They make foam, and proteins keep the foam strong.",
+  "So the whole roof goes up. And up.",
+  "And over.",
+  "Put a wooden spoon across the pan. It breaks some bubbles, and buys you a moment.",
+  "Or turn the heat down early. Gentle heat, fewer bubbles.",
+  "Or just look at the milk. The milk only does this when you don't."
+ ],
+ "pics": [
+  "a cute cartoon boy looking at his phone next to a stove with a milk pan",
+  "a cartoon kitchen with milk spilled everywhere, an angry white cat",
+  "a cartoon pan of water boiling calmly beside a pan of milk",
+  "close-up of a cartoon pan of milk with a smooth creamy skin on the surface",
+  "cutaway of a cartoon pan with bubbles forming at the hot bottom",
+  "round cute cartoon bubbles with faces pushing up against a white ceiling",
+  "thick white foam rising inside a cartoon pan",
+  "milk foam rising like a dome above a cartoon pan, a scared spoon beside it",
+  "white milk foam pouring over the sides of a cartoon pan onto flames",
+  "a wooden spoon lying across the top of a cartoon milk pan",
+  "a cartoon hand turning a stove knob, small blue flame",
+  "a cartoon boy staring very closely at a pan of milk, a cat staring too"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "milk",
+   "hit"
+  ],
+  [
+   5,
+   "hit",
+   "pop"
+  ],
+  [
+   7,
+   "up",
+   "riser"
+  ],
+  [
+   8,
+   "over",
+   "hit"
+  ],
+  [
+   9,
+   "spoon",
+   "tick"
+  ]
+ ]
+}

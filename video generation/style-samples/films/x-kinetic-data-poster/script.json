@@ -1,42 +1,206 @@
 {
  "css": [
-  "Anton",
-  "Barlow Condensed:wght@600;700"
+  "Archivo Black"
  ],
- "mood": "driving",
- "volume": "quiet",
+ "mood": "focus",
+ "speed": 0.97,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Archivo Black",
+  "w": 400,
+  "up": 1,
+  "bgk": "#211e36",
+  "ink": "#f9f7ef",
+  "ac": [
+   "#ffcf49",
+   "#829bcd",
+   "#ea2643"
+  ],
+  "pan": "#2c2847",
+  "r": 0,
+  "trans": "up",
+  "td": 0.6,
+  "lw": 9,
+  "sp": -2,
+  "on": "#211e36"
+ },
  "lines": [
-  "This is all the water on Earth.",
-  "Ninety-seven percent is salty. You can't drink it.",
-  "Three percent is fresh. But most of that is ice.",
-  "What's left, in rivers, lakes and the ground, is less than one percent.",
-  "That thin line is everyone's water."
+  "This is all of the water on Earth.",
+  "Ninety-seven of these drops are salt. You can't drink them. You can't water a carrot with them.",
+  "Three are left.",
+  "Two of those are ice. They're at the ends of the world, holding the sea down.",
+  "One drop. That's the fresh water. And nearly all of that's under the ground.",
+  "Every river that you've ever heard of, every lake, every cloud, is a crumb of the last drop.",
+  "What do we do with it? Seven parts in ten go on fields.",
+  "One cup of coffee is about a hundred and thirty litres, by the time it's been a plant.",
+  "The good news is that it's never used up. It falls again.",
+  "It just doesn't always fall on you.",
+  "These are round numbers. The drop's real."
+ ],
+ "scenes": [
+  {
+   "k": "crowd",
+   "i": "droplet",
+   "n": 100,
+   "m": 0,
+   "c": 20,
+   "lab": "100 drops"
+  },
+  {
+   "k": "crowd",
+   "i": "droplet",
+   "n": 100,
+   "m": 97,
+   "c": 20,
+   "lab": "97 are salt"
+  },
+  {
+   "k": "num",
+   "b": 3,
+   "lab": "drops",
+   "d": 0.5
+  },
+  {
+   "k": "crowd",
+   "i": "snowflake",
+   "n": 3,
+   "m": 2,
+   "c": 3,
+   "lab": "2 are ice"
+  },
+  {
+   "k": "ring",
+   "d": [
+    [
+     "in the ground",
+     0.98
+    ],
+    [
+     "on top",
+     0.02
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "ice",
+     69
+    ],
+    [
+     "ground",
+     30
+    ],
+    [
+     "lakes, rivers, air",
+     1
+    ]
+   ],
+   "h": "fresh water, in %",
+   "v": "h",
+   "hl": 2
+  },
+  {
+   "k": "ring",
+   "d": [
+    [
+     "farms",
+     0.7
+    ],
+    [
+     "factories",
+     0.2
+    ],
+    [
+     "homes",
+     0.1
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 130,
+   "suf": " L",
+   "lab": "behind one cup"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "waves",
+     "sea"
+    ],
+    [
+     "cloud",
+     "cloud"
+    ],
+    [
+     "cloud-rain",
+     "rain"
+    ],
+    [
+     "mountain",
+     "river"
+    ]
+   ],
+   "loop": 1
+  },
+  {
+   "k": "type",
+   "t": "Not always|on you",
+   "hl": "you"
+  },
+  {
+   "k": "crowd",
+   "i": "droplet",
+   "n": 1,
+   "m": 1,
+   "c": 1
+  }
  ],
  "fx": [
   [
+   0,
+   "water",
+   "tick"
+  ],
+  [
    1,
-   "ninety",
-   "land"
+   "drops",
+   "tick"
   ],
   [
    2,
-   "three",
-   "land"
-  ],
-  [
-   2,
-   "ice",
-   "pop"
-  ],
-  [
-   3,
-   "less",
-   "hit"
+   "left",
+   "coin"
   ],
   [
    4,
-   "thin",
+   "fresh",
    "riser"
+  ],
+  [
+   5,
+   "river",
+   "tick"
+  ],
+  [
+   7,
+   "about",
+   "coin"
+  ],
+  [
+   8,
+   "news",
+   "pop"
+  ],
+  [
+   10,
+   "round",
+   "tick"
   ]
  ]
 }

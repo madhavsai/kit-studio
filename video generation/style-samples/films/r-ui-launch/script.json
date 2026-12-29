@@ -1,0 +1,204 @@
+{
+ "css": [
+  "Geist:wght@700"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Geist",
+  "bg": "grad",
+  "bgc": [
+   "#fff3c9",
+   "#ffd0c2"
+  ],
+  "bgk": "#ffe3c6",
+  "ink": "#2b1b17",
+  "ac": [
+   "#ff5533",
+   "#0f9d7a",
+   "#ffb400"
+  ],
+  "pan": "#fff",
+  "pshadow": "rgba(120,40,10,.25)",
+  "r": 26,
+  "trans": "zoom",
+  "td": 0.45,
+  "lw": 7
+ },
+ "lines": [
+  "One button. We'll build the rest while you watch.",
+  "Press it, and it looks in your fridge. You told it on Sunday.",
+  "It doesn't show you a hundred recipes. It shows one.",
+  "Egg fried rice. Eleven minutes. You've got everything.",
+  "Tap. Now it's in big letters, one step at a time, because your hands are wet.",
+  "You don't want rice? Press the other thing.",
+  "It asks why. Too long, too boring, or had it yesterday.",
+  "And next time, it knows.",
+  "At the end of the month, it tells you one number.",
+  "There's no star rating. There's no photo of somebody else's rice.",
+  "It's an idea, not an app. But the carrot's real. Go and look."
+ ],
+ "scenes": [
+  {
+   "k": "button",
+   "t": "Hungry",
+   "w": 900
+  },
+  {
+   "k": "ui",
+   "dev": "phone",
+   "t": "Your fridge",
+   "d": [
+    [
+     "egg",
+     "3 eggs"
+    ],
+    [
+     "carrot",
+     "1 sad carrot"
+    ],
+    [
+     "milk",
+     "Milk, maybe"
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 1,
+   "lab": "recipe"
+  },
+  {
+   "k": "ui",
+   "dev": "phone",
+   "t": "Egg fried rice",
+   "d": [
+    [
+     "clock",
+     "11 minutes"
+    ],
+    [
+     "check",
+     "You have it all"
+    ],
+    [
+     "carrot",
+     "Use the carrot"
+    ]
+   ],
+   "btn": "Cook"
+  },
+  {
+   "k": "ui",
+   "dev": "phone",
+   "t": "Step 1",
+   "d": [
+    [
+     "flame",
+     "Pan. Hot."
+    ]
+   ],
+   "btn": "Next"
+  },
+  {
+   "k": "button",
+   "t": "No",
+   "w": 700,
+   "c": 1
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "clock",
+     "too long"
+    ],
+    [
+     "meh",
+     "too boring"
+    ],
+    [
+     "repeat",
+     "had it yesterday"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "brain",
+   "lab": "it knows"
+  },
+  {
+   "k": "num",
+   "b": 2.4,
+   "dec": 1,
+   "suf": " kg",
+   "lab": "of food you didn't throw away (example)"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "star",
+     "stars",
+     0
+    ],
+    [
+     "camera",
+     "their rice",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "carrot",
+   "lab": "save me"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "build",
+   "click"
+  ],
+  [
+   1,
+   "looks",
+   "click"
+  ],
+  [
+   2,
+   "hundred",
+   "coin"
+  ],
+  [
+   4,
+   "step",
+   "click"
+  ],
+  [
+   5,
+   "rice",
+   "click"
+  ],
+  [
+   7,
+   "time",
+   "pop"
+  ],
+  [
+   8,
+   "tells",
+   "coin"
+  ],
+  [
+   10,
+   "real",
+   "pop"
+  ]
+ ]
+}

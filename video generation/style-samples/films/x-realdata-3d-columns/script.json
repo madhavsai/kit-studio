@@ -1,0 +1,330 @@
+{
+ "css": [
+  "Russo One"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Russo One",
+  "w": 400,
+  "bg": "floor",
+  "bgc": [
+   "#31557a",
+   "#0a1420"
+  ],
+  "bgk": "#0a1420",
+  "ink": "#fff",
+  "ac": [
+   "#ffb02e",
+   "#4dc3ff",
+   "#ff5f6d",
+   "#7be495",
+   "#c792ff"
+  ],
+  "d3": 1,
+  "trans": "push",
+  "td": 0.6,
+  "fin": [
+   "vig"
+  ],
+  "pan": "rgba(255,255,255,.12)"
+ },
+ "lines": [
+  "How tall is tall? Start with a person.",
+  "A giraffe looks down on you. It's about five and a half metres.",
+  "Put them beside a house.",
+  "Now a blue whale, standing on its tail. Thirty metres.",
+  "The Taj Mahal makes the whale look small.",
+  "The Great Pyramid's twice that. And it's the oldest thing here.",
+  "Then the Statue of Unity. The tallest statue in the world.",
+  "The Eiffel Tower. Three hundred and thirty.",
+  "And now we need more room. The Burj Khalifa.",
+  "Everything so far fits inside it. Can you still see the giraffe?",
+  "One more. Everest, from sea level.",
+  "The tallest thing that we've ever built doesn't reach its ankle."
+ ],
+ "scenes": [
+  {
+   "k": "size",
+   "d": [
+    [
+     "you",
+     1.7,
+     "person-standing",
+     0.6
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "you",
+     1.7,
+     null
+    ],
+    [
+     "giraffe",
+     5.5,
+     null
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "giraffe",
+     5.5,
+     null
+    ],
+    [
+     "house",
+     9,
+     "house"
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "giraffe",
+     5.5,
+     null
+    ],
+    [
+     "house",
+     9,
+     null
+    ],
+    [
+     "blue whale",
+     30,
+     null
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "whale",
+     30,
+     null
+    ],
+    [
+     "Taj Mahal",
+     73,
+     "landmark"
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "whale",
+     30,
+     null
+    ],
+    [
+     "Taj Mahal",
+     73,
+     null
+    ],
+    [
+     "Pyramid",
+     139,
+     "triangle"
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Taj Mahal",
+     73,
+     null
+    ],
+    [
+     "Pyramid",
+     139,
+     null
+    ],
+    [
+     "Unity",
+     182,
+     null
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Pyramid",
+     139,
+     null
+    ],
+    [
+     "Unity",
+     182,
+     null
+    ],
+    [
+     "Eiffel",
+     330,
+     null
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Pyramid",
+     139,
+     null
+    ],
+    [
+     "Unity",
+     182,
+     null
+    ],
+    [
+     "Eiffel",
+     330,
+     null
+    ],
+    [
+     "Burj Khalifa",
+     828,
+     null
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "giraffe",
+     5.5,
+     null
+    ],
+    [
+     "whale",
+     30,
+     null
+    ],
+    [
+     "Taj Mahal",
+     73,
+     null
+    ],
+    [
+     "Eiffel",
+     330,
+     null
+    ],
+    [
+     "Burj",
+     828,
+     null
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "giraffe",
+     5.5,
+     null
+    ],
+    [
+     "Eiffel",
+     330,
+     null
+    ],
+    [
+     "Burj",
+     828,
+     null
+    ],
+    [
+     "Everest",
+     8849,
+     "mountain"
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "type",
+   "t": "Its|ankle",
+   "hl": "ankle"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "tall",
+   "land.light"
+  ],
+  [
+   1,
+   "looks",
+   "land.light"
+  ],
+  [
+   2,
+   "beside",
+   "land.light"
+  ],
+  [
+   4,
+   "makes",
+   "land.light"
+  ],
+  [
+   5,
+   "twice",
+   "land.light"
+  ],
+  [
+   7,
+   "tower",
+   "land.light"
+  ],
+  [
+   8,
+   "more",
+   "land.light"
+  ],
+  [
+   10,
+   "everest",
+   "land.light"
+  ],
+  [
+   11,
+   "thing",
+   "hit"
+  ]
+ ]
+}

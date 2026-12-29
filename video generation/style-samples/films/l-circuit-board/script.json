@@ -1,0 +1,205 @@
+{
+ "css": [
+  "Chakra Petch:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Chakra Petch",
+  "bg": "circuit",
+  "bgk": "#0b3d2a",
+  "gl": "rgba(210,255,190,.16)",
+  "ink": "#eafff0",
+  "ac": [
+   "#ffd24a",
+   "#ff7a59",
+   "#8cf5b0"
+  ],
+  "on": "#0b3d2a",
+  "sty": "glow",
+  "glow": 14,
+  "pan": "#08291d",
+  "ps": "#d9b45a",
+  "r": 8,
+  "trans": "fade",
+  "td": 0.5,
+  "lw": 6
+ },
+ "lines": [
+  "Press the doorbell. What happens, before the ding?",
+  "Under the button, there are two pieces of metal. They've been nearly touching, for years.",
+  "Your finger closes the gap. Now there's a road.",
+  "Nothing was travelling before. It isn't like water in a tap.",
+  "The push moves down the wire, at more than half of the speed of light.",
+  "But each electron walks. Slower than a snail.",
+  "They were already in the wire, all of them, waiting. So the ones at the end move at once.",
+  "The current reaches a coil, and the coil becomes a magnet.",
+  "It pulls a small hammer. Ding.",
+  "You let go. The road's gone. The hammer falls back. Dong.",
+  "That's it. Two notes. One road, open and shut.",
+  "And inside, somebody says, are you expecting anyone?"
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "bell",
+   "lab": "press"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "minus",
+    "metal"
+   ],
+   "b": [
+    "minus",
+    "metal"
+   ],
+   "lab": "gap"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "battery-full",
+     "battery"
+    ],
+    [
+     "pointer",
+     "your finger"
+    ],
+    [
+     "cable",
+     "a road"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "route-off",
+   "lab": "no road, no current"
+  },
+  {
+   "k": "num",
+   "b": 200000,
+   "suf": " km/s",
+   "lab": "the push, roughly"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "zap",
+    "the push",
+    "fast"
+   ],
+   "b": [
+    "snail",
+    "the electrons",
+    "slow"
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "circle-dot",
+   "n": 48,
+   "m": 48,
+   "c": 16,
+   "lab": "already there"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "zap",
+     "current"
+    ],
+    [
+     "magnet",
+     "coil"
+    ],
+    [
+     "hammer",
+     "tiny hammer"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Ding",
+   "hl": "ding",
+   "size": 460
+  },
+  {
+   "k": "type",
+   "t": "Dong",
+   "hl": "dong",
+   "size": 460
+  },
+  {
+   "k": "wave",
+   "w": [
+    [
+     1,
+     9,
+     2
+    ]
+   ],
+   "lab": "ding, dong"
+  },
+  {
+   "k": "icon",
+   "i": "door-open",
+   "lab": "no"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "doorbell",
+   "pop"
+  ],
+  [
+   1,
+   "button",
+   "hit"
+  ],
+  [
+   2,
+   "finger",
+   "pop"
+  ],
+  [
+   4,
+   "moves",
+   "coin"
+  ],
+  [
+   5,
+   "electron",
+   "hit"
+  ],
+  [
+   7,
+   "reaches",
+   "pop"
+  ],
+  [
+   8,
+   "small",
+   "hit"
+  ],
+  [
+   10,
+   "road",
+   "swell"
+  ],
+  [
+   11,
+   "somebody",
+   "pop"
+  ]
+ ]
+}

@@ -1,0 +1,286 @@
+{
+ "css": [
+  "Be Vietnam Pro:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Be Vietnam Pro",
+  "w": 800,
+  "bg": "sky",
+  "bgc": [
+   "#cfe6ff",
+   "#f4f9ff"
+  ],
+  "bgk": "#cfe6ff",
+  "ink": "#14233a",
+  "ac": [
+   "#1d8bf0",
+   "#f0457a",
+   "#22b573"
+  ],
+  "pan": "#fff",
+  "ps": "#d3e0ee",
+  "r": 30,
+  "trans": "push",
+  "td": 0.45,
+  "on": "#fff",
+  "lw": 7,
+  "pshadow": "rgba(20,60,120,.12)"
+ },
+ "lines": [
+  "At eight in the morning, a man in Pune posts a photo of his bus ticket.",
+  "He's got forty-one followers. Most of them are cousins.",
+  "One cousin shares it.",
+  "She's got two thousand. Twelve of them share it.",
+  "Each time, it splits. One, twelve, ninety, six hundred.",
+  "By lunch, a newspaper's calling him. He's at work. He doesn't answer.",
+  "People add their own. My seat. My tea stall. My lift man.",
+  "That's the part that nobody can plan. It gave people somewhere to put something.",
+  "By night, four million people have seen a bus ticket.",
+  "Then it's over. By Thursday, it's a cat.",
+  "On Friday, he gets on the bus. The seat's empty.",
+  "Everybody's standing next to it."
+ ],
+ "scenes": [
+  {
+   "k": "chat",
+   "d": [
+    [
+     "it",
+     "Same seat for 9 years. Today someone kept it for me."
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "user-round",
+   "n": 41,
+   "m": 41,
+   "c": 14,
+   "lab": "cousins"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "user-round",
+     "him"
+    ],
+    [
+     "send",
+     "a cousin"
+    ],
+    [
+     "users",
+     "her friends"
+    ]
+   ]
+  },
+  {
+   "k": "net",
+   "i": "send",
+   "o": [
+    [
+     "user-round",
+     ""
+    ],
+    [
+     "user-round",
+     ""
+    ],
+    [
+     "user-round",
+     ""
+    ],
+    [
+     "user-round",
+     ""
+    ],
+    [
+     "user-round",
+     ""
+    ],
+    [
+     "user-round",
+     ""
+    ],
+    [
+     "user-round",
+     ""
+    ],
+    [
+     "user-round",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "Shares",
+   "d": [
+    [
+     "1st",
+     1
+    ],
+    [
+     "2nd",
+     12
+    ],
+    [
+     "3rd",
+     90
+    ],
+    [
+     "4th",
+     600
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "phone-missed",
+   "lab": "14 missed calls"
+  },
+  {
+   "k": "chat",
+   "d": [
+    [
+     "it",
+     "My tea stall!"
+    ],
+    [
+     "it",
+     "My lift man!"
+    ],
+    [
+     "me",
+     "My seat 14."
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Somewhere|to put it",
+   "hl": "somewhere"
+  },
+  {
+   "k": "num",
+   "b": 4000000,
+   "lab": "people, one ticket"
+  },
+  {
+   "k": "icon",
+   "i": "cat",
+   "lab": "Thursday"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "stand"
+    ]
+   ],
+   "x": [
+    [
+     "bus",
+     0.2,
+     0.62,
+     330
+    ],
+    [
+     "armchair",
+     0.75,
+     0.66,
+     230
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "z": 0.9,
+   "p": [
+    [
+     0.2,
+     "stand"
+    ],
+    [
+     0.3,
+     "wave"
+    ],
+    [
+     0.62,
+     "wave",
+     "Yours."
+    ],
+    [
+     0.72,
+     "stand"
+    ],
+    [
+     0.8,
+     "stand"
+    ]
+   ],
+   "x": [
+    [
+     "armchair",
+     0.46,
+     0.7,
+     220
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "morning",
+   "pop"
+  ],
+  [
+   1,
+   "most",
+   "tick"
+  ],
+  [
+   2,
+   "shares",
+   "pop"
+  ],
+  [
+   4,
+   "time",
+   "tick"
+  ],
+  [
+   5,
+   "calling",
+   "pop"
+  ],
+  [
+   7,
+   "that",
+   "hit"
+  ],
+  [
+   8,
+   "four",
+   "coin"
+  ],
+  [
+   10,
+   "gets",
+   "pop"
+  ],
+  [
+   11,
+   "next",
+   "pop"
+  ]
+ ]
+}

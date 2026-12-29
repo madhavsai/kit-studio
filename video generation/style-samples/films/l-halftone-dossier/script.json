@@ -1,0 +1,123 @@
+{
+ "css": [
+  "Special Elite",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 1.02,
+ "gap": 0.45,
+ "tail": 2.4,
+ "target": 55,
+ "art": "funny police case file, black and white halftone dot photographs on a manila folder, paper clips, red pencil circles, grainy photocopy, no text, no letters, no watermark",
+ "look": {
+  "font": "Special Elite",
+  "w": 400,
+  "col": "#fff",
+  "box": "#8c1d18",
+  "size": 78,
+  "title": "CASE 0412: THE CAKE",
+  "ts": 108,
+  "trans": "push",
+  "td": 0.35,
+  "cut": 1,
+  "fps": 12,
+  "fx": [
+   "dots",
+   "grain"
+  ],
+  "gr": 0.1,
+  "words": [
+   [
+    2,
+    "dog",
+    "SUSPECT 1: THE DOG",
+    "b"
+   ],
+   [
+    4,
+    "father",
+    "SUSPECT 2: FATHER",
+    "b"
+   ],
+   [
+    6,
+    "sister",
+    "SUSPECT 3: MY SISTER",
+    "b"
+   ],
+   [
+    8,
+    "evidence",
+    "EVIDENCE A: CREAM",
+    "b"
+   ],
+   [
+    11,
+    "grandmother",
+    "CASE CLOSED",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "At nine in the evening, there was a birthday cake in the fridge.",
+  "At seven in the morning, there was a plate.",
+  "Suspect one. The dog. He has a history.",
+  "But the fridge was closed again afterwards. The dog has never closed anything.",
+  "Suspect two. Father. He says that he was, quote, just checking.",
+  "Checking what? He asked for a lawyer. He is a lawyer.",
+  "Suspect three. My sister. She's on a diet. She told us eleven times.",
+  "A spoon was found in her room. She said it was for medicine.",
+  "Then, new evidence. Cream. On a moustache.",
+  "Father broke. He'd had one slice, he said. When he got there, it was half gone.",
+  "So who had the other half?",
+  "In the corner, very quietly, Grandmother asked if there was any more."
+ ],
+ "pics": [
+  "halftone photo of a birthday cake with candles, clipped to a folder",
+  "halftone photo of an empty plate with crumbs, red pencil circle",
+  "halftone mugshot photo of a guilty brown dog",
+  "halftone photo of a closed fridge door, red pencil arrow",
+  "halftone mugshot photo of a nervous Indian father with a moustache",
+  "halftone photo of a nervous Indian father at a table under a lamp",
+  "halftone mugshot photo of a young Indian woman looking innocent",
+  "halftone photo of a single spoon in a plastic evidence bag",
+  "halftone close-up photo of a moustache with white cream on it, red circle",
+  "halftone photo of a crying Indian father with his head in his hands",
+  "halftone photo of an old armchair in the dark with a shape in it",
+  "halftone photo of a smiling Indian grandmother with cream on her chin"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "plate",
+   "hit"
+  ],
+  [
+   2,
+   "suspect",
+   "stamp"
+  ],
+  [
+   4,
+   "suspect",
+   "stamp"
+  ],
+  [
+   6,
+   "suspect",
+   "stamp"
+  ],
+  [
+   8,
+   "cream",
+   "hit"
+  ],
+  [
+   11,
+   "grandmother",
+   "title"
+  ]
+ ]
+}

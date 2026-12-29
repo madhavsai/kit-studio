@@ -1,0 +1,232 @@
+{
+ "css": [
+  "Karla:wght@800"
+ ],
+ "mood": "warm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Karla",
+  "w": 800,
+  "bg": "half",
+  "bgc": [
+   "#d9d4cc",
+   "#e6f3ee"
+  ],
+  "bgk": "#d9d4cc",
+  "ink": "#26302c",
+  "ac": [
+   "#b0522d",
+   "#1c9a75",
+   "#f2b632"
+  ],
+  "trans": "bars",
+  "blk": "#f2b632",
+  "td": 0.9,
+  "pan": "#fff",
+  "r": 16,
+  "lw": 8,
+  "vsc": "#26302c"
+ },
+ "lines": [
+  "On the left, a form. On the right, the same form.",
+  "Before, there were twenty-three boxes.",
+  "One was, father's middle name. For a library card.",
+  "People started it, and went to make tea, and never came back.",
+  "So we asked one question, about every box. What happens if this is empty?",
+  "For fifteen of them, nothing.",
+  "Three more, we could work out for ourselves.",
+  "That leaves five.",
+  "We put the easy one first. Your name. You know that one.",
+  "Now, look. In this example, eight in ten finish.",
+  "Nothing was added. That's what good design looks like. Less.",
+  "And his middle name was Prakash. Nobody ever used it."
+ ],
+ "scenes": [
+  {
+   "k": "vs",
+   "a": [
+    "file-x",
+    "before"
+   ],
+   "b": [
+    "file-check",
+    "after"
+   ],
+   "lab": "|"
+  },
+  {
+   "k": "crowd",
+   "i": "square",
+   "n": 23,
+   "m": 0,
+   "c": 8
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "shrug",
+     "Why?"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "h": "People still filling it in",
+   "d": [
+    100,
+    81,
+    60,
+    42,
+    30,
+    21
+   ],
+   "suf": "%",
+   "x": [
+    "box 1",
+    "box 12",
+    "box 23"
+   ]
+  },
+  {
+   "k": "type",
+   "t": "What if it's|empty?",
+   "hl": "empty"
+  },
+  {
+   "k": "crowd",
+   "i": "square-x",
+   "n": 23,
+   "m": 15,
+   "c": 8,
+   "lab": "nothing happens"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "map-pin",
+     "city, from the pin code"
+    ],
+    [
+     "calendar",
+     "today's date"
+    ],
+    [
+     "globe",
+     "country"
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "a": 23,
+   "b": 5,
+   "lab": "boxes"
+  },
+  {
+   "k": "ui",
+   "t": "Library card",
+   "d": [
+    [
+     "user-round",
+     "Your name"
+    ],
+    [
+     "phone",
+     "Phone"
+    ],
+    [
+     "map-pin",
+     "Pin code"
+    ]
+   ],
+   "btn": "Next"
+  },
+  {
+   "k": "bars",
+   "h": "Finished it (example)",
+   "d": [
+    [
+     "before",
+     21
+    ],
+    [
+     "after",
+     80
+    ]
+   ],
+   "suf": "%"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "layers",
+    "before",
+    "23"
+   ],
+   "b": [
+    "feather",
+    "after",
+    "5"
+   ],
+   "lab": "→"
+  },
+  {
+   "k": "type",
+   "t": "Prakash",
+   "hl": "prakash"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "form",
+   "hit"
+  ],
+  [
+   1,
+   "there",
+   "tick"
+  ],
+  [
+   2,
+   "name",
+   "pop"
+  ],
+  [
+   4,
+   "question",
+   "hit"
+  ],
+  [
+   5,
+   "them",
+   "tick"
+  ],
+  [
+   7,
+   "leaves",
+   "coin"
+  ],
+  [
+   8,
+   "first",
+   "click"
+  ],
+  [
+   10,
+   "added",
+   "hit"
+  ],
+  [
+   11,
+   "name",
+   "hit"
+  ]
+ ]
+}

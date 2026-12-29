@@ -1,0 +1,235 @@
+{
+ "css": [
+  "Schibsted Grotesk:wght@900"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Schibsted Grotesk",
+  "w": 900,
+  "bgk": "#0057b8",
+  "ink": "#fff",
+  "ac": [
+   "#ffffff",
+   "#ffd100",
+   "#ffffff"
+  ],
+  "fill": "rgba(255,255,255,.95)",
+  "ico": "#fff",
+  "pan": "#0a3f86",
+  "ps": "#fff",
+  "r": 24,
+  "skin": "#fff",
+  "trans": "push",
+  "td": 0.4,
+  "lw": 20,
+  "hr": 50,
+  "dim": "rgba(255,255,255,.35)",
+  "on": "#0057b8",
+  "vsc": "#0057b8"
+ },
+ "lines": [
+  "You've met me. I'm on the door of every toilet in the world.",
+  "I've got no face, and no name. And you trust me completely.",
+  "I work at airports. Go this way.",
+  "I run for exits. All day. I've never got out.",
+  "I slip on every wet floor. For you. So that you don't.",
+  "I was at the Olympics, in Tokyo, in nineteen sixty-four.",
+  "Visitors couldn't read Japanese. So somebody drew the sports.",
+  "They drew the toilets too. That was the bit that stayed.",
+  "They didn't ask for money. They gave me to everybody.",
+  "I've changed a little. Now I lean forward in my wheelchair, because I'm going somewhere.",
+  "I don't speak one word. In any language. That's my job.",
+  "Anyway. It's the second door on the left."
+ ],
+ "scenes": [
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "stand"
+    ]
+   ],
+   "z": 1.5
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.32,
+     "stand"
+    ],
+    [
+     0.5,
+     "wave"
+    ],
+    [
+     0.68,
+     "stand"
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.36,
+     "point"
+    ]
+   ],
+   "x": [
+    [
+     "plane-takeoff",
+     0.66,
+     0.55,
+     300
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "run"
+    ]
+   ],
+   "x": [
+    [
+     "door-open",
+     0.75,
+     0.6,
+     330
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "lie"
+    ]
+   ],
+   "x": [
+    [
+     "droplets",
+     0.3,
+     0.72,
+     200
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "dumbbell",
+     "lifting"
+    ],
+    [
+     "bike",
+     "cycling"
+    ],
+    [
+     "waves-ladder",
+     "swimming"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "languages",
+   "lab": "ninety-three countries"
+  },
+  {
+   "k": "icon",
+   "i": "toilet",
+   "lab": "the hit"
+  },
+  {
+   "k": "type",
+   "t": "For everybody",
+   "hl": "everybody"
+  },
+  {
+   "k": "icon",
+   "i": "accessibility",
+   "lab": "going somewhere"
+  },
+  {
+   "k": "type",
+   "t": "…",
+   "hl": "…",
+   "size": 460
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "point"
+    ]
+   ],
+   "x": [
+    [
+     "toilet",
+     0.64,
+     0.58,
+     260
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "every",
+   "pop"
+  ],
+  [
+   1,
+   "name",
+   "pop"
+  ],
+  [
+   2,
+   "airports",
+   "pop"
+  ],
+  [
+   4,
+   "every",
+   "pop"
+  ],
+  [
+   5,
+   "tokyo",
+   "pop"
+  ],
+  [
+   7,
+   "drew",
+   "pop"
+  ],
+  [
+   8,
+   "money",
+   "hit"
+  ],
+  [
+   10,
+   "word",
+   "hit"
+  ],
+  [
+   11,
+   "second",
+   "pop"
+  ]
+ ]
+}

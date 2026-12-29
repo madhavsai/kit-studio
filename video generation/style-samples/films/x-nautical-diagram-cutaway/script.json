@@ -1,0 +1,412 @@
+{
+ "css": [
+  "Overpass:wght@800"
+ ],
+ "mood": "calm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Overpass",
+  "w": 800,
+  "bg": "grad",
+  "bgc": [
+   "#cfeaf5",
+   "#8cc8e0",
+   "#2f7fa8"
+  ],
+  "bgk": "#8cc8e0",
+  "ink": "#0c2c44",
+  "ac": [
+   "#e2492f",
+   "#0f4c81",
+   "#f6c445"
+  ],
+  "pan": "rgba(255,255,255,.75)",
+  "r": 18,
+  "trans": "up",
+  "td": 0.6,
+  "wall": "#0c2c44",
+  "lw": 9
+ },
+ "lines": [
+  "This ship weighs as much as four hundred thousand cars. Why's it up here?",
+  "A lump of steel sinks. It's about eight times heavier than water.",
+  "But a ship isn't a lump of steel. It's a bowl, full of air.",
+  "Put it down, and it pushes water out of the way.",
+  "The water pushes back. Always with the weight of what you've moved.",
+  "So the ship sinks down, a little more, and a little more, until the two are equal.",
+  "Then it stops. That's all floating is.",
+  "Load it, and it sits lower. That's why there's a line painted on the side.",
+  "In warm water, it sits a bit lower. Warm water's lighter.",
+  "In a river, lower still. No salt.",
+  "So a ship that's loaded perfectly in one port can be too deep in another.",
+  "Somebody checks that with a pencil, before you get your bananas."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "ship",
+   "lab": "a big one"
+  },
+  {
+   "k": "bars",
+   "h": "Weight of one litre",
+   "d": [
+    [
+     "water",
+     1
+    ],
+    [
+     "steel",
+     7.8
+    ]
+   ],
+   "suf": " kg",
+   "dec": 1,
+   "hl": 1
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.25,
+      0.4
+     ],
+     [
+      0.32,
+      0.7
+     ],
+     [
+      0.68,
+      0.7
+     ],
+     [
+      0.75,
+      0.4
+     ]
+    ],
+    [
+     [
+      0.05,
+      0.5
+     ],
+     [
+      0.27,
+      0.5
+     ]
+    ],
+    [
+     [
+      0.73,
+      0.5
+     ],
+     [
+      0.95,
+      0.5
+     ]
+    ]
+   ],
+   "t": [
+    [
+     0.5,
+     0.56,
+     "air"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.25,
+      0.4
+     ],
+     [
+      0.32,
+      0.7
+     ],
+     [
+      0.68,
+      0.7
+     ],
+     [
+      0.75,
+      0.4
+     ]
+    ],
+    [
+     [
+      0.05,
+      0.5
+     ],
+     [
+      0.27,
+      0.5
+     ]
+    ],
+    [
+     [
+      0.73,
+      0.5
+     ],
+     [
+      0.95,
+      0.5
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.3,
+     0.64,
+     0.14,
+     0.72,
+     0,
+     1
+    ],
+    [
+     0.7,
+     0.64,
+     0.86,
+     0.72,
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.25,
+      0.4
+     ],
+     [
+      0.32,
+      0.7
+     ],
+     [
+      0.68,
+      0.7
+     ],
+     [
+      0.75,
+      0.4
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.4,
+     0.92,
+     0.4,
+     0.74,
+     0,
+     1
+    ],
+    [
+     0.5,
+     0.92,
+     0.5,
+     0.74,
+     0,
+     1
+    ],
+    [
+     0.6,
+     0.92,
+     0.6,
+     0.74,
+     0,
+     1
+    ],
+    [
+     0.5,
+     0.24,
+     0.5,
+     0.5,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "arrow-down",
+    "ship's weight"
+   ],
+   "b": [
+    "arrow-up",
+    "water moved"
+   ],
+   "lab": "="
+  },
+  {
+   "k": "type",
+   "t": "weight =|water moved",
+   "hl": "water"
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.2,
+      0.25
+     ],
+     [
+      0.3,
+      0.8
+     ],
+     [
+      0.7,
+      0.8
+     ],
+     [
+      0.8,
+      0.25
+     ],
+     [
+      0.2,
+      0.25
+     ]
+    ],
+    [
+     [
+      0.42,
+      0.52
+     ],
+     [
+      0.58,
+      0.52
+     ]
+    ],
+    [
+     [
+      0.02,
+      0.52
+     ],
+     [
+      0.25,
+      0.52
+     ]
+    ],
+    [
+     [
+      0.75,
+      0.52
+     ],
+     [
+      0.98,
+      0.52
+     ]
+    ]
+   ],
+   "t": [
+    [
+     0.5,
+     0.47,
+     "full, and no more"
+    ]
+   ]
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "cold sea",
+     10,
+     "box",
+     0.6
+    ],
+    [
+     "warm sea",
+     10.4,
+     "box",
+     0.6
+    ]
+   ],
+   "suf": " m deep"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "waves",
+     "salt sea: higher"
+    ],
+    [
+     "droplet",
+     "fresh river: lower"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "anchor",
+   "lab": "too deep"
+  },
+  {
+   "k": "icon",
+   "i": "banana",
+   "lab": "you're welcome"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "ship",
+   "pop"
+  ],
+  [
+   1,
+   "steel",
+   "tick"
+  ],
+  [
+   2,
+   "lump",
+   "whoosh.short"
+  ],
+  [
+   4,
+   "pushes",
+   "whoosh.short"
+  ],
+  [
+   5,
+   "sinks",
+   "hit"
+  ],
+  [
+   7,
+   "sits",
+   "whoosh.short"
+  ],
+  [
+   8,
+   "water",
+   "land.light"
+  ],
+  [
+   10,
+   "loaded",
+   "pop"
+  ],
+  [
+   11,
+   "checks",
+   "pop"
+  ]
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "css": [
+  "Jost:wght@500",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "realistic space photograph, Saturn and its rings, a small golden spacecraft with a white dish antenna, deep black space, cinematic light, no text, no letters, no watermark",
+ "look": {
+  "font": "Jost",
+  "w": 500,
+  "col": "#f3e9d2",
+  "size": 70,
+  "sp": 2,
+  "title": "THE SPACECRAFT THAT DIVED INTO SATURN",
+  "ts": 74,
+  "trans": "fade",
+  "td": 1.2,
+  "fx": [
+   "dust"
+  ],
+  "words": [
+   [
+    0,
+    "1997",
+    "1997",
+    "b"
+   ],
+   [
+    1,
+    "2004",
+    "2004",
+    "b"
+   ],
+   [
+    7,
+    "twenty",
+    "22 dives",
+    "b"
+   ],
+   [
+    9,
+    "september",
+    "15 September 2017",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "In 1997, a spacecraft called Cassini left the Earth.",
+  "It took seven years to reach Saturn. It arrived in 2004.",
+  "It was supposed to stay for four years. It stayed for thirteen.",
+  "It dropped a small lander on Titan, a moon with lakes of liquid gas.",
+  "It flew through water that sprays out of a little white moon, Enceladus.",
+  "Under that ice, there's an ocean. Maybe something could live there.",
+  "But the fuel was nearly gone. And a dead spacecraft can fall anywhere.",
+  "So they gave it one last job. Twenty-two dives, between the rings and the planet.",
+  "No one had ever been in there.",
+  "On the fifteenth of September, 2017, it turned towards the clouds.",
+  "It kept its antenna pointed at home for as long as it could.",
+  "It burned up, so that it could never harm the little white moon."
+ ],
+ "pics": [
+  "a rocket launch at night with bright flame",
+  "a tiny spacecraft approaching the planet Saturn with rings",
+  "Saturn with its rings lit by the Sun from behind",
+  "an orange foggy moon surface with a dark lake and small rounded stones",
+  "a small white icy moon with jets of water spraying into space",
+  "cutaway of an icy moon with a dark blue ocean under the ice",
+  "a golden spacecraft floating silently in shadow above Saturn's rings",
+  "a small spacecraft flying through the gap between Saturn and its rings",
+  "Saturn's rings seen from very close, thousands of thin lines",
+  "a spacecraft descending toward golden clouds of Saturn",
+  "a spacecraft glowing with heat in the upper clouds of Saturn",
+  "a tiny bright streak of light above the huge golden planet Saturn"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "left",
+   "whoosh.long"
+  ],
+  [
+   7,
+   "dives",
+   "riser"
+  ],
+  [
+   9,
+   "turned",
+   "drop"
+  ],
+  [
+   11,
+   "burned",
+   "swell"
+  ]
+ ]
+}

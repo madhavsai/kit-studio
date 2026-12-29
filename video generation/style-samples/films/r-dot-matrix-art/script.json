@@ -1,0 +1,153 @@
+{
+ "css": [
+  "Workbench"
+ ],
+ "mood": "calm",
+ "speed": 0.92,
+ "gap": 0.8,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Workbench",
+  "w": 400,
+  "bgk": "#000",
+  "ink": "#fff",
+  "ac": [
+   "#ffb347",
+   "#6ec6ff",
+   "#ff6b6b"
+  ],
+  "fin": [
+   [
+    "led",
+    150
+   ]
+  ],
+  "lw": 26,
+  "ilw": 2.4,
+  "trans": "fade",
+  "td": 0.9,
+  "sub": 1,
+  "subc": "#e9e4d8",
+  "subs": 44,
+  "tint": "rgba(0,0,0,0)",
+  "box": {
+   "y1": 860
+  }
+ },
+ "lines": [
+  "From here, it's only lights.",
+  "Take three steps back. It's a field, with the wind in it.",
+  "Someone stood there, with sixty tubes of paint, and lost his hat.",
+  "He painted the same pond, again and again.",
+  "It was never the same pond. The light had moved.",
+  "His eyes got worse. The pond got redder.",
+  "People said that it wasn't finished. They stood too close.",
+  "A painting's a way of telling your eye, you do the rest.",
+  "So are these. Twelve thousand lights, and not one of them knows about boats.",
+  "Come close again, and it's gone.",
+  "Go back. There it is."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "p": 8
+  },
+  {
+   "k": "num",
+   "b": 12600,
+   "lab": "lights"
+  },
+  {
+   "k": "pic",
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "p": 10
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "here",
+   "swell"
+  ],
+  [
+   1,
+   "three",
+   "swell"
+  ],
+  [
+   2,
+   "stood",
+   "swell"
+  ],
+  [
+   4,
+   "same",
+   "swell"
+  ],
+  [
+   5,
+   "worse",
+   "swell"
+  ],
+  [
+   7,
+   "your",
+   "swell"
+  ],
+  [
+   8,
+   "twelve",
+   "coin"
+  ],
+  [
+   10,
+   "there",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "abstract swirl of bright orange and blue brush strokes, thick paint",
+  "impressionist oil painting of a golden wheat field under a swirling blue sky, bold colours, original composition",
+  "impressionist oil painting of a painter with an easel in a windy yellow field, hat flying, bold colours",
+  "impressionist oil painting of a pond with pink water lilies and green reflections, bold colours",
+  "impressionist oil painting of the same lily pond at orange sunset, bold colours",
+  "impressionist oil painting of a pond, blurred, deep red and brown colours, thick paint",
+  "impressionist painting of people in long coats standing very near a large painting in a gallery",
+  "impressionist oil painting of a sailing boat at sunrise with orange sun reflection, bold colours",
+  "macro of thick blue and orange oil paint strokes, abstract",
+  "impressionist oil painting of a red poppy field with a woman holding a white parasol, bold colours"
+ ],
+ "art": "impressionist oil painting, bright saturated colours, strong contrast, no text, no letters, no watermark"
+}

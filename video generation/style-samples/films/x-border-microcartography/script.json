@@ -1,0 +1,294 @@
+{
+ "css": [
+  "Libre Franklin:wght@800"
+ ],
+ "mood": "warm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Libre Franklin",
+  "w": 800,
+  "bgk": "#e7ece4",
+  "ink": "#1c2b22",
+  "ac": [
+   "#d9412f",
+   "#2f7fd9",
+   "#f0b429"
+  ],
+  "tag": "#fff",
+  "tagc": "#1c2b22",
+  "r": 30,
+  "trans": "zoom",
+  "td": 0.5,
+  "lw": 8,
+  "lc": "#fff"
+ },
+ "lines": [
+  "Here's a village where the border goes through the front door.",
+  "It's called Baarle. Half of it's Belgian, and half of it's Dutch.",
+  "But it isn't cut down the middle. It's more like spilled milk.",
+  "There are more than twenty pieces of Belgium, inside the Netherlands. And some of them have holes.",
+  "Those holes are Dutch. So it's the Netherlands, in Belgium, in the Netherlands.",
+  "Why? Because in the Middle Ages, two lords swapped fields, and kept good notes.",
+  "So on the pavement, there's a line of white crosses.",
+  "And your country depends on where your front door is.",
+  "People say that one woman moved her door, to change country.",
+  "When closing times were different, restaurants just moved the tables to the other side.",
+  "Nobody's fixed it. It brings tourists.",
+  "And if you step over a cross, nothing happens. That's the best part."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "o": [
+    [
+     0.5,
+     0.5,
+     240
+    ]
+   ],
+   "p": 1
+  },
+  {
+   "k": "vs",
+   "a": [
+    "flag",
+    "Belgium"
+   ],
+   "b": [
+    "flag",
+    "Netherlands"
+   ],
+   "lab": "&"
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "flower",
+     0.3,
+     0.5,
+     120,
+     0,
+     1
+    ],
+    [
+     "circle",
+     0.5,
+     0.4,
+     90,
+     0
+    ],
+    [
+     "drop",
+     0.66,
+     0.62,
+     110,
+     0,
+     2
+    ],
+    [
+     "hex",
+     0.45,
+     0.74,
+     70,
+     0
+    ],
+    [
+     "leaf",
+     0.78,
+     0.36,
+     120,
+     0,
+     1
+    ],
+    [
+     "circle",
+     0.67,
+     0.62,
+     34,
+     1
+    ],
+    [
+     "circle",
+     0.3,
+     0.5,
+     36,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 22,
+   "lab": "Belgian pieces"
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "circle",
+     0.5,
+     0.52,
+     330,
+     1
+    ],
+    [
+     "circle",
+     0.5,
+     0.52,
+     220,
+     0
+    ],
+    [
+     "circle",
+     0.5,
+     0.52,
+     100,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.3,
+     0.85,
+     0.6,
+     0.4,
+     0,
+     0
+    ]
+   ],
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "o": [
+    [
+     0.5,
+     0.6,
+     230
+    ]
+   ],
+   "p": 4
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "hold",
+     "I'm Dutch now."
+    ]
+   ],
+   "x": [
+    [
+     "door-open",
+     0.62,
+     0.62,
+     330
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.3,
+     0.7,
+     0.7,
+     0.7,
+     -0.2,
+     0
+    ]
+   ],
+   "p": 5
+  },
+  {
+   "k": "type",
+   "t": "Please don't|fix it",
+   "hl": "fix"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "walk",
+     "Abroad!"
+    ]
+   ],
+   "x": [
+    [
+     "x",
+     0.62,
+     0.77,
+     80
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "where",
+   "swell"
+  ],
+  [
+   1,
+   "baarle",
+   "hit"
+  ],
+  [
+   2,
+   "middle",
+   "pop"
+  ],
+  [
+   4,
+   "holes",
+   "pop"
+  ],
+  [
+   5,
+   "middle",
+   "swell"
+  ],
+  [
+   7,
+   "country",
+   "swell"
+  ],
+  [
+   8,
+   "that",
+   "pop"
+  ],
+  [
+   10,
+   "brings",
+   "hit"
+  ],
+  [
+   11,
+   "over",
+   "pop"
+  ]
+ ],
+ "pics": [
+  "aerial view of a small Dutch village with brick houses, narrow streets, gardens",
+  "an old hand-drawn parchment map of small fields with wax seals on a table",
+  "a row of small white cross tiles set in a brick pavement going up to a house, daylight",
+  "a brick house front with one wooden door exactly in the middle, daylight",
+  "restaurant tables on a pavement in the evening, warm lamps"
+ ],
+ "art": "realistic drone photograph, natural colours, sharp, no text, no letters, no watermark"
+}

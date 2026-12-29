@@ -1,0 +1,115 @@
+{
+ "css": [
+  "Chakra Petch:wght@600",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 1.0,
+ "gap": 0.45,
+ "tail": 2.4,
+ "target": 55,
+ "art": "thermal infrared camera image, purple and dark blue cold areas, orange, yellow and white hot areas, inside an Indian apartment, no text, no text, no letters, no watermark",
+ "look": {
+  "font": "Chakra Petch",
+  "w": 600,
+  "col": "#fff",
+  "sb": 14,
+  "size": 72,
+  "title": "Where your cold air goes",
+  "ts": 104,
+  "trans": "flash",
+  "flash": "#ff7a00",
+  "td": 0.3,
+  "cut": 1,
+  "fx": [
+   "scan"
+  ],
+  "words": [
+   [
+    2,
+    "wall",
+    "wall: cool",
+    "b"
+   ],
+   [
+    4,
+    "window",
+    "window edge: warm",
+    "b"
+   ],
+   [
+    6,
+    "door",
+    "under the door: hot",
+    "b"
+   ],
+   [
+    9,
+    "tape",
+    "1 roll of tape",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "It's forty-one degrees outside. The AC is on. Why's the room still warm?",
+  "Turn off the lights. Look with a camera that sees heat.",
+  "Purple is cool. That wall's fine.",
+  "That bright shape is you. You're a small heater, by the way.",
+  "Now look at the window. See the orange line around the edge?",
+  "That's a gap. Hot air is coming in, all day.",
+  "And there, under the front door, it's glowing like a grill.",
+  "The cat's lying in the coldest place in the house. The cat has always known.",
+  "The roof is worse. It's been collecting sun since six.",
+  "So. One roll of tape for the window. One strip for the door. A curtain, closed by ten.",
+  "Look again. The lines are gone.",
+  "Same machine, same heat outside. The cat's moved to the sofa."
+ ],
+ "pics": [
+  "thermal image of an apartment living room with an air conditioner glowing dark blue",
+  "thermal image of a person holding a camera, body orange and yellow",
+  "thermal image of a plain wall in dark purple",
+  "thermal image of a person sitting on a sofa, bright yellow and orange",
+  "thermal image of a window with bright orange lines around the frame",
+  "close-up thermal image of a gap in a window frame, white hot",
+  "thermal image of a door with a bright white glowing gap at the bottom",
+  "thermal image of a cat lying on a dark blue floor, orange cat",
+  "thermal image of a ceiling glowing orange and yellow",
+  "thermal image of hands putting tape on a window frame",
+  "thermal image of a window with even dark purple edges",
+  "thermal image of a cool dark blue living room with a cat on a sofa"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "camera",
+   "snap"
+  ],
+  [
+   4,
+   "orange",
+   "tick"
+  ],
+  [
+   6,
+   "glowing",
+   "riser"
+  ],
+  [
+   7,
+   "cat",
+   "pop"
+  ],
+  [
+   9,
+   "tape",
+   "marker"
+  ],
+  [
+   10,
+   "gone",
+   "swell"
+  ]
+ ]
+}

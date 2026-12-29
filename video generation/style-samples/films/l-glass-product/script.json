@@ -1,0 +1,92 @@
+{
+ "css": [
+  "Italiana",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.9,
+ "gap": 1.0,
+ "tail": 2.4,
+ "target": 55,
+ "art": "luxury perfume bottle product render, clear thick glass, black space, soft reflections, water drops, one beam of light, glossy, no label, no text, no letters, no watermark",
+ "look": {
+  "font": "Italiana",
+  "w": 400,
+  "col": "#f4ede0",
+  "sb": 18,
+  "size": 100,
+  "title": "Rain",
+  "ts": 240,
+  "trans": "light",
+  "td": 1,
+  "fx": [
+   "dust"
+  ],
+  "words": [
+   [
+    6,
+    "ground",
+    "first rain, on warm ground",
+    "b"
+   ],
+   [
+    11,
+    "rain",
+    "Rain",
+    "c",
+    240
+   ]
+  ]
+ },
+ "lines": [
+  "Listen.",
+  "One drop, on glass.",
+  "It holds the light for a moment. Then it lets go.",
+  "You know this smell. You knew it before you knew its name.",
+  "It's the end of a long, dry month. The sky has gone the colour of slate.",
+  "Everybody has come to the door, and nobody's speaking.",
+  "First rain, on warm ground.",
+  "There's a word for it. Petrichor. But your grandmother just called it, at last.",
+  "We couldn't put the whole evening in a bottle.",
+  "So we kept a little earth, a little leaf, and the cold just before.",
+  "Wear it when it's hot, and you're far from home.",
+  "Rain."
+ ],
+ "pics": [
+  "one water drop hanging in black space, glowing edge light",
+  "a water drop landing on thick clear glass, black background",
+  "macro of a round water drop on glass with light inside",
+  "mist and soft light over dark wet stone",
+  "a dark storm sky above dry land, one beam of light",
+  "an open doorway seen from inside, rain light outside, dark room",
+  "rain drops hitting dry warm red earth, macro",
+  "wet red earth with tiny splashes, soft golden light",
+  "a clear square perfume bottle standing in black space, no label",
+  "a clear perfume bottle with a green wet leaf and dark wet stone",
+  "a hand holding a clear perfume bottle, black background",
+  "a clear perfume bottle covered with water drops, one beam of light, black background"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "drop",
+   "drop"
+  ],
+  [
+   2,
+   "light",
+   "swell"
+  ],
+  [
+   6,
+   "rain",
+   "swell"
+  ],
+  [
+   11,
+   "rain",
+   "title"
+  ]
+ ]
+}

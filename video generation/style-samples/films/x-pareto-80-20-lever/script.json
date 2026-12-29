@@ -1,0 +1,288 @@
+{
+ "css": [
+  "Bungee",
+  "Work Sans:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Bungee",
+  "w": 400,
+  "f2": "Work Sans",
+  "w2": 800,
+  "bgk": "#ffd93b",
+  "ink": "#141414",
+  "ac": [
+   "#141414",
+   "#e53a2e",
+   "#ffffff"
+  ],
+  "pan": "#fff",
+  "ps": "#141414",
+  "lw": 14,
+  "r": 0,
+  "trans": "cut",
+  "hit": 1,
+  "wall": "#141414",
+  "on": "#fff",
+  "fill": "#fff"
+ },
+ "lines": [
+  "Last week, I made a list. It had twenty things on it.",
+  "I did sixteen. I was very proud.",
+  "And nothing changed.",
+  "Because four of them mattered, and those were the four I didn't do.",
+  "Look at any list, and you'll often see the same shape. A few things do most of the work.",
+  "It isn't a law. It's a habit that the world has.",
+  "Think of a lever. Push here, and you get tired.",
+  "Push there, at the end, and the rock moves.",
+  "So before you start, ask. If I could only do one of these, which one would it be?",
+  "You already know. It's the one you've moved to tomorrow, three times.",
+  "Do that. Then go for a walk.",
+  "The other nineteen will still be there. That's the funny part."
+ ],
+ "scenes": [
+  {
+   "k": "crowd",
+   "i": "square",
+   "n": 20,
+   "m": 0,
+   "c": 10
+  },
+  {
+   "k": "crowd",
+   "i": "square-check",
+   "n": 20,
+   "m": 16,
+   "c": 10,
+   "lab": "16 of 20"
+  },
+  {
+   "k": "type",
+   "t": "Nothing",
+   "hl": "nothing"
+  },
+  {
+   "k": "crowd",
+   "i": "square-x",
+   "n": 20,
+   "m": 4,
+   "c": 10,
+   "lab": "the four"
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "4 tasks",
+     80
+    ],
+    [
+     "16 tasks",
+     20
+    ]
+   ],
+   "suf": "%"
+  },
+  {
+   "k": "ring",
+   "p": 0.8,
+   "lab": "often, not always"
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.15,
+      0.6
+     ],
+     [
+      0.85,
+      0.6
+     ]
+    ],
+    [
+     [
+      0.46,
+      0.78
+     ],
+     [
+      0.5,
+      0.62
+     ],
+     [
+      0.54,
+      0.78
+     ],
+     [
+      0.46,
+      0.78
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.56,
+     0.3,
+     0.56,
+     0.56,
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.15,
+      0.72
+     ],
+     [
+      0.85,
+      0.48
+     ]
+    ],
+    [
+     [
+      0.46,
+      0.78
+     ],
+     [
+      0.5,
+      0.62
+     ],
+     [
+      0.54,
+      0.78
+     ],
+     [
+      0.46,
+      0.78
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.84,
+     0.18,
+     0.84,
+     0.44,
+     0,
+     1
+    ],
+    [
+     0.16,
+     0.66,
+     0.16,
+     0.4,
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Only|one?",
+   "hl": "one"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "calendar-x",
+     "Monday",
+     0
+    ],
+    [
+     "calendar-x",
+     "Tuesday",
+     0
+    ],
+    [
+     "calendar-x",
+     "Wednesday",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "walk"
+    ]
+   ],
+   "x": [
+    [
+     "sun",
+     0.8,
+     0.25,
+     200
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "square",
+   "n": 20,
+   "m": 1,
+   "c": 10
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "week",
+   "tick"
+  ],
+  [
+   1,
+   "very",
+   "tick"
+  ],
+  [
+   2,
+   "changed",
+   "hit"
+  ],
+  [
+   4,
+   "list",
+   "tick"
+  ],
+  [
+   5,
+   "that",
+   "riser"
+  ],
+  [
+   7,
+   "there",
+   "whoosh.short"
+  ],
+  [
+   8,
+   "start",
+   "hit"
+  ],
+  [
+   10,
+   "then",
+   "pop"
+  ],
+  [
+   11,
+   "nineteen",
+   "tick"
+  ]
+ ]
+}

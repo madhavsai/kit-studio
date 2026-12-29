@@ -83,7 +83,7 @@
    "a black and white portrait photograph of a serious young Indian shopkeeper",
    "a faded orange 1980s colour photograph of an Indian man with a moustache behind the same wooden sweet shop counter",
    "a faded 1980s colour photograph of a smiling Indian shopkeeper with big ears beside a brass scale",
-   "a faded 1980s colour photograph of an Indian family in front of a sweet shop, a blurred thumb covering one corner",
+   "a faded 1980s colour photograph of an Indian family standing in front of a plain wall, no signs, a blurred thumb covering one corner",
    "a sharp modern colour photograph of a young Indian woman in an apron behind an old wooden sweet shop counter",
    "a modern colour photograph of a long queue of customers outside a small Indian sweet shop in the evening",
    "three photographs from different years overlapped in a row, all showing the same wooden shop counter",
@@ -409,7 +409,7 @@
    "a toy minifigure lorry driver sitting in a yellow toy lorry, waiting",
    "an empty toy brick petrol station with a lorry, nobody serving",
    "a toy minifigure driver standing with arms raised in an empty toy petrol station",
-   "a smiling toy minifigure worker in a red cap standing at a toy fuel pump",
+   "a smiling toy brick figure with a green cap and a grey shirt standing at a toy fuel pump, no letters",
    "a toy yellow lorry driving away on a toy brick road, a small toy tea stall half built",
    "a tall toy brick pole with one yellow brick on top beside a toy petrol station",
    "a toy minifigure driver reading a tiny newspaper leaning on a yellow toy lorry"
@@ -595,7 +595,7 @@
     ],
     [
      11,
-     "stole",
+     "steal",
      "IT WORKED",
      "b"
     ]
@@ -691,7 +691,7 @@
   "gap": 0.6,
   "tail": 2.4,
   "target": 55,
-  "art": "3D world made of wax crayon drawings, rough crayon texture on every surface, childlike shapes, deep perspective, bright colours, paper sky, no text, no letters, no watermark",
+  "art": "flat child's drawing in thick wax crayon on rough white paper, waxy scribbled strokes, visible paper grain, wobbly outlines, naive, deep one-point perspective, not 3D, not clay, no render, no text, no letters, no watermark",
   "look": {
    "font": "Gaegu",
    "col": "#fff8e0",
@@ -930,7 +930,7 @@
   "gap": 0.8,
   "tail": 2.4,
   "target": 55,
-  "art": "double exposure photograph, a human silhouette filled with a sea landscape, white background, fine art, soft blue and grey tones, no text, no letters, no watermark",
+  "art": "surreal double exposure artwork: the picture exists only inside the cut-out silhouette, everything outside the silhouette is pure empty white, high contrast blue and grey, fine art poster, no text, no letters, no watermark",
   "look": {
    "font": "Cormorant Garamond",
    "w": 500,
@@ -987,16 +987,16 @@
    "Put a shell to your ear. That's what he's like, all the time."
   ],
   "pics": [
-   "side profile of an old Indian fisherman filled with gentle ocean waves",
-   "silhouette of a father and small son filled with a sunrise over the sea",
-   "profile of a young boy, his head filled with dark clouds and wind over the sea",
-   "silhouette of a strong man filled with a fishing boat and hundreds of fish",
-   "profile of a man with closed eyes filled with a violent storm wave",
-   "silhouette of a man with two daughters filled with a harbour and boats",
-   "silhouette of an old man with a walking stick filled with an empty beach",
-   "an old man sitting on a chair, his body filled with a calm grey horizon",
-   "profile of an old bearded man filled with a flat silver sea and one gull",
-   "profile of an old man smiling with closed eyes filled with a glowing sunset sea",
+   "big head-and-shoulders silhouette of an old Indian fisherman, and inside the silhouette shape you see gentle ocean waves, pure white background outside the shape",
+   "big head-and-shoulders silhouette of a father and small son, and inside the silhouette shape you see a sunrise over the sea, pure white background outside the shape",
+   "big head-and-shoulders silhouette of a young boy, his head, and inside the silhouette shape you see dark clouds and wind over the sea, pure white background outside the shape",
+   "big head-and-shoulders silhouette of a strong man, and inside the silhouette shape you see a fishing boat and hundreds of fish, pure white background outside the shape",
+   "big head-and-shoulders silhouette of a man with closed eyes, and inside the silhouette shape you see a violent storm wave, pure white background outside the shape",
+   "big head-and-shoulders silhouette of a man with two daughters, and inside the silhouette shape you see a harbour and boats, pure white background outside the shape",
+   "big head-and-shoulders silhouette of an old man with a walking stick, and inside the silhouette shape you see an empty beach, pure white background outside the shape",
+   "big silhouette of an old man sitting on a chair, and inside the silhouette shape you see a calm grey sea horizon, pure white background outside the shape",
+   "big head-and-shoulders silhouette of an old bearded man, and inside the silhouette shape you see a flat silver sea and one gull, pure white background outside the shape",
+   "big head-and-shoulders silhouette of an old man smiling with closed eyes, and inside the silhouette shape you see a glowing sunset sea, pure white background outside the shape",
    "a large sea shell silhouette filled with ocean waves, held by an old hand",
    "silhouette of an old man lying in bed filled with a dark windy sea before dawn"
   ],
@@ -1432,7 +1432,7 @@
    "a cosy low-poly kitchen with a small yellow light on the wall",
    "villagers standing outside small houses talking, calm evening",
    "people eating at one long table on a small island at sunset",
-   "a dark small island under a huge starry sky",
+   "a small green island with nine tiny dark houses and a wind turbine at night, dark blue sea, huge starry sky",
    "a wind turbine on a small island at first dawn light, soft clouds",
    "a man with a post bag and a small boat at the pier of a tiny island"
   ],
@@ -1590,7 +1590,8 @@
    "font": "IBM Plex Mono",
    "w": 500,
    "col": "#d8fff0",
-   "sb": 14,
+   "box": "rgba(0,22,24,.78)",
+   "boxr": 10,
    "size": 54,
    "title": "What's on your phone?",
    "ts": 86,
@@ -1776,7 +1777,7 @@
    "The owner said no. How would you find us? We're open."
   ],
   "pics": [
-   "a dark small Indian restaurant front at night with a neon sign just starting to glow",
+   "a dark small restaurant front at night, one plain straight pink neon tube just starting to glow above the door, no words",
    "a neon tube sign in the shape of a round flat pan with steam",
    "empty dark wet brick wall lit by pink and orange neon light",
    "close-up of one broken dark neon glass tube on a brick wall, sparks",
@@ -2010,7 +2011,7 @@
    "a green paper dragon looking worried at his large red paper wing",
    "small paper knights pushing a big red paper dragon wing",
    "an old book on a shelf not fully closed, a red paper wing sticking out",
-   "a cross paper princess in a paper castle tower wrapped in a blanket",
+   "a pop-up book page with one large angry paper princess with a crown wrapped in a blue blanket, arms folded",
    "a small girl looking up at a tall bookshelf at bedtime",
    "a tall shelf full of closed plain books",
    "one book on a shelf with a red paper wing sticking out like a wave",
@@ -2130,7 +2131,7 @@
    "a bird frozen in mid-air outside a round space window",
    "a giant red switch on a wall labelled with a planet picture, alien hand pointing",
    "a goofy bald scientist with huge round glasses and a green lab coat looking shocked at a giant red switch",
-   "a dirty fridge pulled away from the wall, a glowing cosmic switch behind it",
+   "a plain old green fridge with no logo pulled away from a wall, a big glowing red switch on the wall behind it",
    "a goofy bald scientist with huge round glasses and a green lab coat standing next to an identical copy of himself, both surprised",
    "a purple alien with a headset leaning forward with interest",
    "two identical bald scientists, one happily washing dishes, the other jealous",

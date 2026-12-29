@@ -1,0 +1,431 @@
+{
+ "css": [
+  "Pixelify Sans:wght@700",
+  "Inter:wght@600"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Inter",
+  "w": 600,
+  "bg": "grad",
+  "bgc": [
+   "#2f7dc4",
+   "#8ecbf2"
+  ],
+  "bgk": "#2f7dc4",
+  "ink": "#111",
+  "ac": [
+   "#ff8c1a",
+   "#e63946",
+   "#2a9d55",
+   "#4361ee"
+  ],
+  "trans": "cut",
+  "lw": 9,
+  "pbg": "#fff",
+  "pan": "#fff",
+  "r": 8,
+  "uib": "#fff"
+ },
+ "lines": [
+  "Somebody drew me, and went for lunch.",
+  "So this is a computer. It's bigger than it looks.",
+  "I found the folders. They make good stairs.",
+  "Then the cursor came back.",
+  "It picked me up. I don't like being picked up.",
+  "I took a line from the drawing program. It's a sword now.",
+  "It took the eraser. That isn't fair.",
+  "I hid in the calculator.",
+  "I pressed print. Forty times.",
+  "The cursor stopped. It looked at me, for a long time.",
+  "Then it drew another one. A green one.",
+  "Now there are two of us. And we've found the shutdown button."
+ ],
+ "scenes": [
+  {
+   "k": "stick",
+   "ng": 1,
+   "gy": 850,
+   "p": [
+    [
+     0.5,
+     "wave",
+     null,
+     null,
+     0
+    ]
+   ],
+   "x": [
+    [
+     "mouse-pointer-2",
+     0.75,
+     0.4,
+     110
+    ],
+    [
+     "folder",
+     0.08,
+     0.16,
+     130
+    ],
+    [
+     "trash-2",
+     0.08,
+     0.34,
+     130
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "ng": 1,
+   "gy": 850,
+   "p": [
+    [
+     0.2,
+     "walk",
+     null,
+     null,
+     0
+    ]
+   ],
+   "x": [
+    [
+     "folder",
+     0.6,
+     0.3,
+     130
+    ],
+    [
+     "file",
+     0.7,
+     0.3,
+     130
+    ],
+    [
+     "image",
+     0.8,
+     0.3,
+     130
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "ng": 1,
+   "gy": 640,
+   "p": [
+    [
+     0.5,
+     "jump",
+     null,
+     null,
+     0
+    ]
+   ],
+   "x": [
+    [
+     "folder",
+     0.35,
+     0.82,
+     190
+    ],
+    [
+     "folder",
+     0.5,
+     0.72,
+     190
+    ],
+    [
+     "folder",
+     0.65,
+     0.62,
+     190
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "ng": 1,
+   "gy": 850,
+   "p": [
+    [
+     0.3,
+     "stand",
+     "Uh-oh.",
+     null,
+     0
+    ]
+   ],
+   "x": [
+    [
+     "mouse-pointer-2",
+     0.7,
+     0.4,
+     260
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "ng": 1,
+   "gy": 620,
+   "p": [
+    [
+     0.5,
+     "cheer",
+     "Put me down!",
+     null,
+     0
+    ]
+   ],
+   "x": [
+    [
+     "mouse-pointer-2",
+     0.56,
+     0.3,
+     200
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "ng": 1,
+   "gy": 850,
+   "p": [
+    [
+     0.35,
+     "point",
+     null,
+     null,
+     0
+    ]
+   ],
+   "x": [
+    [
+     "sword",
+     0.5,
+     0.55,
+     190
+    ],
+    [
+     "mouse-pointer-2",
+     0.72,
+     0.4,
+     220
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "ng": 1,
+   "gy": 850,
+   "p": [
+    [
+     0.3,
+     "sad",
+     "Not fair.",
+     null,
+     0
+    ]
+   ],
+   "x": [
+    [
+     "eraser",
+     0.7,
+     0.45,
+     300
+    ]
+   ]
+  },
+  {
+   "k": "ui",
+   "t": "Calculator",
+   "d": [
+    [
+     "user-round",
+     "me, hiding"
+    ],
+    [
+     "divide",
+     "divide"
+    ],
+    [
+     "equal",
+     "equals"
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "ng": 1,
+   "gy": 850,
+   "p": [
+    [
+     0.3,
+     "cheer",
+     "Ha!",
+     null,
+     0
+    ]
+   ],
+   "x": [
+    [
+     "printer",
+     0.62,
+     0.66,
+     300
+    ],
+    [
+     "file",
+     0.75,
+     0.3,
+     120
+    ],
+    [
+     "file",
+     0.86,
+     0.44,
+     120
+    ],
+    [
+     "file",
+     0.68,
+     0.2,
+     120
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "ng": 1,
+   "gy": 850,
+   "p": [
+    [
+     0.4,
+     "stand",
+     null,
+     null,
+     0
+    ]
+   ],
+   "x": [
+    [
+     "mouse-pointer-2",
+     0.62,
+     0.55,
+     200
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "ng": 1,
+   "gy": 850,
+   "p": [
+    [
+     0.38,
+     "shrug",
+     "Oh.",
+     null,
+     0
+    ],
+    [
+     0.62,
+     "wave",
+     "Hi.",
+     null,
+     2
+    ]
+   ],
+   "x": [
+    [
+     "pencil",
+     0.76,
+     0.34,
+     160
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "ng": 1,
+   "gy": 850,
+   "p": [
+    [
+     0.4,
+     "point",
+     null,
+     null,
+     0
+    ],
+    [
+     0.55,
+     "cheer",
+     null,
+     null,
+     2
+    ]
+   ],
+   "x": [
+    [
+     "power",
+     0.75,
+     0.55,
+     260
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "drew",
+   "pop"
+  ],
+  [
+   1,
+   "computer",
+   "pop"
+  ],
+  [
+   2,
+   "folders",
+   "pop"
+  ],
+  [
+   4,
+   "like",
+   "pop"
+  ],
+  [
+   5,
+   "line",
+   "pop"
+  ],
+  [
+   7,
+   "calculator",
+   "click"
+  ],
+  [
+   8,
+   "print",
+   "pop"
+  ],
+  [
+   10,
+   "drew",
+   "pop"
+  ],
+  [
+   11,
+   "found",
+   "pop"
+  ]
+ ]
+}

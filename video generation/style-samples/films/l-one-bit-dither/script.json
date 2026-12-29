@@ -1,0 +1,172 @@
+{
+ "css": [
+  "Jersey 10"
+ ],
+ "mood": "calm",
+ "speed": 0.94,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Jersey 10",
+  "w": 400,
+  "bgk": "#000",
+  "ink": "#fff",
+  "ac": [
+   "#ffffff",
+   "#bbbbbb",
+   "#ffffff"
+  ],
+  "fin": [
+   [
+    "dither",
+    640
+   ]
+  ],
+  "d0": [
+   16,
+   18,
+   22
+  ],
+  "d1": [
+   232,
+   236,
+   220
+  ],
+  "tag": "#000",
+  "tagc": "#fff",
+  "r": 0,
+  "trans": "blocks",
+  "blk": "#fff",
+  "td": 0.5,
+  "sub": 1,
+  "subo": "#000",
+  "subs": 60
+ },
+ "lines": [
+  "The lighthouse keeper had a rule. Never look down after midnight.",
+  "He'd kept it for thirty years.",
+  "One hundred and ninety-nine steps up. The same steps down.",
+  "Then, one night, the sea went quiet.",
+  "Not calm. Quiet. Like a room, when you walk in.",
+  "He looked down.",
+  "On the rocks, there was a second lighthouse. Under the water. Its light was on.",
+  "And at the top of it, somebody was looking up.",
+  "He waved. It seemed rude not to.",
+  "The other one waved back. A little late. Water's slow.",
+  "In the morning, the sea was loud again.",
+  "The rule's still on the wall. He's crossed out one word."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "p": 10
+  },
+  {
+   "k": "pic",
+   "p": 11
+  },
+  {
+   "k": "pic",
+   "p": 12
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "keeper",
+   "swell"
+  ],
+  [
+   1,
+   "thirty",
+   "swell"
+  ],
+  [
+   2,
+   "steps",
+   "swell"
+  ],
+  [
+   4,
+   "quiet",
+   "swell"
+  ],
+  [
+   5,
+   "down",
+   "swell"
+  ],
+  [
+   7,
+   "looking",
+   "swell"
+  ],
+  [
+   8,
+   "seemed",
+   "swell"
+  ],
+  [
+   10,
+   "loud",
+   "swell"
+  ],
+  [
+   11,
+   "wall",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "a tall lighthouse on a black rock in a storm at night, strong white beam, high contrast black and white",
+  "close portrait of an old bearded lighthouse keeper with a cap, hard side light, black background, black and white",
+  "looking up a dark spiral stone staircase inside a lighthouse, black and white, high contrast",
+  "a perfectly flat black sea under a big white moon, black and white",
+  "a small wooden table with one oil lamp in a round stone room, black and white, deep shadows",
+  "view straight down from the top of a lighthouse to black rocks and white foam, black and white, vertigo",
+  "a lighthouse glowing underwater beneath the dark sea surface, seen from above, black and white, mysterious",
+  "a tiny dark figure standing behind glass at the lamp of a lighthouse, black and white, seen through water ripples",
+  "an old man on a lighthouse balcony raising one hand, silhouette against the bright lamp, black and white",
+  "an underwater figure behind lamp glass with one hand raised, black and white, ripples and light rays",
+  "big white waves crashing on black rocks at dawn, lighthouse behind, black and white",
+  "a stone wall with an old empty wooden notice frame hanging beside a coat and lantern, black and white"
+ ],
+ "art": "high contrast engraving-like black and white photograph, no text, no letters, no watermark"
+}

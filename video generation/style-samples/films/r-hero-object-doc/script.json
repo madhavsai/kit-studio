@@ -1,0 +1,100 @@
+{
+ "css": [
+  "Cormorant SC:wght@600",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.7,
+ "tail": 2.4,
+ "target": 55,
+ "art": "minimal documentary product photograph, one steel Indian tiffin box, pale seamless beige background, soft daylight, calm museum catalogue, no text, no letters, no watermark",
+ "look": {
+  "font": "Cormorant SC",
+  "w": 600,
+  "col": "#3a3128",
+  "sh": "rgba(255,255,255,.9)",
+  "sb": 20,
+  "size": 78,
+  "title": "The steel tiffin box",
+  "ts": 110,
+  "trans": "fade",
+  "td": 1,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.04,
+  "lab": "#555",
+  "words": [
+   [
+    2,
+    "three",
+    "three rooms and a roof",
+    "b"
+   ],
+   [
+    6,
+    "dent",
+    "one dent",
+    "b"
+   ],
+   [
+    11,
+    "home",
+    "home, by one o'clock",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "This is a lunch box.",
+  "It's also a small house.",
+  "It has three rooms, and a roof, and one strong arm that holds them together.",
+  "Rice lives at the bottom, because it's heavy.",
+  "Vegetables in the middle. They don't trust the curry.",
+  "At the top, something small, for later. Usually, it doesn't survive until later.",
+  "There's a dent here. Nineteen ninety-four, a railway platform.",
+  "There's a name, scratched with a nail, so it always comes back.",
+  "It has no battery. It has no app. It has never needed a manual.",
+  "It has been to school, to an office, and once, by mistake, to Pune.",
+  "Steel doesn't hold the smell. People do.",
+  "Open it anywhere, and it's one o'clock at home."
+ ],
+ "pics": [
+  "a round stacked steel tiffin box standing alone on a pale background",
+  "a stacked steel tiffin box, side view, long soft shadow",
+  "a steel tiffin box taken apart into three round containers, lid and handle clip",
+  "a round steel container filled with white rice, seen from above",
+  "a round steel container filled with green beans and spices from above",
+  "a small steel container with one round Indian sweet",
+  "close-up of a dent in a shiny steel container",
+  "close-up of a scratched mark on a steel lid, soft light",
+  "the clip handle of a steel tiffin box, close-up, clean",
+  "a steel tiffin box on an empty train seat, soft daylight",
+  "an open steel tiffin box with rising steam",
+  "hands opening a steel tiffin box on a pale table, warm light"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "holds",
+   "tick"
+  ],
+  [
+   6,
+   "dent",
+   "tick"
+  ],
+  [
+   9,
+   "pune",
+   "pop"
+  ],
+  [
+   11,
+   "open",
+   "swell"
+  ]
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "css": [
+  "Racing Sans One"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Racing Sans One",
+  "w": 400,
+  "bg": "floor",
+  "bgc": [
+   "#16345c",
+   "#070f1e"
+  ],
+  "bgk": "#070f1e",
+  "ink": "#fff",
+  "ac": [
+   "#ffc93c",
+   "#ff6b6b",
+   "#4ecdc4",
+   "#a78bfa",
+   "#90be6d"
+  ],
+  "d3": 1,
+  "trans": "push",
+  "td": 0.45,
+  "fin": [
+   "vig"
+  ],
+  "lw": 7,
+  "pan": "rgba(255,255,255,.1)",
+  "r": 10
+ },
+ "lines": [
+  "Five small jobs, for a Saturday. Which one's worth it?",
+  "First, what do they pay per day? These are guesses, so argue with me.",
+  "Photos win. Finished? No.",
+  "Take away what you spend. Petrol. Butter. A camera.",
+  "Now, count all of the hours. Photos take one day to shoot, and one day to edit.",
+  "So here's what one hour is worth.",
+  "Teaching jumps to the top. The boring one.",
+  "There's one more column. How soon will somebody pay you?",
+  "And one more, that nobody writes down. Will you still do it in June?",
+  "If you hate it, the score's zero.",
+  "So don't copy my table. Copy the columns.",
+  "Mine says teaching. I'm going to bake anyway."
+ ],
+ "scenes": [
+  {
+   "k": "list",
+   "d": [
+    [
+     "book-open",
+     "teaching"
+    ],
+    [
+     "car",
+     "driving"
+    ],
+    [
+     "cake",
+     "baking"
+    ],
+    [
+     "camera",
+     "photos"
+    ],
+    [
+     "shirt",
+     "selling clothes"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "Per day (made-up example)",
+   "d": [
+    [
+     "teaching",
+     1800
+    ],
+    [
+     "driving",
+     1400
+    ],
+    [
+     "baking",
+     2200
+    ],
+    [
+     "photos",
+     4000
+    ],
+    [
+     "clothes",
+     900
+    ]
+   ],
+   "pre": "₹"
+  },
+  {
+   "k": "type",
+   "t": "Finished?|No.",
+   "hl": "no"
+  },
+  {
+   "k": "bars",
+   "h": "After costs",
+   "d": [
+    [
+     "teaching",
+     1750
+    ],
+    [
+     "driving",
+     700
+    ],
+    [
+     "baking",
+     1300
+    ],
+    [
+     "photos",
+     2400
+    ],
+    [
+     "clothes",
+     500
+    ]
+   ],
+   "pre": "₹"
+  },
+  {
+   "k": "bars",
+   "h": "Hours, really",
+   "d": [
+    [
+     "teaching",
+     5
+    ],
+    [
+     "driving",
+     10
+    ],
+    [
+     "baking",
+     9
+    ],
+    [
+     "photos",
+     16
+    ],
+    [
+     "clothes",
+     7
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "Per hour",
+   "d": [
+    [
+     "teaching",
+     350
+    ],
+    [
+     "driving",
+     70
+    ],
+    [
+     "baking",
+     144
+    ],
+    [
+     "photos",
+     150
+    ],
+    [
+     "clothes",
+     71
+    ]
+   ],
+   "pre": "₹",
+   "hl": 0
+  },
+  {
+   "k": "icon",
+   "i": "graduation-cap",
+   "lab": "₹350 an hour"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Weeks to the first money",
+   "d": [
+    [
+     "teaching",
+     1
+    ],
+    [
+     "driving",
+     1
+    ],
+    [
+     "baking",
+     3
+    ],
+    [
+     "photos",
+     8
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "In June?",
+   "hl": "june"
+  },
+  {
+   "k": "num",
+   "a": 350,
+   "b": 0,
+   "pre": "₹",
+   "lab": "if you hate it"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "wallet",
+     "after costs"
+    ],
+    [
+     "clock",
+     "per real hour"
+    ],
+    [
+     "calendar",
+     "weeks to first money"
+    ],
+    [
+     "heart",
+     "still in June?"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "cake",
+   "lab": "sorry, maths"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "small",
+   "pop"
+  ],
+  [
+   1,
+   "what",
+   "tick"
+  ],
+  [
+   2,
+   "finished",
+   "hit"
+  ],
+  [
+   4,
+   "hours",
+   "tick"
+  ],
+  [
+   5,
+   "hour",
+   "tick"
+  ],
+  [
+   7,
+   "column",
+   "tick"
+  ],
+  [
+   8,
+   "that",
+   "hit"
+  ],
+  [
+   10,
+   "table",
+   "pop"
+  ],
+  [
+   11,
+   "says",
+   "pop"
+  ]
+ ]
+}

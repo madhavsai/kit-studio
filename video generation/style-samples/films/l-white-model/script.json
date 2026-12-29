@@ -1,0 +1,202 @@
+{
+ "css": [
+  "Reddit Sans:wght@800"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.65,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Reddit Sans",
+  "w": 800,
+  "bgk": "#dfe3e6",
+  "ink": "#1d2a35",
+  "ac": [
+   "#0a84ff",
+   "#ff6b35",
+   "#19b38a"
+  ],
+  "tag": "rgba(29,42,53,.92)",
+  "r": 10,
+  "lc": "#0a84ff",
+  "trans": "fade",
+  "td": 0.9,
+  "lw": 9,
+  "ls": 46,
+  "tint": "rgba(238,242,245,.8)",
+  "ptint": "rgba(0,0,0,0)"
+ },
+ "lines": [
+  "A city, with all of the paint taken off.",
+  "Now, let's pour the morning into it.",
+  "Six o'clock. Bread vans, and nurses.",
+  "Half past eight. Everybody. All at once. Through four bridges.",
+  "Look at this bridge. It isn't too small. It's too popular.",
+  "So they built a fifth one.",
+  "It filled up in a year. More road brought more cars.",
+  "Then someone tried the opposite. They took one away from the cars.",
+  "They gave it to buses, bicycles, and shoes.",
+  "The orange went pale. People had other ways. They only needed a reason.",
+  "At night, the river has more light on it than the road."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.72,
+     0.25,
+     "6:00"
+    ]
+   ],
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.74,
+     0.22,
+     "8:30"
+    ]
+   ],
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "o": [
+    [
+     0.5,
+     0.5,
+     240
+    ]
+   ],
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "line",
+   "h": "Cars on the bridges (example)",
+   "d": [
+    100,
+    72,
+    85,
+    97,
+    108
+   ],
+   "x": [
+    "before",
+    "open",
+    "",
+    "",
+    "1 year"
+   ],
+   "nonum": 1,
+   "p": 7,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "p": 8
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "bus",
+     "buses"
+    ],
+    [
+     "bike",
+     "bicycles"
+    ],
+    [
+     "footprints",
+     "shoes"
+    ]
+   ],
+   "p": 9,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "p": 10
+  },
+  {
+   "k": "pic",
+   "p": 11
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "with",
+   "swell"
+  ],
+  [
+   1,
+   "morning",
+   "swell"
+  ],
+  [
+   2,
+   "vans",
+   "swell"
+  ],
+  [
+   4,
+   "this",
+   "swell"
+  ],
+  [
+   5,
+   "built",
+   "swell"
+  ],
+  [
+   7,
+   "someone",
+   "swell"
+  ],
+  [
+   8,
+   "gave",
+   "pop"
+  ],
+  [
+   10,
+   "river",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "white architectural scale model of a whole city, soft daylight, from above",
+  "white architectural city model with thin glowing blue light lines along its streets, from above",
+  "white city model with a few small blue light trails on dark streets, dawn light",
+  "white city model with a river and four bridges glowing bright orange with traffic light trails, from above",
+  "close view of one white model bridge glowing intense orange, others dim, from above",
+  "white city model with five bridges over a river, one new bridge highlighted in blue light",
+  "white architectural city model, very blurred, soft grey",
+  "white model bridge covered with small green trees and tiny white people walking, blue light",
+  "white architectural city model, very blurred, soft grey",
+  "white city model with calm thin blue and green light trails along streets and river, from above",
+  "white city model at night with softly glowing river and dim streets, blue tones, from above"
+ ],
+ "art": "matte white architectural scale model, projection mapped light, soft shadows, no text, no letters, no watermark"
+}

@@ -1,0 +1,233 @@
+{
+ "css": [
+  "Figtree:wght@800"
+ ],
+ "mood": "warm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Figtree",
+  "w": 800,
+  "bg": "aurora",
+  "bgc": [
+   "#c4ceff",
+   "#e8deff",
+   "#ffd3b6",
+   "#ffe7d1"
+  ],
+  "bgk": "#c4ceff",
+  "ink": "#2c2f5b",
+  "ac": [
+   "#5b6bff",
+   "#ea6234",
+   "#9a7bff"
+  ],
+  "pan": "#fff",
+  "pshadow": "rgba(60,60,140,.2)",
+  "r": 34,
+  "trans": "push",
+  "td": 0.6,
+  "lw": 8,
+  "uib": "#fff",
+  "on": "#fff"
+ },
+ "lines": [
+  "You've got thirty-one tabs open. Nine of them are the same hotel.",
+  "Work's in there. So's your cousin's wedding. They're touching.",
+  "What if there were two sides? And you could just pull?",
+  "This one's blue. It knows about spreadsheets.",
+  "Pull. It stretches. It doesn't want to go. And then it goes.",
+  "This one's peach. It knows about soup.",
+  "Nothing's closed. It's behind you, holding its breath.",
+  "On this side, the office can't knock. We've checked. It's tried.",
+  "You'll pull it back about eleven times, the first evening. That's normal.",
+  "By Sunday, it's zero.",
+  "Oh, and book the hotel. It's gone up."
+ ],
+ "scenes": [
+  {
+   "k": "crowd",
+   "i": "app-window",
+   "n": 31,
+   "m": 9,
+   "c": 8,
+   "lab": "9 are the hotel"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "briefcase",
+    "work"
+   ],
+   "b": [
+    "gem",
+    "wedding"
+   ],
+   "lab": "+"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "briefcase",
+     "work"
+    ],
+    [
+     "hand",
+     "pull"
+    ],
+    [
+     "house",
+     "home"
+    ]
+   ]
+  },
+  {
+   "k": "ui",
+   "t": "Work",
+   "d": [
+    [
+     "sheet",
+     "Budget"
+    ],
+    [
+     "mail",
+     "Inbox",
+     "12"
+    ],
+    [
+     "calendar",
+     "Review",
+     "15:00"
+    ]
+   ],
+   "c": 0
+  },
+  {
+   "k": "morph",
+   "s": [
+    "square",
+    "circle",
+    "square"
+   ]
+  },
+  {
+   "k": "ui",
+   "t": "Home",
+   "d": [
+    [
+     "soup",
+     "Lentil soup"
+    ],
+    [
+     "gem",
+     "Wedding list"
+    ],
+    [
+     "hotel",
+     "The hotel",
+     "x9"
+    ]
+   ],
+   "c": 1
+  },
+  {
+   "k": "icon",
+   "i": "panel-left-close",
+   "lab": "still there"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "bell-off",
+     "office",
+     0
+    ],
+    [
+     "bell",
+     "Mum",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    11,
+    9,
+    6,
+    4,
+    2,
+    1,
+    0
+   ],
+   "h": "times you checked work",
+   "x": [
+    "Mon",
+    "Sun"
+   ]
+  },
+  {
+   "k": "num",
+   "b": 0,
+   "lab": "on Sunday"
+  },
+  {
+   "k": "ui",
+   "t": "The hotel",
+   "d": [
+    [
+     "bed-double",
+     "One room",
+     "₹6,200"
+    ]
+   ],
+   "btn": "Book it"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "open",
+   "tick"
+  ],
+  [
+   1,
+   "your",
+   "hit"
+  ],
+  [
+   2,
+   "there",
+   "pop"
+  ],
+  [
+   4,
+   "stretches",
+   "whoosh.short"
+  ],
+  [
+   5,
+   "peach",
+   "click"
+  ],
+  [
+   7,
+   "side",
+   "pop"
+  ],
+  [
+   8,
+   "back",
+   "riser"
+  ],
+  [
+   10,
+   "hotel",
+   "click"
+  ]
+ ]
+}

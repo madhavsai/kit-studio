@@ -1,0 +1,154 @@
+{
+ "css": [
+  "Syncopate:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.92,
+ "gap": 0.8,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Syncopate",
+  "bg": "stars",
+  "bgk": "#03040c",
+  "ink": "#eef3ff",
+  "ac": [
+   "#7aa8ff",
+   "#c79bff",
+   "#ffd9a0"
+  ],
+  "pr": 3.4,
+  "trans": "fade",
+  "td": 0.7,
+  "lw": 5,
+  "fin": [
+   "bloom"
+  ],
+  "up": 1
+ },
+ "lines": [
+  "Nothing. Not even dark.",
+  "Then everything, all in one place, and very hot.",
+  "For three minutes, it's a kitchen. It cooks the first two things.",
+  "Then it cools down, and for a long time, nothing happens.",
+  "But gas has weight. It falls together, very slowly.",
+  "Until the middle's so squeezed that it lights.",
+  "Stars make carbon, and oxygen, and iron. Then they break.",
+  "Everything they made is thrown out, into the dark.",
+  "And it falls together again. This time, there's enough for rock. And water.",
+  "And a small thing that asks where it came from.",
+  "The iron in your blood was in a star.",
+  "You're not looking at the sky. You're looking back."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "·",
+   "hl": "",
+   "size": 300
+  },
+  {
+   "k": "parts",
+   "a": "ball",
+   "b": "ball"
+  },
+  {
+   "k": "parts",
+   "a": "ball",
+   "b": "H  He"
+  },
+  {
+   "k": "num",
+   "b": 100,
+   "suf": " million",
+   "lab": "years, roughly"
+  },
+  {
+   "k": "parts",
+   "a": "H  He",
+   "b": "ring"
+  },
+  {
+   "k": "parts",
+   "a": "ring",
+   "b": "star"
+  },
+  {
+   "k": "parts",
+   "a": "star",
+   "b": "C O Fe"
+  },
+  {
+   "k": "parts",
+   "a": "C O Fe",
+   "b": "spiral"
+  },
+  {
+   "k": "parts",
+   "a": "spiral",
+   "b": "earth"
+  },
+  {
+   "k": "parts",
+   "a": "earth",
+   "b": "baby"
+  },
+  {
+   "k": "parts",
+   "a": "baby",
+   "b": "heart"
+  },
+  {
+   "k": "parts",
+   "a": "heart",
+   "b": "eye"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "even",
+   "hit"
+  ],
+  [
+   1,
+   "everything",
+   "swell"
+  ],
+  [
+   2,
+   "minutes",
+   "swell"
+  ],
+  [
+   4,
+   "falls",
+   "swell"
+  ],
+  [
+   5,
+   "squeezed",
+   "swell"
+  ],
+  [
+   7,
+   "they",
+   "swell"
+  ],
+  [
+   8,
+   "together",
+   "swell"
+  ],
+  [
+   10,
+   "your",
+   "swell"
+  ],
+  [
+   11,
+   "looking",
+   "swell"
+  ]
+ ]
+}

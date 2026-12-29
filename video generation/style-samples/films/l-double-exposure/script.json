@@ -1,0 +1,94 @@
+{
+ "css": [
+  "Cormorant Garamond:ital,wght@1,500",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.8,
+ "tail": 2.4,
+ "target": 55,
+ "art": "surreal double exposure artwork: the picture exists only inside the cut-out silhouette, everything outside the silhouette is pure empty white, high contrast blue and grey, fine art poster, no text, no letters, no watermark",
+ "look": {
+  "font": "Cormorant Garamond",
+  "w": 500,
+  "st": "italic",
+  "col": "#23404f",
+  "sh": "rgba(255,255,255,.95)",
+  "sb": 26,
+  "title": "The fisherman and the sea",
+  "ts": 108,
+  "size": 90,
+  "trans": "fade",
+  "td": 1.4,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.05,
+  "lab": "#345",
+  "words": [
+   [
+    10,
+    "hear",
+    "I still hear it",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   11,
+   7,
+   8,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "Look at his face, and wait.",
+  "He was nine the first time. His father held the back of his shirt.",
+  "He learned the wind before he learned to read.",
+  "There were good years. The boat came home low in the water.",
+  "There was one night he doesn't talk about.",
+  "There were daughters, and school fees, and a new engine.",
+  "Now his knees are bad. His son-in-law has the boat.",
+  "He still wakes at four, and lies there, listening to the wind.",
+  "The doctor said, rest. The town is quiet, and very dry.",
+  "How long since you were on the water? they ask him.",
+  "One day, he says. I still hear it.",
+  "Put a shell to your ear. That's what he's like, all the time."
+ ],
+ "pics": [
+  "big head-and-shoulders silhouette of an old Indian fisherman, and inside the silhouette shape you see gentle ocean waves, pure white background outside the shape",
+  "big head-and-shoulders silhouette of a father and small son, and inside the silhouette shape you see a sunrise over the sea, pure white background outside the shape",
+  "big head-and-shoulders silhouette of a young boy, his head, and inside the silhouette shape you see dark clouds and wind over the sea, pure white background outside the shape",
+  "big head-and-shoulders silhouette of a strong man, and inside the silhouette shape you see a fishing boat and hundreds of fish, pure white background outside the shape",
+  "big head-and-shoulders silhouette of a man with closed eyes, and inside the silhouette shape you see a violent storm wave, pure white background outside the shape",
+  "big head-and-shoulders silhouette of a man with two daughters, and inside the silhouette shape you see a harbour and boats, pure white background outside the shape",
+  "big head-and-shoulders silhouette of an old man with a walking stick, and inside the silhouette shape you see an empty beach, pure white background outside the shape",
+  "big silhouette of an old man sitting on a chair, and inside the silhouette shape you see a calm grey sea horizon, pure white background outside the shape",
+  "big head-and-shoulders silhouette of an old bearded man, and inside the silhouette shape you see a flat silver sea and one gull, pure white background outside the shape",
+  "big head-and-shoulders silhouette of an old man smiling with closed eyes, and inside the silhouette shape you see a glowing sunset sea, pure white background outside the shape",
+  "a large sea shell silhouette filled with ocean waves, held by an old hand",
+  "silhouette of an old man lying in bed filled with a dark windy sea before dawn"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   4,
+   "night",
+   "drop"
+  ],
+  [
+   10,
+   "hear",
+   "swell"
+  ]
+ ]
+}

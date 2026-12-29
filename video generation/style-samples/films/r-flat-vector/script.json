@@ -1,0 +1,258 @@
+{
+ "css": [
+  "Lexend Deca:wght@700"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Lexend Deca",
+  "bgk": "#fde8d0",
+  "ink": "#2b2d42",
+  "ac": [
+   "#ef8354",
+   "#4f9d8c",
+   "#f6c453",
+   "#5b5f97"
+  ],
+  "fill": null,
+  "ilw": 1.1,
+  "pan": "#fff",
+  "r": 30,
+  "trans": "up",
+  "td": 0.6,
+  "lw": 0.1,
+  "dim": "rgba(43,45,66,.18)"
+ },
+ "lines": [
+  "A house has a budget. Not money. Heat.",
+  "All winter, you pour it in, and it walks out.",
+  "Where does it go? Most people say, the windows.",
+  "It's the roof, often a quarter. Heat likes to climb.",
+  "The walls take the most. There's just more wall.",
+  "And the gaps. A gap under a door's like a small open window, all night.",
+  "So people buy a bigger heater.",
+  "That's like filling a bath with no plug.",
+  "Start with the cheap one. A long sausage of cloth, for the door.",
+  "Then the roof. A blanket for the top of the house.",
+  "Put the plug in first. Then turn on the tap."
+ ],
+ "scenes": [
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.5,
+     0.62,
+     210,
+     1
+    ],
+    [
+     "tri",
+     0.5,
+     0.27,
+     280,
+     0
+    ],
+    [
+     "square",
+     0.5,
+     0.72,
+     70,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "flame",
+     "heat in"
+    ],
+    [
+     "house",
+     "house"
+    ],
+    [
+     "wind",
+     "heat out"
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "app-window",
+   "n": 6,
+   "m": 6,
+   "c": 3,
+   "lab": "not mostly"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Heat lost (old house, rough)",
+   "d": [
+    [
+     "walls",
+     35
+    ],
+    [
+     "roof",
+     25
+    ],
+    [
+     "gaps",
+     15
+    ],
+    [
+     "floor",
+     15
+    ],
+    [
+     "windows",
+     10
+    ]
+   ],
+   "suf": "%"
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.3,
+     0.5,
+     250,
+     0
+    ],
+    [
+     "square",
+     0.72,
+     0.5,
+     70,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "door-closed",
+   "lab": "a cold line"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "old",
+     1,
+     "heater"
+    ],
+    [
+     "new",
+     3,
+     "heater"
+    ]
+   ],
+   "h": "Bigger!",
+   "suf": "×"
+  },
+  {
+   "k": "icon",
+   "i": "bath",
+   "lab": "no plug"
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "bar",
+     0.5,
+     0.6,
+     330,
+     0
+    ]
+   ],
+   "t": "a cloth sausage",
+   "tx": 0.5,
+   "ty": 0.25,
+   "size": 100
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.5,
+     0.66,
+     190,
+     1
+    ],
+    [
+     "tri",
+     0.5,
+     0.34,
+     260,
+     0
+    ],
+    [
+     "bar",
+     0.5,
+     0.12,
+     300,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Plug first",
+   "hl": "plug"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "budget",
+   "pop"
+  ],
+  [
+   1,
+   "pour",
+   "pop"
+  ],
+  [
+   2,
+   "does",
+   "tick"
+  ],
+  [
+   4,
+   "take",
+   "pop"
+  ],
+  [
+   5,
+   "under",
+   "pop"
+  ],
+  [
+   7,
+   "filling",
+   "pop"
+  ],
+  [
+   8,
+   "with",
+   "pop"
+  ],
+  [
+   10,
+   "first",
+   "hit"
+  ]
+ ]
+}

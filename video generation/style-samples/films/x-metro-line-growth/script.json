@@ -1,0 +1,318 @@
+{
+ "css": [
+  "Barlow:wght@700"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Barlow",
+  "bg": "grid",
+  "bgk": "#eef0ee",
+  "gl": "rgba(20,60,80,.07)",
+  "gs": 80,
+  "ink": "#1b2a33",
+  "ac": [
+   "#e2231a",
+   "#0a63b5",
+   "#f5a800",
+   "#0a9a4b"
+  ],
+  "trans": "fade",
+  "td": 0.5,
+  "lw": 16,
+  "on": "#fff",
+  "r": 8,
+  "ico": "#1b2a33"
+ },
+ "lines": [
+  "Every big metro began with one short line that people laughed at.",
+  "Three stops. You could walk it, faster than you could buy a ticket.",
+  "In year four, it reaches the university. Suddenly, the trains are full by eight.",
+  "In year nine, a second line crosses it. And that's when it becomes useful.",
+  "One line gives you a few trips. A crossing gives you every pair of stops.",
+  "People start to choose flats by the map.",
+  "By year sixteen, there's a third line, and a loop.",
+  "The loop is the clever one. It means that you needn't go through the centre at all.",
+  "Each new stop makes every old stop worth more.",
+  "Look at the first line now. It's a tiny red dash, in the middle.",
+  "They laughed at it for four years. Now it's where everyone changes trains."
+ ],
+ "scenes": [
+  {
+   "k": "flow",
+   "still": 1,
+   "n": [
+    [
+     "train-front",
+     "Park"
+    ],
+    [
+     "circle",
+     "Market"
+    ],
+    [
+     "circle",
+     "Station"
+    ]
+   ],
+   "h": "Year 1"
+  },
+  {
+   "k": "num",
+   "b": 3,
+   "lab": "stops"
+  },
+  {
+   "k": "time",
+   "h": "Red line",
+   "d": [
+    [
+     "1",
+     "Park"
+    ],
+    [
+     "1",
+     "Market"
+    ],
+    [
+     "1",
+     "Station"
+    ],
+    [
+     "4",
+     "University"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "h": "Year 9",
+   "f": "plain",
+   "l": [],
+   "a": [
+    [
+     0.15,
+     0.55,
+     0.85,
+     0.55,
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.2,
+     0.5,
+     0.9,
+     0,
+     1
+    ]
+   ],
+   "u": [
+    [
+     0,
+     0.15,
+     0.55,
+     null,
+     null,
+     "Park",
+     "dot"
+    ],
+    [
+     0,
+     0.33,
+     0.55,
+     null,
+     null,
+     "Market",
+     "dot"
+    ],
+    [
+     2,
+     0.5,
+     0.55,
+     null,
+     null,
+     "Station",
+     "dot"
+    ],
+    [
+     0,
+     0.67,
+     0.55,
+     null,
+     null,
+     "University",
+     "dot"
+    ],
+    [
+     1,
+     0.5,
+     0.25,
+     null,
+     null,
+     "Hospital",
+     "dot"
+    ],
+    [
+     1,
+     0.5,
+     0.82,
+     null,
+     null,
+     "Port",
+     "dot"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "Pairs you can travel between",
+   "d": [
+    [
+     "1 line",
+     10
+    ],
+    [
+     "2 lines",
+     45
+    ],
+    [
+     "3 lines",
+     120
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "building-2",
+   "lab": "“4 minutes from Station”"
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "h": "Year 16",
+   "n": [
+    [
+     "trees",
+     "Park"
+    ],
+    [
+     "store",
+     "Market"
+    ],
+    [
+     "hospital",
+     "Hospital"
+    ],
+    [
+     "school",
+     "University"
+    ],
+    [
+     "ship",
+     "Port"
+    ],
+    [
+     "plane",
+     "Airport"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Skip the|centre",
+   "hl": "skip"
+  },
+  {
+   "k": "line",
+   "h": "Trips a day",
+   "d": [
+    2,
+    5,
+    9,
+    22,
+    30,
+    48,
+    90
+   ],
+   "x": [
+    "1",
+    "4",
+    "9",
+    "16",
+    "25"
+   ],
+   "suf": "k",
+   "area": 1
+  },
+  {
+   "k": "flow",
+   "still": 1,
+   "n": [
+    [
+     "train-front",
+     "Park"
+    ],
+    [
+     "circle",
+     "Market"
+    ],
+    [
+     "circle",
+     "Station"
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "n": 90,
+   "m": 90,
+   "lab": "Station, 08:15"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "metro",
+   "pop"
+  ],
+  [
+   1,
+   "stops",
+   "coin"
+  ],
+  [
+   2,
+   "four",
+   "tick"
+  ],
+  [
+   4,
+   "gives",
+   "tick"
+  ],
+  [
+   5,
+   "start",
+   "pop"
+  ],
+  [
+   7,
+   "clever",
+   "hit"
+  ],
+  [
+   8,
+   "stop",
+   "riser"
+  ],
+  [
+   10,
+   "laughed",
+   "tick"
+  ]
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "css": [
+  "Fredoka:wght@600",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.4,
+ "target": 55,
+ "art": "miniature diorama photograph of a tiny handmade room with felt mice characters in clothes, tilt-shift blur, warm light, saturated colours, tiny furniture, no text, no letters, no watermark",
+ "look": {
+  "font": "Fredoka",
+  "w": 600,
+  "col": "#fff",
+  "out": "#6b3a2a",
+  "title": "A dentist's room, for mice",
+  "ts": 112,
+  "trans": "iris",
+  "td": 0.8,
+  "fps": 12,
+  "fx": [
+   "dust"
+  ],
+  "words": [
+   [
+    4,
+    "cheese",
+    "too much cheese",
+    "b"
+   ],
+   [
+    11,
+    "brave",
+    "I WAS BRAVE",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Behind the wall of a real dentist, there's a smaller one.",
+  "The chair is a bottle cap. The lamp is a bicycle light.",
+  "This is Doctor Pip. She has very clean paws.",
+  "Her first patient is late, because he's hiding under the magazines.",
+  "His problem is cheese. He says it isn't cheese. It's cheese.",
+  "Open wide, she says. Wider. That's your ear.",
+  "In the waiting room, there's a fish tank with one very bored shrimp.",
+  "There's a sound. Everybody in the waiting room looks at the floor.",
+  "It's only the kettle.",
+  "Two minutes later, it's finished. It didn't hurt. He's almost disappointed.",
+  "She tells him to brush at night. He says he will. They both know.",
+  "And he gets a sticker. It says, I was brave."
+ ],
+ "pics": [
+  "a tiny doorway in a wooden skirting board with a warm light inside",
+  "a tiny dentist room with a chair made of a bottle cap and a bright lamp",
+  "a felt mouse dentist in a white coat and tiny glasses",
+  "a scared felt mouse hiding under a pile of tiny magazines",
+  "a felt mouse with a swollen cheek holding a tiny piece of cheese",
+  "a felt mouse dentist looking into the mouth of a mouse in a chair",
+  "a tiny waiting room with small chairs and a little fish tank",
+  "three felt mice sitting on tiny chairs looking nervous",
+  "a tiny silver kettle steaming on a tiny stove",
+  "a happy surprised felt mouse sitting up in a dentist chair",
+  "a felt mouse holding a very small toothbrush",
+  "a proud felt mouse walking home with a tiny round sticker on his chest"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   3,
+   "late",
+   "tick"
+  ],
+  [
+   7,
+   "sound",
+   "hit"
+  ],
+  [
+   8,
+   "kettle",
+   "pop"
+  ],
+  [
+   11,
+   "sticker",
+   "coin"
+  ]
+ ]
+}

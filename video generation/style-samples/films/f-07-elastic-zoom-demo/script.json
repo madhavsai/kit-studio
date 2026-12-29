@@ -1,0 +1,243 @@
+{
+ "css": [
+  "Hanken Grotesk:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Hanken Grotesk",
+  "w": 800,
+  "bg": "aurora",
+  "bgc": [
+   "#ffe9d6",
+   "#ffb199",
+   "#b3a1ff",
+   "#ffd36e"
+  ],
+  "bgk": "#ffe9d6",
+  "ink": "#2a1c33",
+  "ac": [
+   "#7048e8",
+   "#f76707",
+   "#0ca678"
+  ],
+  "pan": "#fff",
+  "pshadow": "rgba(80,30,60,.25)",
+  "r": 24,
+  "trans": "zoom",
+  "td": 0.4,
+  "cam": 2.6,
+  "lw": 7
+ },
+ "lines": [
+  "Let me show you how to split a bill, without losing a friend.",
+  "Click here. Take a photo of the bill.",
+  "Zoom in. It's read every line. It even found the bread that nobody ordered.",
+  "Now, drag each dish to a face.",
+  "Ben didn't drink. So he doesn't pay for the wine. This is where friendships end, normally.",
+  "Shared things split themselves. Bread, by four.",
+  "Click. Everybody gets one number, and no story.",
+  "Not, can you send me about a thousand. Nine hundred and twenty.",
+  "Chi paid already. She always does.",
+  "Anu's thinking about it.",
+  "It's a made-up app. But try it with a pencil. It works."
+ ],
+ "scenes": [
+  {
+   "k": "ui",
+   "t": "Dinner",
+   "d": [
+    [
+     "soup",
+     "Soup",
+     "₹320"
+    ],
+    [
+     "fish",
+     "Fish",
+     "₹890"
+    ],
+    [
+     "wine",
+     "Wine",
+     "₹1,400"
+    ]
+   ]
+  },
+  {
+   "k": "ui",
+   "t": "New split",
+   "d": [
+    [
+     "camera",
+     "Photo"
+    ],
+    [
+     "keyboard",
+     "Type it"
+    ]
+   ],
+   "btn": "Photo"
+  },
+  {
+   "k": "ui",
+   "t": "We found",
+   "d": [
+    [
+     "check",
+     "Soup"
+    ],
+    [
+     "check",
+     "Fish"
+    ],
+    [
+     "circle-question-mark",
+     "Bread?"
+    ]
+   ]
+  },
+  {
+   "k": "net",
+   "i": "receipt",
+   "o": [
+    [
+     "user-round",
+     "Anu"
+    ],
+    [
+     "user-round",
+     "Ben"
+    ],
+    [
+     "user-round",
+     "Chi"
+    ],
+    [
+     "user-round",
+     "you"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "wine",
+     "Anu, Chi, you",
+     1
+    ],
+    [
+     "wine",
+     "Ben",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "ring",
+   "d": [
+    [
+     "Anu",
+     0.25
+    ],
+    [
+     "Ben",
+     0.25
+    ],
+    [
+     "Chi",
+     0.25
+    ],
+    [
+     "you",
+     0.25
+    ]
+   ]
+  },
+  {
+   "k": "ui",
+   "dev": "phone",
+   "t": "Ben",
+   "d": [
+    [
+     "fish",
+     "Fish",
+     "890"
+    ],
+    [
+     "croissant",
+     "Bread",
+     "30"
+    ]
+   ],
+   "btn": "₹920"
+  },
+  {
+   "k": "num",
+   "b": 920,
+   "pre": "₹",
+   "lab": "exactly"
+  },
+  {
+   "k": "icon",
+   "i": "circle-check",
+   "lab": "Chi"
+  },
+  {
+   "k": "icon",
+   "i": "ellipsis",
+   "lab": "Anu"
+  },
+  {
+   "k": "icon",
+   "i": "pencil",
+   "lab": "version 0"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "split",
+   "click"
+  ],
+  [
+   1,
+   "here",
+   "click"
+  ],
+  [
+   2,
+   "read",
+   "click"
+  ],
+  [
+   4,
+   "wine",
+   "pop"
+  ],
+  [
+   5,
+   "things",
+   "riser"
+  ],
+  [
+   7,
+   "about",
+   "coin"
+  ],
+  [
+   8,
+   "already",
+   "pop"
+  ],
+  [
+   10,
+   "pencil",
+   "pop"
+  ]
+ ]
+}

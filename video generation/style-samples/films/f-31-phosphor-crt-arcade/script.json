@@ -1,0 +1,226 @@
+{
+ "css": [
+  "Press Start 2P"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Press Start 2P",
+  "w": 400,
+  "up": 1,
+  "bgk": "#100700",
+  "ink": "#ffb000",
+  "ac": [
+   "#ffb000",
+   "#b85e00",
+   "#ffd57a"
+  ],
+  "pan": "#2a1500",
+  "ps": "#ffb000",
+  "tbg": "#100700",
+  "r": 0,
+  "trans": "flash",
+  "td": 0.25,
+  "lw": 8,
+  "sty": "glow",
+  "glow": 22,
+  "fps": 15,
+  "fin": [
+   "scan",
+   "bloom",
+   "crt"
+  ],
+  "on": "#100700",
+  "lead": 1.4
+ },
+ "lines": [
+  "Insert coin.",
+  "There's one machine left, at the back of the laundry. It still works, if you hit it.",
+  "It keeps ten names. Nine of them are kids from this street.",
+  "The top one says, M, U, M.",
+  "Nobody's beaten it since nineteen eighty-nine.",
+  "She says it was luck.",
+  "Her first go lasted eleven seconds. So did her second one.",
+  "She had an hour, twice a week, while the sheets went round.",
+  "She learned the pattern. Left, left, wait. Left, left, wait.",
+  "I asked her to show me. She put her bag down. She put on her glasses.",
+  "Ninety-eight thousand, five hundred. She said it was luck."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Insert|coin",
+   "hl": "coin"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "point"
+    ]
+   ],
+   "x": [
+    [
+     "gamepad-2",
+     0.62,
+     0.55,
+     220
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "user-round",
+   "n": 10,
+   "m": 9,
+   "c": 5
+  },
+  {
+   "k": "list",
+   "h": "high scores",
+   "d": [
+    [
+     "trophy",
+     "MUM  98,400"
+    ],
+    [
+     "medal",
+     "RAJ  61,200"
+    ],
+    [
+     "medal",
+     "KIM  58,900"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Since|1989",
+   "hl": "1989"
+  },
+  {
+   "k": "type",
+   "t": "“Luck”",
+   "hl": "luck"
+  },
+  {
+   "k": "bars",
+   "h": "seconds alive",
+   "d": [
+    [
+     "1",
+     11
+    ],
+    [
+     "2",
+     11
+    ],
+    [
+     "50",
+     95
+    ],
+    [
+     "300",
+     640
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "washing-machine",
+   "lab": "1 hour"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "arrow-left",
+     "left"
+    ],
+    [
+     "arrow-left",
+     "left"
+    ],
+    [
+     "pause",
+     "wait"
+    ]
+   ],
+   "loop": 1
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "stand",
+     "Hm."
+    ],
+    [
+     0.65,
+     "stand",
+     "Go on."
+    ]
+   ],
+   "x": [
+    [
+     "glasses",
+     0.5,
+     0.4,
+     150
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 98500,
+   "lab": "new high score"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "coin",
+   "hit"
+  ],
+  [
+   1,
+   "left",
+   "pop"
+  ],
+  [
+   2,
+   "names",
+   "tick"
+  ],
+  [
+   4,
+   "since",
+   "hit"
+  ],
+  [
+   5,
+   "luck",
+   "hit"
+  ],
+  [
+   7,
+   "twice",
+   "pop"
+  ],
+  [
+   8,
+   "pattern",
+   "pop"
+  ],
+  [
+   10,
+   "five",
+   "coin"
+  ]
+ ]
+}

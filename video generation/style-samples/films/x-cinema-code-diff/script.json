@@ -1,0 +1,233 @@
+{
+ "css": [
+  "Fira Code:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Fira Code",
+  "bgk": "#0f1117",
+  "bg": "grad",
+  "bgc": [
+   "#1a1d29",
+   "#0b0c11"
+  ],
+  "ink": "#e6e9f0",
+  "ac": [
+   "#ff7b72",
+   "#3fb950",
+   "#ffa657"
+  ],
+  "pan": "rgba(255,255,255,.07)",
+  "r": 10,
+  "trans": "push",
+  "td": 0.5,
+  "lw": 6,
+  "tbg": "#0a0c11",
+  "ps": "rgba(255,255,255,.12)"
+ },
+ "lines": [
+  "This page took eleven seconds to load. Nobody knew why.",
+  "So we took a picture of where the time goes.",
+  "The long bar isn't one slow thing. It's a quick thing, done four hundred times.",
+  "Here's the code. It looks innocent.",
+  "For each order, it goes to the database, and asks who bought it.",
+  "It's like walking to the shop four hundred times, for four hundred eggs.",
+  "So, take a list.",
+  "These lines go. These lines come in.",
+  "One trip. All the names at once.",
+  "Now look at the bar.",
+  "Eleven seconds, down to one point two.",
+  "The computer was never slow. It was just very obedient."
+ ],
+ "scenes": [
+  {
+   "k": "num",
+   "b": 11.2,
+   "dec": 1,
+   "suf": " s",
+   "lab": "one page"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Where 11.2 seconds go",
+   "d": [
+    [
+     "draw",
+     0.2
+    ],
+    [
+     "login",
+     0.3
+    ],
+    [
+     "photos",
+     0.6
+    ],
+    [
+     "orders",
+     10.1
+    ]
+   ],
+   "dec": 1,
+   "suf": " s",
+   "hl": 3
+  },
+  {
+   "k": "crowd",
+   "i": "database",
+   "n": 100,
+   "m": 100,
+   "lab": "× 4"
+  },
+  {
+   "k": "term",
+   "f": "orders.py",
+   "d": [
+    "$ orders = db.orders()",
+    "$ for o in orders:",
+    "$     o.user = db.user(o.user_id)"
+   ]
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "receipt",
+     "order"
+    ],
+    [
+     "database",
+     "who?"
+    ],
+    [
+     "user-round",
+     "Asha"
+    ],
+    [
+     "repeat",
+     "next"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "egg",
+   "lab": "× 400 trips"
+  },
+  {
+   "k": "type",
+   "t": "Take|a list",
+   "hl": "list"
+  },
+  {
+   "k": "term",
+   "f": "orders.py",
+   "d": [
+    "$ orders = db.orders()",
+    "- for o in orders:",
+    "-     o.user = db.user(o.user_id)",
+    "+ ids = {o.user_id for o in orders}",
+    "+ users = db.users(ids)"
+   ]
+  },
+  {
+   "k": "num",
+   "a": 400,
+   "b": 1,
+   "lab": "trip"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "After",
+   "d": [
+    [
+     "draw",
+     0.2
+    ],
+    [
+     "login",
+     0.3
+    ],
+    [
+     "photos",
+     0.6
+    ],
+    [
+     "orders",
+     0.1
+    ]
+   ],
+   "dec": 1,
+   "suf": " s",
+   "max": 10,
+   "hl": 3
+  },
+  {
+   "k": "num",
+   "a": 11.2,
+   "b": 1.2,
+   "dec": 1,
+   "suf": " s",
+   "lab": "same page"
+  },
+  {
+   "k": "type",
+   "t": "Very|obedient",
+   "hl": "obedient"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "page",
+   "coin"
+  ],
+  [
+   1,
+   "picture",
+   "tick"
+  ],
+  [
+   2,
+   "slow",
+   "tick"
+  ],
+  [
+   4,
+   "order",
+   "pop"
+  ],
+  [
+   5,
+   "walking",
+   "pop"
+  ],
+  [
+   7,
+   "lines",
+   "key"
+  ],
+  [
+   8,
+   "names",
+   "coin"
+  ],
+  [
+   10,
+   "seconds",
+   "coin"
+  ],
+  [
+   11,
+   "never",
+   "hit"
+  ]
+ ]
+}

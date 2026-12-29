@@ -1,0 +1,285 @@
+{
+ "css": [
+  "B612 Mono:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.94,
+ "gap": 0.65,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "B612 Mono",
+  "up": 1,
+  "bgk": "#06090e",
+  "ink": "#dce6f0",
+  "ac": [
+   "#5c8aad",
+   "#ffebc7",
+   "#ff7a45"
+  ],
+  "tag": "rgba(6,9,14,.9)",
+  "tagc": "#dce6f0",
+  "r": 0,
+  "trans": "fade",
+  "td": 0.8,
+  "lw": 6,
+  "pan": "#0f161f",
+  "ps": "#2e3842",
+  "fin": [
+   "vig"
+  ],
+  "sty": "glow",
+  "glow": 12,
+  "on": "#06090e"
+ },
+ "lines": [
+  "Two climbers went up this morning. At four o'clock, they stopped answering.",
+  "Base is here, in the valley. Eleven people, one kettle.",
+  "The weather's coming from the west. It'll be here in three hours.",
+  "There are two ways up. The ridge is short. But it's bare, and the wind's got it.",
+  "The other one goes round the back, through the trees. An hour longer.",
+  "An hour's a lot. But a rescue team that needs rescuing is no use to anyone.",
+  "So the ridge goes dark.",
+  "Four go now. Two wait, with dry clothes. One stays on the radio, all night.",
+  "Twenty forty. A light, below the top. It's moving. It's waving, actually.",
+  "Two people, one sprained ankle, one dead phone.",
+  "Base says, put the kettle on. Base is told, it's been on since four."
+ ],
+ "scenes": [
+  {
+   "k": "terrain",
+   "line": 1,
+   "sp": 0.012,
+   "a": 0.35,
+   "size": 235,
+   "p": [
+    [
+     0.6,
+     -0.4,
+     "last call 16:00",
+     2
+    ]
+   ],
+   "seed": 2
+  },
+  {
+   "k": "terrain",
+   "line": 1,
+   "sp": 0.012,
+   "a": 0.35,
+   "size": 235,
+   "p": [
+    [
+     -1.6,
+     1.5,
+     "base",
+     1
+    ],
+    [
+     0.6,
+     -0.4,
+     "climbers",
+     2
+    ]
+   ],
+   "seed": 2
+  },
+  {
+   "k": "ring",
+   "p": 0.75,
+   "lab": "3 hours"
+  },
+  {
+   "k": "terrain",
+   "line": 1,
+   "sp": 0.012,
+   "a": 0.35,
+   "size": 235,
+   "p": [
+    [
+     -1.6,
+     1.5,
+     "base",
+     1
+    ]
+   ],
+   "seed": 2,
+   "path": [
+    [
+     -1.6,
+     1.5
+    ],
+    [
+     -0.6,
+     0.7
+    ],
+    [
+     0.1,
+     0.1
+    ],
+    [
+     0.6,
+     -0.4
+    ]
+   ]
+  },
+  {
+   "k": "terrain",
+   "line": 1,
+   "sp": 0.012,
+   "a": 0.35,
+   "size": 235,
+   "p": [
+    [
+     -1.6,
+     1.5,
+     "base",
+     1
+    ]
+   ],
+   "seed": 2,
+   "path": [
+    [
+     -1.6,
+     1.5
+    ],
+    [
+     -1.9,
+     0.2
+    ],
+    [
+     -1.1,
+     -1.1
+    ],
+    [
+     -0.1,
+     -1.2
+    ],
+    [
+     0.6,
+     -0.4
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Hours up",
+   "d": [
+    [
+     "ridge",
+     2
+    ],
+    [
+     "trees",
+     3
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Ridge: closed",
+   "hl": "closed"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "footprints",
+     "4 go"
+    ],
+    [
+     "shirt",
+     "2 wait"
+    ],
+    [
+     "radio",
+     "1 listens"
+    ]
+   ]
+  },
+  {
+   "k": "terrain",
+   "line": 1,
+   "sp": 0.012,
+   "a": 0.35,
+   "size": 235,
+   "p": [
+    [
+     0.9,
+     -0.1,
+     "a light",
+     1
+    ]
+   ],
+   "seed": 2
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "users",
+     "two people",
+     1
+    ],
+    [
+     "bandage",
+     "an ankle",
+     0
+    ],
+    [
+     "battery",
+     "a phone",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "coffee",
+   "lab": "since 16:00"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "went",
+   "swell"
+  ],
+  [
+   1,
+   "here",
+   "swell"
+  ],
+  [
+   2,
+   "from",
+   "riser"
+  ],
+  [
+   4,
+   "goes",
+   "swell"
+  ],
+  [
+   5,
+   "team",
+   "tick"
+  ],
+  [
+   7,
+   "wait",
+   "pop"
+  ],
+  [
+   8,
+   "forty",
+   "swell"
+  ],
+  [
+   10,
+   "says",
+   "pop"
+  ]
+ ]
+}

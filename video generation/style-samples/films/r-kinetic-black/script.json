@@ -1,0 +1,142 @@
+{
+ "css": [
+  "Boldonse"
+ ],
+ "mood": "driving",
+ "speed": 0.96,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Boldonse",
+  "w": 400,
+  "bgk": "#000000",
+  "ink": "#ffffff",
+  "ac": [
+   "#ff3b1f"
+  ],
+  "trans": "cut",
+  "hit": 1,
+  "lw": 14,
+  "lead": 1.5,
+  "in": "slam"
+ },
+ "lines": [
+  "Say no.",
+  "Not maybe.",
+  "Not, let me check, and I'll come back to you.",
+  "You won't come back. You both know.",
+  "A slow no takes two weeks, and it ruins both of them.",
+  "A fast no takes four seconds.",
+  "Try it. No. Thank you for asking me.",
+  "Don't say sorry nine times.",
+  "Don't invent a cousin.",
+  "If you give a reason, they'll try to fix the reason.",
+  "A clean no is a kind of present. Now they can ask somebody else.",
+  "And one day, your yes will mean something."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Say|no",
+   "hl": "no"
+  },
+  {
+   "k": "type",
+   "t": "Not|maybe",
+   "hl": "maybe"
+  },
+  {
+   "k": "type",
+   "t": "Not “let|me check”",
+   "hl": "check"
+  },
+  {
+   "k": "type",
+   "t": "You won't",
+   "hl": "won't"
+  },
+  {
+   "k": "type",
+   "t": "Two|weeks",
+   "hl": "two"
+  },
+  {
+   "k": "type",
+   "t": "4|seconds",
+   "hl": "4"
+  },
+  {
+   "k": "type",
+   "t": "No.|Thank you.",
+   "hl": "no"
+  },
+  {
+   "k": "type",
+   "t": "sorry sorry|sorry sorry|sorry",
+   "hl": ""
+  },
+  {
+   "k": "type",
+   "t": "No fake|cousin",
+   "hl": "cousin"
+  },
+  {
+   "k": "type",
+   "t": "Reasons|get fixed",
+   "hl": "fixed"
+  },
+  {
+   "k": "type",
+   "t": "It's a|present",
+   "hl": "present"
+  },
+  {
+   "k": "type",
+   "t": "Yes",
+   "hl": "yes"
+  }
+ ],
+ "fx": [
+  [
+   1,
+   "maybe",
+   "hit"
+  ],
+  [
+   2,
+   "come",
+   "hit"
+  ],
+  [
+   4,
+   "takes",
+   "hit"
+  ],
+  [
+   5,
+   "takes",
+   "hit"
+  ],
+  [
+   7,
+   "nine",
+   "hit"
+  ],
+  [
+   8,
+   "cousin",
+   "hit"
+  ],
+  [
+   10,
+   "kind",
+   "hit"
+  ],
+  [
+   11,
+   "will",
+   "hit"
+  ]
+ ]
+}

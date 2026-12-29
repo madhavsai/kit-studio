@@ -1,0 +1,510 @@
+{
+ "css": [
+  "Almendra:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Almendra",
+  "bg": "parch",
+  "bgk": "#e9d9b4",
+  "ink": "#3a2413",
+  "sty": "hand",
+  "boil": 0,
+  "ac": [
+   "#9c2f1f",
+   "#3b6a4f",
+   "#c08a2b"
+  ],
+  "on": "#f7edd3",
+  "wall": "#5b4630",
+  "land": "#d3bb88",
+  "trans": "fade",
+  "td": 0.8,
+  "pan": "rgba(255,250,232,.6)",
+  "ps": "#3a2413",
+  "lw": 6,
+  "j": 5,
+  "fin": [
+   "grain"
+  ]
+ },
+ "lines": [
+  "A castle wall is tall, because ladders are short.",
+  "But when cannons came, tall became a problem. A tall wall is easy to hit.",
+  "So builders did something odd. They made the walls low, and very, very thick.",
+  "Then they looked down from above, and found another problem.",
+  "In front of a flat wall, there's a spot that nobody can shoot.",
+  "So at each corner, they pushed out a point, like an arrowhead.",
+  "Now each point can see along the next wall. The safe spot's gone.",
+  "From above, it's a star. They weren't trying to be pretty.",
+  "The attackers answered with shovels. They dug zigzags, so that no gun could look down the trench.",
+  "Every night, a little closer. A siege was mostly digging.",
+  "There are hundreds of these stars still, in Europe and in India.",
+  "Mostly, they're parks. Children run along the angles, and win."
+ ],
+ "scenes": [
+  {
+   "k": "size",
+   "d": [
+    [
+     "ladder",
+     7,
+     "fence"
+    ],
+    [
+     "wall",
+     12,
+     "brick-wall"
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.2,
+     "cheer"
+    ]
+   ],
+   "x": [
+    [
+     "castle",
+     0.72,
+     0.56,
+     420
+    ],
+    [
+     "bomb",
+     0.44,
+     0.7,
+     120
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "Wall, rough shape",
+   "d": [
+    [
+     "old: height",
+     12
+    ],
+    [
+     "old: depth",
+     3
+    ],
+    [
+     "new: height",
+     6
+    ],
+    [
+     "new: depth",
+     15
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "tac",
+   "f": "plain",
+   "l": [
+    [
+     [
+      0.35,
+      0.3
+     ],
+     [
+      0.65,
+      0.3
+     ],
+     [
+      0.65,
+      0.8
+     ],
+     [
+      0.35,
+      0.8
+     ],
+     [
+      0.35,
+      0.3
+     ]
+    ]
+   ],
+   "u": [],
+   "t": [
+    [
+     0.5,
+     0.56,
+     "square fort"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "f": "plain",
+   "l": [
+    [
+     [
+      0.35,
+      0.3
+     ],
+     [
+      0.65,
+      0.3
+     ],
+     [
+      0.65,
+      0.8
+     ],
+     [
+      0.35,
+      0.8
+     ],
+     [
+      0.35,
+      0.3
+     ]
+    ]
+   ],
+   "u": [
+    [
+     0,
+     0.5,
+     0.88,
+     null,
+     null,
+     "safe here",
+     "user-round"
+    ]
+   ],
+   "z": [
+    [
+     0.5,
+     0.88,
+     110,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "f": "plain",
+   "l": [
+    [
+     [
+      0.38,
+      0.35
+     ],
+     [
+      0.62,
+      0.35
+     ],
+     [
+      0.74,
+      0.16
+     ],
+     [
+      0.7,
+      0.42
+     ],
+     [
+      0.7,
+      0.7
+     ],
+     [
+      0.74,
+      0.94
+     ],
+     [
+      0.62,
+      0.77
+     ],
+     [
+      0.38,
+      0.77
+     ],
+     [
+      0.26,
+      0.94
+     ],
+     [
+      0.3,
+      0.7
+     ],
+     [
+      0.3,
+      0.42
+     ],
+     [
+      0.26,
+      0.16
+     ],
+     [
+      0.38,
+      0.35
+     ]
+    ]
+   ],
+   "u": []
+  },
+  {
+   "k": "tac",
+   "f": "plain",
+   "l": [
+    [
+     [
+      0.38,
+      0.35
+     ],
+     [
+      0.62,
+      0.35
+     ],
+     [
+      0.74,
+      0.16
+     ],
+     [
+      0.7,
+      0.42
+     ],
+     [
+      0.7,
+      0.7
+     ],
+     [
+      0.74,
+      0.94
+     ],
+     [
+      0.62,
+      0.77
+     ],
+     [
+      0.38,
+      0.77
+     ],
+     [
+      0.26,
+      0.94
+     ],
+     [
+      0.3,
+      0.7
+     ],
+     [
+      0.3,
+      0.42
+     ],
+     [
+      0.26,
+      0.16
+     ],
+     [
+      0.38,
+      0.35
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.7,
+     0.86,
+     0.36,
+     0.84,
+     0,
+     0
+    ],
+    [
+     0.3,
+     0.86,
+     0.64,
+     0.84,
+     0,
+     1
+    ],
+    [
+     0.77,
+     0.8,
+     0.76,
+     0.3,
+     0,
+     0
+    ]
+   ],
+   "u": []
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "star",
+     0.5,
+     0.56,
+     300,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "f": "plain",
+   "l": [
+    [
+     [
+      0.95,
+      0.9
+     ],
+     [
+      0.8,
+      0.78
+     ],
+     [
+      0.9,
+      0.66
+     ],
+     [
+      0.72,
+      0.6
+     ],
+     [
+      0.8,
+      0.48
+     ],
+     [
+      0.62,
+      0.44
+     ]
+    ]
+   ],
+   "u": [
+    [
+     0,
+     0.95,
+     0.9,
+     0.63,
+     0.45,
+     "diggers",
+     "shovel"
+    ]
+   ],
+   "t": [
+    [
+     0.2,
+     0.4,
+     "fort"
+    ]
+   ]
+  },
+  {
+   "k": "clock",
+   "a": 1,
+   "b": 48,
+   "step": 1,
+   "lab": "days"
+  },
+  {
+   "k": "map",
+   "c": [
+    45,
+    35,
+    9
+   ],
+   "p": [
+    [
+     7.1,
+     53,
+     "Bourtange"
+    ],
+    [
+     80.3,
+     13,
+     "Chennai"
+    ],
+    [
+     -7.3,
+     38.9,
+     "Elvas"
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.3,
+     "run"
+    ],
+    [
+     0.45,
+     "run"
+    ],
+    [
+     0.75,
+     "cheer"
+    ]
+   ],
+   "x": [
+    [
+     "trees",
+     0.12,
+     0.66,
+     200
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "wall",
+   "land.light"
+  ],
+  [
+   1,
+   "cannons",
+   "pop"
+  ],
+  [
+   2,
+   "something",
+   "tick"
+  ],
+  [
+   4,
+   "flat",
+   "whoosh.short"
+  ],
+  [
+   5,
+   "corner",
+   "whoosh.short"
+  ],
+  [
+   7,
+   "above",
+   "pop"
+  ],
+  [
+   8,
+   "answered",
+   "whoosh.short"
+  ],
+  [
+   10,
+   "hundreds",
+   "swell"
+  ],
+  [
+   11,
+   "parks",
+   "pop"
+  ]
+ ]
+}

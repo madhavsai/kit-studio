@@ -1,0 +1,119 @@
+{
+ "css": [
+  "Courier Prime:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.8,
+ "tail": 2.4,
+ "target": 55,
+ "art": "empty over-lit hotel corridor, liminal space, strange patterned carpet, long vanishing point, many identical doors, eerie realistic photograph, flash light, no text, no letters, no watermark",
+ "look": {
+  "font": "Courier Prime",
+  "w": 700,
+  "col": "#fff",
+  "sb": 14,
+  "size": 74,
+  "title": "ONE DOOR LONGER",
+  "ts": 110,
+  "trans": "flash",
+  "flash": "#000",
+  "td": 0.3,
+  "cut": 1,
+  "fx": [
+   "grain",
+   "flicker"
+  ],
+  "gr": 0.12,
+  "words": [
+   [
+    1,
+    "twelve",
+    "12 doors",
+    "l"
+   ],
+   [
+    4,
+    "thirteen",
+    "13 doors",
+    "l"
+   ],
+   [
+    8,
+    "fourteen",
+    "14 doors",
+    "l"
+   ]
+  ],
+  "mv": {
+   "0": [
+    1.02,
+    0.5,
+    0.5,
+    1.5,
+    0.5,
+    0.5
+   ],
+   "4": [
+    1.02,
+    0.5,
+    0.5,
+    1.5,
+    0.5,
+    0.5
+   ]
+  }
+ },
+ "lines": [
+  "I clean the third floor. I know the third floor.",
+  "There are twelve doors. Six on each side.",
+  "I push the same trolley. I count without thinking.",
+  "Last Tuesday, I ran out of towels. I never run out of towels.",
+  "So I counted again. Thirteen.",
+  "The last door has no number. The carpet in front of it is new.",
+  "I asked at the desk. They said, there's no door there, look at the plan.",
+  "They came up with me. Twelve. They were kind about it.",
+  "I'm alone again now. There are fourteen.",
+  "And someone has hung a sign on the last one.",
+  "Please clean this room.",
+  "It's my handwriting."
+ ],
+ "pics": [
+  "a long bright hotel corridor with red patterned carpet and many doors",
+  "a symmetrical hotel corridor with six doors on each side",
+  "a housekeeping trolley with white towels in an empty hotel corridor",
+  "an empty shelf of a housekeeping trolley in a bright corridor",
+  "a very long hotel corridor with too many doors, vanishing point",
+  "a single hotel door with no number at the end of a corridor",
+  "a hotel reception desk at night, empty, one lamp",
+  "three hotel workers seen from behind looking down a long corridor",
+  "an extremely long hotel corridor going into darkness",
+  "a blank paper door hanger on a door handle, close-up",
+  "a hotel door slightly open with black darkness inside",
+  "extreme close-up of an old hand holding a small paper note in a dark corridor"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   4,
+   "thirteen",
+   "hit"
+  ],
+  [
+   8,
+   "fourteen",
+   "hit"
+  ],
+  [
+   9,
+   "sign",
+   "tick"
+  ],
+  [
+   11,
+   "handwriting",
+   "drop"
+  ]
+ ]
+}

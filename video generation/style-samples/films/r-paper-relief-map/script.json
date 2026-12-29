@@ -1,0 +1,210 @@
+{
+ "css": [
+  "Bona Nova:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.94,
+ "gap": 0.7,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Bona Nova",
+  "bgk": "#efe6d5",
+  "ink": "#3a2e22",
+  "ac": [
+   "#c8553d",
+   "#3b7d8c",
+   "#d9a441"
+  ],
+  "lc": "#3a2e22",
+  "tag": "#fffaf0",
+  "tagc": "#3a2e22",
+  "r": 6,
+  "trans": "fade",
+  "td": 0.9,
+  "lw": 6,
+  "ls": 50,
+  "dash": [
+   4,
+   16
+  ]
+ },
+ "lines": [
+  "The island's made of forty sheets of paper. Each one's ten metres of hill.",
+  "The post boat comes to this side, on Tuesdays, if it feels like it.",
+  "From here, you walk. There's one path, and it goes round.",
+  "First, there's the school. It has nine children, and a goat.",
+  "Then, the bend where everybody stops. It isn't tired legs. It's the view.",
+  "A well. A wall. A dog who thinks that he owns both.",
+  "Higher up, the sheets get close together. So do your breaths.",
+  "At two hundred and ten metres, the trees stop.",
+  "At four hundred, there's one house. Smoke. A light.",
+  "The letter's for her. It's from the harbour. She can see him from here.",
+  "He could've waved. He did wave. She wanted it in writing."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.55,
+     0.7,
+     0.25,
+     "the harbour"
+    ]
+   ],
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.15,
+     0.8,
+     0.6,
+     0.45,
+     0.2,
+     0
+    ],
+    [
+     0.6,
+     0.45,
+     0.85,
+     0.2,
+     -0.2,
+     0
+    ]
+   ],
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.7,
+     0.25,
+     "the school"
+    ]
+   ],
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.45,
+     0.5,
+     0.68,
+     0.22,
+     "the bend"
+    ]
+   ],
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.55,
+     0.7,
+     0.28,
+     "210 m"
+    ]
+   ],
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.7,
+     0.25,
+     "400 m"
+    ]
+   ],
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "p": 10
+  },
+  {
+   "k": "pic",
+   "p": 11
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "forty",
+   "swell"
+  ],
+  [
+   1,
+   "boat",
+   "swell"
+  ],
+  [
+   2,
+   "here",
+   "swell"
+  ],
+  [
+   4,
+   "bend",
+   "swell"
+  ],
+  [
+   5,
+   "wall",
+   "swell"
+  ],
+  [
+   7,
+   "metres",
+   "swell"
+  ],
+  [
+   8,
+   "hundred",
+   "swell"
+  ],
+  [
+   10,
+   "wave",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "a small mountain island made of stacked layered cut paper contour sheets, blue paper sea, soft real shadows, top angle view",
+  "a tiny paper boat arriving at a small harbour on a layered cut paper island, blue paper waves",
+  "layered cut paper hillside with terraces from above, soft shadows",
+  "a tiny paper school house with a small paper goat on a layered paper hill terrace",
+  "view from layered paper cliffs over a blue paper sea with small paper clouds, soft shadows",
+  "a small paper stone well and wall with a paper dog on a layered paper terrace",
+  "very steep stacked paper contour layers close together, a narrow path, soft side light",
+  "upper paper mountain slope where small paper pine trees end and bare cream layers begin",
+  "one tiny paper house with a warm glowing window near the summit of a layered paper mountain at dusk",
+  "a tiny paper woman at the door of a paper house, small harbour far below, layered paper landscape at dusk",
+  "a paper envelope with a red wax heart resting on layered cream paper hills, soft shadows"
+ ],
+ "art": "layered cut paper relief diorama, cream, green and blue paper, soft realistic shadows, no text, no letters, no watermark"
+}

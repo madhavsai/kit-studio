@@ -1,0 +1,223 @@
+{
+ "css": [
+  "Grandstander:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Grandstander",
+  "w": 800,
+  "bg": "desk",
+  "bgk": "#d9b48a",
+  "ink": "#3a2210",
+  "ac": [
+   "#e2523f",
+   "#2f8f83",
+   "#f0b429"
+  ],
+  "pan": "#fff6e4",
+  "ph": "rgba(58,34,16,.3)",
+  "r": 30,
+  "trans": "push",
+  "td": 0.5,
+  "lw": 10,
+  "d3": 0
+ },
+ "lines": [
+  "Drop a marble in at the top. The marble's an email.",
+  "It rolls down, and meets the first gate. Is it a question, or a bill?",
+  "A bill? It turns left. A small arm reads the number, and writes it down.",
+  "A question? It goes right, and round the slow bend, where the AI is.",
+  "The AI doesn't answer. It writes a draft. That's an important word.",
+  "Then there's a bell. The bell's you.",
+  "You read it, change one line, and press send.",
+  "Without the machine, sixty emails took two hours. With it, twenty-five minutes.",
+  "What happens when a marble gets stuck? It must fall somewhere that you can see.",
+  "Most people forget that tray. Then they find it, in March.",
+  "So build the tray first. Then the machine.",
+  "It isn't magic. It's a marble, going downhill."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "mail",
+   "lab": "one email"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "mail",
+     "email"
+    ],
+    [
+     "split",
+     "gate"
+    ],
+    [
+     "receipt",
+     "bill"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "receipt",
+     "bill"
+    ],
+    [
+     "scan-text",
+     "read"
+    ],
+    [
+     "table",
+     "write"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "message-circle-question-mark",
+     "question"
+    ],
+    [
+     "bot",
+     "AI"
+    ],
+    [
+     "pencil",
+     "a draft"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "A draft",
+   "hl": "draft"
+  },
+  {
+   "k": "icon",
+   "i": "bell-ring",
+   "lab": "your turn"
+  },
+  {
+   "k": "ui",
+   "t": "Draft",
+   "d": [
+    [
+     "message-square",
+     "Hello Meera,"
+    ],
+    [
+     "pencil",
+     "We open at 9 on Sunday."
+    ]
+   ],
+   "btn": "Send"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Minutes (example)",
+   "d": [
+    [
+     "by hand",
+     120
+    ],
+    [
+     "machine + you",
+     25
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "icon",
+   "i": "inbox",
+   "lab": "the “stuck” tray"
+  },
+  {
+   "k": "crowd",
+   "i": "mail",
+   "n": 60,
+   "m": 60,
+   "lab": "hello, March"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "inbox",
+     "the stuck tray"
+    ],
+    [
+     "bell",
+     "the bell"
+    ],
+    [
+     "workflow",
+     "the machine"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Just|downhill",
+   "hl": "downhill"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "marble",
+   "pop"
+  ],
+  [
+   1,
+   "down",
+   "pop"
+  ],
+  [
+   2,
+   "turns",
+   "pop"
+  ],
+  [
+   4,
+   "writes",
+   "hit"
+  ],
+  [
+   5,
+   "bell",
+   "pop"
+  ],
+  [
+   7,
+   "machine",
+   "tick"
+  ],
+  [
+   8,
+   "happens",
+   "pop"
+  ],
+  [
+   10,
+   "tray",
+   "pop"
+  ],
+  [
+   11,
+   "marble",
+   "hit"
+  ]
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "css": [
+  "Yatra One",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "flat painted 2D cut-out characters standing like billboards in a deep 3D street, layered parallax, warm evening light, hand-painted storybook, no text, no letters, no watermark",
+ "look": {
+  "font": "Yatra One",
+  "w": 400,
+  "col": "#fff3d6",
+  "out": "#4a2413",
+  "title": "The tailor's last order",
+  "ts": 120,
+  "trans": "push",
+  "td": 0.6,
+  "fx": [
+   "dust"
+  ],
+  "words": [
+   [
+    11,
+    "open",
+    "OPEN ON MONDAY",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "On the last day of the shop, one order was left.",
+  "The tailor had made shirts here for forty-one years.",
+  "The order was strange. One small jacket. No name. No measurements.",
+  "Only a note. You'll know the size.",
+  "He asked the barber. The barber said, not mine.",
+  "He asked the lady who sells flowers. She only smiled.",
+  "So he cut the cloth by feeling. Blue, with a green lining.",
+  "At six o'clock, he pulled the shutter halfway down.",
+  "And under the shutter came two small feet.",
+  "It was his granddaughter. Teach me, she said.",
+  "The jacket fitted. Of course it fitted.",
+  "The sign outside doesn't say closed now. It says, open on Monday."
+ ],
+ "pics": [
+  "an old narrow Indian street with a small tailor shop with a plain empty awning, clothes on hangers, evening",
+  "an old Indian tailor with round glasses and a measuring tape on his neck at a sewing machine in a small shop",
+  "a small order paper pinned on a wall of a tailor shop, scissors and thread",
+  "an old Indian tailor with round glasses and a measuring tape on his neck holding a small paper note, puzzled",
+  "an Indian barber with scissors shrugging outside a barber shop",
+  "a smiling Indian flower seller sitting among marigolds",
+  "an old Indian tailor with round glasses and a measuring tape on his neck cutting bright blue cloth on a wooden table",
+  "a half closed metal shutter of a small shop, golden light",
+  "small bare feet of a child visible under a half closed shutter",
+  "a small Indian girl with two braids standing in the doorway of a tailor shop",
+  "a small Indian girl wearing a bright blue jacket, spinning happily",
+  "an old Indian tailor with round glasses and a measuring tape on his neck and a small girl in a blue jacket standing outside a tailor shop at sunset"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "strange",
+   "tick"
+  ],
+  [
+   6,
+   "cut",
+   "marker"
+  ],
+  [
+   8,
+   "feet",
+   "pop"
+  ],
+  [
+   10,
+   "fitted",
+   "swell"
+  ]
+ ]
+}

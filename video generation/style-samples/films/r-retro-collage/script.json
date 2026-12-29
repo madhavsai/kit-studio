@@ -1,0 +1,111 @@
+{
+ "css": [
+  "Rubik Mono One",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 1.0,
+ "gap": 0.4,
+ "tail": 2.4,
+ "target": 55,
+ "art": "retro paper collage, torn newsprint, halftone photo cut-outs, tape, stamped red circles, 19th century factory workers with oversized heads, cream background, no text, no letters, no watermark",
+ "look": {
+  "font": "Rubik Mono One",
+  "w": 400,
+  "col": "#fff",
+  "box": "#d8291f",
+  "size": 78,
+  "title": "Who invented the weekend?",
+  "ts": 80,
+  "trans": "tear",
+  "td": 0.55,
+  "cut": 1,
+  "fps": 12,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.07,
+  "words": [
+   [
+    2,
+    "monday",
+    "SAINT MONDAY",
+    "b"
+   ],
+   [
+    6,
+    "half",
+    "HALF OF SATURDAY",
+    "b"
+   ],
+   [
+    9,
+    "1926",
+    "1926",
+    "b"
+   ],
+   [
+    11,
+    "two",
+    "2 DAYS",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "There used to be no weekend. There was Sunday. That was all.",
+  "In the old workshops of England, people worked six days, and drank on the seventh.",
+  "So on Monday, many didn't come. They called it Saint Monday, as if it were holy.",
+  "The factory owners hated it. A machine doesn't understand a headache.",
+  "Then came an idea. What if we give them a bit of Saturday?",
+  "They could rest, and wash, and be sober by Monday.",
+  "So in the eighteen hundreds, half of Saturday became free.",
+  "At two o'clock, the gates opened. And what do you do with an afternoon?",
+  "Football, for one thing. Many matches still start on Saturday afternoon.",
+  "In America, Henry Ford closed his factories for two days a week, in 1926.",
+  "People with free time, he saw, buy things. For example, cars.",
+  "So your two days came from headaches, football, unions, and cars. Enjoy them."
+ ],
+ "pics": [
+  "a paper collage of a tired factory worker with a big head and one calendar page",
+  "collage of 19th century workers in a pub with mugs",
+  "collage of a sleeping worker in bed with a paper halo",
+  "collage of an angry factory owner with a big moustache and a steam engine",
+  "collage of a pocket watch cut in half with red circle",
+  "collage of a worker in a bath tub with soap bubbles",
+  "collage of happy workers running out of factory gates",
+  "collage of a large factory clock and open gates",
+  "collage of 19th century football players with halftone heads",
+  "collage of an old black car and a factory with closed doors",
+  "collage of a family in an old open car with picnic baskets",
+  "collage of a person asleep in a hammock between two factory chimneys"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "monday",
+   "bell"
+  ],
+  [
+   4,
+   "idea",
+   "pop"
+  ],
+  [
+   7,
+   "gates",
+   "hit"
+  ],
+  [
+   8,
+   "football",
+   "pop"
+  ],
+  [
+   11,
+   "enjoy",
+   "coin"
+  ]
+ ]
+}

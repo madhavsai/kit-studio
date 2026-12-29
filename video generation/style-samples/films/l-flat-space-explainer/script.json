@@ -1,0 +1,225 @@
+{
+ "css": [
+  "Baloo 2:wght@800"
+ ],
+ "mood": "warm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Baloo 2",
+  "w": 800,
+  "bg": [
+   "grad",
+   "stars"
+  ],
+  "bgc": [
+   "#241a63",
+   "#5b2a86"
+  ],
+  "bgk": "#241a63",
+  "ink": "#fff",
+  "ac": [
+   "#ffcf4a",
+   "#ff7b89",
+   "#58d3c8",
+   "#8f9bff"
+  ],
+  "pan": "rgba(255,255,255,.14)",
+  "r": 40,
+  "trans": "zoom",
+  "td": 0.8,
+  "lw": 0.1,
+  "ilw": 1.1,
+  "bob": 1
+ },
+ "lines": [
+  "Hello! I'm a small satellite. Let's see how far away things are.",
+  "If you could drive straight up, space would be one hour away.",
+  "I live a bit higher. About four hundred kilometres. That's Delhi to Lucknow.",
+  "I fall all the time. But I'm going so fast that I keep missing the ground.",
+  "The Moon's much further. Drive there, and it'll take five months. Bring snacks.",
+  "Between here and there, you could fit all of the other planets.",
+  "Yes, all seven! With a small gap for parking.",
+  "The Sun? A hundred and seventy years, by car.",
+  "Light's quicker. It does that in eight minutes.",
+  "And the next star, at light's speed, is more than four years away.",
+  "So nearly all of space is space. That's why they called it that.",
+  "I've got to go. I'm over Brazil already."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "satellite",
+   "lab": "hello!"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "car",
+    "100 km",
+    "1 hour"
+   ],
+   "b": [
+    "sparkles",
+    "space",
+    "there!"
+   ],
+   "nv": 1
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "How high (km)",
+   "d": [
+    [
+     "space",
+     100
+    ],
+    [
+     "me",
+     400
+    ]
+   ]
+  },
+  {
+   "k": "ring",
+   "d": [
+    [
+     "one trip round: 90 minutes",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 160,
+   "lab": "days of driving, no toilets",
+   "i": "moon"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Mars",
+     7,
+     "ball"
+    ],
+    [
+     "Uranus",
+     51,
+     "ball"
+    ],
+    [
+     "Saturn",
+     116,
+     "ball"
+    ],
+    [
+     "Jupiter",
+     140,
+     "ball"
+    ]
+   ],
+   "h": "In a row, they fit",
+   "suf": "k km"
+  },
+  {
+   "k": "icon",
+   "i": "circle-parking",
+   "lab": "just enough room"
+  },
+  {
+   "k": "num",
+   "b": 170,
+   "lab": "years, to the Sun",
+   "i": "sun"
+  },
+  {
+   "k": "clock",
+   "a": 8,
+   "b": 0,
+   "step": 1,
+   "lab": "minutes, at light speed"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Light takes",
+   "d": [
+    [
+     "Moon",
+     0.001
+    ],
+    [
+     "Sun",
+     0.02
+    ],
+    [
+     "next star",
+     4.2
+    ]
+   ],
+   "suf": " years",
+   "dec": 1
+  },
+  {
+   "k": "parts",
+   "a": "star",
+   "b": "Space"
+  },
+  {
+   "k": "icon",
+   "i": "satellite",
+   "lab": "bye!"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "small",
+   "pop"
+  ],
+  [
+   1,
+   "drive",
+   "hit"
+  ],
+  [
+   2,
+   "higher",
+   "tick"
+  ],
+  [
+   4,
+   "further",
+   "coin"
+  ],
+  [
+   5,
+   "here",
+   "land.light"
+  ],
+  [
+   7,
+   "seventy",
+   "coin"
+  ],
+  [
+   8,
+   "does",
+   "tick"
+  ],
+  [
+   10,
+   "space",
+   "swell"
+  ],
+  [
+   11,
+   "brazil",
+   "pop"
+  ]
+ ]
+}

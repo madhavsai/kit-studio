@@ -1,0 +1,271 @@
+{
+ "css": [
+  "Cinzel:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Cinzel",
+  "f2": "Inter",
+  "w2": 500,
+  "bg": "spot",
+  "bgc": [
+   "#1a2a4d",
+   "#0a1226"
+  ],
+  "bgk": "#0a1226",
+  "ink": "#f3e3b8",
+  "on": "#0a1226",
+  "ac": [
+   "#d9a93a",
+   "#b7832a",
+   "#f3d27a"
+  ],
+  "gin": "#0f1b38",
+  "trans": "spin",
+  "td": 0.7,
+  "pan": "rgba(217,169,58,.12)",
+  "ps": "#d9a93a",
+  "fin": [
+   "grain"
+  ]
+ },
+ "lines": [
+  "An economy looks complicated. Think of a machine with three gears.",
+  "The big gear is spending. What you spend is what somebody else earns.",
+  "The second gear is credit. It lets people spend money that they haven't earned yet.",
+  "So the machine speeds up. New shops. New jobs. Everybody feels clever.",
+  "But every loan is a promise from your future self.",
+  "When prices run too hot, the third gear turns. Interest rates.",
+  "Borrowing costs more. So people wait. The shop's a bit quieter.",
+  "One person's saving is another person's bad month.",
+  "The machine slows. If it slows too much, rates come down again.",
+  "And round it goes. Boom, worry, pause, repair.",
+  "Nobody's driving it. Millions of people are, a little.",
+  "So when the news shouts, ask one thing. Which gear is turning?"
+ ],
+ "scenes": [
+  {
+   "k": "gears",
+   "d": [
+    [
+     "Spending",
+     190
+    ],
+    [
+     "Credit",
+     150
+    ],
+    [
+     "Rates",
+     120
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "shopping-cart",
+     "you spend"
+    ],
+    [
+     "store",
+     "a shop earns"
+    ],
+    [
+     "wallet",
+     "the shop spends"
+    ],
+    [
+     "hand-coins",
+     "you earn"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "landmark",
+     "bank"
+    ],
+    [
+     "hand-coins",
+     "credit"
+    ],
+    [
+     "house",
+     "you, today"
+    ],
+    [
+     "user-round",
+     "you, later"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "h": "The good years",
+   "d": [
+    10,
+    12,
+    15,
+    19,
+    24,
+    31,
+    40
+   ],
+   "nonum": 1,
+   "area": 1
+  },
+  {
+   "k": "icon",
+   "i": "scroll-text",
+   "lab": "You owe you."
+  },
+  {
+   "k": "gears",
+   "d": [
+    [
+     "Prices",
+     150
+    ],
+    [
+     "Interest rates",
+     210
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "store",
+    "Before",
+    "busy"
+   ],
+   "b": [
+    "store",
+    "After",
+    "quiet"
+   ],
+   "lab": "→"
+  },
+  {
+   "k": "type",
+   "t": "One saves.|One loses.",
+   "hl": "loses"
+  },
+  {
+   "k": "line",
+   "h": "Slower",
+   "d": [
+    40,
+    41,
+    39,
+    34,
+    30,
+    28,
+    27
+   ],
+   "nonum": 1
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "trending-up",
+     "boom"
+    ],
+    [
+     "triangle-alert",
+     "worry"
+    ],
+    [
+     "circle-pause",
+     "pause"
+    ],
+    [
+     "wrench",
+     "repair"
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "n": 72,
+   "m": 72,
+   "lab": "everybody, a little"
+  },
+  {
+   "k": "gears",
+   "d": [
+    [
+     "Spending?",
+     190
+    ],
+    [
+     "Credit?",
+     150
+    ],
+    [
+     "Rates?",
+     120
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "looks",
+   "tock"
+  ],
+  [
+   1,
+   "spending",
+   "pop"
+  ],
+  [
+   2,
+   "gear",
+   "pop"
+  ],
+  [
+   4,
+   "loan",
+   "pop"
+  ],
+  [
+   5,
+   "prices",
+   "tock"
+  ],
+  [
+   7,
+   "another",
+   "hit"
+  ],
+  [
+   8,
+   "slows",
+   "riser"
+  ],
+  [
+   10,
+   "millions",
+   "tick"
+  ],
+  [
+   11,
+   "news",
+   "tock"
+  ]
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "css": [
+  "Playfair Display:wght@800",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 1.08,
+ "gap": 0.3,
+ "tail": 2.4,
+ "target": 55,
+ "art": "1920s black and white newsreel film frame, scratched old film, crowds in an Indian village, soft focus, high contrast, vintage, no text, no letters, no watermark",
+ "look": {
+  "font": "Playfair Display",
+  "w": 800,
+  "col": "#f4f0e4",
+  "sb": 10,
+  "size": 84,
+  "title": "ELECTRIC LIGHT!",
+  "ts": 130,
+  "trans": "flash",
+  "flash": "#000",
+  "td": 0.25,
+  "cut": 1,
+  "fps": 16,
+  "frame": "film",
+  "fx": [
+   "scratch",
+   "grain",
+   "vig"
+  ],
+  "gr": 0.24,
+  "words": [
+   [
+    4,
+    "switch",
+    "THE SWITCH!",
+    "c"
+   ],
+   [
+    9,
+    "cow",
+    "UNIMPRESSED",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   11,
+   5,
+   6,
+   12,
+   7,
+   8,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "Sensational news from the countryside! Electric light has come to the village!",
+  "Crowds! Look at them! They've been here since breakfast!",
+  "There's a band! They know three songs, and they've played them all twice!",
+  "Here's the mayor! He has a new hat, and a very long speech!",
+  "And now, ladies and gentlemen, the switch!",
+  "The speech has now lasted for one hour! The trumpet player is asleep!",
+  "Light! From a glass ball! With no oil, and no smoke!",
+  "Grandmothers are amazed! Children are amazed!",
+  "One man has tried to blow it out! It can't be done!",
+  "This cow is not amazed!",
+  "The moths have arrived! They've never been so happy!",
+  "Tonight, a boy will read a book after dark, for the first time!",
+  "What next? A telephone? Good night, everybody!"
+ ],
+ "pics": [
+  "a village square with a new wooden electric pole and a large crowd",
+  "a big cheerful crowd of villagers in turbans and saris looking up",
+  "a village brass band marching with trumpets and drums",
+  "a fat mayor with a big hat and a moustache speaking from a wooden stage",
+  "close-up of a hand on a large old electric knife switch",
+  "a single bright electric bulb glowing on a pole at dusk above a crowd",
+  "an old grandmother and children with open mouths looking up in wonder",
+  "a bored cow chewing, looking at the camera",
+  "many moths flying around a glowing bulb at night",
+  "a small boy reading a book under an electric bulb at night",
+  "a village at night with one shining street light, people waving goodbye",
+  "a trumpet player asleep on a chair among a village crowd",
+  "a villager with a turban blowing at a glowing electric bulb"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "news",
+   "title"
+  ],
+  [
+   4,
+   "switch",
+   "tick"
+  ],
+  [
+   6,
+   "light",
+   "hit"
+  ],
+  [
+   9,
+   "cow",
+   "pop"
+  ],
+  [
+   12,
+   "good",
+   "swell"
+  ]
+ ]
+}

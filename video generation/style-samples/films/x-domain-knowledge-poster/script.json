@@ -1,0 +1,291 @@
+{
+ "css": [
+  "Changa:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Changa",
+  "w": 800,
+  "bgk": "#fef4dd",
+  "ink": "#2d2a4a",
+  "ac": [
+   "#f25f5c",
+   "#247ba0",
+   "#ffbf3c",
+   "#70c1b3",
+   "#9b5de5",
+   "#f78c3b"
+  ],
+  "trans": "zoom",
+  "td": 0.6,
+  "on": "#fff",
+  "pan": "#fff",
+  "r": 22,
+  "land": "#e9dcb8",
+  "coast": "#fef4dd",
+  "ph": "rgba(45,42,74,.15)",
+  "lw": 8,
+  "bg": "shapes",
+  "ga": 0.12
+ },
+ "lines": [
+  "This is the map of music. All of it. It's going to be a bit crowded.",
+  "Down here's rhythm. It's the oldest part. Your heart was doing it first.",
+  "Next door's pitch. Shake the air slowly, and it's low. Quickly, and it's high.",
+  "Double the speed, and you get the same note, one step up the ladder. An octave.",
+  "Cut that ladder into twelve, and you've got a piano. Into five, half of the world's folk songs.",
+  "Then there's harmony. That's what happens when notes sit together. Some get on.",
+  "Colour is why a flute isn't a trumpet, on the same note.",
+  "Over the bridge, there's Indian music, where one tune can walk around for an hour.",
+  "Here's jazz. Nobody has the map in jazz. That's the point.",
+  "And here's the edge. Noise. People keep moving the fence.",
+  "In the middle, there's a small spot that nobody's explained.",
+  "Why does a sad song make you feel better?"
+ ],
+ "scenes": [
+  {
+   "k": "net",
+   "i": "music",
+   "o": [
+    [
+     "drum",
+     "rhythm"
+    ],
+    [
+     "audio-waveform",
+     "pitch"
+    ],
+    [
+     "layers",
+     "harmony"
+    ],
+    [
+     "palette",
+     "colour"
+    ],
+    [
+     "mic-vocal",
+     "words"
+    ],
+    [
+     "heart",
+     "feeling"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "drum",
+   "lab": "rhythm",
+   "x": [
+    [
+     "heart-pulse",
+     -480,
+     0
+    ],
+    [
+     "footprints",
+     480,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "wave",
+   "sep": 1,
+   "w": [
+    [
+     0.8,
+     3,
+     1
+    ],
+    [
+     0.8,
+     14,
+     1
+    ]
+   ],
+   "lab": "low, high"
+  },
+  {
+   "k": "bars",
+   "h": "Shakes per second",
+   "d": [
+    [
+     "A",
+     220
+    ],
+    [
+     "A",
+     440
+    ],
+    [
+     "A",
+     880
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "piano",
+    "piano",
+    "12"
+   ],
+   "b": [
+    "music-4",
+    "folk songs",
+    "5"
+   ],
+   "lab": "or"
+  },
+  {
+   "k": "wave",
+   "sep": 1,
+   "w": [
+    [
+     0.6,
+     4,
+     1
+    ],
+    [
+     0.6,
+     6,
+     1
+    ],
+    [
+     0.6,
+     5,
+     1
+    ]
+   ],
+   "lab": "4 : 5 : 6 gets on"
+  },
+  {
+   "k": "wave",
+   "sep": 1,
+   "w": [
+    [
+     0.8,
+     5,
+     1
+    ],
+    [
+     0.8,
+     5.02,
+     1.3
+    ]
+   ],
+   "lab": "same note, different shape"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "sunrise",
+     "morning raga"
+    ],
+    [
+     "sun",
+     "noon raga"
+    ],
+    [
+     "moon",
+     "night raga"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "route-off",
+   "lab": "jazz"
+  },
+  {
+   "k": "icon",
+   "i": "fence",
+   "lab": "noise?"
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "circle",
+     0.5,
+     0.5,
+     330,
+     2
+    ],
+    [
+     "circle",
+     0.5,
+     0.5,
+     200,
+     3
+    ],
+    [
+     "heart",
+     0.5,
+     0.5,
+     90,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Why does a sad song|feel better?",
+   "hl": "better"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "music",
+   "pop"
+  ],
+  [
+   1,
+   "rhythm",
+   "pop"
+  ],
+  [
+   2,
+   "pitch",
+   "swell"
+  ],
+  [
+   4,
+   "ladder",
+   "hit"
+  ],
+  [
+   5,
+   "harmony",
+   "swell"
+  ],
+  [
+   7,
+   "bridge",
+   "pop"
+  ],
+  [
+   8,
+   "nobody",
+   "pop"
+  ],
+  [
+   10,
+   "small",
+   "pop"
+  ],
+  [
+   11,
+   "song",
+   "hit"
+  ]
+ ]
+}

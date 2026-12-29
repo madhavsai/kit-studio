@@ -1,0 +1,367 @@
+{
+ "css": [
+  "Patrick Hand SC",
+  "Patrick Hand"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Patrick Hand SC",
+  "w": 400,
+  "f2": "Patrick Hand",
+  "w2": 400,
+  "bg": "sky",
+  "bgc": [
+   "#9fd4ee",
+   "#e6f4ec"
+  ],
+  "gnd": "#7bb661",
+  "bgk": "#9fd4ee",
+  "ink": "#23262e",
+  "skin": "#fff",
+  "ac": [
+   "#e2453c",
+   "#f2b632",
+   "#3f7bd9",
+   "#5aa84f"
+  ],
+  "bub": "#fff",
+  "lw": 8,
+  "r": 16,
+  "trans": "push",
+  "td": 0.4,
+  "sty": "hand",
+  "boil": 6,
+  "pan": "#fff",
+  "ps": "#23262e",
+  "hr": 70
+ },
+ "lines": [
+  "Hello. I'm Iceland. I was late.",
+  "For millions of years, I was alone. Just me, some fire, and some birds.",
+  "Then, about eight seventy, some Vikings came. They were running away from a king.",
+  "One of them threw wooden posts into the sea, and said, I'll live where they land.",
+  "It took his people about three years to find the posts.",
+  "In nine thirty, we got tired of fighting, and started a parliament. Outside.",
+  "Then came the bad years. Volcanoes. Sheep, all dead. I don't like to talk about it.",
+  "Norway owned me. Then Denmark did. They sent me flour. It had worms.",
+  "In the long winters, we wrote books. There was nothing else.",
+  "In nineteen forty-four, I became my own country. It rained.",
+  "I had a small argument with Britain, about fish. Three times.",
+  "I won. I'm three hundred and ninety thousand people, and one very good swimming pool."
+ ],
+ "scenes": [
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "wave",
+     "I was late."
+    ]
+   ],
+   "x": [
+    [
+     "mountain-snow",
+     0.15,
+     0.68,
+     260
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "think"
+    ]
+   ],
+   "x": [
+    [
+     "flame",
+     0.2,
+     0.68,
+     170
+    ],
+    [
+     "bird",
+     0.75,
+     0.3,
+     140
+    ],
+    [
+     "bird",
+     0.85,
+     0.42,
+     110
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.3,
+     "run",
+     "Nope!"
+    ],
+    [
+     0.42,
+     "run"
+    ]
+   ],
+   "x": [
+    [
+     "sailboat",
+     0.82,
+     0.62,
+     300
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.3,
+     "cheer",
+     "There!"
+    ]
+   ],
+   "x": [
+    [
+     "waves",
+     0.7,
+     0.75,
+     240
+    ],
+    [
+     "pencil",
+     0.62,
+     0.5,
+     130
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 3,
+   "lab": "years of looking"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.2,
+     "point",
+     "I object!"
+    ],
+    [
+     0.45,
+     "stand"
+    ],
+    [
+     0.58,
+     "stand"
+    ],
+    [
+     0.72,
+     "shrug"
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.6,
+     "sad",
+     "…"
+    ]
+   ],
+   "x": [
+    [
+     "mountain",
+     0.25,
+     0.6,
+     320
+    ],
+    [
+     "flame",
+     0.25,
+     0.36,
+     170
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.3,
+     "sad",
+     "Worms?"
+    ],
+    [
+     0.68,
+     "shrug",
+     "Sorry."
+    ]
+   ],
+   "x": [
+    [
+     "worm",
+     0.48,
+     0.72,
+     110
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.45,
+     "sit"
+    ]
+   ],
+   "x": [
+    [
+     "book-open",
+     0.6,
+     0.66,
+     170
+    ],
+    [
+     "moon",
+     0.8,
+     0.2,
+     150
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "cheer",
+     "Mine!"
+    ]
+   ],
+   "x": [
+    [
+     "cloud-rain",
+     0.3,
+     0.24,
+     240
+    ],
+    [
+     "flag",
+     0.7,
+     0.62,
+     220
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.28,
+     "point",
+     "My fish."
+    ],
+    [
+     0.7,
+     "point",
+     "Our fish."
+    ]
+   ],
+   "x": [
+    [
+     "fish",
+     0.49,
+     0.7,
+     170
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.3,
+     "jump"
+    ],
+    [
+     0.5,
+     "jump"
+    ],
+    [
+     0.7,
+     "jump"
+    ]
+   ],
+   "x": [
+    [
+     "waves",
+     0.5,
+     0.88,
+     200
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "iceland",
+   "pop"
+  ],
+  [
+   1,
+   "years",
+   "pop"
+  ],
+  [
+   2,
+   "about",
+   "pop"
+  ],
+  [
+   4,
+   "people",
+   "coin"
+  ],
+  [
+   5,
+   "thirty",
+   "pop"
+  ],
+  [
+   7,
+   "owned",
+   "pop"
+  ],
+  [
+   8,
+   "winters",
+   "pop"
+  ],
+  [
+   10,
+   "argument",
+   "pop"
+  ],
+  [
+   11,
+   "hundred",
+   "pop"
+  ]
+ ]
+}

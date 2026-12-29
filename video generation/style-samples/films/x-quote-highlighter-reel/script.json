@@ -1,0 +1,164 @@
+{
+ "css": [
+  "Crimson Pro:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.94,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Crimson Pro",
+  "bg": "paper",
+  "bgk": "#f5eeda",
+  "ink": "#2a2118",
+  "ac": [
+   "#2a2118",
+   "#b5651d",
+   "#8a7a5c"
+  ],
+  "hb": "#ffe45c",
+  "trans": "fade",
+  "td": 0.8,
+  "in": "rise",
+  "lw": 5,
+  "pan": "#fff9e8",
+  "r": 4
+ },
+ "lines": [
+  "I found this in a second-hand book. Page one hundred and twelve.",
+  "Somebody had drawn a line under one sentence.",
+  "It said, be kind to the person that you were.",
+  "That's not a famous line. The writer isn't famous.",
+  "I read it standing up, in the shop, next to the cookery books.",
+  "I thought about a photo of me, at nineteen. Terrible hair. So sure.",
+  "I've been laughing at that boy for years.",
+  "But he did the hard bit. He didn't know if it would work.",
+  "In the margin, in pencil, there's a date. The fourth of May. No year.",
+  "So on some fourth of May, a stranger needed this.",
+  "I bought the book. I didn't rub out the line.",
+  "I added a date of my own."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "book-open",
+   "lab": "page 112"
+  },
+  {
+   "k": "icon",
+   "i": "highlighter",
+   "lab": "one line"
+  },
+  {
+   "k": "type",
+   "t": "Be kind to|the person|you were",
+   "hl": "kind"
+  },
+  {
+   "k": "type",
+   "t": "Not famous",
+   "hl": "famous"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "hold"
+    ]
+   ],
+   "x": [
+    [
+     "library",
+     0.7,
+     0.62,
+     320
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "image",
+   "lab": "19, very sure"
+  },
+  {
+   "k": "type",
+   "t": "for years",
+   "size": 240
+  },
+  {
+   "k": "type",
+   "t": "He didn't know",
+   "hl": "know"
+  },
+  {
+   "k": "type",
+   "t": "4 May",
+   "hl": "4",
+   "size": 360
+  },
+  {
+   "k": "icon",
+   "i": "pencil",
+   "lab": "a stranger"
+  },
+  {
+   "k": "icon",
+   "i": "bookmark",
+   "lab": "kept"
+  },
+  {
+   "k": "type",
+   "t": "+ today",
+   "hl": "today"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "this",
+   "pop"
+  ],
+  [
+   1,
+   "drawn",
+   "pop"
+  ],
+  [
+   2,
+   "kind",
+   "hit"
+  ],
+  [
+   4,
+   "standing",
+   "pop"
+  ],
+  [
+   5,
+   "about",
+   "pop"
+  ],
+  [
+   7,
+   "know",
+   "hit"
+  ],
+  [
+   8,
+   "pencil",
+   "hit"
+  ],
+  [
+   10,
+   "book",
+   "pop"
+  ],
+  [
+   11,
+   "date",
+   "hit"
+  ]
+ ]
+}

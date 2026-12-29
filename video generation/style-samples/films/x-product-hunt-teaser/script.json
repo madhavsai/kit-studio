@@ -1,0 +1,194 @@
+{
+ "css": [
+  "Rubik:wght@900"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Rubik",
+  "w": 900,
+  "bg": "rays",
+  "ray": "rgba(255,255,255,.12)",
+  "bgk": "#ff6a3d",
+  "ink": "#fff",
+  "ac": [
+   "#fff0c2",
+   "#2b1055",
+   "#ffd23f"
+  ],
+  "pan": "rgba(255,255,255,.2)",
+  "r": 30,
+  "trans": "iris",
+  "td": 0.7,
+  "on": "#ff6a3d",
+  "lw": 9,
+  "hit": 1
+ },
+ "lines": [
+  "It's midnight. You press the button.",
+  "One vote. It's your brother.",
+  "At one in the morning, four. You refresh. You refresh.",
+  "Then you sleep, badly.",
+  "At six, someone in Brazil says, this saved me an hour.",
+  "You read it eleven times.",
+  "By nine, sixty. By noon, three hundred and ten.",
+  "Somebody finds a bug. A nice big one. In front of everyone.",
+  "You fix it, in nine minutes, with one hand, eating toast.",
+  "They love that more than the product.",
+  "You finish the day in fourth place.",
+  "And your brother's still telling people that he was first. He was."
+ ],
+ "scenes": [
+  {
+   "k": "clock",
+   "a": 3,
+   "b": 0,
+   "step": 1,
+   "lab": "launch"
+  },
+  {
+   "k": "num",
+   "b": 1,
+   "lab": "vote"
+  },
+  {
+   "k": "icon",
+   "i": "refresh-cw",
+   "lab": "refresh, refresh"
+  },
+  {
+   "k": "icon",
+   "i": "bed",
+   "lab": "02:40"
+  },
+  {
+   "k": "chat",
+   "d": [
+    [
+     "it",
+     "This saved me an hour!"
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 11,
+   "lab": "times"
+  },
+  {
+   "k": "line",
+   "d": [
+    1,
+    4,
+    6,
+    60,
+    140,
+    310
+   ],
+   "x": [
+    "00",
+    "03",
+    "06",
+    "09",
+    "12"
+   ],
+   "area": 1
+  },
+  {
+   "k": "icon",
+   "i": "bug",
+   "lab": "hello"
+  },
+  {
+   "k": "clock",
+   "a": 9,
+   "b": 0,
+   "suf": " min",
+   "lab": "fixed"
+  },
+  {
+   "k": "crowd",
+   "i": "heart",
+   "n": 48,
+   "m": 48,
+   "lab": "for the bug"
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "1st",
+     980
+    ],
+    [
+     "2nd",
+     870
+    ],
+    [
+     "3rd",
+     800
+    ],
+    [
+     "you",
+     640
+    ]
+   ],
+   "hl": 3
+  },
+  {
+   "k": "type",
+   "t": "Vote no. 1|= brother",
+   "hl": "brother"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "press",
+   "tick"
+  ],
+  [
+   1,
+   "your",
+   "coin"
+  ],
+  [
+   2,
+   "four",
+   "pop"
+  ],
+  [
+   4,
+   "brazil",
+   "pop"
+  ],
+  [
+   5,
+   "eleven",
+   "coin"
+  ],
+  [
+   7,
+   "finds",
+   "pop"
+  ],
+  [
+   8,
+   "minutes",
+   "tick"
+  ],
+  [
+   10,
+   "fourth",
+   "tick"
+  ],
+  [
+   11,
+   "still",
+   "hit"
+  ]
+ ]
+}

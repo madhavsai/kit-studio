@@ -1,0 +1,340 @@
+{
+ "css": [
+  "Funnel Display:wght@800"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.6,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Funnel Display",
+  "w": 800,
+  "bgk": "#ffffff",
+  "ink": "#0a0a0a",
+  "ac": [
+   "#ff3d00",
+   "#0a0a0a",
+   "#c9c9c9"
+  ],
+  "al": "left",
+  "trans": "wipe",
+  "td": 0.6,
+  "in": "rise",
+  "r": 0,
+  "lw": 12,
+  "pan": "#efefef",
+  "sp": -5,
+  "lead": 0.95,
+  "box": {
+   "x0": 110,
+   "x1": 1810
+  },
+  "hbar": null
+ },
+ "lines": [
+  "Tonight. Eight o'clock. One piano.",
+  "The poster has five things on it. Four of them are nothing.",
+  "A piano's eighty-eight keys. Fifty-two white. Thirty-six black.",
+  "So the poster's a grid of eighty-eight.",
+  "Then he plays one note, and one box moves.",
+  "Loud's big. Soft's small. That's the only rule.",
+  "Fast is close together.",
+  "Slow has room around it.",
+  "In the second half, he stops. For eleven seconds.",
+  "So we left the middle of the poster empty.",
+  "People asked if it was a printing mistake.",
+  "Come and hear it."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "8 pm|1 piano",
+   "hl": "8"
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.17,
+     0.5,
+     120,
+     2
+    ],
+    [
+     "square",
+     0.335,
+     0.5,
+     120,
+     2
+    ],
+    [
+     "square",
+     0.5,
+     0.5,
+     120,
+     2
+    ],
+    [
+     "square",
+     0.665,
+     0.5,
+     120,
+     2
+    ],
+    [
+     "square",
+     0.83,
+     0.5,
+     120,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "white",
+     52
+    ],
+    [
+     "black",
+     36
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "rectangle-vertical",
+   "n": 88,
+   "m": 88,
+   "c": 22
+  },
+  {
+   "k": "crowd",
+   "i": "rectangle-vertical",
+   "n": 88,
+   "m": 1,
+   "c": 22
+  },
+  {
+   "k": "type",
+   "t": "LOUD|soft",
+   "hl": "loud"
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "bar",
+     0.14,
+     0.5,
+     90,
+     1,
+     1.57
+    ],
+    [
+     "bar",
+     0.2,
+     0.5,
+     90,
+     0,
+     1.57
+    ],
+    [
+     "bar",
+     0.26,
+     0.5,
+     90,
+     0,
+     1.57
+    ],
+    [
+     "bar",
+     0.32,
+     0.5,
+     90,
+     1,
+     1.57
+    ],
+    [
+     "bar",
+     0.38,
+     0.5,
+     90,
+     0,
+     1.57
+    ],
+    [
+     "bar",
+     0.44,
+     0.5,
+     90,
+     0,
+     1.57
+    ],
+    [
+     "bar",
+     0.5,
+     0.5,
+     90,
+     1,
+     1.57
+    ],
+    [
+     "bar",
+     0.56,
+     0.5,
+     90,
+     0,
+     1.57
+    ],
+    [
+     "bar",
+     0.62,
+     0.5,
+     90,
+     0,
+     1.57
+    ],
+    [
+     "bar",
+     0.68,
+     0.5,
+     90,
+     1,
+     1.57
+    ],
+    [
+     "bar",
+     0.74,
+     0.5,
+     90,
+     0,
+     1.57
+    ],
+    [
+     "bar",
+     0.7999999999999999,
+     0.5,
+     90,
+     0,
+     1.57
+    ],
+    [
+     "bar",
+     0.86,
+     0.5,
+     90,
+     1,
+     1.57
+    ]
+   ]
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "bar",
+     0.25,
+     0.5,
+     200,
+     0,
+     1.57
+    ],
+    [
+     "bar",
+     0.75,
+     0.5,
+     200,
+     1,
+     1.57
+    ]
+   ]
+  },
+  {
+   "k": "clock",
+   "a": 11,
+   "b": 0,
+   "step": 1
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.1,
+     0.2,
+     70,
+     0
+    ],
+    [
+     "square",
+     0.9,
+     0.82,
+     70,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Mistake?",
+   "hl": "mistake"
+  },
+  {
+   "k": "type",
+   "t": "Hear it|tonight",
+   "hl": "tonight"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "eight",
+   "hit"
+  ],
+  [
+   1,
+   "five",
+   "pop"
+  ],
+  [
+   2,
+   "white",
+   "tick"
+  ],
+  [
+   4,
+   "plays",
+   "tick"
+  ],
+  [
+   5,
+   "only",
+   "hit"
+  ],
+  [
+   7,
+   "room",
+   "pop"
+  ],
+  [
+   8,
+   "half",
+   "tick"
+  ],
+  [
+   10,
+   "asked",
+   "hit"
+  ],
+  [
+   11,
+   "hear",
+   "hit"
+  ]
+ ]
+}

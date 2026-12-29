@@ -1,0 +1,195 @@
+{
+ "css": [
+  "Cormorant SC:wght@600",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.7,
+ "tail": 2.4,
+ "target": 55,
+ "art": "scratchboard engraving, fine white scratched lines on solid black, small Indian hill town at night, a leopard, dramatic, wide panorama, no text, no letters, no watermark",
+ "look": {
+  "font": "Cormorant SC",
+  "w": 600,
+  "col": "#fff",
+  "sb": 16,
+  "size": 80,
+  "title": "The night the leopard crossed town",
+  "ts": 92,
+  "trans": "push",
+  "td": 1.6,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.07,
+  "words": [
+   [
+    0,
+    "two",
+    "2:00 a.m.",
+    "tl"
+   ],
+   [
+    11,
+    "nobody",
+    "nobody",
+    "b"
+   ]
+  ],
+  "mv": {
+   "0": [
+    1.16,
+    0.2,
+    0.5,
+    1.16,
+    0.8,
+    0.5
+   ],
+   "1": [
+    1.16,
+    0.2,
+    0.5,
+    1.16,
+    0.8,
+    0.5
+   ],
+   "2": [
+    1.16,
+    0.2,
+    0.5,
+    1.16,
+    0.8,
+    0.5
+   ],
+   "3": [
+    1.16,
+    0.2,
+    0.5,
+    1.16,
+    0.8,
+    0.5
+   ],
+   "4": [
+    1.16,
+    0.2,
+    0.5,
+    1.16,
+    0.8,
+    0.5
+   ],
+   "5": [
+    1.16,
+    0.2,
+    0.5,
+    1.16,
+    0.8,
+    0.5
+   ],
+   "6": [
+    1.16,
+    0.2,
+    0.5,
+    1.16,
+    0.8,
+    0.5
+   ],
+   "7": [
+    1.16,
+    0.2,
+    0.5,
+    1.16,
+    0.8,
+    0.5
+   ],
+   "8": [
+    1.16,
+    0.2,
+    0.5,
+    1.16,
+    0.8,
+    0.5
+   ],
+   "9": [
+    1.16,
+    0.2,
+    0.5,
+    1.16,
+    0.8,
+    0.5
+   ],
+   "10": [
+    1.16,
+    0.2,
+    0.5,
+    1.16,
+    0.8,
+    0.5
+   ],
+   "11": [
+    1.16,
+    0.2,
+    0.5,
+    1.16,
+    0.8,
+    0.5
+   ]
+  }
+ },
+ "lines": [
+  "She came down the hill at two.",
+  "Past the last tree, and over the first wall.",
+  "Past the temple. The bell didn't move.",
+  "Past the milk van, with its one good headlight.",
+  "A dog saw her. He decided that he hadn't.",
+  "Down the street of the tailors, under all the shirts.",
+  "She stopped at a window. There was a child, asleep, with one arm out.",
+  "She looked for as long as you'd look at the moon.",
+  "Then on. Past the school, across the painted lines of a game.",
+  "At the river, she drank.",
+  "There used to be forest on this side. Her mother had shown her the way.",
+  "In the morning, there was one footprint in the wet cement. And nobody believed the dog."
+ ],
+ "pics": [
+  "a leopard walking down a dark rocky hill above a small town, white lines on black",
+  "a leopard leaping over a stone wall, white lines on black",
+  "a leopard walking past a small Indian temple with a bell, white lines on black",
+  "a leopard walking past a parked old van, white lines on black",
+  "a dog hiding under a cart with wide eyes, white lines on black",
+  "a leopard walking under hanging shirts in a narrow street, white lines on black",
+  "a leopard looking through a window at a sleeping child, white lines on black",
+  "close-up of a leopard's face in moonlight, white lines on black",
+  "a leopard crossing a school playground at night, white lines on black",
+  "a leopard drinking from a river under the moon, white lines on black",
+  "a dark forest with two leopards, one small, white lines on black",
+  "one large paw print in cement and a small dog barking, white lines on black"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "wall",
+   "whoosh.short"
+  ],
+  [
+   4,
+   "dog",
+   "tick"
+  ],
+  [
+   7,
+   "looked",
+   "swell"
+  ],
+  [
+   9,
+   "drank",
+   "drop"
+  ],
+  [
+   11,
+   "footprint",
+   "land"
+  ]
+ ]
+}

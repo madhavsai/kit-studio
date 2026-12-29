@@ -1,0 +1,257 @@
+{
+ "css": [
+  "Exo 2:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Exo 2",
+  "bgk": "#050308",
+  "bg": "stars",
+  "ink": "#fdf3ff",
+  "ac": [
+   "#ff5fb0",
+   "#6bd5ff",
+   "#ffd166"
+  ],
+  "sty": "glow",
+  "glow": 18,
+  "pan": "rgba(255,255,255,.06)",
+  "ps": "rgba(255,95,176,.5)",
+  "r": 60,
+  "trans": "fade",
+  "td": 0.6,
+  "fin": [
+   "bloom"
+  ],
+  "dim": "rgba(255,255,255,.2)",
+  "lw": 6,
+  "tag": "rgba(5,3,8,.8)",
+  "halo": "rgba(255,95,176,.10)"
+ },
+ "lines": [
+  "People say that dopamine is the feeling of pleasure. It's closer to, oh, look.",
+  "Here's a nerve cell, in the middle of your brain. It's quiet.",
+  "Give a thirsty monkey some juice, by surprise, and it fires.",
+  "That's what everyone expected.",
+  "Now ring a bell first, every time, and then give the juice.",
+  "After a while, the cell fires at the bell. And at the juice, it does nothing.",
+  "The juice is just as good. But it isn't news.",
+  "Then, the cruel version. Ring the bell, and don't bring the juice.",
+  "The cell goes silent. Quieter than before. That dip's disappointment.",
+  "So it isn't counting happiness. It's counting the difference.",
+  "Better than you thought, up. Worse, down. The same, nothing.",
+  "Which is why the second biscuit is never quite the first."
+ ],
+ "scenes": [
+  {
+   "k": "parts",
+   "a": "ring",
+   "b": "eye"
+  },
+  {
+   "k": "pic",
+   "lab": "quiet",
+   "p": 1
+  },
+  {
+   "k": "line",
+   "h": "Firing",
+   "d": [
+    2,
+    2,
+    2,
+    3,
+    9,
+    4,
+    2,
+    2
+   ],
+   "nonum": 1,
+   "m": [
+    [
+     4,
+     "juice!"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "cup-soda",
+   "lab": "juice = fire"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "bell",
+     "bell"
+    ],
+    [
+     "clock",
+     "wait"
+    ],
+    [
+     "cup-soda",
+     "juice"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "h": "Firing",
+   "d": [
+    2,
+    2,
+    9,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "nonum": 1,
+   "m": [
+    [
+     2,
+     "bell"
+    ],
+    [
+     5,
+     "juice"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Not|news",
+   "hl": "news"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "bell",
+     "bell"
+    ],
+    [
+     "clock",
+     "wait"
+    ],
+    [
+     "x",
+     "nothing"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "h": "Firing",
+   "d": [
+    3,
+    3,
+    9,
+    4,
+    3,
+    0.3,
+    0.3,
+    3
+   ],
+   "nonum": 1,
+   "m": [
+    [
+     5,
+     "no juice"
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "gift",
+    "what you got"
+   ],
+   "b": [
+    "cloud",
+    "what you expected"
+   ],
+   "lab": "−"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "trending-up",
+     "better: up"
+    ],
+    [
+     "trending-down",
+     "worse: down"
+    ],
+    [
+     "minus",
+     "the same: nothing"
+    ]
+   ]
+  },
+  {
+   "k": "parts",
+   "a": "2",
+   "b": "cookie"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "that",
+   "swell"
+  ],
+  [
+   1,
+   "cell",
+   "swell"
+  ],
+  [
+   2,
+   "thirsty",
+   "riser"
+  ],
+  [
+   4,
+   "bell",
+   "pop"
+  ],
+  [
+   5,
+   "while",
+   "riser"
+  ],
+  [
+   7,
+   "cruel",
+   "pop"
+  ],
+  [
+   8,
+   "goes",
+   "riser"
+  ],
+  [
+   10,
+   "than",
+   "pop"
+  ],
+  [
+   11,
+   "second",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "a single glowing nerve cell with long branches on black, pink and blue light"
+ ],
+ "art": "medical 3D illustration, glowing translucent, black background, no text, no letters, no watermark"
+}

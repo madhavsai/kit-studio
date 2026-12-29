@@ -1,0 +1,210 @@
+{
+ "css": [
+  "Gupter:wght@700"
+ ],
+ "mood": "warm",
+ "speed": 0.97,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Gupter",
+  "bgk": "#0d3b3e",
+  "ink": "#f3efe4",
+  "ac": [
+   "#f2b36d",
+   "#9fd6c8",
+   "#f3efe4"
+  ],
+  "pan": "rgba(255,255,255,.08)",
+  "ps": "rgba(243,239,228,.25)",
+  "r": 6,
+  "trans": "up",
+  "td": 0.7,
+  "lw": 6,
+  "in": "rise",
+  "hb": null,
+  "on": "#0d3b3e"
+ },
+ "lines": [
+  "Why do cats knock things off tables?",
+  "Good question. Let's not guess. Let's ask four people who've looked.",
+  "The vet says, a paw's a hand. It's testing. Is it alive? Does it run?",
+  "The zoologist says, hunting's a skill. A pen's a slow mouse.",
+  "The old book says, boredom. One line. No pictures.",
+  "Two of them agree on one more thing. You.",
+  "It falls. You shout. You get up. You come here. That's a very good result.",
+  "So here's a short answer, with its sources under it.",
+  "How sure are we? Fairly. Nobody's asked enough cats.",
+  "What to do? Don't shout. Play at six. Move the glass.",
+  "The cat was asked for a comment. It knocked over the microphone."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Why do cats|knock things off?",
+   "hl": "knock"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "stethoscope",
+     "a vet"
+    ],
+    [
+     "microscope",
+     "a zoologist"
+    ],
+    [
+     "library",
+     "a book from 1962"
+    ],
+    [
+     "cat",
+     "a cat"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "“Is it alive?”",
+   "hl": "alive",
+   "no": "1  the vet"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "pen",
+    "pen"
+   ],
+   "b": [
+    "rat",
+    "slow mouse"
+   ],
+   "lab": "="
+  },
+  {
+   "k": "type",
+   "t": "“Boredom.”",
+   "hl": "boredom",
+   "no": "3  the book"
+  },
+  {
+   "k": "type",
+   "t": "You",
+   "hl": "you",
+   "size": 420
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "cup-soda",
+     "falls"
+    ],
+    [
+     "megaphone",
+     "you shout"
+    ],
+    [
+     "footprints",
+     "you come"
+    ],
+    [
+     "cat",
+     "pleased"
+    ]
+   ]
+  },
+  {
+   "k": "ui",
+   "t": "Practice, and you",
+   "d": [
+    [
+     "stethoscope",
+     "The vet",
+     "1"
+    ],
+    [
+     "microscope",
+     "The zoologist",
+     "2"
+    ]
+   ]
+  },
+  {
+   "k": "ring",
+   "p": 0.7,
+   "lab": "fairly sure"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "volume-x",
+     "don't shout",
+     1
+    ],
+    [
+     "toy-brick",
+     "play at six",
+     1
+    ],
+    [
+     "glass-water",
+     "move the glass",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "mic-off",
+   "lab": "no comment"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "knock",
+   "hit"
+  ],
+  [
+   1,
+   "question",
+   "pop"
+  ],
+  [
+   2,
+   "hand",
+   "hit"
+  ],
+  [
+   4,
+   "says",
+   "hit"
+  ],
+  [
+   5,
+   "agree",
+   "hit"
+  ],
+  [
+   7,
+   "answer",
+   "click"
+  ],
+  [
+   8,
+   "fairly",
+   "riser"
+  ],
+  [
+   10,
+   "comment",
+   "pop"
+  ]
+ ]
+}

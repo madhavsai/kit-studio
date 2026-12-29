@@ -1,0 +1,266 @@
+{
+ "css": [
+  "Atkinson Hyperlegible:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Atkinson Hyperlegible",
+  "bgk": "#0b1020",
+  "land": "#1a2340",
+  "coast": "#33406b",
+  "cw": 2,
+  "ink": "#eaf0ff",
+  "ac": [
+   "#ff7a3d",
+   "#48d6c6",
+   "#ffd84d"
+  ],
+  "sty": "glow",
+  "glow": 16,
+  "tag": "#eaf0ff",
+  "tagc": "#0b1020",
+  "on": "#0b1020",
+  "trans": "fade",
+  "td": 0.7,
+  "lw": 7,
+  "pan": "rgba(255,255,255,.08)",
+  "r": 14
+ },
+ "lines": [
+  "One envelope is going to Antarctica. It's got a birthday card in it.",
+  "It starts in Mysuru, in a red post box.",
+  "Train to Bengaluru. Then Delhi, because that's how the post works.",
+  "Then a long flight, over the ocean, to Cape Town.",
+  "It waits there. For nine weeks. For the weather, and for a seat.",
+  "Nobody drives to where it's going. There's one ship, or a plane, in summer.",
+  "So it flies south, over water with no names on it.",
+  "This is Maitri. It's an Indian station. About twenty-five people live there in winter.",
+  "The card arrives four months after the birthday.",
+  "She'd turned forty in the dark, with a cake made of powder.",
+  "She opens it. Glitter goes everywhere. They'll find it for years.",
+  "Eleven thousand kilometres. Somebody licked a stamp."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "mail",
+   "lab": "fragile: glitter"
+  },
+  {
+   "k": "map",
+   "c": [
+    78,
+    18,
+    22
+   ],
+   "c2": [
+    77,
+    13,
+    40
+   ],
+   "p": [
+    [
+     76.65,
+     12.3,
+     "Mysuru",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "c": [
+    78,
+    20,
+    24
+   ],
+   "p": [
+    [
+     76.65,
+     12.3,
+     "Mysuru",
+     1
+    ],
+    [
+     77.6,
+     13,
+     "",
+     1
+    ],
+    [
+     77.2,
+     28.6,
+     "Delhi",
+     0
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "c": [
+    50,
+    0,
+    9.5
+   ],
+   "p": [
+    [
+     77.2,
+     28.6,
+     "Delhi",
+     1
+    ],
+    [
+     18.4,
+     -33.9,
+     "Cape Town",
+     0
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1
+    ]
+   ],
+   "v": "plane"
+  },
+  {
+   "k": "clock",
+   "a": 9,
+   "b": 0,
+   "step": 1,
+   "lab": "weeks"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "ship",
+    "a ship"
+   ],
+   "b": [
+    "plane",
+    "a plane"
+   ],
+   "lab": "or"
+  },
+  {
+   "k": "map",
+   "c": [
+    16,
+    -52,
+    14
+   ],
+   "p": [
+    [
+     18.4,
+     -33.9,
+     "Cape Town",
+     1
+    ],
+    [
+     11.7,
+     -70.8,
+     "Maitri",
+     0
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1
+    ]
+   ],
+   "v": "plane"
+  },
+  {
+   "k": "crowd",
+   "i": "user",
+   "n": 25,
+   "m": 25,
+   "c": 13,
+   "lab": "around 25"
+  },
+  {
+   "k": "num",
+   "b": 4,
+   "lab": "months late"
+  },
+  {
+   "k": "icon",
+   "i": "cake-slice",
+   "lab": "powder cake"
+  },
+  {
+   "k": "icon",
+   "i": "sparkles",
+   "lab": "for years"
+  },
+  {
+   "k": "num",
+   "b": 11000,
+   "suf": " km",
+   "lab": "roughly, and one stamp"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "going",
+   "pop"
+  ],
+  [
+   1,
+   "mysuru",
+   "swell"
+  ],
+  [
+   2,
+   "bengaluru",
+   "swell"
+  ],
+  [
+   4,
+   "there",
+   "tick"
+  ],
+  [
+   5,
+   "drives",
+   "hit"
+  ],
+  [
+   7,
+   "maitri",
+   "tick"
+  ],
+  [
+   8,
+   "arrives",
+   "coin"
+  ],
+  [
+   10,
+   "glitter",
+   "pop"
+  ],
+  [
+   11,
+   "thousand",
+   "coin"
+  ]
+ ]
+}

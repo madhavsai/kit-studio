@@ -1,0 +1,191 @@
+{
+ "css": [
+  "Outfit:wght@600"
+ ],
+ "mood": "calm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Outfit",
+  "w": 600,
+  "bg": "spot",
+  "bgc": [
+   "#ffffff",
+   "#d5dae1"
+  ],
+  "bgk": "#e6eaef",
+  "ink": "#1b1d22",
+  "ac": [
+   "#5b7cfa",
+   "#8a94a6",
+   "#f0a04b"
+  ],
+  "trans": "zoom",
+  "td": 0.8,
+  "uib": "#ffffff",
+  "r": 24,
+  "pan": "#fff",
+  "pshadow": "rgba(40,50,80,.14)",
+  "lw": 5,
+  "lab": "#1b1d22",
+  "tag": "rgba(255,255,255,.9)",
+  "tagc": "#1b1d22"
+ },
+ "lines": [
+  "Every cook has a drawer with a hundred recipes, on a hundred bits of paper.",
+  "This is where they go now.",
+  "It's called Tiffin. You take a photo of the paper, and it reads it.",
+  "Even if your grandmother writes like a doctor.",
+  "Change the number of people, and every spoon changes with it.",
+  "Cook with your hands dirty. It turns the page when you say, next.",
+  "It works with no internet, because kitchens are where the wifi dies.",
+  "Your recipes stay on your computer.",
+  "If you want to share one, share one. The rest is a family matter.",
+  "Tiffin isn't real. It's an example of a launch film.",
+  "But the drawer is. Go and look in it."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "ui",
+   "t": "Tiffin",
+   "d": [
+    [
+     "camera",
+     "Photo of a note"
+    ],
+    [
+     "scan-text",
+     "Reading…"
+    ],
+    [
+     "check",
+     "Rajma, serves 4"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Even|grandmother's",
+   "hl": "grandmother's"
+  },
+  {
+   "k": "ui",
+   "t": "Rajma, for 11",
+   "d": [
+    [
+     "users",
+     "People",
+     "11"
+    ],
+    [
+     "bean",
+     "Beans",
+     "825 g"
+    ],
+    [
+     "utensils",
+     "Salt",
+     "5 tsp"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "mic",
+   "lab": "“next”"
+  },
+  {
+   "k": "icon",
+   "i": "wifi-off",
+   "lab": "still works"
+  },
+  {
+   "k": "icon",
+   "i": "lock",
+   "lab": "on your computer"
+  },
+  {
+   "k": "ui",
+   "t": "Share",
+   "d": [
+    [
+     "cooking-pot",
+     "Rajma",
+     "shared"
+    ],
+    [
+     "lock",
+     "Pickle",
+     "never"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "(an example)",
+   "size": 170
+  },
+  {
+   "k": "pic",
+   "p": 3
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "cook",
+   "swell"
+  ],
+  [
+   1,
+   "where",
+   "swell"
+  ],
+  [
+   2,
+   "tiffin",
+   "click"
+  ],
+  [
+   4,
+   "number",
+   "click"
+  ],
+  [
+   5,
+   "with",
+   "pop"
+  ],
+  [
+   7,
+   "recipes",
+   "pop"
+  ],
+  [
+   8,
+   "share",
+   "click"
+  ],
+  [
+   10,
+   "look",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "an open wooden kitchen drawer full of small paper notes, soft white light",
+  "a thin plain silver laptop half open on a white table in soft white light, no logo",
+  "a hand holding one old handwritten recipe note in soft white light, text not readable"
+ ],
+ "art": "minimal product photograph, white studio, very soft light, no text, no letters, no watermark"
+}

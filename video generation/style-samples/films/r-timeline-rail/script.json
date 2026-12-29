@@ -1,0 +1,239 @@
+{
+ "css": [
+  "Spline Sans:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Spline Sans",
+  "bg": "spot",
+  "bgc": [
+   "#1c2230",
+   "#0b0e15"
+  ],
+  "bgk": "#0b0e15",
+  "ink": "#f2f4f8",
+  "ac": [
+   "#ff9e3d",
+   "#59d0ff",
+   "#9be15d",
+   "#ff6f91"
+  ],
+  "on": "#0b0e15",
+  "pan": "rgba(255,255,255,.08)",
+  "r": 16,
+  "trans": "up",
+  "td": 0.6,
+  "lw": 8,
+  "ico": "#ff9e3d"
+ },
+ "lines": [
+  "How did the fork get to your table? It took about a thousand years.",
+  "Around the year one thousand, a princess comes to Venice, with small golden forks.",
+  "People are shocked. God gave us fingers, says a priest.",
+  "She gets ill, and dies. They blame the fork.",
+  "For four hundred years, most people wouldn't touch one.",
+  "Then came pasta. It's hot, it's long, and it runs away.",
+  "By fifteen hundred, Italians have forks. They're the only ones.",
+  "An Englishman brings one home, in sixteen eleven. His friends laugh at him.",
+  "Early ones have two spikes. Peas fall straight through.",
+  "So they add a third, and a fourth, and a little curve.",
+  "By eighteen hundred, it's rude not to have one.",
+  "And half of the world still says, but fingers taste better."
+ ],
+ "scenes": [
+  {
+   "k": "time",
+   "d": [
+    [
+     "1000",
+     "strange"
+    ],
+    [
+     "1500",
+     "Italy"
+    ],
+    [
+     "1700",
+     "normal"
+    ],
+    [
+     "now",
+     "yours"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "crown",
+   "lab": "about 1004"
+  },
+  {
+   "k": "icon",
+   "i": "hand",
+   "lab": "“natural forks”"
+  },
+  {
+   "k": "icon",
+   "i": "utensils-crossed",
+   "lab": "the fork did it"
+  },
+  {
+   "k": "num",
+   "b": 400,
+   "lab": "years of fingers"
+  },
+  {
+   "k": "icon",
+   "i": "soup",
+   "lab": "help"
+  },
+  {
+   "k": "map",
+   "c": [
+    10,
+    46,
+    28
+   ],
+   "p": [
+    [
+     12.3,
+     45.4,
+     "forks",
+     0
+    ],
+    [
+     2.3,
+     48.8,
+     "fingers",
+     1
+    ],
+    [
+     -0.1,
+     51.5,
+     "fingers",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.3,
+     "hold"
+    ],
+    [
+     0.56,
+     "cheer",
+     "Ha!"
+    ],
+    [
+     0.74,
+     "cheer"
+    ]
+   ],
+   "x": [
+    [
+     "utensils",
+     0.37,
+     0.52,
+     120
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "minus",
+   "n": 2,
+   "m": 2,
+   "c": 2,
+   "lab": "two spikes"
+  },
+  {
+   "k": "bars",
+   "h": "Spikes",
+   "d": [
+    [
+     "1600",
+     2
+    ],
+    [
+     "1700",
+     3
+    ],
+    [
+     "1800",
+     4
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "hand",
+    "1000: fingers"
+   ],
+   "b": [
+    "utensils",
+    "1800: fork"
+   ],
+   "lab": "→"
+  },
+  {
+   "k": "type",
+   "t": "They do",
+   "hl": "do"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "your",
+   "tick"
+  ],
+  [
+   1,
+   "year",
+   "pop"
+  ],
+  [
+   2,
+   "shocked",
+   "pop"
+  ],
+  [
+   4,
+   "hundred",
+   "coin"
+  ],
+  [
+   5,
+   "came",
+   "pop"
+  ],
+  [
+   7,
+   "brings",
+   "pop"
+  ],
+  [
+   8,
+   "ones",
+   "tick"
+  ],
+  [
+   10,
+   "hundred",
+   "hit"
+  ],
+  [
+   11,
+   "world",
+   "hit"
+  ]
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "css": [
+  "Share Tech Mono"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Share Tech Mono",
+  "w": 400,
+  "up": 1,
+  "bgk": "#020602",
+  "ink": "#c8ffd0",
+  "ac": [
+   "#ffffff",
+   "#7dffa0",
+   "#ffe28a"
+  ],
+  "lw": 26,
+  "ilw": 2.6,
+  "trans": "blocks",
+  "blk": "#1d6b36",
+  "td": 0.5,
+  "fin": [
+   "ascii",
+   "crt"
+  ],
+  "pan": "rgba(200,255,210,.14)",
+  "ps": "#c8ffd0",
+  "r": 0,
+  "mono": "#7dffa8",
+  "sub": 1,
+  "subc": "#7dffa0",
+  "box": {
+   "y1": 860
+  }
+ },
+ "lines": [
+  "In the beginning, there was no screen. There was a printer.",
+  "You typed a question, and it answered, on paper. Very loudly.",
+  "People wanted pictures. The printer only had letters.",
+  "So they found out that a hash is dark, and a dot is light.",
+  "Put enough of them in rows, and stand far away.",
+  "Somebody made a cat.",
+  "Somebody always makes a cat.",
+  "In nineteen sixty-six, two engineers printed a picture like this, four metres wide, and hung it on their boss's wall.",
+  "He wasn't happy. It ended up in a museum show.",
+  "Now we've got millions of colours, and this still works.",
+  "Your eye does the last bit. It always did."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "printer"
+  },
+  {
+   "k": "icon",
+   "i": "message-square-more"
+  },
+  {
+   "k": "type",
+   "t": "A B C",
+   "size": 420
+  },
+  {
+   "k": "type",
+   "t": "# .",
+   "size": 520
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "circle",
+     0.5,
+     0.46,
+     330,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "cat",
+   "size": 640
+  },
+  {
+   "k": "crowd",
+   "i": "cat",
+   "n": 6,
+   "m": 6,
+   "c": 3
+  },
+  {
+   "k": "icon",
+   "i": "image",
+   "size": 600
+  },
+  {
+   "k": "icon",
+   "i": "landmark",
+   "size": 560
+  },
+  {
+   "k": "icon",
+   "i": "rocket",
+   "size": 620
+  },
+  {
+   "k": "icon",
+   "i": "eye",
+   "size": 640
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "there",
+   "pop"
+  ],
+  [
+   1,
+   "question",
+   "pop"
+  ],
+  [
+   2,
+   "wanted",
+   "hit"
+  ],
+  [
+   4,
+   "them",
+   "pop"
+  ],
+  [
+   5,
+   "made",
+   "pop"
+  ],
+  [
+   7,
+   "engineers",
+   "pop"
+  ],
+  [
+   8,
+   "ended",
+   "pop"
+  ],
+  [
+   10,
+   "does",
+   "pop"
+  ]
+ ]
+}

@@ -1,0 +1,273 @@
+{
+ "css": [
+  "Comfortaa:wght@700"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Comfortaa",
+  "bgk": "#fdf6ec",
+  "ink": "#33415c",
+  "ac": [
+   "#ff6f61",
+   "#4aa8d8",
+   "#ffc145",
+   "#6bbf7b"
+  ],
+  "dim": "rgba(51,65,92,.2)",
+  "fill": null,
+  "trans": "fade",
+  "td": 0.6,
+  "lw": 7,
+  "bright": false,
+  "pr": 7,
+  "pan": "#fff",
+  "r": 60
+ },
+ "lines": [
+  "Here are two hundred dots. They're waiting for a bus.",
+  "The bus comes every ten minutes. So how long will you wait? Five, on average.",
+  "That's true, if the buses are perfect. They aren't.",
+  "Sometimes, two come together. Then there's nothing for twenty.",
+  "Now drop the dots in, at any moment. Where do they land?",
+  "Most land in the big gap. It's bigger. It catches more of them.",
+  "So most people get the long wait. It isn't bad luck.",
+  "Let's run it a few hundred times, and pile up the answers.",
+  "The average wait's closer to eight minutes. Not five.",
+  "It's the same with full trains, and big classes. You meet the crowded ones, because you're in them.",
+  "The bus company says five. You say eight. You're both right.",
+  "Oh, look. Two of them."
+ ],
+ "scenes": [
+  {
+   "k": "crowd",
+   "i": "circle",
+   "n": 200,
+   "m": 0,
+   "c": 25,
+   "lab": "nobody's late yet"
+  },
+  {
+   "k": "type",
+   "t": "5 minutes?",
+   "hl": "5"
+  },
+  {
+   "k": "wave",
+   "w": [
+    [
+     0.7,
+     4,
+     1
+    ],
+    [
+     0.5,
+     7,
+     0.6
+    ]
+   ],
+   "lab": "real buses"
+  },
+  {
+   "k": "tac",
+   "u": [
+    [
+     0,
+     0.2,
+     0.5,
+     0.2,
+     0.5,
+     "",
+     "bus"
+    ],
+    [
+     0,
+     0.27,
+     0.5,
+     0.27,
+     0.5,
+     "",
+     "bus"
+    ],
+    [
+     0,
+     0.8,
+     0.5,
+     0.8,
+     0.5,
+     "",
+     "bus"
+    ]
+   ],
+   "a": [
+    [
+     0.34,
+     0.62,
+     0.74,
+     0.62,
+     0,
+     1
+    ]
+   ],
+   "t": [
+    [
+     0.54,
+     0.74,
+     "20 minutes of nothing"
+    ]
+   ]
+  },
+  {
+   "k": "parts",
+   "a": "Drop",
+   "b": "bus"
+  },
+  {
+   "k": "bars",
+   "h": "Dots caught",
+   "d": [
+    [
+     "short gap",
+     22
+    ],
+    [
+     "long gap",
+     178
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "type",
+   "t": "Not|bad luck",
+   "hl": "not"
+  },
+  {
+   "k": "galton",
+   "n": 260,
+   "lab": "each dot's one day"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Average wait (our made-up line)",
+   "d": [
+    [
+     "timetable",
+     5
+    ],
+    [
+     "you",
+     8.2
+    ]
+   ],
+   "dec": 1,
+   "suf": " min",
+   "hl": 1
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "train-front",
+     "full trains"
+    ],
+    [
+     "school",
+     "big classes"
+    ],
+    [
+     "users",
+     "popular friends"
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "bus-front",
+    "them",
+    "5"
+   ],
+   "b": [
+    "user-round",
+    "you",
+    "8"
+   ],
+   "lab": "="
+  },
+  {
+   "k": "tac",
+   "u": [
+    [
+     0,
+     0.42,
+     0.5,
+     0.42,
+     0.5,
+     "",
+     "bus-front"
+    ],
+    [
+     1,
+     0.58,
+     0.5,
+     0.58,
+     0.5,
+     "",
+     "bus-front"
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "hundred",
+   "tick"
+  ],
+  [
+   1,
+   "every",
+   "hit"
+  ],
+  [
+   2,
+   "buses",
+   "swell"
+  ],
+  [
+   4,
+   "dots",
+   "swell"
+  ],
+  [
+   5,
+   "land",
+   "tick"
+  ],
+  [
+   7,
+   "times",
+   "tick"
+  ],
+  [
+   8,
+   "closer",
+   "tick"
+  ],
+  [
+   10,
+   "says",
+   "hit"
+  ],
+  [
+   11,
+   "them",
+   "whoosh.short"
+  ]
+ ]
+}

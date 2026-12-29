@@ -1,0 +1,239 @@
+{
+ "css": [
+  "Sora:wght@600"
+ ],
+ "mood": "calm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Sora",
+  "w": 600,
+  "bg": "aurora",
+  "bgc": [
+   "#10142b",
+   "#5b6cff",
+   "#b05bff",
+   "#1fb6c9"
+  ],
+  "bgk": "#10142b",
+  "ink": "#fff",
+  "ac": [
+   "#9db2ff",
+   "#e2a8ff",
+   "#7ef0e0"
+  ],
+  "pan": "rgba(255,255,255,.12)",
+  "ps": "rgba(255,255,255,.45)",
+  "r": 34,
+  "trans": "zoom",
+  "td": 0.9,
+  "side": "rgba(255,255,255,.18)",
+  "lw": 5,
+  "on": "#fff",
+  "tl": 1
+ },
+ "lines": [
+  "Let's walk through a clinic's front desk, from the inside.",
+  "This top sheet is what you see. One name at a time.",
+  "Lift it. Behind it is the queue.",
+  "Someone's late, so the others move up. Nobody types that.",
+  "Lift that one, too. Here are the notes. Only the doctor's key opens these.",
+  "And at the very back, a quiet part, that thinks about tomorrow.",
+  "It sends one reminder, the evening before. Just one.",
+  "So fewer people forget. In this example, half as many.",
+  "Now let the sheets fall back into place.",
+  "Four layers. She only ever sees one.",
+  "That's good design. It's mostly hiding."
+ ],
+ "scenes": [
+  {
+   "k": "stack",
+   "d": [
+    [
+     "what you see",
+     "monitor"
+    ],
+    [
+     "today's queue",
+     "users"
+    ],
+    [
+     "patient notes",
+     "file-text"
+    ],
+    [
+     "reminders",
+     "bell"
+    ]
+   ]
+  },
+  {
+   "k": "ui",
+   "t": "Next: Mrs Rao",
+   "d": [
+    [
+     "clock",
+     "Waiting",
+     "6 min"
+    ],
+    [
+     "stethoscope",
+     "Room",
+     "2"
+    ]
+   ],
+   "btn": "Call her in"
+  },
+  {
+   "k": "list",
+   "h": "Queue",
+   "d": [
+    [
+     "user-round",
+     "Rao"
+    ],
+    [
+     "user-round",
+     "Khan"
+    ],
+    [
+     "user-round",
+     "D'Souza"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "user-x",
+     "late"
+    ],
+    [
+     "arrow-up",
+     "others move up"
+    ],
+    [
+     "message-square",
+     "told by text"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "key-round",
+   "lab": "doctor only"
+  },
+  {
+   "k": "icon",
+   "i": "moon-star",
+   "lab": "reminders"
+  },
+  {
+   "k": "chat",
+   "d": [
+    [
+     "it",
+     "Tomorrow, 10:20?"
+    ],
+    [
+     "me",
+     "Yes."
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "Missed visits (example)",
+   "d": [
+    [
+     "before",
+     18
+    ],
+    [
+     "after",
+     9
+    ]
+   ],
+   "suf": "%",
+   "hl": 1
+  },
+  {
+   "k": "stack",
+   "up": 1,
+   "d": [
+    [
+     "what you see",
+     "monitor"
+    ],
+    [
+     "today's queue",
+     "users"
+    ],
+    [
+     "patient notes",
+     "file-text"
+    ],
+    [
+     "reminders",
+     "bell"
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "a": 4,
+   "b": 1,
+   "lab": "is all she sees"
+  },
+  {
+   "k": "type",
+   "t": "Mostly,|hiding",
+   "hl": "hiding"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "through",
+   "land.light"
+  ],
+  [
+   1,
+   "sheet",
+   "click"
+  ],
+  [
+   2,
+   "behind",
+   "pop"
+  ],
+  [
+   4,
+   "that",
+   "pop"
+  ],
+  [
+   5,
+   "back",
+   "pop"
+  ],
+  [
+   7,
+   "people",
+   "tick"
+  ],
+  [
+   8,
+   "fall",
+   "land.light"
+  ],
+  [
+   10,
+   "design",
+   "hit"
+  ]
+ ]
+}

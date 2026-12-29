@@ -1,0 +1,249 @@
+{
+ "css": [
+  "Tiny5"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "suby": 84,
+  "font": "Tiny5",
+  "w": 400,
+  "bgk": "#b1ada4",
+  "ink": "#1c1b19",
+  "ac": [
+   "#1c1b19",
+   "#1c1b19",
+   "#1c1b19"
+  ],
+  "fin": [
+   [
+    "dither",
+    400
+   ]
+  ],
+  "d0": [
+   40,
+   38,
+   36
+  ],
+  "d1": [
+   196,
+   192,
+   180
+  ],
+  "lw": 14,
+  "ilw": 2.2,
+  "trans": "blocks",
+  "blk": "#1c1b19",
+  "td": 0.4,
+  "skin": "#fff",
+  "pan": "#fff",
+  "ps": "#1c1b19",
+  "r": 0,
+  "dr": [
+   "frame"
+  ],
+  "fw": 26,
+  "sub": 1,
+  "subs": 52,
+  "subc": "#1c1b19",
+  "box": {
+   "y1": 850
+  },
+  "fill": "rgba(255,255,255,.7)",
+  "cam": 0.5
+ },
+ "lines": [
+  "It's a yellow box, as big as a sandwich. It has a crank on the side.",
+  "Turn it, and the fishing line comes in.",
+  "Turn it faster. No! Too fast. It's broken the line.",
+  "There's no light in the screen. So sit by the window, like people used to.",
+  "Two colours. Black, and not black.",
+  "You'd think that's not enough for a storm.",
+  "But your head puts in the wind. For free.",
+  "The fish is called Barry. He's been in this lake longer than you.",
+  "Turn slowly. Slowly. He's looking at it.",
+  "Got him! He weighs more than the box.",
+  "Now turn it the other way. Let him go. He's got a family.",
+  "Your tea's cold. You've been outside, sort of."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "gamepad",
+   "lab": "turn me"
+  },
+  {
+   "k": "stick",
+   "z": 1,
+   "gy": 800,
+   "p": [
+    [
+     0.3,
+     "hold"
+    ]
+   ],
+   "x": [
+    [
+     "fish",
+     0.62,
+     0.7,
+     170
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "unlink",
+   "lab": "snap"
+  },
+  {
+   "k": "icon",
+   "i": "sun",
+   "lab": "this side"
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.3,
+     0.44,
+     200,
+     0
+    ],
+    [
+     "circle",
+     0.7,
+     0.44,
+     200,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "wave",
+   "w": [
+    [
+     1,
+     3,
+     1.6
+    ],
+    [
+     0.5,
+     7,
+     2.2
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "wind"
+  },
+  {
+   "k": "icon",
+   "i": "fish",
+   "lab": "Barry",
+   "size": 460
+  },
+  {
+   "k": "icon",
+   "i": "eye",
+   "size": 460
+  },
+  {
+   "k": "stick",
+   "z": 1,
+   "gy": 800,
+   "p": [
+    [
+     0.4,
+     "cheer",
+     "BARRY!"
+    ]
+   ],
+   "x": [
+    [
+     "fish",
+     0.64,
+     0.6,
+     240
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "z": 1,
+   "gy": 800,
+   "p": [
+    [
+     0.3,
+     "wave",
+     "Bye."
+    ]
+   ],
+   "x": [
+    [
+     "waves",
+     0.68,
+     0.72,
+     260
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "coffee"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "sandwich",
+   "pop"
+  ],
+  [
+   1,
+   "fishing",
+   "pop"
+  ],
+  [
+   2,
+   "faster",
+   "pop"
+  ],
+  [
+   4,
+   "black",
+   "pop"
+  ],
+  [
+   5,
+   "enough",
+   "swell"
+  ],
+  [
+   7,
+   "called",
+   "pop"
+  ],
+  [
+   8,
+   "slowly",
+   "pop"
+  ],
+  [
+   10,
+   "other",
+   "pop"
+  ],
+  [
+   11,
+   "cold",
+   "pop"
+  ]
+ ]
+}

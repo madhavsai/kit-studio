@@ -7,7 +7,7 @@ def F(id,css,mood,art,look,rows,fx=[],speed=.95,gap=.6,tail=2.4):
 tailor="an old Indian tailor with round glasses and a measuring tape on his neck"
 F("r-billboard-2-5d","Yatra One","warm","flat painted 2D cut-out characters standing like billboards in a deep 3D street, layered parallax, warm evening light, hand-painted storybook",
  dict(font="Yatra One",w=400,col="#fff3d6",out="#4a2413",title="The tailor's last order",ts=120,trans="push",td=.6,fx=["dust"],words=[[11,"open","OPEN ON MONDAY","b"]]),
- [("On the last day of the shop, one order was left.","an old narrow Indian street with a small tailor shop, evening"),
+ [("On the last day of the shop, one order was left.","an old narrow Indian street with a small tailor shop with a plain empty awning, clothes on hangers, evening"),
   ("The tailor had made shirts here for forty-one years.",tailor+" at a sewing machine in a small shop"),
   ("The order was strange. One small jacket. No name. No measurements.","a small order paper pinned on a wall of a tailor shop, scissors and thread"),
   ("Only a note. You'll know the size.",tailor+" holding a small paper note, puzzled"),
@@ -196,8 +196,8 @@ F("r-game-story-shorts","Silkscreen:wght@700","upbeat","original voxel world mad
   ("I had two torches and half a sandwich.","a blocky character in an orange hoodie holding a torch in a dark tunnel"),
   ("Then I heard digging. It wasn't me. I'd stopped.","a dark voxel tunnel with fresh cracks in the wall, dust"),
   ("The wall opened, and a light came through.","bright light coming through a hole in a voxel stone wall"),
-  ("It was a person, with one torch, and half a sandwich.","a blocky character in a blue hoodie holding a torch in a hole in a wall"),
-  ("He said, what are you doing in my basement?","two blocky characters facing each other in a tunnel, orange hoodie and blue hoodie"),
+  ("It was a person, with one torch, and half a sandwich.","a blocky character with bright green hair and a long red coat holding a torch in a hole in a wall"),
+  ("He said, what are you doing in my basement?","two blocky characters facing each other in a tunnel, one in an orange hoodie with the hood up, one with bright green hair and a long red coat"),
   ("We looked up. There were two ladders.","two wooden voxel ladders side by side going up to two bright holes"),
   ("Tonight, we're digging down together. Under both our basements, there's another door.","a giant ancient voxel door deep underground, two small characters in front")],
  [[1,"door","hit"],[4,"stairs","drop"],[6,"digging","tick"],[7,"light","riser"],[11,"door","hit"]],speed=1.02,gap=.4)

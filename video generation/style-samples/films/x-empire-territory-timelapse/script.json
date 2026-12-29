@@ -1,0 +1,372 @@
+{
+ "css": [
+  "Oswald:wght@700"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Oswald",
+  "up": 1,
+  "bgk": "#20242b",
+  "ink": "#fff",
+  "ac": [
+   "#ff8a1f",
+   "#ffb347",
+   "#ff5a1f"
+  ],
+  "land": "#3b424d",
+  "coast": "#20242b",
+  "tag": "#ff8a1f",
+  "tagc": "#fff",
+  "aa": 0.85,
+  "trans": "fade",
+  "td": 0.5,
+  "on": "#20242b",
+  "fin": [
+   "vig"
+  ],
+  "r": 0
+ },
+ "lines": [
+  "In fourteen ninety-two, almost nobody outside America had seen a potato.",
+  "It grew here, high in the Andes, in hundreds of colours.",
+  "Spanish ships carried a few home, in the fifteen hundreds.",
+  "Europe looked at it, and was suspicious. It's lumpy. It isn't in the Bible.",
+  "For nearly two hundred years, it was mostly pig food, and pretty flowers.",
+  "Then came hungry winters, and armies that stole wheat.",
+  "You can't easily steal a field of something that's underground.",
+  "So kings began to push it. And it took Prussia, then France.",
+  "Then Russia. Then nearly all of the north.",
+  "It gave more food from one field than grain did. Cities grew on it.",
+  "Today, the two biggest growers are China and India.",
+  "No army. No flag. The most successful invasion was a vegetable."
+ ],
+ "scenes": [
+  {
+   "k": "map",
+   "h": "1492",
+   "c": [
+    -30,
+    10,
+    7
+   ],
+   "a": [
+    [
+     -70,
+     -15,
+     9,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "c": [
+    -70,
+    -15,
+    16
+   ],
+   "a": [
+    [
+     -70,
+     -14,
+     8,
+     0
+    ]
+   ],
+   "p": [
+    [
+     -72,
+     -13.5,
+     "Andes",
+     2
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "about 1570",
+   "c": [
+    -40,
+    15,
+    9
+   ],
+   "p": [
+    [
+     -77,
+     -12,
+     "Lima"
+    ],
+    [
+     -6,
+     37.4,
+     "Seville"
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1,
+     0.12
+    ]
+   ],
+   "v": "ship"
+  },
+  {
+   "k": "icon",
+   "i": "circle-question-mark",
+   "lab": "Lumpy."
+  },
+  {
+   "k": "map",
+   "h": "1600s",
+   "c": [
+    8,
+    48,
+    24
+   ],
+   "a": [
+    [
+     -4,
+     40,
+     3,
+     0
+    ],
+    [
+     -8,
+     53,
+     3,
+     0
+    ],
+    [
+     10,
+     45,
+     3,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "wheat",
+    "wheat",
+    "stolen"
+   ],
+   "b": [
+    "shovel",
+    "potato",
+    "underground"
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Try stealing|this",
+   "hl": "this"
+  },
+  {
+   "k": "map",
+   "h": "1770s",
+   "c": [
+    12,
+    50,
+    26
+   ],
+   "a": [
+    [
+     -4,
+     40,
+     4,
+     0
+    ],
+    [
+     -8,
+     53,
+     3,
+     0
+    ],
+    [
+     14,
+     52,
+     6,
+     0,
+     "Prussia"
+    ],
+    [
+     2,
+     47,
+     5,
+     0,
+     "France"
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "h": "1840s",
+   "c": [
+    40,
+    52,
+    12
+   ],
+   "a": [
+    [
+     0,
+     48,
+     14,
+     0
+    ],
+    [
+     20,
+     52,
+     14,
+     0
+    ],
+    [
+     45,
+     56,
+     18,
+     0
+    ],
+    [
+     80,
+     58,
+     20,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "wheat",
+     1
+    ],
+    [
+     "potato",
+     3
+    ]
+   ],
+   "h": "Food from one field, roughly",
+   "suf": "x",
+   "hl": 1
+  },
+  {
+   "k": "map",
+   "h": "Today",
+   "c": [
+    70,
+    30,
+    7
+   ],
+   "a": [
+    [
+     0,
+     48,
+     14,
+     0
+    ],
+    [
+     20,
+     52,
+     14,
+     0
+    ],
+    [
+     45,
+     56,
+     18,
+     0
+    ],
+    [
+     80,
+     58,
+     20,
+     0
+    ],
+    [
+     105,
+     34,
+     18,
+     2,
+     "China"
+    ],
+    [
+     79,
+     23,
+     12,
+     2,
+     "India"
+    ],
+    [
+     -95,
+     42,
+     16,
+     0
+    ],
+    [
+     -70,
+     -15,
+     12,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Conquered by|a vegetable",
+   "hl": "vegetable"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "almost",
+   "swell"
+  ],
+  [
+   1,
+   "here",
+   "swell"
+  ],
+  [
+   2,
+   "ships",
+   "swell"
+  ],
+  [
+   4,
+   "hundred",
+   "swell"
+  ],
+  [
+   5,
+   "came",
+   "hit"
+  ],
+  [
+   7,
+   "began",
+   "swell"
+  ],
+  [
+   8,
+   "russia",
+   "swell"
+  ],
+  [
+   10,
+   "biggest",
+   "swell"
+  ],
+  [
+   11,
+   "flag",
+   "hit"
+  ]
+ ]
+}

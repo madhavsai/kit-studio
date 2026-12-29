@@ -1,0 +1,97 @@
+{
+ "css": [
+  "Caveat Brush",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.55,
+ "tail": 2.4,
+ "target": 55,
+ "art": "hand-painted gouache illustration, thick matte paint, visible brush texture, soft rounded shapes, green and coral palette, no text, no letters, no watermark",
+ "look": {
+  "font": "Caveat Brush",
+  "w": 400,
+  "col": "#fff6e2",
+  "out": "#27503f",
+  "title": "The gardener who planted for later",
+  "ts": 110,
+  "trans": "brush",
+  "td": 1,
+  "fps": 10,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.05,
+  "words": [
+   [
+    3,
+    "thirty",
+    "ready in thirty years",
+    "b"
+   ],
+   [
+    11,
+    "shade",
+    "shade",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "There was a hill with no trees. Not one.",
+  "A woman came with a small spade, and a bag of seeds.",
+  "What are you planting? asked a man. Shade, she said.",
+  "When will it be ready? In about thirty years.",
+  "He looked at her grey hair, and he was kind enough to say nothing.",
+  "She carried water every evening. The goats ate half of it. She planted it again.",
+  "The trees came up to her knee. Then to her shoulder.",
+  "She talked to them. Mostly about the goats.",
+  "One spring, she didn't come. The rain came instead.",
+  "The trees went on without being told.",
+  "Now there are children on the hill. It's a very hot day.",
+  "They don't know why it's here. They just sit down in the shade."
+ ],
+ "pics": [
+  "a bare round green hill under a big pale sky",
+  "an old woman gardener with a straw hat and a blue dress walking up a bare hill with a spade and a bag",
+  "an old woman gardener with a straw hat and a blue dress kneeling and planting a seed, a man on the path watching",
+  "an old woman gardener with a straw hat and a blue dress smiling up at a tall man in a hat",
+  "a tall man in a hat scratching his head on a hill path",
+  "goats eating tiny green plants on a hill, an old woman running toward them",
+  "an old woman gardener with a straw hat and a blue dress standing between small young trees",
+  "an old woman gardener with a straw hat and a blue dress sitting beside a small tree talking to it",
+  "soft rain on a hill with young trees, an empty path, a spade left standing",
+  "tall green trees growing on a round hill",
+  "children running up a hill full of big green trees, hot yellow sky",
+  "children sitting in the cool shade under a huge tree, a small old spade by the trunk"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "shade",
+   "tick"
+  ],
+  [
+   5,
+   "goats",
+   "pop"
+  ],
+  [
+   8,
+   "rain",
+   "drop"
+  ],
+  [
+   10,
+   "children",
+   "coin"
+  ],
+  [
+   11,
+   "shade",
+   "swell"
+  ]
+ ]
+}

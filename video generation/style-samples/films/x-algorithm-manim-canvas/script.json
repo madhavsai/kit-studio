@@ -1,40 +1,220 @@
 {
  "css": [
-  "EB Garamond:ital,wght@0,500;0,600;1,500"
+  "Spectral:wght@600"
  ],
  "mood": "calm",
+ "speed": 0.96,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Spectral",
+  "w": 600,
+  "bg": "spot",
+  "bgc": [
+   "#1d1546",
+   "#100d25"
+  ],
+  "bgk": "#100d25",
+  "ink": "#e9e2ff",
+  "ac": [
+   "#fff568",
+   "#7b32e3",
+   "#a7c5ff"
+  ],
+  "pan": "rgba(217,198,255,.10)",
+  "ps": "#7b32e3",
+  "r": 60,
+  "trans": "fade",
+  "td": 0.6,
+  "lw": 6,
+  "on": "#100d25",
+  "wall": "#a7c5ff",
+  "ico": "#e9e2ff",
+  "dim": "rgba(217,198,255,.4)"
+ },
  "lines": [
-  "Your map app does not know the way home.",
-  "So it starts at your door, and spreads out like water.",
-  "It always steps to the nearest corner it hasn't visited yet.",
-  "When the water touches home, it stops.",
-  "Then it walks back along the shortest trail. That is your blue line."
+  "Your map app doesn't know the way home.",
+  "It knows a list of corners, and how long it takes to get from one to the next.",
+  "You could try every road. In a small town, that's more ways than there are seconds in your life.",
+  "In nineteen fifty-six, a young man was having coffee with his fiancee. He thought of something better.",
+  "Start at your own corner. It costs nothing to be there. Zero.",
+  "Now look at the corners next door. Write the time on each one.",
+  "Go to the smallest number. Not the nearest to home. The smallest.",
+  "From there, look again. If you find a quicker way to an old corner, cross out the number.",
+  "Smallest. Look. Cross out. Smallest. Look. Cross out.",
+  "It spreads like water. The first time that it touches your house, that's the shortest way. It has to be.",
+  "His name was Dijkstra. He did it without a pencil."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "map-pin-house",
+   "lab": "?"
+  },
+  {
+   "k": "net",
+   "i": "house",
+   "o": [
+    [
+     "circle-dot",
+     "A"
+    ],
+    [
+     "circle-dot",
+     "B"
+    ],
+    [
+     "circle-dot",
+     "C"
+    ],
+    [
+     "circle-dot",
+     "D"
+    ],
+    [
+     "circle-dot",
+     "E"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Try them all?",
+   "hl": "all"
+  },
+  {
+   "k": "icon",
+   "i": "coffee",
+   "lab": "20 minutes, he said"
+  },
+  {
+   "k": "num",
+   "b": 0,
+   "lab": "minutes, to be here"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "circle-dot",
+     "you: 0"
+    ],
+    [
+     "circle",
+     "B: 4"
+    ],
+    [
+     "circle",
+     "C: 2"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "B",
+     4
+    ],
+    [
+     "C",
+     2
+    ],
+    [
+     "D",
+     9
+    ]
+   ],
+   "h": "minutes from you",
+   "hl": 1
+  },
+  {
+   "k": "vs",
+   "a": [
+    "circle",
+    "B",
+    "4"
+   ],
+   "b": [
+    "circle",
+    "B via C",
+    "3"
+   ],
+   "lab": "→"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "arrow-down-narrow-wide",
+     "smallest"
+    ],
+    [
+     "eye",
+     "look"
+    ],
+    [
+     "eraser",
+     "cross out"
+    ]
+   ],
+   "loop": 1
+  },
+  {
+   "k": "morph",
+   "s": [
+    "circle",
+    "drop",
+    "circle"
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Dijkstra",
+   "hl": "dijkstra"
+  }
  ],
  "fx": [
   [
-   1,
-   "spreads",
-   "swell"
-  ],
-  [
-   2,
-   "nearest",
-   "tick"
-  ],
-  [
-   3,
-   "touches",
+   0,
+   "know",
    "pop"
   ],
   [
-   4,
-   "back",
-   "whoosh.long"
+   1,
+   "list",
+   "pop"
+  ],
+  [
+   2,
+   "every",
+   "hit"
   ],
   [
    4,
-   "blue",
-   "title"
+   "your",
+   "coin"
+  ],
+  [
+   5,
+   "corners",
+   "pop"
+  ],
+  [
+   7,
+   "there",
+   "hit"
+  ],
+  [
+   8,
+   "look",
+   "pop"
+  ],
+  [
+   10,
+   "dijkstra",
+   "hit"
   ]
  ]
 }

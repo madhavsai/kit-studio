@@ -1,0 +1,169 @@
+{
+ "css": [
+  "Abril Fatface"
+ ],
+ "mood": "warm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Abril Fatface",
+  "w": 400,
+  "bg": "paper",
+  "bgk": "#f5efe2",
+  "ink": "#12243f",
+  "ac": [
+   "#ba2a1e",
+   "#e8b924",
+   "#153225"
+  ],
+  "trans": "push",
+  "td": 0.5,
+  "lw": 8,
+  "pan": "#fff",
+  "r": 2,
+  "tag": "#ba2a1e",
+  "tagc": "#fff",
+  "ls": 70,
+  "hb": "#e8b924",
+  "sub": 0,
+  "on": "#fff"
+ },
+ "lines": [
+  "In one bad spring, the shops closed. And thousands of ovens went on.",
+  "Flour ran out first. Then yeast. Then patience.",
+  "Everybody made the same loaf. It was flat. They photographed it anyway.",
+  "Then a neighbour said, could I buy one?",
+  "That's the sentence. That's where a kitchen turns into a shop.",
+  "She'd worked in insurance. Now she got up at four.",
+  "Twelve loaves on Monday. Thirty by June.",
+  "There wasn't any advertising. There was a smell.",
+  "Then the shops opened again. Half of the ovens went cold.",
+  "The other half had customers. You can't close a shop that's got customers. You live there.",
+  "She sold the desk. She needed the room, for flour."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "lab": "flat",
+   "p": 3
+  },
+  {
+   "k": "type",
+   "t": "Could I|buy one?",
+   "hl": "buy"
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "p": 5
+  },
+  {
+   "k": "bars",
+   "h": "loaves a day",
+   "d": [
+    [
+     "March",
+     2
+    ],
+    [
+     "April",
+     12
+    ],
+    [
+     "May",
+     21
+    ],
+    [
+     "June",
+     30
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "lab": "the advertising",
+   "p": 6
+  },
+  {
+   "k": "crowd",
+   "i": "croissant",
+   "n": 20,
+   "m": 10,
+   "c": 10
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "p": 8
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "shops",
+   "swell"
+  ],
+  [
+   1,
+   "first",
+   "swell"
+  ],
+  [
+   2,
+   "made",
+   "swell"
+  ],
+  [
+   4,
+   "where",
+   "swell"
+  ],
+  [
+   5,
+   "insurance",
+   "swell"
+  ],
+  [
+   7,
+   "advertising",
+   "swell"
+  ],
+  [
+   8,
+   "shops",
+   "tick"
+  ],
+  [
+   10,
+   "desk",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "cut-out vintage oven with a big loaf of bread, torn paper shapes in red and mustard",
+  "cut-out paper bags of flour spilling, torn red paper, halftone dots",
+  "cut-out hand holding a phone over a flat round loaf of bread, mustard paper background",
+  "cut-out small kitchen table with bread loaves and a handwritten blank price tag, dark green paper",
+  "cut-out woman in an apron with crossed arms, 1960s magazine photo style, red paper sun behind her",
+  "cut-out open window with a blue curtain and bread cooling on the sill, torn paper swirls",
+  "cut-out narrow town house with a loaf of bread as its roof, mustard and navy paper",
+  "cut-out office desk with stacks of flour bags on top of it, torn paper background in red"
+ ],
+ "art": "mid-century magazine paper collage, scissors-cut edges, halftone print texture, cream background, strong red mustard and navy, no text, no letters, no watermark"
+}

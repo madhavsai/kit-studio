@@ -1,0 +1,218 @@
+{
+ "css": [
+  "Silkscreen:wght@700"
+ ],
+ "mood": "driving",
+ "speed": 1.03,
+ "gap": 0.4,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Silkscreen",
+  "up": 1,
+  "bg": "shapes",
+  "ga": 0.3,
+  "bgk": "#ff4f79",
+  "ink": "#ffffff",
+  "ac": [
+   "#fff04a",
+   "#2be0d0",
+   "#5b3bff",
+   "#ff9a2e"
+  ],
+  "sh": "#2a0a3a",
+  "sx": 8,
+  "pan": "#2a0a3a",
+  "ps": "#fff04a",
+  "r": 0,
+  "trans": "blocks",
+  "blk": "#fff04a",
+  "td": 0.3,
+  "lw": 10,
+  "dr": [
+   "bar"
+  ],
+  "skin": "#fff",
+  "hit": 1,
+  "on": "#2a0a3a"
+ },
+ "lines": [
+  "Get ready! Every game's five seconds. Go!",
+  "Catch the toast!",
+  "Got it! Next. Pick your nose!",
+  "No, not yours! Whose hand's this?",
+  "Next! Don't wake the baby!",
+  "Shhh. Shhh. Too loud! Lose a life.",
+  "Next! Find the cat!",
+  "There isn't one. It's a trick! Do nothing! Yes!",
+  "Faster! Unplug it! Plug it in! Unplug it!",
+  "Boss level. Close the tap, before the bath overflows!",
+  "Splash. Game over.",
+  "Eleven points. Your grandmother has forty."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Ready?",
+   "hl": "ready",
+   "size": 360,
+   "in": "slam"
+  },
+  {
+   "k": "tac",
+   "u": [
+    [
+     0,
+     0.5,
+     0.12,
+     0.58,
+     0.72,
+     "",
+     "sandwich"
+    ]
+   ],
+   "l": [
+    [
+     [
+      0.44,
+      0.84
+     ],
+     [
+      0.72,
+      0.84
+     ]
+    ]
+   ],
+   "wait": 0.1
+  },
+  {
+   "k": "type",
+   "t": "Pick!",
+   "hl": "pick",
+   "in": "slam"
+  },
+  {
+   "k": "icon",
+   "i": "hand",
+   "lab": "eww"
+  },
+  {
+   "k": "icon",
+   "i": "baby",
+   "lab": "shhh"
+  },
+  {
+   "k": "crowd",
+   "i": "heart",
+   "n": 4,
+   "m": 3,
+   "c": 4,
+   "lab": "3 lives"
+  },
+  {
+   "k": "crowd",
+   "i": "dog",
+   "n": 40,
+   "m": 0,
+   "c": 10,
+   "lab": "a cat? where?"
+  },
+  {
+   "k": "type",
+   "t": "Do|nothing",
+   "hl": "nothing",
+   "in": "slam"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "unplug",
+     "off"
+    ],
+    [
+     "plug",
+     "on"
+    ],
+    [
+     "unplug",
+     "off!"
+    ]
+   ]
+  },
+  {
+   "k": "clock",
+   "a": 5,
+   "b": 0,
+   "step": 1,
+   "lab": "close it!"
+  },
+  {
+   "k": "icon",
+   "i": "waves",
+   "lab": "game over"
+  },
+  {
+   "k": "bars",
+   "h": "High score",
+   "d": [
+    [
+     "Nani",
+     40
+    ],
+    [
+     "you",
+     11
+    ]
+   ],
+   "hl": 0
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "every",
+   "hit"
+  ],
+  [
+   1,
+   "toast",
+   "whoosh.short"
+  ],
+  [
+   2,
+   "pick",
+   "hit"
+  ],
+  [
+   4,
+   "wake",
+   "pop"
+  ],
+  [
+   5,
+   "shhh",
+   "tick"
+  ],
+  [
+   7,
+   "trick",
+   "hit"
+  ],
+  [
+   8,
+   "unplug",
+   "pop"
+  ],
+  [
+   10,
+   "game",
+   "pop"
+  ],
+  [
+   11,
+   "points",
+   "tick"
+  ]
+ ]
+}

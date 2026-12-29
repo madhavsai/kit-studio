@@ -1,0 +1,231 @@
+{
+ "css": [
+  "Schoolbell"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Schoolbell",
+  "w": 400,
+  "sty": "hand",
+  "j": 2,
+  "boil": 0,
+  "bg": "grid",
+  "gl": "rgba(120,140,180,.16)",
+  "bgk": "#fffefa",
+  "ink": "#1f2a37",
+  "ac": [
+   "#ff9f1c",
+   "#2ec4b6",
+   "#e71d36"
+  ],
+  "pan": "#fff4d6",
+  "r": 18,
+  "trans": "push",
+  "td": 0.5,
+  "lw": 7,
+  "skin": "#fffefa",
+  "hb": "#ffe28a"
+ },
+ "lines": [
+  "My notes, from a talk about sleep. Three ideas, and one biscuit.",
+  "Idea one. Sleep's not one thing. It comes in waves.",
+  "Deep sleep comes early. That's when the body does repairs.",
+  "Dreams come late. That's when the head tidies up.",
+  "So if you wake up two hours early, you don't lose a quarter. You lose most of the dreams.",
+  "Idea two. Light's a clock.",
+  "Morning sun sets it. Ten minutes, outside, without a phone.",
+  "Idea three. You can't catch it by running after it.",
+  "If you're awake for twenty minutes, get up. Read something dull.",
+  "A question from the back. Is wine good for sleep? No. Sorry.",
+  "Then I drew a biscuit, because I was hungry.",
+  "The arrow means, go to bed."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "SLEEP|3 ideas",
+   "hl": "sleep"
+  },
+  {
+   "k": "wave",
+   "w": [
+    [
+     1,
+     4,
+     0.6
+    ]
+   ],
+   "lab": "about 90 minutes each"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "moon",
+     "early"
+    ],
+    [
+     "wrench",
+     "repairs"
+    ],
+    [
+     "biceps-flexed",
+     "body"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "moon-star",
+     "late"
+    ],
+    [
+     "cloud",
+     "dreams"
+    ],
+    [
+     "brain",
+     "head"
+    ]
+   ]
+  },
+  {
+   "k": "ring",
+   "d": [
+    [
+     "dreams you keep",
+     0.4
+    ],
+    [
+     "dreams you lose",
+     0.6
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "sun",
+    "morning light",
+    "wake"
+   ],
+   "b": [
+    "smartphone",
+    "midnight light",
+    "also wake"
+   ],
+   "lab": "!"
+  },
+  {
+   "k": "icon",
+   "i": "sun",
+   "lab": "10 min"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.3,
+     "run",
+     "Come here!"
+    ]
+   ],
+   "x": [
+    [
+     "moon",
+     0.75,
+     0.4,
+     200
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "book-open",
+   "lab": "dull book"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "wine",
+     "wine",
+     0
+    ],
+    [
+     "coffee",
+     "coffee at 5 pm",
+     0
+    ],
+    [
+     "snowflake",
+     "a cool room",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "cookie",
+   "lab": "important"
+  },
+  {
+   "k": "icon",
+   "i": "bed",
+   "lab": "←"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "from",
+   "hit"
+  ],
+  [
+   1,
+   "thing",
+   "swell"
+  ],
+  [
+   2,
+   "sleep",
+   "pop"
+  ],
+  [
+   4,
+   "hours",
+   "riser"
+  ],
+  [
+   5,
+   "clock",
+   "hit"
+  ],
+  [
+   7,
+   "three",
+   "pop"
+  ],
+  [
+   8,
+   "twenty",
+   "pop"
+  ],
+  [
+   10,
+   "drew",
+   "pop"
+  ],
+  [
+   11,
+   "means",
+   "pop"
+  ]
+ ]
+}

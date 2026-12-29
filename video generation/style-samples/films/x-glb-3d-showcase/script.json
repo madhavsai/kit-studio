@@ -1,0 +1,217 @@
+{
+ "css": [
+  "Unbounded:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Unbounded",
+  "bg": "spot",
+  "bgc": [
+   "#e8dccb",
+   "#a08a72"
+  ],
+  "bgk": "#a08a72",
+  "ink": "#2e2118",
+  "ac": [
+   "#c9683c",
+   "#e9c46a",
+   "#3f7d78"
+  ],
+  "trans": "fade",
+  "td": 0.7,
+  "lw": 7,
+  "pan": "#fff8ee",
+  "r": 22,
+  "on": "#fff",
+  "in": "rise"
+ },
+ "lines": [
+  "Turn it round slowly. It's a clay pot. It's about to be a fridge.",
+  "Fired clay's full of tiny holes. Too small to see. Not too small for water.",
+  "Fill it up. The water creeps through the wall, and the outside gets damp.",
+  "Dry air takes the water away. And water never leaves for free.",
+  "It takes heat with it. The heat comes out of your drink.",
+  "Fifteen degrees cooler. No plug.",
+  "It works best when you most need it. Hot, dry, and windy.",
+  "In the rainy season, it's a pot.",
+  "Two pots and some wet sand between them will keep tomatoes for weeks.",
+  "A teacher in Nigeria called Mohammed Bah Abba gave out thousands.",
+  "It's five thousand years old, and it has no moving parts.",
+  "Well. One. You have to fill it up."
+ ],
+ "scenes": [
+  {
+   "k": "solid",
+   "m": "pot",
+   "lab": "an ordinary pot"
+  },
+  {
+   "k": "crowd",
+   "i": "circle",
+   "n": 120,
+   "m": 120,
+   "c": 24,
+   "lab": "holes, much too big"
+  },
+  {
+   "k": "solid",
+   "m": "pot",
+   "lab": "damp",
+   "c": 2
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "droplet",
+     "water"
+    ],
+    [
+     "wind",
+     "dry air"
+    ],
+    [
+     "thermometer-snowflake",
+     "heat goes too"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "h": "Water in the pot (rough)",
+   "d": [
+    35,
+    30,
+    26,
+    23,
+    21,
+    20
+   ],
+   "suf": "°",
+   "min": 10,
+   "max": 40,
+   "x": [
+    "noon",
+    "2 pm",
+    "4 pm"
+   ]
+  },
+  {
+   "k": "num",
+   "b": 15,
+   "suf": "°",
+   "lab": "cooler, on a dry day"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "sun",
+     "hot",
+     1
+    ],
+    [
+     "wind",
+     "windy",
+     1
+    ],
+    [
+     "cloud-rain",
+     "wet air",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "solid",
+   "m": "pot",
+   "c": 0
+  },
+  {
+   "k": "solid",
+   "m": "pot",
+   "lab": "a pot in a pot",
+   "c": 0,
+   "ex": 0.9
+  },
+  {
+   "k": "map",
+   "c": [
+    9,
+    10,
+    26
+   ],
+   "p": [
+    [
+     8.5,
+     11.5,
+     "northern Nigeria",
+     0
+    ]
+   ],
+   "a": []
+  },
+  {
+   "k": "solid",
+   "m": "vase",
+   "lab": "no moving parts",
+   "sp": 1.1
+  },
+  {
+   "k": "icon",
+   "i": "droplets",
+   "lab": "that's you"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "round",
+   "swell"
+  ],
+  [
+   1,
+   "full",
+   "tick"
+  ],
+  [
+   2,
+   "water",
+   "swell"
+  ],
+  [
+   4,
+   "heat",
+   "riser"
+  ],
+  [
+   5,
+   "degrees",
+   "coin"
+  ],
+  [
+   7,
+   "season",
+   "swell"
+  ],
+  [
+   8,
+   "some",
+   "swell"
+  ],
+  [
+   10,
+   "thousand",
+   "swell"
+  ],
+  [
+   11,
+   "have",
+   "pop"
+  ]
+ ]
+}

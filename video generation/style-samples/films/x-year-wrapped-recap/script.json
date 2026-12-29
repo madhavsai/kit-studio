@@ -1,0 +1,182 @@
+{
+ "css": [
+  "Bagel Fat One"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Bagel Fat One",
+  "w": 400,
+  "bg": "shapes",
+  "ga": 0.55,
+  "bgk": "#1fd367",
+  "ink": "#111",
+  "ac": [
+   "#ff4fa3",
+   "#5b2bff",
+   "#ffe14a",
+   "#00c2ff"
+  ],
+  "trans": "iris",
+  "td": 0.6,
+  "pan": "#fff",
+  "r": 40,
+  "on": "#fff",
+  "lw": 10,
+  "ico": "#111"
+ },
+ "lines": [
+  "Here's your year, in tea.",
+  "You had seven hundred and forty-one cups.",
+  "That's one bath. A deep one.",
+  "Your busiest day was the eleventh of March. Nine cups. Are you all right?",
+  "Your favourite time is eleven minutes past four.",
+  "You said, just half a cup, two hundred and six times.",
+  "You had a full cup every time.",
+  "Your top partner was the woman from accounts. Three hundred and twelve cups together.",
+  "You're in the top one percent of biscuit dippers.",
+  "You lost four biscuits. We're sorry.",
+  "Next year, you've promised to drink more water.",
+  "You promised that last year. The kettle's on."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Your year|in tea",
+   "hl": "tea"
+  },
+  {
+   "k": "num",
+   "b": 741,
+   "lab": "cups"
+  },
+  {
+   "k": "icon",
+   "i": "bath",
+   "lab": "1 bath"
+  },
+  {
+   "k": "num",
+   "b": 9,
+   "lab": "cups on 11 March"
+  },
+  {
+   "k": "type",
+   "t": "4:11|pm",
+   "hl": "4:11"
+  },
+  {
+   "k": "chat",
+   "d": [
+    [
+     "me",
+     "Just half a cup."
+    ],
+    [
+     "me",
+     "Just half a cup."
+    ],
+    [
+     "me",
+     "Just half a cup."
+    ]
+   ]
+  },
+  {
+   "k": "ring",
+   "p": 1,
+   "lab": "full"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "d": [
+    [
+     "accounts",
+     312
+    ],
+    [
+     "mum",
+     140
+    ],
+    [
+     "alone",
+     96
+    ]
+   ],
+   "hl": 0
+  },
+  {
+   "k": "crowd",
+   "i": "cookie",
+   "n": 60,
+   "m": 1,
+   "lab": "that's you"
+  },
+  {
+   "k": "num",
+   "b": 4,
+   "lab": "fell in"
+  },
+  {
+   "k": "icon",
+   "i": "glass-water",
+   "lab": "sure"
+  },
+  {
+   "k": "type",
+   "t": "Kettle's|on",
+   "hl": "on"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "year",
+   "hit"
+  ],
+  [
+   1,
+   "hundred",
+   "coin"
+  ],
+  [
+   2,
+   "deep",
+   "pop"
+  ],
+  [
+   4,
+   "favourite",
+   "hit"
+  ],
+  [
+   5,
+   "just",
+   "pop"
+  ],
+  [
+   7,
+   "partner",
+   "tick"
+  ],
+  [
+   8,
+   "biscuit",
+   "tick"
+  ],
+  [
+   10,
+   "year",
+   "pop"
+  ],
+  [
+   11,
+   "that",
+   "hit"
+  ]
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "css": [
+  "Gabarito:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Gabarito",
+  "w": 800,
+  "bg": "aurora",
+  "bgc": [
+   "#1b0f3b",
+   "#7b2ff7",
+   "#f107a3",
+   "#ff9a3d"
+  ],
+  "bgk": "#1b0f3b",
+  "ink": "#fff",
+  "ac": [
+   "#ffd23f",
+   "#ff7ac6",
+   "#7ee8fa"
+  ],
+  "pan": "rgba(255,255,255,.14)",
+  "ps": "rgba(255,255,255,.35)",
+  "r": 100,
+  "trans": "spin",
+  "td": 0.7,
+  "lw": 8,
+  "on": "#1b0f3b"
+ },
+ "lines": [
+  "One idea. Let's see how many times we can use it.",
+  "You're a baker, and a customer asks, why does my bread go flat?",
+  "You answer, on camera, for four minutes.",
+  "That's one long video. Now turn the wheel.",
+  "Cut out the best twenty seconds. And another. That's three short ones.",
+  "The words become an article. People look for it at midnight, with flat bread.",
+  "The article has one line at the end. I teach this, on Sundays.",
+  "Eight people come. They ask new questions.",
+  "And each question's a new idea. So the wheel goes round.",
+  "The first turn is heavy. Nobody's watching, and nobody comes.",
+  "Around the tenth, you stop pushing.",
+  "It was never about posting more. It was about one good question."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "lightbulb",
+   "lab": "one idea"
+  },
+  {
+   "k": "chat",
+   "d": [
+    [
+     "it",
+     "Why's my bread flat?"
+    ],
+    [
+     "me",
+     "Good question."
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "video",
+   "lab": "4 minutes"
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "video",
+     "video"
+    ],
+    [
+     "scissors",
+     "3 clips"
+    ],
+    [
+     "file-text",
+     "an article"
+    ],
+    [
+     "mail",
+     "a newsletter"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "scissors",
+     "the yeast bit"
+    ],
+    [
+     "scissors",
+     "the water bit"
+    ],
+    [
+     "scissors",
+     "the bit where you dropped it"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "search",
+   "lab": "“bread flat help”"
+  },
+  {
+   "k": "ui",
+   "t": "Bread class",
+   "d": [
+    [
+     "calendar",
+     "Sunday, 10 am"
+    ],
+    [
+     "users",
+     "8 places"
+    ],
+    [
+     "croissant",
+     "You eat what you make"
+    ]
+   ],
+   "btn": "Book"
+  },
+  {
+   "k": "crowd",
+   "i": "message-circle-question-mark",
+   "n": 8,
+   "m": 8,
+   "c": 4,
+   "lab": "new ideas"
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "lightbulb",
+     "idea"
+    ],
+    [
+     "video",
+     "content"
+    ],
+    [
+     "users",
+     "class"
+    ],
+    [
+     "message-circle-question-mark",
+     "questions"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    4,
+    7,
+    13,
+    22
+   ],
+   "nonum": 1,
+   "h": "People, each month"
+  },
+  {
+   "k": "num",
+   "b": 10,
+   "suf": "th",
+   "lab": "turn, or so"
+  },
+  {
+   "k": "type",
+   "t": "One good|question",
+   "hl": "question"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "many",
+   "pop"
+  ],
+  [
+   1,
+   "customer",
+   "pop"
+  ],
+  [
+   2,
+   "camera",
+   "pop"
+  ],
+  [
+   4,
+   "twenty",
+   "pop"
+  ],
+  [
+   5,
+   "become",
+   "pop"
+  ],
+  [
+   7,
+   "people",
+   "tick"
+  ],
+  [
+   8,
+   "idea",
+   "pop"
+  ],
+  [
+   10,
+   "tenth",
+   "coin"
+  ],
+  [
+   11,
+   "about",
+   "hit"
+  ]
+ ]
+}

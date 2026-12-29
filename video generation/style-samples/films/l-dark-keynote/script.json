@@ -1,0 +1,213 @@
+{
+ "css": [
+  "Instrument Sans:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.93,
+ "gap": 0.7,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Instrument Sans",
+  "bg": "spot",
+  "bgc": [
+   "#1b1f3a",
+   "#030409"
+  ],
+  "bgk": "#030409",
+  "ink": "#f3f5ff",
+  "ac": [
+   "#8ea2ff",
+   "#ffb37a",
+   "#7ff0d0"
+  ],
+  "pan": "rgba(255,255,255,.07)",
+  "ps": "rgba(255,255,255,.2)",
+  "r": 28,
+  "trans": "fade",
+  "td": 0.9,
+  "lw": 5,
+  "sty": "glow",
+  "glow": 18,
+  "uib": "#11142a",
+  "uic": "#f3f5ff",
+  "uip": "rgba(255,255,255,.07)",
+  "sp": -3,
+  "fin": [
+   "vig"
+  ],
+  "in": "rise"
+ },
+ "lines": [
+  "Every phone you've ever owned has tried to keep you.",
+  "Tonight, we'd like to show you one screen that wants you to leave.",
+  "It's called Door.",
+  "You open it, and it asks one question. What did you come for?",
+  "You say, the train time. It tells you. And then it closes.",
+  "Average visit, nine seconds.",
+  "We were asked, how will you grow? We won't.",
+  "There's no feed. No red dot. Nothing's waiting for you.",
+  "If you pick, I don't remember, it does something new.",
+  "It shows you a window. A real one. The nearest one to you.",
+  "Door isn't real. Nobody would pay for it.",
+  "But you did think about it, for a second."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "They tried|to keep you",
+   "hl": "keep"
+  },
+  {
+   "k": "type",
+   "t": "One screen",
+   "hl": "one"
+  },
+  {
+   "k": "type",
+   "t": "Door",
+   "hl": "door",
+   "size": 440
+  },
+  {
+   "k": "ui",
+   "t": "What did you come for?",
+   "d": [
+    [
+     "train-front",
+     "The train time"
+    ],
+    [
+     "phone",
+     "To call Mum"
+    ],
+    [
+     "circle-question-mark",
+     "I don't remember"
+    ]
+   ]
+  },
+  {
+   "k": "ui",
+   "dev": "phone",
+   "t": "17:42",
+   "d": [
+    [
+     "train-front",
+     "Platform 4"
+    ],
+    [
+     "check",
+     "That's it"
+    ]
+   ],
+   "btn": "Bye"
+  },
+  {
+   "k": "num",
+   "b": 9,
+   "suf": " s",
+   "lab": "a visit (our dream)"
+  },
+  {
+   "k": "line",
+   "d": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+   ],
+   "max": 20,
+   "nonum": 1,
+   "h": "Time spent in Door"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "scroll-text",
+     "feed",
+     0
+    ],
+    [
+     "bell-dot",
+     "red dot",
+     0
+    ],
+    [
+     "trophy",
+     "streak",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "circle-question-mark",
+   "lab": "new"
+  },
+  {
+   "k": "icon",
+   "i": "app-window",
+   "lab": "2 metres that way"
+  },
+  {
+   "k": "type",
+   "t": "Nobody|would pay",
+   "hl": "nobody"
+  },
+  {
+   "k": "icon",
+   "i": "door-open"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "phone",
+   "hit"
+  ],
+  [
+   1,
+   "like",
+   "hit"
+  ],
+  [
+   2,
+   "door",
+   "hit"
+  ],
+  [
+   4,
+   "time",
+   "click"
+  ],
+  [
+   5,
+   "visit",
+   "coin"
+  ],
+  [
+   7,
+   "waiting",
+   "pop"
+  ],
+  [
+   8,
+   "remember",
+   "pop"
+  ],
+  [
+   10,
+   "real",
+   "hit"
+  ],
+  [
+   11,
+   "about",
+   "pop"
+  ]
+ ]
+}

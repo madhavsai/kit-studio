@@ -3,40 +3,232 @@
   "Patrick Hand"
  ],
  "mood": "warm",
- "speed": 0.95,
- "volume": "quiet",
+ "speed": 0.97,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Patrick Hand",
+  "w": 400,
+  "sty": "hand",
+  "j": 1.6,
+  "boil": 3,
+  "bgk": "#ffffff",
+  "ink": "#000000",
+  "ac": [
+   "#79c9ff",
+   "#f40000",
+   "#f7ba61"
+  ],
+  "pan": "#fff",
+  "ps": "#000",
+  "skin": "#fff",
+  "r": 4,
+  "trans": "cut",
+  "lw": 7,
+  "on": "#fff"
+ },
  "lines": [
-  "When someone says they are five minutes away, they are looking for their keys.",
-  "Two minutes away means they are in the shower.",
-  "I'm just parking means they have found one shoe.",
-  "And I'm here? That means they have left the house.",
-  "So the closer they say they are, the longer you should wait."
+  "When someone says that they're five minutes away, they're looking for their keys.",
+  "There are several kinds of five minutes.",
+  "I'm five minutes away. This means, I've now stood up.",
+  "I'm just round the corner. This is true. Everything's round a corner.",
+  "I'm on my way. This is a feeling, rather than a place.",
+  "There's traffic. It's possible to say this from the shower. People have.",
+  "If you want them at seven, you say six thirty. But they know that. So they come at seven thirty.",
+  "So now you say six. And one day, they come at six.",
+  "You're not dressed.",
+  "You shout through the door, that you'll be five minutes.",
+  "And that's how it spreads."
+ ],
+ "scenes": [
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "think"
+    ]
+   ],
+   "x": [
+    [
+     "key-round",
+     0.65,
+     0.72,
+     110
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "clock",
+     "5 minutes"
+    ],
+    [
+     "clock",
+     "5 minutes, honestly"
+    ],
+    [
+     "clock",
+     "5 minutes!!"
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "stand",
+     "5 min!"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.2,
+      0.75
+     ],
+     [
+      0.6,
+      0.75
+     ],
+     [
+      0.6,
+      0.3
+     ]
+    ]
+   ],
+   "a": [],
+   "t": [
+    [
+     0.24,
+     0.7,
+     "me"
+    ],
+    [
+     0.66,
+     0.28,
+     "you"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "heart",
+   "lab": "on my way"
+  },
+  {
+   "k": "icon",
+   "i": "shower-head",
+   "lab": "traffic"
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "you say",
+     6.5
+    ],
+    [
+     "you mean",
+     7
+    ],
+    [
+     "they arrive",
+     7.5
+    ]
+   ],
+   "h": "o'clock, more or less",
+   "dec": 1
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "wave",
+     "I'm early!"
+    ]
+   ],
+   "x": [
+    [
+     "door-open",
+     0.62,
+     0.62,
+     190
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "sad",
+     "Oh no."
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "5 minutes!",
+   "hl": "5"
+  },
+  {
+   "k": "crowd",
+   "i": "user",
+   "n": 30,
+   "m": 30,
+   "c": 10
+  }
  ],
  "fx": [
   [
    0,
-   "five",
-   "marker"
+   "someone",
+   "pop"
   ],
   [
    1,
-   "two",
-   "marker"
+   "several",
+   "pop"
   ],
   [
    2,
-   "parking",
-   "marker"
-  ],
-  [
-   3,
-   "here",
-   "marker"
+   "minutes",
+   "pop"
   ],
   [
    4,
-   "longer",
-   "swell"
+   "feeling",
+   "pop"
+  ],
+  [
+   5,
+   "possible",
+   "pop"
+  ],
+  [
+   7,
+   "come",
+   "pop"
+  ],
+  [
+   8,
+   "dressed",
+   "pop"
+  ],
+  [
+   10,
+   "spreads",
+   "tick"
   ]
  ]
 }

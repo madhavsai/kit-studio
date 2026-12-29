@@ -1,0 +1,206 @@
+{
+ "css": [
+  "Plus Jakarta Sans:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.94,
+ "gap": 0.75,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Plus Jakarta Sans",
+  "bg": "grad",
+  "bgc": [
+   "#dff1ff",
+   "#f9e3ff"
+  ],
+  "bgk": "#ecebff",
+  "ink": "#1f2547",
+  "ac": [
+   "#8fc7ff",
+   "#ff9ed2",
+   "#b4a5ff"
+  ],
+  "trans": "fade",
+  "td": 0.9,
+  "lw": 6,
+  "pan": "rgba(255,255,255,.55)",
+  "ps": "#fff",
+  "r": 60
+ },
+ "lines": [
+  "Glass isn't there to be looked at. It's there to be looked through.",
+  "But put some water in it, and it can't help itself.",
+  "It bends the room. The window's upside down in there.",
+  "Light's fast in air. In glass, it goes a third slower.",
+  "When one side slows down first, it turns. Like a car with one wheel in the mud.",
+  "That's all that a lens is. Mud, in a very exact shape.",
+  "A curve pulls light together. And suddenly, you can read again.",
+  "Two of them, in a tube, and there are moons around Jupiter.",
+  "And turned round, there are animals in the pond water.",
+  "It's made of sand. We melted a beach, and we saw everything.",
+  "Wash it now and then. It'll never complain."
+ ],
+ "scenes": [
+  {
+   "k": "solid",
+   "m": "vase",
+   "glass": 1
+  },
+  {
+   "k": "solid",
+   "m": "cup",
+   "glass": 1,
+   "c": 0
+  },
+  {
+   "k": "solid",
+   "m": "ball",
+   "glass": 1,
+   "c": 1
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Speed of light (thousand km/s)",
+   "d": [
+    [
+     "air",
+     300
+    ],
+    [
+     "water",
+     225
+    ],
+    [
+     "glass",
+     200
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "u": [
+    [
+     0,
+     0.15,
+     0.25,
+     0.75,
+     0.68,
+     "",
+     "car"
+    ]
+   ],
+   "l": [
+    [
+     [
+      0.1,
+      0.5
+     ],
+     [
+      0.9,
+      0.5
+     ]
+    ]
+   ],
+   "t": [
+    [
+     0.85,
+     0.45,
+     "road"
+    ],
+    [
+     0.86,
+     0.6,
+     "mud"
+    ]
+   ]
+  },
+  {
+   "k": "solid",
+   "m": "gem",
+   "glass": 1,
+   "c": 2
+  },
+  {
+   "k": "icon",
+   "i": "glasses",
+   "lab": "hello again"
+  },
+  {
+   "k": "icon",
+   "i": "telescope",
+   "lab": "1610"
+  },
+  {
+   "k": "icon",
+   "i": "microscope",
+   "lab": "tiny!"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "waves",
+     "sand"
+    ],
+    [
+     "flame",
+     "1,700°"
+    ],
+    [
+     "eye",
+     "everything"
+    ]
+   ]
+  },
+  {
+   "k": "solid",
+   "m": "vase",
+   "glass": 1,
+   "c": 2
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "there",
+   "swell"
+  ],
+  [
+   1,
+   "water",
+   "swell"
+  ],
+  [
+   2,
+   "room",
+   "swell"
+  ],
+  [
+   4,
+   "side",
+   "whoosh.short"
+  ],
+  [
+   5,
+   "lens",
+   "swell"
+  ],
+  [
+   7,
+   "tube",
+   "pop"
+  ],
+  [
+   8,
+   "round",
+   "pop"
+  ],
+  [
+   10,
+   "then",
+   "swell"
+  ]
+ ]
+}

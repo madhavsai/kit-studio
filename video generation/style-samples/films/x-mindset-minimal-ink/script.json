@@ -1,0 +1,247 @@
+{
+ "css": [
+  "Shadows Into Light"
+ ],
+ "mood": "calm",
+ "speed": 0.93,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Shadows Into Light",
+  "w": 400,
+  "sty": "hand",
+  "boil": 4,
+  "bgk": "#2b2b2e",
+  "ink": "#f2f0ea",
+  "ac": [
+   "#f2f0ea",
+   "#d8a657",
+   "#9a9a9a"
+  ],
+  "pbg": "#2b2b2e",
+  "skin": "#2b2b2e",
+  "eye": "#f2f0ea",
+  "bub": "#f2f0ea",
+  "trans": "fade",
+  "td": 0.8,
+  "lw": 7,
+  "pan": null,
+  "ps": "#f2f0ea",
+  "fill": "rgba(0,0,0,0)"
+ },
+ "lines": [
+  "There's a man who carries a stone.",
+  "Someone was unfair to him, years ago. He's kept it.",
+  "It isn't heavy, he says. And that's true. It isn't.",
+  "But try holding a glass of water, with your arm out, for one minute.",
+  "Now for an hour.",
+  "The water hasn't changed. You have.",
+  "He can't clap. He can't wave. When someone offers him bread, he hasn't got a hand.",
+  "One day, a child asks, what's that for?",
+  "And he starts to explain. He hears himself.",
+  "So he puts it down. It doesn't make a sound.",
+  "He walks a little way, and looks back. It's just a stone. There are lots of them.",
+  "His arm hurts for a day or two. That's normal."
+ ],
+ "scenes": [
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "hold"
+    ]
+   ],
+   "x": [
+    [
+     "circle",
+     0.56,
+     0.58,
+     130
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "years ago"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "shrug",
+     "It's fine."
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "glass-water",
+   "lab": "one minute"
+  },
+  {
+   "k": "icon",
+   "i": "glass-water",
+   "lab": "one hour"
+  },
+  {
+   "k": "type",
+   "t": "You have",
+   "hl": "have"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "hold"
+    ],
+    [
+     0.65,
+     "hold",
+     "Bread?"
+    ]
+   ],
+   "x": [
+    [
+     "circle",
+     0.41,
+     0.58,
+     110
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.36,
+     "hold"
+    ],
+    [
+     0.62,
+     "point",
+     "What's it for?"
+    ]
+   ],
+   "x": [
+    [
+     "circle",
+     0.42,
+     0.58,
+     110
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "think",
+     "…"
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.45,
+     "stand"
+    ]
+   ],
+   "x": [
+    [
+     "circle",
+     0.6,
+     0.75,
+     90
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.6,
+     "walk"
+    ]
+   ],
+   "x": [
+    [
+     "circle",
+     0.2,
+     0.76,
+     70
+    ],
+    [
+     "circle",
+     0.13,
+     0.77,
+     50
+    ],
+    [
+     "circle",
+     0.3,
+     0.77,
+     40
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "That's normal",
+   "hl": "normal"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "stone",
+   "pop"
+  ],
+  [
+   1,
+   "unfair",
+   "hit"
+  ],
+  [
+   2,
+   "says",
+   "pop"
+  ],
+  [
+   4,
+   "hour",
+   "pop"
+  ],
+  [
+   5,
+   "changed",
+   "hit"
+  ],
+  [
+   7,
+   "asks",
+   "pop"
+  ],
+  [
+   8,
+   "explain",
+   "pop"
+  ],
+  [
+   10,
+   "little",
+   "pop"
+  ],
+  [
+   11,
+   "normal",
+   "hit"
+  ]
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "css": [
+  "Playfair Display:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.4,
+ "target": 55,
+ "art": "film-like miniature diorama on an old wooden desk, 17th century Dutch objects, gold coins, papers, tulips, candle light, shallow depth of field, no text, no letters, no watermark",
+ "look": {
+  "font": "Playfair Display",
+  "w": 700,
+  "col": "#f7e3b0",
+  "title": "The tulip that cost a house",
+  "ts": 112,
+  "trans": "push",
+  "td": 0.7,
+  "cut": 1,
+  "fx": [
+   "dust",
+   "vig"
+  ],
+  "vg": 0.35,
+  "words": [
+   [
+    0,
+    "1637",
+    "Haarlem, 1637",
+    "b"
+   ],
+   [
+    5,
+    "paper",
+    "selling paper",
+    "b"
+   ],
+   [
+    8,
+    "february",
+    "February",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Holland, 1637. This is a flower. It costs as much as a house.",
+  "Tulips are new here, and the striped ones are rare.",
+  "You can't make more of them quickly. A bulb takes years.",
+  "So the price goes up. And when a price goes up, people come to watch.",
+  "Then they come to buy.",
+  "In winter, the bulbs are under the ground. So they sell paper, a promise of a bulb.",
+  "The paper is sold again. And again. In a tavern, with beer.",
+  "Nobody here wants a flower.",
+  "Then, one day in February, there's an auction, and nobody bids.",
+  "In days, the promises are worth almost nothing.",
+  "Later writers said it ruined the whole country. Historians now think it hurt far fewer people.",
+  "The flower didn't change at all. It opened in April, like always."
+ ],
+ "pics": [
+  "one red and white striped tulip in a glass on an old desk with gold coins",
+  "a striped red and white tulip close-up beside an old botanical drawing",
+  "brown tulip bulbs on a wooden desk with a small brass scale",
+  "miniature Dutch merchants in black hats around a table with a bulb",
+  "a crowded candle-lit Dutch tavern with men in black hats raising hands",
+  "old paper contracts with wax seals on a wooden desk beside a candle",
+  "beer mugs, gold coins and paper notes on a tavern table",
+  "a wilted tulip forgotten among piles of gold coins",
+  "an empty tavern auction room with empty chairs, cold light",
+  "paper notes burning in a candle flame on an old desk",
+  "an old open history book with a pressed tulip",
+  "a sunny field of tulips seen through an old Dutch window"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "house",
+   "title"
+  ],
+  [
+   3,
+   "up",
+   "riser"
+  ],
+  [
+   6,
+   "again",
+   "coin"
+  ],
+  [
+   8,
+   "nobody",
+   "drop"
+  ],
+  [
+   11,
+   "opened",
+   "swell"
+  ]
+ ]
+}

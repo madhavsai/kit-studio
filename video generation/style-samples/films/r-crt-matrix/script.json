@@ -1,0 +1,194 @@
+{
+ "css": [
+  "VT323"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "VT323",
+  "w": 400,
+  "up": 1,
+  "bg": "matrix",
+  "bgk": "#010703",
+  "ink": "#a8ffbf",
+  "ac": [
+   "#2fe362",
+   "#eafff0",
+   "#109a36"
+  ],
+  "sty": "glow",
+  "glow": 18,
+  "tbg": "rgba(1,10,4,.9)",
+  "pan": "rgba(1,14,5,.9)",
+  "ps": "#109a36",
+  "r": 0,
+  "fin": [
+   "scan",
+   "crt"
+  ],
+  "trans": "flash",
+  "td": 0.2,
+  "lw": 7,
+  "on": "#010703",
+  "tag": "#010703",
+  "dim": "#0d5a22"
+ },
+ "lines": [
+  "Somebody's trying to guess your password.",
+  "It isn't a man in a hood. It's a program, and it's never tired.",
+  "It doesn't start with A, A, A. It starts with the ones that people like.",
+  "Then your dog. Then your dog, and one. Then your dog, and an exclamation mark.",
+  "You thought that the exclamation mark was your idea.",
+  "Eight letters. A fast machine gets through all of them in minutes, or hours.",
+  "Every letter that you add makes it twenty-six times slower. At least.",
+  "So don't be clever. Be long. Four words that don't know each other.",
+  "Ladder, soup, violin, Tuesday. That'll take it longer than there've been people.",
+  "Not those ones. I've just said them out loud.",
+  "And turn on the second lock. The one that rings your phone."
+ ],
+ "scenes": [
+  {
+   "k": "term",
+   "f": "",
+   "size": 72,
+   "d": [
+    "$ guess --who you",
+    "> starting..."
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "hat-glasses",
+    "no"
+   ],
+   "b": [
+    "cpu",
+    "yes"
+   ],
+   "lab": "→"
+  },
+  {
+   "k": "term",
+   "f": "",
+   "size": 70,
+   "d": [
+    "> 123456",
+    "> password",
+    "> qwerty",
+    "> iloveyou"
+   ]
+  },
+  {
+   "k": "term",
+   "f": "",
+   "size": 80,
+   "d": [
+    "> bruno",
+    "> bruno1",
+    "> Bruno1!"
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Bruno1!",
+   "hl": "bruno1!"
+  },
+  {
+   "k": "num",
+   "b": 8,
+   "lab": "letters"
+  },
+  {
+   "k": "num",
+   "b": 26,
+   "pre": "×",
+   "lab": "for each letter"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "lock",
+     "ladder"
+    ],
+    [
+     "lock",
+     "soup"
+    ],
+    [
+     "lock",
+     "violin"
+    ],
+    [
+     "lock",
+     "tuesday"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Longer|is stronger",
+   "hl": "longer"
+  },
+  {
+   "k": "term",
+   "f": "",
+   "size": 72,
+   "d": [
+    "> laddersoupviolintuesday",
+    "- in the list now"
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "shield-check",
+   "lab": "2 locks"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "guess",
+   "key"
+  ],
+  [
+   1,
+   "program",
+   "hit"
+  ],
+  [
+   2,
+   "with",
+   "key"
+  ],
+  [
+   4,
+   "that",
+   "hit"
+  ],
+  [
+   5,
+   "letters",
+   "coin"
+  ],
+  [
+   7,
+   "long",
+   "pop"
+  ],
+  [
+   8,
+   "soup",
+   "hit"
+  ],
+  [
+   10,
+   "second",
+   "pop"
+  ]
+ ]
+}

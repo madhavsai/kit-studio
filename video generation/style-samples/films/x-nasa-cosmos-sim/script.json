@@ -1,0 +1,96 @@
+{
+ "css": [
+  "Exo 2:wght@500",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.8,
+ "tail": 2.4,
+ "target": 55,
+ "art": "scientific space simulation image, two galaxies merging, millions of gold and white points, black background, supercomputer visualisation, no text, no letters, no watermark",
+ "look": {
+  "font": "Exo 2",
+  "w": 500,
+  "col": "#ffe9bf",
+  "size": 72,
+  "title": "How a galaxy eats another",
+  "ts": 108,
+  "trans": "fade",
+  "td": 1.3,
+  "fx": [
+   "dust"
+  ],
+  "words": [
+   [
+    0,
+    "slow",
+    "very, very slowly",
+    "b"
+   ],
+   [
+    5,
+    "tail",
+    "tidal tails",
+    "b"
+   ],
+   [
+    9,
+    "billion",
+    "billions of years",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "It's a slow meal. It takes longer than there have been people.",
+  "The small one comes in from the side. It doesn't know yet.",
+  "Gravity pulls harder on its near side than on its far side.",
+  "So it stretches, like dough.",
+  "On the first pass, it goes right through, and out again.",
+  "Behind it, there's a long tail of stars, and gas, and lost planets.",
+  "You'd think that stars would crash. They almost never do.",
+  "There's so much space between them. Two clouds of bees, a country apart.",
+  "But gas does hit gas. And there, new stars switch on, all at once.",
+  "It falls back. It goes through again. After a few billion years, there's only one.",
+  "Ours has done this, more than once. It's still finishing one.",
+  "Some of the stars you see tonight were born somewhere else."
+ ],
+ "pics": [
+  "a large golden spiral galaxy and a small galaxy far away on black",
+  "a small round galaxy approaching a huge spiral galaxy",
+  "a small galaxy being stretched toward a large galaxy",
+  "a stretched galaxy forming a long bridge of stars",
+  "two galaxies passing through each other, glowing cores",
+  "long curved tails of stars from interacting galaxies",
+  "a dense field of stars with huge empty dark spaces",
+  "two sparse clouds of glowing points passing through each other",
+  "bright blue clusters of new stars in red gas clouds",
+  "one big smooth golden galaxy with faint shells of stars",
+  "the Milky Way with a faint stream of stars around it",
+  "a person looking up at a starry sky from a dark hill"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "small",
+   "tick"
+  ],
+  [
+   4,
+   "through",
+   "whoosh.long"
+  ],
+  [
+   8,
+   "hit",
+   "riser"
+  ],
+  [
+   11,
+   "tonight",
+   "swell"
+  ]
+ ]
+}

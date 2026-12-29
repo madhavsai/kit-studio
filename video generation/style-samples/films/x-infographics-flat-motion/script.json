@@ -1,45 +1,208 @@
 {
  "css": [
-  "Baloo 2:wght@700;800"
+  "Baloo 2:wght@800"
  ],
- "mood": "upbeat",
+ "mood": "driving",
+ "speed": 1.0,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Baloo 2",
+  "w": 800,
+  "bg": "grad",
+  "bgc": [
+   "#2dc9b3",
+   "#1fa793"
+  ],
+  "bgk": "#2dc9b3",
+  "ink": "#0d0c2b",
+  "ac": [
+   "#ad3131",
+   "#d9a947",
+   "#0d0c2b",
+   "#ffffff"
+  ],
+  "pan": "#ffffff",
+  "pshadow": "rgba(13,12,43,.25)",
+  "r": 22,
+  "trans": "wipe",
+  "td": 0.6,
+  "lw": 10,
+  "on": "#fff",
+  "wall": "#0d0c2b"
+ },
  "lines": [
-  "What if every phone stopped working for one day?",
-  "At nine, nobody can pay for breakfast.",
-  "At eleven, the taxi driver asks a real person for directions.",
-  "By four, two neighbours who never spoke are sharing tea.",
-  "At midnight the phones come back. And the street goes quiet again."
+  "What if every phone on Earth stopped working, for one day?",
+  "First, about half of us are late. The phone was the alarm.",
+  "Second, we're lost. Nobody under thirty has ever opened a paper map. It doesn't close, either.",
+  "By nine o'clock, shops can't take money. Cash is king again. Nobody has any.",
+  "By ten, everybody's worried about their mother.",
+  "Now the serious part. Ambulances use phones. Hospitals use phones. Power stations do, too.",
+  "That's why the important ones keep a second way to talk. An old one. With a wire, or a radio.",
+  "By lunch, people start going round to each other's houses. In person. Without a warning.",
+  "By evening, there's a football game in the street. Forty people. No photographs.",
+  "At midnight, they all come back on.",
+  "None of them were urgent."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "smartphone",
+   "lab": "off"
+  },
+  {
+   "k": "crowd",
+   "i": "alarm-clock-off",
+   "n": 40,
+   "m": 20,
+   "c": 10,
+   "lab": "late"
+  },
+  {
+   "k": "icon",
+   "i": "map",
+   "lab": "how does it close?"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "smartphone",
+    "pay"
+   ],
+   "b": [
+    "banknote",
+    "pay"
+   ],
+   "lab": "→"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "think",
+     "Mum?"
+    ]
+   ]
+  },
+  {
+   "k": "net",
+   "i": "smartphone-charging",
+   "o": [
+    [
+     "ambulance",
+     "ambulance"
+    ],
+    [
+     "hospital",
+     "hospital"
+    ],
+    [
+     "zap",
+     "power"
+    ],
+    [
+     "landmark",
+     "bank"
+    ],
+    [
+     "bus",
+     "buses"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "radio",
+     "radio",
+     1
+    ],
+    [
+     "cable",
+     "wires",
+     1
+    ],
+    [
+     "smartphone",
+     "phones",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.3,
+     "wave",
+     "Hello?"
+    ],
+    [
+     0.7,
+     "shrug",
+     "Er, hi."
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 40,
+   "lab": "players, 0 photos"
+  },
+  {
+   "k": "icon",
+   "i": "bell-ring",
+   "lab": "1,204 messages"
+  },
+  {
+   "k": "type",
+   "t": "0 urgent",
+   "hl": "0"
+  }
  ],
  "fx": [
   [
    0,
-   "stopped",
-   "drop"
+   "every",
+   "pop"
   ],
   [
    1,
-   "nine",
+   "about",
    "tick"
   ],
   [
    2,
-   "eleven",
-   "tick"
-  ],
-  [
-   3,
-   "four",
-   "tick"
-  ],
-  [
-   3,
-   "tea",
+   "lost",
    "pop"
   ],
   [
    4,
-   "back",
+   "about",
+   "pop"
+  ],
+  [
+   5,
+   "part",
+   "pop"
+  ],
+  [
+   7,
+   "people",
+   "pop"
+  ],
+  [
+   8,
+   "football",
    "coin"
+  ],
+  [
+   10,
+   "them",
+   "hit"
   ]
  ]
 }

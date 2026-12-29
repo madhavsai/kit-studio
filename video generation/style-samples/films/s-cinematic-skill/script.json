@@ -1,0 +1,109 @@
+{
+ "css": [
+  "Cormorant SC:wght@600",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.9,
+ "tail": 2.4,
+ "target": 55,
+ "art": "dark cinematic film opening shot, one old lit shop at the end of an empty street, rain, deep shadows, single warm light, 35mm, no text, no letters, no watermark",
+ "look": {
+  "font": "Cormorant SC",
+  "w": 600,
+  "col": "#e9dcc3",
+  "size": 84,
+  "sp": 6,
+  "title": "THE LAST SHOP ON THE STREET",
+  "ts": 86,
+  "trans": "light",
+  "td": 1.1,
+  "fx": [
+   [
+    "rain",
+    0,
+    5
+   ],
+   "grain",
+   "vig"
+  ],
+  "gr": 0.1,
+  "words": [
+   [
+    3,
+    "knock",
+    "11:58",
+    "tl"
+   ],
+   [
+    8,
+    "nineteen",
+    "1974",
+    "b"
+   ],
+   [
+    11,
+    "open",
+    "Chapter one",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Every shop on this street has closed.",
+  "Except one.",
+  "Inside, an old woman is winding a clock that nobody has asked for.",
+  "Two minutes to midnight. A knock.",
+  "She doesn't look surprised. She looks at the clock.",
+  "A man comes in. His coat is dry.",
+  "I've come for my watch, he says.",
+  "She takes down a box, from the highest shelf. There's dust on everything but that.",
+  "The ticket says, nineteen seventy-four.",
+  "He hasn't changed at all.",
+  "You're late, she says.",
+  "And every clock in the shop starts at once. Open the box."
+ ],
+ "pics": [
+  "an empty dark street in the rain with closed shutters",
+  "one small lit shop at the end of a dark empty street, rain",
+  "an old woman winding a wall clock in a dim shop full of clocks",
+  "a dark shop door with rain on the glass, a shape outside",
+  "close-up of an old woman's eyes, clock light reflected",
+  "a tall man in a long dark coat in a doorway, rain behind him",
+  "close-up of an open gloved hand, waiting, dark",
+  "an old small wooden box on a high shelf in a dark shop",
+  "an old paper ticket on a wooden counter, blurred, warm light",
+  "a man's face half in shadow, calm, dark shop",
+  "an old woman smiling slightly in lamp light behind a counter",
+  "a dark shop full of glowing clocks, a small open box with light inside"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "one",
+   "drop"
+  ],
+  [
+   3,
+   "knock",
+   "tock"
+  ],
+  [
+   7,
+   "box",
+   "tick"
+  ],
+  [
+   9,
+   "changed",
+   "hit"
+  ],
+  [
+   11,
+   "clock",
+   "swell"
+  ]
+ ]
+}

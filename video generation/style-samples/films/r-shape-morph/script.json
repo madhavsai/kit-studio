@@ -1,0 +1,169 @@
+{
+ "css": [
+  "Gluten:wght@700"
+ ],
+ "mood": "upbeat",
+ "speed": 0.93,
+ "gap": 0.8,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Gluten",
+  "bgk": "#1d1a39",
+  "ink": "#fff6e9",
+  "ac": [
+   "#f9a03f",
+   "#e75a7c",
+   "#66d9c2",
+   "#8c7ae6"
+  ],
+  "trail": 1,
+  "trans": "fade",
+  "td": 0.35,
+  "lw": 6
+ },
+ "lines": [
+  "A drop of water fell out of a cloud. It was very excited.",
+  "It landed on a leaf, and it was a leaf's hat.",
+  "It slid off, and it was a star, for about half a second.",
+  "Then it was part of a puddle. It didn't like that. Nobody knew its name.",
+  "The sun came out, and it was nothing at all. You couldn't see it.",
+  "But it went up.",
+  "High up, where it was cold, it grew six arms.",
+  "It was the only one like it in the world. It was very pleased.",
+  "A child caught it, on a red glove. She looked at it for a long time.",
+  "And it melted. Because it was warm.",
+  "Well, said the drop. Again!"
+ ],
+ "scenes": [
+  {
+   "k": "morph",
+   "s": [
+    "circle",
+    "drop"
+   ],
+   "lab": "hello"
+  },
+  {
+   "k": "morph",
+   "s": [
+    "drop",
+    "leaf"
+   ]
+  },
+  {
+   "k": "morph",
+   "s": [
+    "leaf",
+    "star"
+   ],
+   "lab": "splash"
+  },
+  {
+   "k": "morph",
+   "s": [
+    "star",
+    "bar"
+   ],
+   "lab": "who?"
+  },
+  {
+   "k": "morph",
+   "s": [
+    "bar",
+    "circle"
+   ],
+   "size": 200
+  },
+  {
+   "k": "morph",
+   "s": [
+    "circle",
+    "tri"
+   ],
+   "lab": "up"
+  },
+  {
+   "k": "morph",
+   "s": [
+    "tri",
+    "hex",
+    "flower"
+   ],
+   "lab": "snow"
+  },
+  {
+   "k": "morph",
+   "s": [
+    "flower",
+    "star",
+    "flower"
+   ]
+  },
+  {
+   "k": "morph",
+   "s": [
+    "flower",
+    "heart"
+   ]
+  },
+  {
+   "k": "morph",
+   "s": [
+    "heart",
+    "drop"
+   ]
+  },
+  {
+   "k": "morph",
+   "s": [
+    "drop",
+    "circle",
+    "drop"
+   ],
+   "lab": "again!"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "water",
+   "whoosh.short"
+  ],
+  [
+   1,
+   "leaf",
+   "whoosh.short"
+  ],
+  [
+   2,
+   "star",
+   "whoosh.short"
+  ],
+  [
+   4,
+   "nothing",
+   "whoosh.short"
+  ],
+  [
+   5,
+   "went",
+   "whoosh.short"
+  ],
+  [
+   7,
+   "like",
+   "whoosh.short"
+  ],
+  [
+   8,
+   "caught",
+   "whoosh.short"
+  ],
+  [
+   10,
+   "said",
+   "whoosh.short"
+  ]
+ ]
+}

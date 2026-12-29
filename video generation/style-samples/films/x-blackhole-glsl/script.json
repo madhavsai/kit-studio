@@ -1,0 +1,98 @@
+{
+ "css": [
+  "Space Grotesk:wght@500",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "realistic scientific visualisation of a black hole, thin glowing orange accretion disc, light ring, gravitational lensing, deep black space, no text, no letters, no watermark",
+ "look": {
+  "font": "Space Grotesk",
+  "w": 500,
+  "col": "#ffe3bd",
+  "sb": 20,
+  "size": 72,
+  "title": "The ring above a black hole",
+  "ts": 100,
+  "trans": "fade",
+  "td": 1,
+  "fx": [
+   "dust",
+   "vig"
+  ],
+  "words": [
+   [
+    2,
+    "disc",
+    "the disc",
+    "b"
+   ],
+   [
+    6,
+    "behind",
+    "the back of the disc",
+    "t"
+   ],
+   [
+    10,
+    "2019",
+    "2019, the first picture",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "This is the shape everyone knows. A black ball, wearing a hat of light.",
+  "But there's no hat. There's nothing above it at all.",
+  "What's really there is a flat disc of hot gas, like the rings of Saturn.",
+  "Look at Saturn from the side, and the planet hides the back of its rings.",
+  "A black hole can't hide anything behind it. It bends light too much.",
+  "Light leaves the back of the disc, going up, away from you.",
+  "Gravity pulls it over the top, and sends it into your eye. You see what's behind.",
+  "Some of it comes underneath, too. So you get a second, thinner line.",
+  "One side is brighter. That gas is racing towards you.",
+  "And the black in the middle isn't a thing. It's where no light came back from.",
+  "In 2019, we saw a real picture. It was blurry, and orange, and people cried.",
+  "It looked a lot like the sums said it would."
+ ],
+ "pics": [
+  "a black hole with a glowing orange disc and a ring of light above and below",
+  "a completely black sphere in space in front of stars",
+  "a flat thin glowing orange disc of gas seen from above around a black sphere",
+  "Saturn seen from the side with its rings",
+  "light rays bending around a black sphere, thin glowing lines",
+  "glowing orange gas behind a black sphere, light rising up",
+  "a black hole with the far side of its disc bent up over the top",
+  "close-up of the thin lower light ring of a black hole",
+  "a black hole disc with the left side much brighter than the right",
+  "a very close view of the black shadow of a black hole with a thin ring",
+  "a blurry orange glowing ring on black",
+  "an old desk with papers, a pencil and a small glowing ring of light above it"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "disc",
+   "tick"
+  ],
+  [
+   4,
+   "bends",
+   "swell"
+  ],
+  [
+   6,
+   "over",
+   "whoosh.long"
+  ],
+  [
+   10,
+   "picture",
+   "snap"
+  ]
+ ]
+}

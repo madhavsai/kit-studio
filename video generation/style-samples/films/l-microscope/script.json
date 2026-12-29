@@ -1,0 +1,126 @@
+{
+ "css": [
+  "IBM Plex Mono:wght@500",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.7,
+ "tail": 2.4,
+ "target": 55,
+ "art": "microscope photograph, scientific micrograph, shallow focus, high detail, circular field, dark background, no text, no letters, no watermark",
+ "look": {
+  "font": "IBM Plex Mono",
+  "w": 500,
+  "col": "#d8fff0",
+  "box": "rgba(0,22,24,.78)",
+  "boxr": 10,
+  "size": 54,
+  "title": "What's on your phone?",
+  "ts": 86,
+  "trans": "iris",
+  "td": 0.7,
+  "fx": [
+   "dust",
+   "grain"
+  ],
+  "gr": 0.07,
+  "words": [
+   [
+    2,
+    "fingerprint",
+    "fingerprint ridges, about 0.5 mm apart",
+    "b"
+   ],
+   [
+    4,
+    "salt",
+    "salt crystals",
+    "b"
+   ],
+   [
+    5,
+    "cotton",
+    "cotton fibre",
+    "b"
+   ],
+   [
+    8,
+    "bacteria",
+    "bacteria, a few thousandths of a mm",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   11,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "It looks clean.",
+  "Let's go closer.",
+  "This is your fingerprint. The lines are oil and sweat.",
+  "Closer.",
+  "These perfect little boxes are salt. You had chips.",
+  "This rope is one cotton thread from your pocket.",
+  "The blue one beside it comes from someone else's shirt. You sat on a bus.",
+  "And this grey flake is you. A piece of old skin.",
+  "Closer again. Now we need a much stronger microscope. These are bacteria.",
+  "Most of them do nothing at all. They live on your hands already.",
+  "Your screen is a small map of your day. Lunch. Pocket. Thumb.",
+  "A soft cloth, a little of the right cleaner, and the map is gone."
+ ],
+ "pics": [
+  "a clean black smartphone on a dark table, one light reflection",
+  "macro photograph of a phone screen edge with faint smudges and dust",
+  "greasy fingerprint ridges on glass, glowing under side light",
+  "tiny oil droplets on glass, microscope photograph, blue light",
+  "cubic salt crystals under a microscope, glowing edges",
+  "twisted cotton fibres under a microscope, coloured",
+  "flat dry skin flakes under an electron microscope, grey",
+  "rod-shaped bacteria under an electron microscope, coloured green and purple",
+  "round and rod-shaped bacteria groups in soft colours, electron microscope",
+  "a phone screen under blue forensic light showing many fingerprints and dust",
+  "a hand wiping a black phone with a blue microfibre cloth",
+  "one bright blue textile fibre crossing a white fibre, microscope photograph"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "closer",
+   "whoosh.short"
+  ],
+  [
+   3,
+   "closer",
+   "whoosh.short"
+  ],
+  [
+   4,
+   "salt",
+   "tick"
+  ],
+  [
+   8,
+   "closer",
+   "whoosh.short"
+  ],
+  [
+   11,
+   "gone",
+   "swell"
+  ]
+ ]
+}

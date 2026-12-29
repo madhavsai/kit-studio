@@ -1,0 +1,184 @@
+{
+ "css": [
+  "Audiowide"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.6,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Audiowide",
+  "w": 400,
+  "bg": "spot",
+  "bgc": [
+   "#2a0f45",
+   "#07030f"
+  ],
+  "bgk": "#07030f",
+  "ink": "#fff",
+  "ac": [
+   "#ff3d81",
+   "#8a5bff",
+   "#2fe6ff"
+  ],
+  "sty": "glow",
+  "glow": 18,
+  "trans": "flash",
+  "flash": "#8a5bff",
+  "td": 0.25,
+  "lw": 6,
+  "dr": [
+   "beat"
+  ],
+  "bpm": 1.93,
+  "disc": "#150a26",
+  "pan": "rgba(255,255,255,.08)",
+  "fin": [
+   "bloom"
+  ]
+ },
+ "lines": [
+  "Turn it down, until it's nearly gone.",
+  "There. That low one's the heart of it. You feel it in the chair.",
+  "Your ears are bad at this note. So engineers make it very loud.",
+  "Up here, there's the voice. It lives where a baby cries. We can't ignore it.",
+  "And right at the top, there's air. Cymbals. Breath. Spit.",
+  "You lose that part first. At fifty, most people can't hear it.",
+  "So your grandfather's record sounds fine to him. He's hearing the bit that's left.",
+  "Now, silence. For one beat.",
+  "The best producers use that more than anything.",
+  "Because when it comes back.",
+  "You turned it up. I didn't ask you to."
+ ],
+ "scenes": [
+  {
+   "k": "radial",
+   "i": "volume-1"
+  },
+  {
+   "k": "radial",
+   "t": "60 Hz"
+  },
+  {
+   "k": "line",
+   "h": "How loud it must be, to sound the same",
+   "d": [
+    78,
+    58,
+    46,
+    40,
+    38,
+    40,
+    45
+   ],
+   "nonum": 1,
+   "x": [
+    "20 Hz",
+    "100",
+    "1k",
+    "10k"
+   ]
+  },
+  {
+   "k": "radial",
+   "t": "3 kHz",
+   "lab": "where a baby cries"
+  },
+  {
+   "k": "radial",
+   "t": "12 kHz"
+  },
+  {
+   "k": "bars",
+   "h": "Highest note you hear (rough)",
+   "d": [
+    [
+     "age 10",
+     20
+    ],
+    [
+     "30",
+     16
+    ],
+    [
+     "50",
+     12
+    ],
+    [
+     "70",
+     8
+    ]
+   ],
+   "suf": "k"
+  },
+  {
+   "k": "radial",
+   "i": "disc-3"
+  },
+  {
+   "k": "wave",
+   "w": [
+    [
+     0.02,
+     3,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "radial",
+   "i": "pause"
+  },
+  {
+   "k": "radial",
+   "i": "play"
+  },
+  {
+   "k": "radial",
+   "i": "volume-2"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "down",
+   "hit"
+  ],
+  [
+   1,
+   "that",
+   "hit"
+  ],
+  [
+   2,
+   "ears",
+   "riser"
+  ],
+  [
+   4,
+   "cymbals",
+   "hit"
+  ],
+  [
+   5,
+   "that",
+   "tick"
+  ],
+  [
+   7,
+   "beat",
+   "swell"
+  ],
+  [
+   8,
+   "producers",
+   "hit"
+  ],
+  [
+   10,
+   "turned",
+   "hit"
+  ]
+ ]
+}

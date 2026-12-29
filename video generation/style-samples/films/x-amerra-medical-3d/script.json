@@ -1,0 +1,203 @@
+{
+ "css": [
+  "Figtree:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Figtree",
+  "bgk": "#0d1b2a",
+  "bg": "spot",
+  "bgc": [
+   "#1e3a56",
+   "#081420"
+  ],
+  "ink": "#eaf6ff",
+  "ac": [
+   "#ff8f70",
+   "#63d2c6",
+   "#ffd98a"
+  ],
+  "r": 40,
+  "trans": "zoom",
+  "td": 0.9,
+  "tag": "rgba(6,18,30,.75)",
+  "pan": "rgba(255,255,255,.08)",
+  "lw": 6
+ },
+ "lines": [
+  "Come with me. We're going to follow one breath of air.",
+  "Past the nose, which has already warmed it, and wetted it, and caught some dust.",
+  "Down the windpipe. Feel the rings? They keep it open.",
+  "Then it splits in two. And in two again. And again.",
+  "After about twenty-three splits, the tunnel ends.",
+  "And we're in a very small round room.",
+  "There are hundreds of millions of these. Unfold them all, and they'd cover half a tennis court.",
+  "The wall's so thin that there's hardly a wall. On the other side, there's blood.",
+  "Oxygen walks through. Carbon dioxide walks back. They don't even say hello.",
+  "The red cell turns bright, and goes to find someone who needs it.",
+  "That took you about a quarter of a second.",
+  "Now breathe out. We'll do it again, twenty thousand times today."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "lab": "in",
+   "p": 1
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "thermometer",
+     "warmed"
+    ],
+    [
+     "droplet",
+     "wetted"
+    ],
+    [
+     "funnel",
+     "filtered"
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "lab": "the windpipe",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "lab": "about 23 splits",
+   "p": 3
+  },
+  {
+   "k": "line",
+   "h": "Number of tubes",
+   "d": [
+    1,
+    2,
+    8,
+    64,
+    1000,
+    30000,
+    400000,
+    8000000
+   ],
+   "nonum": 1,
+   "x": [
+    "1",
+    "8",
+    "16",
+    "23"
+   ]
+  },
+  {
+   "k": "pic",
+   "lab": "an air sac",
+   "p": 4
+  },
+  {
+   "k": "num",
+   "b": 480,
+   "suf": " million",
+   "lab": "air sacs, on average"
+  },
+  {
+   "k": "pic",
+   "lab": "one cell at a time",
+   "p": 5
+  },
+  {
+   "k": "vs",
+   "a": [
+    "arrow-right",
+    "oxygen",
+    "in"
+   ],
+   "b": [
+    "arrow-left",
+    "CO2",
+    "out"
+   ],
+   "lab": "|"
+  },
+  {
+   "k": "pic",
+   "lab": "delivered",
+   "p": 6
+  },
+  {
+   "k": "num",
+   "b": 0.25,
+   "dec": 2,
+   "suf": " s",
+   "lab": "for the swap"
+  },
+  {
+   "k": "num",
+   "b": 20000,
+   "lab": "breaths a day, about"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "with",
+   "swell"
+  ],
+  [
+   1,
+   "nose",
+   "pop"
+  ],
+  [
+   2,
+   "windpipe",
+   "swell"
+  ],
+  [
+   4,
+   "about",
+   "riser"
+  ],
+  [
+   5,
+   "small",
+   "swell"
+  ],
+  [
+   7,
+   "that",
+   "swell"
+  ],
+  [
+   8,
+   "walks",
+   "hit"
+  ],
+  [
+   10,
+   "took",
+   "coin"
+  ],
+  [
+   11,
+   "again",
+   "coin"
+  ]
+ ],
+ "pics": [
+  "inside view of a nose and throat airway, soft pink tunnel, translucent medical 3D",
+  "looking down inside a windpipe with ring shapes, soft pink walls, medical 3D",
+  "translucent bronchial tree of the lungs branching many times, medical 3D",
+  "clusters of tiny pink bubble-shaped alveoli wrapped in fine blood vessels, medical 3D",
+  "red blood cells passing one by one along a very thin wall of an air sac, medical 3D",
+  "one bright glowing red blood cell among darker ones in a vessel, medical 3D"
+ ],
+ "art": "photorealistic translucent medical 3D render, soft light, depth of field, educational, no gore, no text, no letters, no watermark"
+}

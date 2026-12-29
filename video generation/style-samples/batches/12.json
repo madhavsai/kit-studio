@@ -1,0 +1,5580 @@
+{
+ "x-macbook-3d-showcase": {
+  "css": [
+   "Outfit:wght@600"
+  ],
+  "mood": "calm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Outfit",
+   "w": 600,
+   "bg": "spot",
+   "bgc": [
+    "#ffffff",
+    "#d5dae1"
+   ],
+   "bgk": "#e6eaef",
+   "ink": "#1b1d22",
+   "ac": [
+    "#5b7cfa",
+    "#8a94a6",
+    "#f0a04b"
+   ],
+   "trans": "zoom",
+   "td": 0.8,
+   "uib": "#ffffff",
+   "r": 24,
+   "pan": "#fff",
+   "pshadow": "rgba(40,50,80,.14)",
+   "lw": 5,
+   "lab": "#1b1d22",
+   "tag": "rgba(255,255,255,.9)",
+   "tagc": "#1b1d22"
+  },
+  "lines": [
+   "Every cook has a drawer with a hundred recipes, on a hundred bits of paper.",
+   "This is where they go now.",
+   "It's called Tiffin. You take a photo of the paper, and it reads it.",
+   "Even if your grandmother writes like a doctor.",
+   "Change the number of people, and every spoon changes with it.",
+   "Cook with your hands dirty. It turns the page when you say, next.",
+   "It works with no internet, because kitchens are where the wifi dies.",
+   "Your recipes stay on your computer.",
+   "If you want to share one, share one. The rest is a family matter.",
+   "Tiffin isn't real. It's an example of a launch film.",
+   "But the drawer is. Go and look in it."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "ui",
+    "t": "Tiffin",
+    "d": [
+     [
+      "camera",
+      "Photo of a note"
+     ],
+     [
+      "scan-text",
+      "Reading…"
+     ],
+     [
+      "check",
+      "Rajma, serves 4"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Even|grandmother's",
+    "hl": "grandmother's"
+   },
+   {
+    "k": "ui",
+    "t": "Rajma, for 11",
+    "d": [
+     [
+      "users",
+      "People",
+      "11"
+     ],
+     [
+      "bean",
+      "Beans",
+      "825 g"
+     ],
+     [
+      "utensils",
+      "Salt",
+      "5 tsp"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "mic",
+    "lab": "“next”"
+   },
+   {
+    "k": "icon",
+    "i": "wifi-off",
+    "lab": "still works"
+   },
+   {
+    "k": "icon",
+    "i": "lock",
+    "lab": "on your computer"
+   },
+   {
+    "k": "ui",
+    "t": "Share",
+    "d": [
+     [
+      "cooking-pot",
+      "Rajma",
+      "shared"
+     ],
+     [
+      "lock",
+      "Pickle",
+      "never"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "(an example)",
+    "size": 170
+   },
+   {
+    "k": "pic",
+    "p": 3
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "cook",
+    "swell"
+   ],
+   [
+    1,
+    "where",
+    "swell"
+   ],
+   [
+    2,
+    "tiffin",
+    "click"
+   ],
+   [
+    4,
+    "number",
+    "click"
+   ],
+   [
+    5,
+    "with",
+    "pop"
+   ],
+   [
+    7,
+    "recipes",
+    "pop"
+   ],
+   [
+    8,
+    "share",
+    "click"
+   ],
+   [
+    10,
+    "look",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "an open wooden kitchen drawer full of small paper notes, soft white light",
+   "a thin plain silver laptop half open on a white table in soft white light, no logo",
+   "a hand holding one old handwritten recipe note in soft white light, text not readable"
+  ],
+  "art": "minimal product photograph, white studio, very soft light, no text, no letters, no watermark"
+ },
+ "x-saas-spatial-tour": {
+  "css": [
+   "Sora:wght@600"
+  ],
+  "mood": "calm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Sora",
+   "w": 600,
+   "bg": "aurora",
+   "bgc": [
+    "#10142b",
+    "#5b6cff",
+    "#b05bff",
+    "#1fb6c9"
+   ],
+   "bgk": "#10142b",
+   "ink": "#fff",
+   "ac": [
+    "#9db2ff",
+    "#e2a8ff",
+    "#7ef0e0"
+   ],
+   "pan": "rgba(255,255,255,.12)",
+   "ps": "rgba(255,255,255,.45)",
+   "r": 34,
+   "trans": "zoom",
+   "td": 0.9,
+   "side": "rgba(255,255,255,.18)",
+   "lw": 5,
+   "on": "#fff",
+   "tl": 1
+  },
+  "lines": [
+   "Let's walk through a clinic's front desk, from the inside.",
+   "This top sheet is what you see. One name at a time.",
+   "Lift it. Behind it is the queue.",
+   "Someone's late, so the others move up. Nobody types that.",
+   "Lift that one, too. Here are the notes. Only the doctor's key opens these.",
+   "And at the very back, a quiet part, that thinks about tomorrow.",
+   "It sends one reminder, the evening before. Just one.",
+   "So fewer people forget. In this example, half as many.",
+   "Now let the sheets fall back into place.",
+   "Four layers. She only ever sees one.",
+   "That's good design. It's mostly hiding."
+  ],
+  "scenes": [
+   {
+    "k": "stack",
+    "d": [
+     [
+      "what you see",
+      "monitor"
+     ],
+     [
+      "today's queue",
+      "users"
+     ],
+     [
+      "patient notes",
+      "file-text"
+     ],
+     [
+      "reminders",
+      "bell"
+     ]
+    ]
+   },
+   {
+    "k": "ui",
+    "t": "Next: Mrs Rao",
+    "d": [
+     [
+      "clock",
+      "Waiting",
+      "6 min"
+     ],
+     [
+      "stethoscope",
+      "Room",
+      "2"
+     ]
+    ],
+    "btn": "Call her in"
+   },
+   {
+    "k": "list",
+    "h": "Queue",
+    "d": [
+     [
+      "user-round",
+      "Rao"
+     ],
+     [
+      "user-round",
+      "Khan"
+     ],
+     [
+      "user-round",
+      "D'Souza"
+     ]
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "user-x",
+      "late"
+     ],
+     [
+      "arrow-up",
+      "others move up"
+     ],
+     [
+      "message-square",
+      "told by text"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "key-round",
+    "lab": "doctor only"
+   },
+   {
+    "k": "icon",
+    "i": "moon-star",
+    "lab": "reminders"
+   },
+   {
+    "k": "chat",
+    "d": [
+     [
+      "it",
+      "Tomorrow, 10:20?"
+     ],
+     [
+      "me",
+      "Yes."
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "h": "Missed visits (example)",
+    "d": [
+     [
+      "before",
+      18
+     ],
+     [
+      "after",
+      9
+     ]
+    ],
+    "suf": "%",
+    "hl": 1
+   },
+   {
+    "k": "stack",
+    "up": 1,
+    "d": [
+     [
+      "what you see",
+      "monitor"
+     ],
+     [
+      "today's queue",
+      "users"
+     ],
+     [
+      "patient notes",
+      "file-text"
+     ],
+     [
+      "reminders",
+      "bell"
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "a": 4,
+    "b": 1,
+    "lab": "is all she sees"
+   },
+   {
+    "k": "type",
+    "t": "Mostly,|hiding",
+    "hl": "hiding"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "through",
+    "land.light"
+   ],
+   [
+    1,
+    "sheet",
+    "click"
+   ],
+   [
+    2,
+    "behind",
+    "pop"
+   ],
+   [
+    4,
+    "that",
+    "pop"
+   ],
+   [
+    5,
+    "back",
+    "pop"
+   ],
+   [
+    7,
+    "people",
+    "tick"
+   ],
+   [
+    8,
+    "fall",
+    "land.light"
+   ],
+   [
+    10,
+    "design",
+    "hit"
+   ]
+  ]
+ },
+ "x-iphone-spatial-reel": {
+  "css": [
+   "Urbanist:wght@800"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Urbanist",
+   "w": 800,
+   "bg": "grad",
+   "bgc": [
+    "#ffd9c7",
+    "#f7b3c8",
+    "#c9b8ff"
+   ],
+   "bgk": "#f7b3c8",
+   "ink": "#2b1836",
+   "ac": [
+    "#ff5c8a",
+    "#6b5bff",
+    "#ff9d42"
+   ],
+   "pan": "rgba(255,255,255,.65)",
+   "r": 36,
+   "trans": "spin",
+   "td": 0.6,
+   "lw": 7,
+   "pshadow": "rgba(90,30,90,.18)"
+  },
+  "lines": [
+   "You've got four hundred photos of your plant.",
+   "And it still died.",
+   "Meet Sprig. Point your phone at a leaf.",
+   "It tells you what it is, and what it wants. In one word.",
+   "Or, more often,",
+   "It checks your window, too. Which way does it face?",
+   "Then, once a week, it taps you. Not every day. Once a week.",
+   "If you go away, it'll tell your neighbour. If you've got a nice neighbour.",
+   "Three plants are free. That's enough for most of us.",
+   "Sprig's an idea. I made it up for this film.",
+   "But the advice is real. It's nearly always less water."
+  ],
+  "scenes": [
+   {
+    "k": "crowd",
+    "i": "flower-2",
+    "n": 80,
+    "m": 80,
+    "lab": "× 5"
+   },
+   {
+    "k": "icon",
+    "i": "leaf",
+    "lab": "oh no"
+   },
+   {
+    "k": "ui",
+    "dev": "phone",
+    "t": "Sprig",
+    "d": [
+     [
+      "camera",
+      "Point at a leaf"
+     ],
+     [
+      "leaf",
+      "Money plant"
+     ],
+     [
+      "droplet",
+      "Thirsty"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Water.",
+    "hl": "water",
+    "size": 400
+   },
+   {
+    "k": "type",
+    "t": "Less|water!",
+    "hl": "less",
+    "size": 360
+   },
+   {
+    "k": "ui",
+    "dev": "phone",
+    "t": "Your window",
+    "d": [
+     [
+      "compass",
+      "Faces east"
+     ],
+     [
+      "sun",
+      "4 hours of sun"
+     ],
+     [
+      "thumbs-up",
+      "Good spot"
+     ]
+    ]
+   },
+   {
+    "k": "ui",
+    "dev": "phone",
+    "t": "Sunday",
+    "d": [
+     [
+      "droplet",
+      "Water the fern"
+     ],
+     [
+      "circle-check",
+      "That's all"
+     ]
+    ],
+    "btn": "Done"
+   },
+   {
+    "k": "chat",
+    "d": [
+     [
+      "it",
+      "Fern's thirsty!"
+     ],
+     [
+      "me",
+      "On my way."
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "b": 3,
+    "lab": "plants, free"
+   },
+   {
+    "k": "type",
+    "t": "(made up)",
+    "size": 180
+   },
+   {
+    "k": "icon",
+    "i": "droplet-off",
+    "lab": "less"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "hundred",
+    "tick"
+   ],
+   [
+    1,
+    "died",
+    "pop"
+   ],
+   [
+    2,
+    "sprig",
+    "click"
+   ],
+   [
+    4,
+    "often",
+    "hit"
+   ],
+   [
+    5,
+    "your",
+    "click"
+   ],
+   [
+    7,
+    "tell",
+    "pop"
+   ],
+   [
+    8,
+    "plants",
+    "coin"
+   ],
+   [
+    10,
+    "real",
+    "pop"
+   ]
+  ]
+ },
+ "x-spatial-command-k": {
+  "css": [
+   "Space Mono:wght@700"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Space Mono",
+   "bg": "spot",
+   "bgc": [
+    "#30343f",
+    "#0e1015"
+   ],
+   "bgk": "#0e1015",
+   "ink": "#f5f5f5",
+   "ac": [
+    "#ffd400",
+    "#ff5c5c",
+    "#5cc8ff"
+   ],
+   "pan": "#e9e9ea",
+   "ico": "#15171c",
+   "ph": "#7a7d85",
+   "r": 30,
+   "trans": "drop",
+   "td": 0.4,
+   "hit": 1,
+   "lw": 6,
+   "tbg": "#07090d",
+   "uib": "#1a1d25",
+   "uic": "#fff"
+  },
+  "lines": [
+   "Your hand leaves the keyboard about a thousand times a day.",
+   "Each trip's two seconds. There, and back.",
+   "So, two keys.",
+   "Now, everything's a word. Type inv.",
+   "Press enter. There's your invoice.",
+   "You don't need to know where it lives. Only what it's called.",
+   "It forgives your spelling.",
+   "And it learns. The thing that you do every Monday is on top, on Monday.",
+   "Menus are for finding out what's possible.",
+   "This is for when you already know.",
+   "Try it now. It's probably in the app that you're using.",
+   "Two keys. Hands down. Eyes up."
+  ],
+  "scenes": [
+   {
+    "k": "num",
+    "b": 1000,
+    "lab": "trips to the mouse"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "keyboard",
+     "there"
+    ],
+    "b": [
+     "mouse",
+     "back"
+    ],
+    "lab": "⇄"
+   },
+   {
+    "k": "flow",
+    "still": 1,
+    "n": [
+     [
+      "command",
+      "command"
+     ],
+     [
+      "plus",
+      "and"
+     ],
+     [
+      "case-upper",
+      "K"
+     ]
+    ]
+   },
+   {
+    "k": "ui",
+    "t": "> inv",
+    "d": [
+     [
+      "receipt-text",
+      "New invoice",
+      "↵"
+     ],
+     [
+      "user-plus",
+      "Invite someone",
+      ""
+     ],
+     [
+      "package",
+      "Inventory",
+      ""
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "receipt-text",
+    "lab": "0.6 seconds"
+   },
+   {
+    "k": "type",
+    "t": "Not where.|What.",
+    "hl": "what"
+   },
+   {
+    "k": "term",
+    "f": "search",
+    "d": [
+     "> custmr",
+     "# customer",
+     "> setings",
+     "# settings"
+    ]
+   },
+   {
+    "k": "ui",
+    "t": "> ",
+    "d": [
+     [
+      "chart-line",
+      "Weekly report",
+      "Monday"
+     ],
+     [
+      "mail",
+      "Send to team",
+      ""
+     ],
+     [
+      "calendar",
+      "Plan week",
+      ""
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "menu",
+    "lab": "first week"
+   },
+   {
+    "k": "icon",
+    "i": "zap",
+    "lab": "every week after"
+   },
+   {
+    "k": "flow",
+    "still": 1,
+    "n": [
+     [
+      "command",
+      "ctrl or cmd"
+     ],
+     [
+      "plus",
+      "and"
+     ],
+     [
+      "case-upper",
+      "K"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Hands down.|Eyes up.",
+    "hl": "up"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "hand",
+    "coin"
+   ],
+   [
+    1,
+    "seconds",
+    "hit"
+   ],
+   [
+    2,
+    "keys",
+    "pop"
+   ],
+   [
+    4,
+    "enter",
+    "pop"
+   ],
+   [
+    5,
+    "know",
+    "hit"
+   ],
+   [
+    7,
+    "thing",
+    "click"
+   ],
+   [
+    8,
+    "finding",
+    "pop"
+   ],
+   [
+    10,
+    "that",
+    "pop"
+   ],
+   [
+    11,
+    "hands",
+    "hit"
+   ]
+  ]
+ },
+ "x-github-3d-skyline": {
+  "css": [
+   "JetBrains Mono:wght@800"
+  ],
+  "mood": "calm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "JetBrains Mono",
+   "w": 800,
+   "bg": "spot",
+   "bgc": [
+    "#12261d",
+    "#060b09"
+   ],
+   "bgk": "#060b09",
+   "ink": "#d8ffe6",
+   "ac": [
+    "#2ecc71",
+    "#7dffb0",
+    "#ffd166"
+   ],
+   "trans": "up",
+   "td": 0.7,
+   "isoS": "rgba(200,255,220,.12)",
+   "lw": 5,
+   "fin": [
+    "bloom",
+    "vig"
+   ],
+   "pan": "rgba(46,204,113,.12)",
+   "dim": "rgba(125,255,176,.22)",
+   "land": "#123"
+  },
+  "lines": [
+   "This is a city. One person built it, in a year, without meaning to.",
+   "Every block is a day. The taller it is, the more she saved her work.",
+   "Here's January. Low houses. She'd just started.",
+   "In March, a tower. That's the week that nothing worked.",
+   "She fixed it at two in the morning, and wrote one word in the notes.",
+   "May has a gap. A whole street, with nothing on it.",
+   "She got married. The city waited.",
+   "Then summer. Look how even it gets. That's a habit, starting.",
+   "The best days aren't the tall ones. They're the ones in a row.",
+   "In December, she turned the lights on.",
+   "You've got one of these, too. You just haven't looked at it from above."
+  ],
+  "scenes": [
+   {
+    "k": "iso",
+    "size": 74,
+    "b": [
+     [
+      -5,
+      -3,
+      0,
+      0.86,
+      0.86,
+      0.5,
+      1
+     ],
+     [
+      -5,
+      -2,
+      0,
+      0.86,
+      0.86,
+      0.30000000000000004,
+      0
+     ],
+     [
+      -5,
+      -1,
+      0,
+      0.86,
+      0.86,
+      2.1,
+      0
+     ],
+     [
+      -5,
+      0,
+      0,
+      0.86,
+      0.86,
+      1.4,
+      0
+     ],
+     [
+      -5,
+      1,
+      0,
+      0.86,
+      0.86,
+      3.2,
+      1
+     ],
+     [
+      -5,
+      2,
+      0,
+      0.86,
+      0.86,
+      3.6,
+      0
+     ],
+     [
+      -4,
+      -3,
+      0,
+      0.86,
+      0.86,
+      1.7,
+      0
+     ],
+     [
+      -4,
+      -2,
+      0,
+      0.86,
+      0.86,
+      2.3000000000000003,
+      0
+     ],
+     [
+      -4,
+      -1,
+      0,
+      0.86,
+      0.86,
+      2.9000000000000004,
+      0
+     ],
+     [
+      -4,
+      0,
+      0,
+      0.86,
+      0.86,
+      0.5,
+      1
+     ],
+     [
+      -4,
+      1,
+      0,
+      0.86,
+      0.86,
+      0.30000000000000004,
+      0
+     ],
+     [
+      -4,
+      2,
+      0,
+      0.86,
+      0.86,
+      2.1,
+      0
+     ],
+     [
+      -3,
+      -3,
+      0,
+      0.86,
+      0.86,
+      3.6,
+      0
+     ],
+     [
+      -3,
+      -2,
+      0,
+      0.86,
+      0.86,
+      0.6000000000000001,
+      0
+     ],
+     [
+      -3,
+      -1,
+      0,
+      0.86,
+      0.86,
+      1.0,
+      1
+     ],
+     [
+      -3,
+      0,
+      0,
+      0.86,
+      0.86,
+      1.7,
+      0
+     ],
+     [
+      -3,
+      1,
+      0,
+      0.86,
+      0.86,
+      2.3000000000000003,
+      0
+     ],
+     [
+      -3,
+      2,
+      0,
+      0.86,
+      0.86,
+      2.9000000000000004,
+      0
+     ],
+     [
+      -2,
+      -3,
+      0,
+      0.86,
+      0.86,
+      2.1,
+      0
+     ],
+     [
+      -2,
+      -2,
+      0,
+      0.86,
+      0.86,
+      1.4,
+      1
+     ],
+     [
+      -2,
+      -1,
+      0,
+      0.86,
+      0.86,
+      3.2,
+      0
+     ],
+     [
+      -2,
+      0,
+      0,
+      0.86,
+      0.86,
+      3.6,
+      0
+     ],
+     [
+      -2,
+      1,
+      0,
+      0.86,
+      0.86,
+      0.6000000000000001,
+      0
+     ],
+     [
+      -2,
+      2,
+      0,
+      0.86,
+      0.86,
+      1.0,
+      1
+     ],
+     [
+      -1,
+      -3,
+      0,
+      0.86,
+      0.86,
+      2.9000000000000004,
+      1
+     ],
+     [
+      -1,
+      -2,
+      0,
+      0.86,
+      0.86,
+      0.5,
+      0
+     ],
+     [
+      -1,
+      -1,
+      0,
+      0.86,
+      0.86,
+      0.30000000000000004,
+      0
+     ],
+     [
+      -1,
+      0,
+      0,
+      0.86,
+      0.86,
+      2.1,
+      0
+     ],
+     [
+      -1,
+      1,
+      0,
+      0.86,
+      0.86,
+      1.4,
+      1
+     ],
+     [
+      -1,
+      2,
+      0,
+      0.86,
+      0.86,
+      3.2,
+      0
+     ],
+     [
+      0,
+      -3,
+      0,
+      0.86,
+      0.86,
+      1.0,
+      0
+     ],
+     [
+      0,
+      -2,
+      0,
+      0.86,
+      0.86,
+      1.7,
+      0
+     ],
+     [
+      0,
+      -1,
+      0,
+      0.86,
+      0.86,
+      2.3000000000000003,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0.86,
+      0.86,
+      2.9000000000000004,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0.86,
+      0.86,
+      0.5,
+      0
+     ],
+     [
+      0,
+      2,
+      0,
+      0.86,
+      0.86,
+      0.30000000000000004,
+      0
+     ],
+     [
+      1,
+      -3,
+      0,
+      0.86,
+      0.86,
+      3.2,
+      0
+     ],
+     [
+      1,
+      -2,
+      0,
+      0.86,
+      0.86,
+      3.6,
+      0
+     ],
+     [
+      1,
+      -1,
+      0,
+      0.86,
+      0.86,
+      0.6000000000000001,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0.86,
+      0.86,
+      1.0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0.86,
+      0.86,
+      1.7,
+      0
+     ],
+     [
+      1,
+      2,
+      0,
+      0.86,
+      0.86,
+      2.3000000000000003,
+      0
+     ],
+     [
+      2,
+      -3,
+      0,
+      0.86,
+      0.86,
+      0.30000000000000004,
+      0
+     ],
+     [
+      2,
+      -2,
+      0,
+      0.86,
+      0.86,
+      2.1,
+      1
+     ],
+     [
+      2,
+      -1,
+      0,
+      0.86,
+      0.86,
+      1.4,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0.86,
+      0.86,
+      3.2,
+      0
+     ],
+     [
+      2,
+      1,
+      0,
+      0.86,
+      0.86,
+      3.6,
+      0
+     ],
+     [
+      2,
+      2,
+      0,
+      0.86,
+      0.86,
+      0.6000000000000001,
+      1
+     ],
+     [
+      3,
+      -3,
+      0,
+      0.86,
+      0.86,
+      2.3000000000000003,
+      1
+     ],
+     [
+      3,
+      -2,
+      0,
+      0.86,
+      0.86,
+      2.9000000000000004,
+      0
+     ],
+     [
+      3,
+      -1,
+      0,
+      0.86,
+      0.86,
+      0.5,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0.86,
+      0.86,
+      0.30000000000000004,
+      0
+     ],
+     [
+      3,
+      1,
+      0,
+      0.86,
+      0.86,
+      2.1,
+      1
+     ],
+     [
+      3,
+      2,
+      0,
+      0.86,
+      0.86,
+      1.4,
+      0
+     ],
+     [
+      4,
+      -3,
+      0,
+      0.86,
+      0.86,
+      0.6000000000000001,
+      0
+     ],
+     [
+      4,
+      -2,
+      0,
+      0.86,
+      0.86,
+      1.0,
+      0
+     ],
+     [
+      4,
+      -1,
+      0,
+      0.86,
+      0.86,
+      1.7,
+      0
+     ],
+     [
+      4,
+      0,
+      0,
+      0.86,
+      0.86,
+      2.3000000000000003,
+      1
+     ],
+     [
+      4,
+      1,
+      0,
+      0.86,
+      0.86,
+      2.9000000000000004,
+      0
+     ],
+     [
+      4,
+      2,
+      0,
+      0.86,
+      0.86,
+      0.5,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "size": 150,
+    "b": [
+     [
+      -2,
+      -0.5,
+      0,
+      0.86,
+      0.86,
+      1,
+      0
+     ],
+     [
+      -1,
+      -0.5,
+      0,
+      0.86,
+      0.86,
+      2.4,
+      0
+     ],
+     [
+      0,
+      -0.5,
+      0,
+      0.86,
+      0.86,
+      0.4,
+      0
+     ],
+     [
+      1,
+      -0.5,
+      0,
+      0.86,
+      0.86,
+      1.6,
+      0
+     ]
+    ],
+    "lab": "Mon  Tue  Wed  Thu"
+   },
+   {
+    "k": "bars",
+    "h": "January",
+    "d": [
+     [
+      "w1",
+      3
+     ],
+     [
+      "w2",
+      5
+     ],
+     [
+      "w3",
+      4
+     ],
+     [
+      "w4",
+      8
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "h": "March",
+    "d": [
+     [
+      "w1",
+      12
+     ],
+     [
+      "w2",
+      48
+     ],
+     [
+      "w3",
+      20
+     ],
+     [
+      "w4",
+      9
+     ]
+    ],
+    "hl": 1
+   },
+   {
+    "k": "term",
+    "f": "commit",
+    "d": [
+     "$ git commit -m \"finally\"",
+     "+ 1 file changed"
+    ]
+   },
+   {
+    "k": "iso",
+    "size": 110,
+    "b": [
+     [
+      -4,
+      -2,
+      0,
+      0.86,
+      0.86,
+      1,
+      0
+     ],
+     [
+      -3,
+      -2,
+      0,
+      0.86,
+      0.86,
+      2,
+      0
+     ],
+     [
+      3,
+      -2,
+      0,
+      0.86,
+      0.86,
+      1.4,
+      0
+     ],
+     [
+      -4,
+      0,
+      0,
+      0.86,
+      0.86,
+      2.2,
+      0
+     ],
+     [
+      -3,
+      0,
+      0,
+      0.86,
+      0.86,
+      0.7,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0.86,
+      0.86,
+      1.8,
+      0
+     ]
+    ],
+    "lab": "May"
+   },
+   {
+    "k": "icon",
+    "i": "heart",
+    "lab": "11 days"
+   },
+   {
+    "k": "line",
+    "h": "Days with work, each week",
+    "d": [
+     1,
+     2,
+     2,
+     4,
+     3,
+     5,
+     5,
+     5,
+     5
+    ],
+    "nonum": 1,
+    "area": 1
+   },
+   {
+    "k": "crowd",
+    "i": "square",
+    "n": 60,
+    "m": 60,
+    "c": 20,
+    "lab": "60 in a row"
+   },
+   {
+    "k": "iso",
+    "size": 74,
+    "b": [
+     [
+      -5,
+      -3,
+      0,
+      0.86,
+      0.86,
+      0.5,
+      1
+     ],
+     [
+      -5,
+      -2,
+      0,
+      0.86,
+      0.86,
+      0.30000000000000004,
+      0
+     ],
+     [
+      -5,
+      -1,
+      0,
+      0.86,
+      0.86,
+      2.1,
+      0
+     ],
+     [
+      -5,
+      0,
+      0,
+      0.86,
+      0.86,
+      1.4,
+      0
+     ],
+     [
+      -5,
+      1,
+      0,
+      0.86,
+      0.86,
+      3.2,
+      1
+     ],
+     [
+      -5,
+      2,
+      0,
+      0.86,
+      0.86,
+      3.6,
+      0
+     ],
+     [
+      -4,
+      -3,
+      0,
+      0.86,
+      0.86,
+      1.7,
+      0
+     ],
+     [
+      -4,
+      -2,
+      0,
+      0.86,
+      0.86,
+      2.3000000000000003,
+      0
+     ],
+     [
+      -4,
+      -1,
+      0,
+      0.86,
+      0.86,
+      2.9000000000000004,
+      0
+     ],
+     [
+      -4,
+      0,
+      0,
+      0.86,
+      0.86,
+      0.5,
+      1
+     ],
+     [
+      -4,
+      1,
+      0,
+      0.86,
+      0.86,
+      0.30000000000000004,
+      0
+     ],
+     [
+      -4,
+      2,
+      0,
+      0.86,
+      0.86,
+      2.1,
+      0
+     ],
+     [
+      -3,
+      -3,
+      0,
+      0.86,
+      0.86,
+      3.6,
+      0
+     ],
+     [
+      -3,
+      -2,
+      0,
+      0.86,
+      0.86,
+      0.6000000000000001,
+      0
+     ],
+     [
+      -3,
+      -1,
+      0,
+      0.86,
+      0.86,
+      1.0,
+      1
+     ],
+     [
+      -3,
+      0,
+      0,
+      0.86,
+      0.86,
+      1.7,
+      0
+     ],
+     [
+      -3,
+      1,
+      0,
+      0.86,
+      0.86,
+      2.3000000000000003,
+      0
+     ],
+     [
+      -3,
+      2,
+      0,
+      0.86,
+      0.86,
+      2.9000000000000004,
+      0
+     ],
+     [
+      -2,
+      -3,
+      0,
+      0.86,
+      0.86,
+      2.1,
+      0
+     ],
+     [
+      -2,
+      -2,
+      0,
+      0.86,
+      0.86,
+      1.4,
+      1
+     ],
+     [
+      -2,
+      -1,
+      0,
+      0.86,
+      0.86,
+      3.2,
+      0
+     ],
+     [
+      -2,
+      0,
+      0,
+      0.86,
+      0.86,
+      3.6,
+      0
+     ],
+     [
+      -2,
+      1,
+      0,
+      0.86,
+      0.86,
+      0.6000000000000001,
+      0
+     ],
+     [
+      -2,
+      2,
+      0,
+      0.86,
+      0.86,
+      1.0,
+      1
+     ],
+     [
+      -1,
+      -3,
+      0,
+      0.86,
+      0.86,
+      2.9000000000000004,
+      1
+     ],
+     [
+      -1,
+      -2,
+      0,
+      0.86,
+      0.86,
+      0.5,
+      0
+     ],
+     [
+      -1,
+      -1,
+      0,
+      0.86,
+      0.86,
+      0.30000000000000004,
+      0
+     ],
+     [
+      -1,
+      0,
+      0,
+      0.86,
+      0.86,
+      2.1,
+      0
+     ],
+     [
+      -1,
+      1,
+      0,
+      0.86,
+      0.86,
+      1.4,
+      1
+     ],
+     [
+      -1,
+      2,
+      0,
+      0.86,
+      0.86,
+      3.2,
+      0
+     ],
+     [
+      0,
+      -3,
+      0,
+      0.86,
+      0.86,
+      1.0,
+      0
+     ],
+     [
+      0,
+      -2,
+      0,
+      0.86,
+      0.86,
+      1.7,
+      0
+     ],
+     [
+      0,
+      -1,
+      0,
+      0.86,
+      0.86,
+      2.3000000000000003,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0.86,
+      0.86,
+      2.9000000000000004,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0.86,
+      0.86,
+      0.5,
+      0
+     ],
+     [
+      0,
+      2,
+      0,
+      0.86,
+      0.86,
+      0.30000000000000004,
+      0
+     ],
+     [
+      1,
+      -3,
+      0,
+      0.86,
+      0.86,
+      3.2,
+      0
+     ],
+     [
+      1,
+      -2,
+      0,
+      0.86,
+      0.86,
+      3.6,
+      0
+     ],
+     [
+      1,
+      -1,
+      0,
+      0.86,
+      0.86,
+      0.6000000000000001,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0.86,
+      0.86,
+      1.0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0.86,
+      0.86,
+      1.7,
+      0
+     ],
+     [
+      1,
+      2,
+      0,
+      0.86,
+      0.86,
+      2.3000000000000003,
+      0
+     ],
+     [
+      2,
+      -3,
+      0,
+      0.86,
+      0.86,
+      0.30000000000000004,
+      0
+     ],
+     [
+      2,
+      -2,
+      0,
+      0.86,
+      0.86,
+      2.1,
+      1
+     ],
+     [
+      2,
+      -1,
+      0,
+      0.86,
+      0.86,
+      1.4,
+      0
+     ],
+     [
+      2,
+      0,
+      0,
+      0.86,
+      0.86,
+      3.2,
+      0
+     ],
+     [
+      2,
+      1,
+      0,
+      0.86,
+      0.86,
+      3.6,
+      0
+     ],
+     [
+      2,
+      2,
+      0,
+      0.86,
+      0.86,
+      0.6000000000000001,
+      1
+     ],
+     [
+      3,
+      -3,
+      0,
+      0.86,
+      0.86,
+      2.3000000000000003,
+      1
+     ],
+     [
+      3,
+      -2,
+      0,
+      0.86,
+      0.86,
+      2.9000000000000004,
+      0
+     ],
+     [
+      3,
+      -1,
+      0,
+      0.86,
+      0.86,
+      0.5,
+      0
+     ],
+     [
+      3,
+      0,
+      0,
+      0.86,
+      0.86,
+      0.30000000000000004,
+      0
+     ],
+     [
+      3,
+      1,
+      0,
+      0.86,
+      0.86,
+      2.1,
+      1
+     ],
+     [
+      3,
+      2,
+      0,
+      0.86,
+      0.86,
+      1.4,
+      0
+     ],
+     [
+      4,
+      -3,
+      0,
+      0.86,
+      0.86,
+      0.6000000000000001,
+      0
+     ],
+     [
+      4,
+      -2,
+      0,
+      0.86,
+      0.86,
+      1.0,
+      0
+     ],
+     [
+      4,
+      -1,
+      0,
+      0.86,
+      0.86,
+      1.7,
+      0
+     ],
+     [
+      4,
+      0,
+      0,
+      0.86,
+      0.86,
+      2.3000000000000003,
+      1
+     ],
+     [
+      4,
+      1,
+      0,
+      0.86,
+      0.86,
+      2.9000000000000004,
+      0
+     ],
+     [
+      4,
+      2,
+      0,
+      0.86,
+      0.86,
+      0.5,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Look|from above",
+    "hl": "above"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "city",
+    "land.light"
+   ],
+   [
+    1,
+    "block",
+    "land.light"
+   ],
+   [
+    2,
+    "houses",
+    "tick"
+   ],
+   [
+    4,
+    "morning",
+    "key"
+   ],
+   [
+    5,
+    "street",
+    "land.light"
+   ],
+   [
+    7,
+    "summer",
+    "riser"
+   ],
+   [
+    8,
+    "days",
+    "tick"
+   ],
+   [
+    10,
+    "just",
+    "hit"
+   ]
+  ]
+ },
+ "x-bento-keynote": {
+  "css": [
+   "Albert Sans:wght@800"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Albert Sans",
+   "w": 800,
+   "bgk": "#f1f0ee",
+   "ink": "#1d1d1f",
+   "ac": [
+    "#ff7a59",
+    "#3d7eff",
+    "#22b07d",
+    "#f5b700"
+   ],
+   "pan": "#ffffff",
+   "r": 48,
+   "pshadow": "rgba(0,0,0,.09)",
+   "trans": "up",
+   "td": 0.6,
+   "lw": 7
+  },
+  "lines": [
+   "One lunch box. Six rooms.",
+   "In the big one, rice. It's boring, on purpose. Everything else leans on it.",
+   "Next to it, something sour, so that you wake up.",
+   "Something crunchy. You eat with your ears, a little.",
+   "Something green. It's mostly for the colour. And for your mother.",
+   "Here's the clever part. The walls.",
+   "Without them, it's one brown lunch. With them, it's six decisions.",
+   "And that's why every phone company shows you its new phone like this.",
+   "You don't read it. You pick.",
+   "The biggest box is what they want you to buy.",
+   "The smallest is what they'd rather that you didn't ask about.",
+   "Eat the crunchy one first. It doesn't stay crunchy."
+  ],
+  "scenes": [
+   {
+    "k": "crowd",
+    "i": "square",
+    "n": 6,
+    "m": 6,
+    "c": 3
+   },
+   {
+    "k": "icon",
+    "i": "wheat",
+    "lab": "the calm one"
+   },
+   {
+    "k": "icon",
+    "i": "citrus",
+    "lab": "the loud one"
+   },
+   {
+    "k": "icon",
+    "i": "carrot",
+    "lab": "the noisy one"
+   },
+   {
+    "k": "icon",
+    "i": "leafy-green",
+    "lab": "for mum"
+   },
+   {
+    "k": "type",
+    "t": "The|walls",
+    "hl": "walls"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "soup",
+     "no walls",
+     "one lunch"
+    ],
+    "b": [
+     "layout-grid",
+     "walls",
+     "six"
+    ]
+   },
+   {
+    "k": "flow",
+    "still": 1,
+    "n": [
+     [
+      "camera",
+      "camera"
+     ],
+     [
+      "battery-full",
+      "battery"
+     ],
+     [
+      "cpu",
+      "chip"
+     ],
+     [
+      "palette",
+      "colours"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "pointer",
+    "lab": "pick one"
+   },
+   {
+    "k": "size",
+    "d": [
+     [
+      "camera",
+      10,
+      "box",
+      1.2
+     ],
+     [
+      "battery",
+      4,
+      "box",
+      1
+     ],
+     [
+      "chip",
+      4,
+      "box",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "badge-indian-rupee",
+    "lab": "(the price)",
+    "size": 200
+   },
+   {
+    "k": "type",
+    "t": "Crunchy|first",
+    "hl": "crunchy"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "rooms",
+    "tick"
+   ],
+   [
+    1,
+    "boring",
+    "pop"
+   ],
+   [
+    2,
+    "something",
+    "pop"
+   ],
+   [
+    4,
+    "green",
+    "pop"
+   ],
+   [
+    5,
+    "part",
+    "hit"
+   ],
+   [
+    7,
+    "phone",
+    "pop"
+   ],
+   [
+    8,
+    "pick",
+    "pop"
+   ],
+   [
+    10,
+    "what",
+    "pop"
+   ],
+   [
+    11,
+    "first",
+    "hit"
+   ]
+  ]
+ },
+ "x-product-hunt-teaser": {
+  "css": [
+   "Rubik:wght@900"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Rubik",
+   "w": 900,
+   "bg": "rays",
+   "ray": "rgba(255,255,255,.12)",
+   "bgk": "#ff6a3d",
+   "ink": "#fff",
+   "ac": [
+    "#fff0c2",
+    "#2b1055",
+    "#ffd23f"
+   ],
+   "pan": "rgba(255,255,255,.2)",
+   "r": 30,
+   "trans": "iris",
+   "td": 0.7,
+   "on": "#ff6a3d",
+   "lw": 9,
+   "hit": 1
+  },
+  "lines": [
+   "It's midnight. You press the button.",
+   "One vote. It's your brother.",
+   "At one in the morning, four. You refresh. You refresh.",
+   "Then you sleep, badly.",
+   "At six, someone in Brazil says, this saved me an hour.",
+   "You read it eleven times.",
+   "By nine, sixty. By noon, three hundred and ten.",
+   "Somebody finds a bug. A nice big one. In front of everyone.",
+   "You fix it, in nine minutes, with one hand, eating toast.",
+   "They love that more than the product.",
+   "You finish the day in fourth place.",
+   "And your brother's still telling people that he was first. He was."
+  ],
+  "scenes": [
+   {
+    "k": "clock",
+    "a": 3,
+    "b": 0,
+    "step": 1,
+    "lab": "launch"
+   },
+   {
+    "k": "num",
+    "b": 1,
+    "lab": "vote"
+   },
+   {
+    "k": "icon",
+    "i": "refresh-cw",
+    "lab": "refresh, refresh"
+   },
+   {
+    "k": "icon",
+    "i": "bed",
+    "lab": "02:40"
+   },
+   {
+    "k": "chat",
+    "d": [
+     [
+      "it",
+      "This saved me an hour!"
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "b": 11,
+    "lab": "times"
+   },
+   {
+    "k": "line",
+    "d": [
+     1,
+     4,
+     6,
+     60,
+     140,
+     310
+    ],
+    "x": [
+     "00",
+     "03",
+     "06",
+     "09",
+     "12"
+    ],
+    "area": 1
+   },
+   {
+    "k": "icon",
+    "i": "bug",
+    "lab": "hello"
+   },
+   {
+    "k": "clock",
+    "a": 9,
+    "b": 0,
+    "suf": " min",
+    "lab": "fixed"
+   },
+   {
+    "k": "crowd",
+    "i": "heart",
+    "n": 48,
+    "m": 48,
+    "lab": "for the bug"
+   },
+   {
+    "k": "bars",
+    "d": [
+     [
+      "1st",
+      980
+     ],
+     [
+      "2nd",
+      870
+     ],
+     [
+      "3rd",
+      800
+     ],
+     [
+      "you",
+      640
+     ]
+    ],
+    "hl": 3
+   },
+   {
+    "k": "type",
+    "t": "Vote no. 1|= brother",
+    "hl": "brother"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "press",
+    "tick"
+   ],
+   [
+    1,
+    "your",
+    "coin"
+   ],
+   [
+    2,
+    "four",
+    "pop"
+   ],
+   [
+    4,
+    "brazil",
+    "pop"
+   ],
+   [
+    5,
+    "eleven",
+    "coin"
+   ],
+   [
+    7,
+    "finds",
+    "pop"
+   ],
+   [
+    8,
+    "minutes",
+    "tick"
+   ],
+   [
+    10,
+    "fourth",
+    "tick"
+   ],
+   [
+    11,
+    "still",
+    "hit"
+   ]
+  ]
+ },
+ "x-before-after-ux-slider": {
+  "css": [
+   "Karla:wght@800"
+  ],
+  "mood": "warm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Karla",
+   "w": 800,
+   "bg": "half",
+   "bgc": [
+    "#d9d4cc",
+    "#e6f3ee"
+   ],
+   "bgk": "#d9d4cc",
+   "ink": "#26302c",
+   "ac": [
+    "#b0522d",
+    "#1c9a75",
+    "#f2b632"
+   ],
+   "trans": "bars",
+   "blk": "#f2b632",
+   "td": 0.9,
+   "pan": "#fff",
+   "r": 16,
+   "lw": 8,
+   "vsc": "#26302c"
+  },
+  "lines": [
+   "On the left, a form. On the right, the same form.",
+   "Before, there were twenty-three boxes.",
+   "One was, father's middle name. For a library card.",
+   "People started it, and went to make tea, and never came back.",
+   "So we asked one question, about every box. What happens if this is empty?",
+   "For fifteen of them, nothing.",
+   "Three more, we could work out for ourselves.",
+   "That leaves five.",
+   "We put the easy one first. Your name. You know that one.",
+   "Now, look. In this example, eight in ten finish.",
+   "Nothing was added. That's what good design looks like. Less.",
+   "And his middle name was Prakash. Nobody ever used it."
+  ],
+  "scenes": [
+   {
+    "k": "vs",
+    "a": [
+     "file-x",
+     "before"
+    ],
+    "b": [
+     "file-check",
+     "after"
+    ],
+    "lab": "|"
+   },
+   {
+    "k": "crowd",
+    "i": "square",
+    "n": 23,
+    "m": 0,
+    "c": 8
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "shrug",
+      "Why?"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "h": "People still filling it in",
+    "d": [
+     100,
+     81,
+     60,
+     42,
+     30,
+     21
+    ],
+    "suf": "%",
+    "x": [
+     "box 1",
+     "box 12",
+     "box 23"
+    ]
+   },
+   {
+    "k": "type",
+    "t": "What if it's|empty?",
+    "hl": "empty"
+   },
+   {
+    "k": "crowd",
+    "i": "square-x",
+    "n": 23,
+    "m": 15,
+    "c": 8,
+    "lab": "nothing happens"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "map-pin",
+      "city, from the pin code"
+     ],
+     [
+      "calendar",
+      "today's date"
+     ],
+     [
+      "globe",
+      "country"
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "a": 23,
+    "b": 5,
+    "lab": "boxes"
+   },
+   {
+    "k": "ui",
+    "t": "Library card",
+    "d": [
+     [
+      "user-round",
+      "Your name"
+     ],
+     [
+      "phone",
+      "Phone"
+     ],
+     [
+      "map-pin",
+      "Pin code"
+     ]
+    ],
+    "btn": "Next"
+   },
+   {
+    "k": "bars",
+    "h": "Finished it (example)",
+    "d": [
+     [
+      "before",
+      21
+     ],
+     [
+      "after",
+      80
+     ]
+    ],
+    "suf": "%"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "layers",
+     "before",
+     "23"
+    ],
+    "b": [
+     "feather",
+     "after",
+     "5"
+    ],
+    "lab": "→"
+   },
+   {
+    "k": "type",
+    "t": "Prakash",
+    "hl": "prakash"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "form",
+    "hit"
+   ],
+   [
+    1,
+    "there",
+    "tick"
+   ],
+   [
+    2,
+    "name",
+    "pop"
+   ],
+   [
+    4,
+    "question",
+    "hit"
+   ],
+   [
+    5,
+    "them",
+    "tick"
+   ],
+   [
+    7,
+    "leaves",
+    "coin"
+   ],
+   [
+    8,
+    "first",
+    "click"
+   ],
+   [
+    10,
+    "added",
+    "hit"
+   ],
+   [
+    11,
+    "name",
+    "hit"
+   ]
+  ]
+ },
+ "x-pricing-tier-magnet": {
+  "css": [
+   "Lexend:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Lexend",
+   "bg": "floor",
+   "bgc": [
+    "#3c2a63",
+    "#120b22"
+   ],
+   "bgk": "#120b22",
+   "ink": "#fff",
+   "ac": [
+    "#8f7bd8",
+    "#ffcf5c",
+    "#5ad1c8"
+   ],
+   "d3": 1,
+   "pan": "rgba(255,255,255,.1)",
+   "ps": "rgba(255,255,255,.3)",
+   "r": 26,
+   "trans": "push",
+   "td": 0.5,
+   "lw": 7,
+   "fin": [
+    "vig"
+   ]
+  },
+  "lines": [
+   "Small popcorn, one hundred and fifty. Large, three hundred.",
+   "Most people buy the small one. It's sensible.",
+   "So the cinema adds a third one. A medium. For two hundred and eighty.",
+   "Nobody wants it. It's nearly the price of the large.",
+   "It isn't for selling. It's for standing next to.",
+   "Because now the large looks like a bargain. Only twenty more.",
+   "And people move.",
+   "You've seen this. Basic, pro, and business.",
+   "One of them has a gold ring around it, and the word popular.",
+   "Ask yourself. Would I want this one, if the others weren't here?",
+   "Cover the other two with your hand. It works.",
+   "And then, you'll probably get the large anyway. It's a long film."
+  ],
+  "scenes": [
+   {
+    "k": "bars",
+    "d": [
+     [
+      "small",
+      150
+     ],
+     [
+      "large",
+      300
+     ]
+    ],
+    "hl": 1
+   },
+   {
+    "k": "crowd",
+    "i": "popcorn",
+    "n": 40,
+    "m": 28,
+    "lab": "small"
+   },
+   {
+    "k": "bars",
+    "d": [
+     [
+      "small",
+      150
+     ],
+     [
+      "medium",
+      280
+     ],
+     [
+      "large",
+      300
+     ]
+    ],
+    "hl": 1
+   },
+   {
+    "k": "icon",
+    "i": "circle-question-mark",
+    "lab": "who is this for?"
+   },
+   {
+    "k": "type",
+    "t": "A decoy",
+    "hl": "decoy"
+   },
+   {
+    "k": "num",
+    "b": 20,
+    "pre": "+",
+    "lab": "for a lot more popcorn"
+   },
+   {
+    "k": "bars",
+    "h": "What people buy (example)",
+    "d": [
+     [
+      "small",
+      35
+     ],
+     [
+      "medium",
+      3
+     ],
+     [
+      "large",
+      62
+     ]
+    ],
+    "suf": "%",
+    "hl": 2
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "circle",
+      "Basic"
+     ],
+     [
+      "star",
+      "Pro"
+     ],
+     [
+      "building-2",
+      "Business"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "star",
+    "lab": "“popular”"
+   },
+   {
+    "k": "icon",
+    "i": "eye-off",
+    "lab": "cover the others"
+   },
+   {
+    "k": "icon",
+    "i": "hand",
+    "lab": "really"
+   },
+   {
+    "k": "type",
+    "t": "Large,|please",
+    "hl": "large"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "popcorn",
+    "tick"
+   ],
+   [
+    1,
+    "people",
+    "tick"
+   ],
+   [
+    2,
+    "adds",
+    "tick"
+   ],
+   [
+    4,
+    "standing",
+    "hit"
+   ],
+   [
+    5,
+    "large",
+    "coin"
+   ],
+   [
+    7,
+    "this",
+    "pop"
+   ],
+   [
+    8,
+    "gold",
+    "pop"
+   ],
+   [
+    10,
+    "other",
+    "pop"
+   ],
+   [
+    11,
+    "probably",
+    "hit"
+   ]
+  ]
+ },
+ "x-founder-mrr-milestone": {
+  "css": [
+   "Fraunces:wght@900"
+  ],
+  "mood": "warm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Fraunces",
+   "w": 900,
+   "bg": "sky",
+   "bgc": [
+    "#f7c98b",
+    "#fdeccc"
+   ],
+   "cl": "rgba(255,255,255,.75)",
+   "bgk": "#f7c98b",
+   "ink": "#4a2a12",
+   "ac": [
+    "#c98a1a",
+    "#e8b84a",
+    "#a8542a"
+   ],
+   "trans": "up",
+   "td": 0.9,
+   "isoS": "rgba(120,70,0,.2)",
+   "lw": 7,
+   "pan": "rgba(255,255,255,.7)",
+   "r": 20
+  },
+  "lines": [
+   "Month one. Nothing. That's a real number.",
+   "Month two, one customer. He paid by mistake.",
+   "He never cancelled. We didn't ask why.",
+   "Every step looks like this, from the side.",
+   "From above, you can't see any steps at all. It looks flat.",
+   "In month seven, eleven thousand. We bought a second chair.",
+   "In month ten, we lost our biggest customer, on a Tuesday, by email.",
+   "We sat on both chairs, for a while.",
+   "Then we rang everyone who was left, and asked what they hated.",
+   "Month eighteen. A hundred thousand, in one month.",
+   "It isn't the top. There's more stairs. There's always more stairs.",
+   "But you can see the first step from here. It's still got his name on it."
+  ],
+  "scenes": [
+   {
+    "k": "num",
+    "b": 0,
+    "pre": "₹",
+    "lab": "month 1"
+   },
+   {
+    "k": "num",
+    "b": 499,
+    "pre": "₹",
+    "lab": "month 2"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "think",
+      "Shh."
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "b": [
+     [
+      -3,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      0.4,
+      0
+     ],
+     [
+      -2,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      0.8500000000000001,
+      1
+     ],
+     [
+      -1,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      1.3,
+      0
+     ],
+     [
+      0,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      1.75,
+      1
+     ],
+     [
+      1,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      2.2,
+      0
+     ],
+     [
+      2,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      2.65,
+      1
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "d": [
+     0,
+     0.5,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "nonum": 1,
+    "max": 100,
+    "h": "What it felt like"
+   },
+   {
+    "k": "icon",
+    "i": "armchair",
+    "lab": "₹11,000"
+   },
+   {
+    "k": "bars",
+    "d": [
+     [
+      "m8",
+      16
+     ],
+     [
+      "m9",
+      22
+     ],
+     [
+      "m10",
+      9
+     ]
+    ],
+    "suf": "k",
+    "hl": 2
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.4,
+      "sit"
+     ],
+     [
+      0.6,
+      "sit"
+     ]
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "phone",
+      "it's slow"
+     ],
+     [
+      "phone",
+      "the blue is ugly"
+     ],
+     [
+      "phone",
+      "we love you"
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "b": 100000,
+    "pre": "₹",
+    "lab": "month 18"
+   },
+   {
+    "k": "iso",
+    "size": 80,
+    "b": [
+     [
+      -5,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      0.3,
+      0
+     ],
+     [
+      -4,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      0.72,
+      1
+     ],
+     [
+      -3,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      1.14,
+      0
+     ],
+     [
+      -2,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      1.56,
+      1
+     ],
+     [
+      -1,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      1.98,
+      0
+     ],
+     [
+      0,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      2.4,
+      1
+     ],
+     [
+      1,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      2.82,
+      0
+     ],
+     [
+      2,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      3.2399999999999998,
+      1
+     ],
+     [
+      3,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      3.6599999999999997,
+      0
+     ],
+     [
+      4,
+      -0.7,
+      0,
+      0.95,
+      1.6,
+      4.08,
+      1
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Customer|no. 1",
+    "hl": "1"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "nothing",
+    "coin"
+   ],
+   [
+    1,
+    "customer",
+    "coin"
+   ],
+   [
+    2,
+    "cancelled",
+    "pop"
+   ],
+   [
+    4,
+    "above",
+    "riser"
+   ],
+   [
+    5,
+    "seven",
+    "pop"
+   ],
+   [
+    7,
+    "chairs",
+    "pop"
+   ],
+   [
+    8,
+    "rang",
+    "pop"
+   ],
+   [
+    10,
+    "stairs",
+    "land.light"
+   ],
+   [
+    11,
+    "step",
+    "hit"
+   ]
+  ]
+ },
+ "x-kinetic-stomp-drums": {
+  "css": [
+   "Bowlby One"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.6,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Bowlby One",
+   "w": 400,
+   "up": 1,
+   "bgk": "#ffffff",
+   "ink": "#0a0a0a",
+   "ac": [
+    "#ff2d2d",
+    "#0a0a0a",
+    "#ffcc00"
+   ],
+   "trans": "cut",
+   "hit": 1,
+   "in": "slam",
+   "lw": 14,
+   "lead": 1.0
+  },
+  "lines": [
+   "Wake up.",
+   "Feet on the floor. Cold.",
+   "Shoes. Where are the shoes?",
+   "Door. Stairs. Street.",
+   "The first hundred steps are the worst.",
+   "Your legs say no. Your lungs say no. The dog says yes.",
+   "Left. Right. Left. Right.",
+   "At one kilometre, you hate everyone.",
+   "At two, you hate fewer people.",
+   "At three, something happens. The street gets quiet, and your feet find the drum.",
+   "Left. Right. You aren't running. It's running you.",
+   "Four. Five. Home.",
+   "Shower. Tea. Everybody's still asleep.",
+   "Tomorrow? Wake up."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "WAKE|UP",
+    "hl": "up"
+   },
+   {
+    "k": "type",
+    "t": "FEET|FLOOR|COLD",
+    "hl": "cold"
+   },
+   {
+    "k": "type",
+    "t": "SHOES?",
+    "hl": "shoes"
+   },
+   {
+    "k": "type",
+    "t": "DOOR|STAIRS|STREET",
+    "hl": "street"
+   },
+   {
+    "k": "num",
+    "b": 100,
+    "lab": "the worst steps",
+    "d": 1
+   },
+   {
+    "k": "type",
+    "t": "NO NO|YES",
+    "hl": "yes"
+   },
+   {
+    "k": "type",
+    "t": "LEFT RIGHT|LEFT RIGHT",
+    "hl": "right"
+   },
+   {
+    "k": "type",
+    "t": "1 KM|HATE",
+    "hl": "hate"
+   },
+   {
+    "k": "type",
+    "t": "2 KM|HMM",
+    "hl": "hmm"
+   },
+   {
+    "k": "wave",
+    "w": [
+     [
+      1,
+      6,
+      1.4
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "IT'S|RUNNING|YOU",
+    "hl": "you"
+   },
+   {
+    "k": "type",
+    "t": "FOUR|FIVE|HOME",
+    "hl": "home"
+   },
+   {
+    "k": "type",
+    "t": "SHOWER|TEA",
+    "hl": "tea"
+   },
+   {
+    "k": "type",
+    "t": "WAKE|UP",
+    "hl": "wake"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "wake",
+    "hit"
+   ],
+   [
+    1,
+    "floor",
+    "hit"
+   ],
+   [
+    2,
+    "where",
+    "hit"
+   ],
+   [
+    4,
+    "hundred",
+    "coin"
+   ],
+   [
+    5,
+    "legs",
+    "hit"
+   ],
+   [
+    7,
+    "hate",
+    "hit"
+   ],
+   [
+    8,
+    "fewer",
+    "hit"
+   ],
+   [
+    10,
+    "right",
+    "hit"
+   ],
+   [
+    11,
+    "five",
+    "hit"
+   ],
+   [
+    13,
+    "wake",
+    "hit"
+   ]
+  ]
+ },
+ "x-social-thread-viral": {
+  "css": [
+   "Be Vietnam Pro:wght@800"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Be Vietnam Pro",
+   "w": 800,
+   "bg": "sky",
+   "bgc": [
+    "#cfe6ff",
+    "#f4f9ff"
+   ],
+   "bgk": "#cfe6ff",
+   "ink": "#14233a",
+   "ac": [
+    "#1d8bf0",
+    "#f0457a",
+    "#22b573"
+   ],
+   "pan": "#fff",
+   "ps": "#d3e0ee",
+   "r": 30,
+   "trans": "push",
+   "td": 0.45,
+   "on": "#fff",
+   "lw": 7,
+   "pshadow": "rgba(20,60,120,.12)"
+  },
+  "lines": [
+   "At eight in the morning, a man in Pune posts a photo of his bus ticket.",
+   "He's got forty-one followers. Most of them are cousins.",
+   "One cousin shares it.",
+   "She's got two thousand. Twelve of them share it.",
+   "Each time, it splits. One, twelve, ninety, six hundred.",
+   "By lunch, a newspaper's calling him. He's at work. He doesn't answer.",
+   "People add their own. My seat. My tea stall. My lift man.",
+   "That's the part that nobody can plan. It gave people somewhere to put something.",
+   "By night, four million people have seen a bus ticket.",
+   "Then it's over. By Thursday, it's a cat.",
+   "On Friday, he gets on the bus. The seat's empty.",
+   "Everybody's standing next to it."
+  ],
+  "scenes": [
+   {
+    "k": "chat",
+    "d": [
+     [
+      "it",
+      "Same seat for 9 years. Today someone kept it for me."
+     ]
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "user-round",
+    "n": 41,
+    "m": 41,
+    "c": 14,
+    "lab": "cousins"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "user-round",
+      "him"
+     ],
+     [
+      "send",
+      "a cousin"
+     ],
+     [
+      "users",
+      "her friends"
+     ]
+    ]
+   },
+   {
+    "k": "net",
+    "i": "send",
+    "o": [
+     [
+      "user-round",
+      ""
+     ],
+     [
+      "user-round",
+      ""
+     ],
+     [
+      "user-round",
+      ""
+     ],
+     [
+      "user-round",
+      ""
+     ],
+     [
+      "user-round",
+      ""
+     ],
+     [
+      "user-round",
+      ""
+     ],
+     [
+      "user-round",
+      ""
+     ],
+     [
+      "user-round",
+      ""
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "h": "Shares",
+    "d": [
+     [
+      "1st",
+      1
+     ],
+     [
+      "2nd",
+      12
+     ],
+     [
+      "3rd",
+      90
+     ],
+     [
+      "4th",
+      600
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "phone-missed",
+    "lab": "14 missed calls"
+   },
+   {
+    "k": "chat",
+    "d": [
+     [
+      "it",
+      "My tea stall!"
+     ],
+     [
+      "it",
+      "My lift man!"
+     ],
+     [
+      "me",
+      "My seat 14."
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Somewhere|to put it",
+    "hl": "somewhere"
+   },
+   {
+    "k": "num",
+    "b": 4000000,
+    "lab": "people, one ticket"
+   },
+   {
+    "k": "icon",
+    "i": "cat",
+    "lab": "Thursday"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "stand"
+     ]
+    ],
+    "x": [
+     [
+      "bus",
+      0.2,
+      0.62,
+      330
+     ],
+     [
+      "armchair",
+      0.75,
+      0.66,
+      230
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "z": 0.9,
+    "p": [
+     [
+      0.2,
+      "stand"
+     ],
+     [
+      0.3,
+      "wave"
+     ],
+     [
+      0.62,
+      "wave",
+      "Yours."
+     ],
+     [
+      0.72,
+      "stand"
+     ],
+     [
+      0.8,
+      "stand"
+     ]
+    ],
+    "x": [
+     [
+      "armchair",
+      0.46,
+      0.7,
+      220
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "morning",
+    "pop"
+   ],
+   [
+    1,
+    "most",
+    "tick"
+   ],
+   [
+    2,
+    "shares",
+    "pop"
+   ],
+   [
+    4,
+    "time",
+    "tick"
+   ],
+   [
+    5,
+    "calling",
+    "pop"
+   ],
+   [
+    7,
+    "that",
+    "hit"
+   ],
+   [
+    8,
+    "four",
+    "coin"
+   ],
+   [
+    10,
+    "gets",
+    "pop"
+   ],
+   [
+    11,
+    "next",
+    "pop"
+   ]
+  ]
+ },
+ "x-year-wrapped-recap": {
+  "css": [
+   "Bagel Fat One"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Bagel Fat One",
+   "w": 400,
+   "bg": "shapes",
+   "ga": 0.55,
+   "bgk": "#1fd367",
+   "ink": "#111",
+   "ac": [
+    "#ff4fa3",
+    "#5b2bff",
+    "#ffe14a",
+    "#00c2ff"
+   ],
+   "trans": "iris",
+   "td": 0.6,
+   "pan": "#fff",
+   "r": 40,
+   "on": "#fff",
+   "lw": 10,
+   "ico": "#111"
+  },
+  "lines": [
+   "Here's your year, in tea.",
+   "You had seven hundred and forty-one cups.",
+   "That's one bath. A deep one.",
+   "Your busiest day was the eleventh of March. Nine cups. Are you all right?",
+   "Your favourite time is eleven minutes past four.",
+   "You said, just half a cup, two hundred and six times.",
+   "You had a full cup every time.",
+   "Your top partner was the woman from accounts. Three hundred and twelve cups together.",
+   "You're in the top one percent of biscuit dippers.",
+   "You lost four biscuits. We're sorry.",
+   "Next year, you've promised to drink more water.",
+   "You promised that last year. The kettle's on."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "Your year|in tea",
+    "hl": "tea"
+   },
+   {
+    "k": "num",
+    "b": 741,
+    "lab": "cups"
+   },
+   {
+    "k": "icon",
+    "i": "bath",
+    "lab": "1 bath"
+   },
+   {
+    "k": "num",
+    "b": 9,
+    "lab": "cups on 11 March"
+   },
+   {
+    "k": "type",
+    "t": "4:11|pm",
+    "hl": "4:11"
+   },
+   {
+    "k": "chat",
+    "d": [
+     [
+      "me",
+      "Just half a cup."
+     ],
+     [
+      "me",
+      "Just half a cup."
+     ],
+     [
+      "me",
+      "Just half a cup."
+     ]
+    ]
+   },
+   {
+    "k": "ring",
+    "p": 1,
+    "lab": "full"
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "d": [
+     [
+      "accounts",
+      312
+     ],
+     [
+      "mum",
+      140
+     ],
+     [
+      "alone",
+      96
+     ]
+    ],
+    "hl": 0
+   },
+   {
+    "k": "crowd",
+    "i": "cookie",
+    "n": 60,
+    "m": 1,
+    "lab": "that's you"
+   },
+   {
+    "k": "num",
+    "b": 4,
+    "lab": "fell in"
+   },
+   {
+    "k": "icon",
+    "i": "glass-water",
+    "lab": "sure"
+   },
+   {
+    "k": "type",
+    "t": "Kettle's|on",
+    "hl": "on"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "year",
+    "hit"
+   ],
+   [
+    1,
+    "hundred",
+    "coin"
+   ],
+   [
+    2,
+    "deep",
+    "pop"
+   ],
+   [
+    4,
+    "favourite",
+    "hit"
+   ],
+   [
+    5,
+    "just",
+    "pop"
+   ],
+   [
+    7,
+    "partner",
+    "tick"
+   ],
+   [
+    8,
+    "biscuit",
+    "tick"
+   ],
+   [
+    10,
+    "year",
+    "pop"
+   ],
+   [
+    11,
+    "that",
+    "hit"
+   ]
+  ]
+ },
+ "x-quiz-countdown-hook": {
+  "css": [
+   "Luckiest Guy",
+   "Noto Color Emoji"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Luckiest Guy",
+   "w": 400,
+   "bg": "rays",
+   "ray": "rgba(255,255,255,.08)",
+   "bgk": "#3a1fa8",
+   "ink": "#fff",
+   "ac": [
+    "#ffd400",
+    "#ff3d7f",
+    "#29e0c2"
+   ],
+   "trans": "flash",
+   "flash": "#ffd400",
+   "td": 0.35,
+   "pan": "rgba(255,255,255,.16)",
+   "r": 24,
+   "on": "#3a1fa8",
+   "lw": 10
+  },
+  "lines": [
+   "Three doors. Behind one of them, there's a car.",
+   "Behind the others, goats. Pick one. You've got five seconds.",
+   "Let's say that you picked door one.",
+   "Now I open door three, and there's a goat. I knew that. I know everything.",
+   "Do you want to swap?",
+   "Most people say, no. It's fifty-fifty now. Isn't it?",
+   "It isn't. When you picked, you had one chance in three.",
+   "So two times out of three, the car was behind the other two.",
+   "I've just told you which one of those it isn't.",
+   "So all of that luck's now sitting on door two.",
+   "Swap, and you win twice as often. It feels wrong. Try it with cards.",
+   "Or keep door one. Some people like goats."
+  ],
+  "scenes": [
+   {
+    "k": "crowd",
+    "i": "door-closed",
+    "n": 3,
+    "m": 0,
+    "c": 3
+   },
+   {
+    "k": "clock",
+    "a": 5,
+    "b": 0,
+    "step": 1,
+    "lab": "pick"
+   },
+   {
+    "k": "flow",
+    "still": 1,
+    "n": [
+     [
+      "door-closed",
+      "1: yours"
+     ],
+     [
+      "door-closed",
+      "2"
+     ],
+     [
+      "door-closed",
+      "3"
+     ]
+    ]
+   },
+   {
+    "k": "flow",
+    "still": 1,
+    "n": [
+     [
+      "door-closed",
+      "1: yours"
+     ],
+     [
+      "door-closed",
+      "2"
+     ],
+     [
+      "🐐",
+      "3"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Swap?",
+    "hl": "swap",
+    "size": 420
+   },
+   {
+    "k": "ring",
+    "d": [
+     [
+      "stay",
+      0.5
+     ],
+     [
+      "swap",
+      0.5
+     ]
+    ]
+   },
+   {
+    "k": "ring",
+    "d": [
+     [
+      "yours",
+      0.33
+     ],
+     [
+      "the others",
+      0.67
+     ]
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "door-closed",
+    "n": 3,
+    "m": 2,
+    "c": 3,
+    "lab": "2 in 3"
+   },
+   {
+    "k": "icon",
+    "i": "🐐",
+    "lab": "not this one"
+   },
+   {
+    "k": "bars",
+    "d": [
+     [
+      "door 1",
+      33
+     ],
+     [
+      "door 2",
+      67
+     ],
+     [
+      "door 3",
+      0
+     ]
+    ],
+    "suf": "%",
+    "hl": 1
+   },
+   {
+    "k": "type",
+    "t": "Swap|x2",
+    "hl": "x2"
+   },
+   {
+    "k": "icon",
+    "i": "🐐",
+    "lab": "congratulations"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "doors",
+    "tick"
+   ],
+   [
+    1,
+    "others",
+    "tick"
+   ],
+   [
+    2,
+    "picked",
+    "pop"
+   ],
+   [
+    4,
+    "swap",
+    "hit"
+   ],
+   [
+    5,
+    "people",
+    "riser"
+   ],
+   [
+    7,
+    "three",
+    "tick"
+   ],
+   [
+    8,
+    "told",
+    "pop"
+   ],
+   [
+    10,
+    "twice",
+    "hit"
+   ],
+   [
+    11,
+    "door",
+    "pop"
+   ]
+  ]
+ },
+ "x-receipt-expose-scroll": {
+  "css": [
+   "VT323",
+   "Courier Prime:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "VT323",
+   "w": 400,
+   "f2": "Courier Prime",
+   "w2": 700,
+   "bgk": "#c9c3b6",
+   "ink": "#1c1b19",
+   "ac": [
+    "#c0261c",
+    "#1c1b19",
+    "#77716a"
+   ],
+   "pan": "#fbfaf5",
+   "trans": "up",
+   "td": 0.5,
+   "r": 0,
+   "tbg": "#fbfaf5",
+   "tc": "#1c1b19",
+   "tc2": "#77716a",
+   "tc3": "#1c1b19",
+   "ok": "#1c1b19",
+   "no": "#c0261c",
+   "lw": 6,
+   "pshadow": "rgba(0,0,0,.25)"
+  },
+  "lines": [
+   "The ticket says one thousand. So you type in one card, for one thousand.",
+   "Then the receipt starts to print.",
+   "A convenience fee. A hundred and eighteen. Whose convenience?",
+   "A payment fee. So you're paying, to pay.",
+   "An e-ticket fee. They emailed you a picture.",
+   "Insurance. You didn't ask for it. The box was already ticked.",
+   "And tax. On the fees.",
+   "Total, one thousand, two hundred and seventy-four.",
+   "None of it's secret. It just arrives one small step at a time.",
+   "By then, you've chosen the seat, and told your friends.",
+   "So before the last button, scroll up. Untick two boxes.",
+   "This bill's an example. Yours is in your email."
+  ],
+  "scenes": [
+   {
+    "k": "num",
+    "b": 1000,
+    "pre": "₹",
+    "lab": "the ticket"
+   },
+   {
+    "k": "term",
+    "nobar": 1,
+    "size": 60,
+    "d": [
+     "> CONCERT TICKET",
+     "$ 1 x ticket         1000"
+    ]
+   },
+   {
+    "k": "term",
+    "nobar": 1,
+    "size": 60,
+    "d": [
+     "$ 1 x ticket         1000",
+     "- convenience fee     118"
+    ]
+   },
+   {
+    "k": "term",
+    "nobar": 1,
+    "size": 60,
+    "d": [
+     "$ 1 x ticket         1000",
+     "- convenience fee     118",
+     "- payment fee          25"
+    ]
+   },
+   {
+    "k": "term",
+    "nobar": 1,
+    "size": 60,
+    "d": [
+     "$ 1 x ticket         1000",
+     "- convenience fee     118",
+     "- payment fee          25",
+     "- e-ticket fee         30"
+    ]
+   },
+   {
+    "k": "ui",
+    "t": "Almost there!",
+    "d": [
+     [
+      "square-check",
+      "Insurance",
+      "₹49"
+     ],
+     [
+      "square-check",
+      "Donate",
+      "₹10"
+     ]
+    ],
+    "btn": "Pay now"
+   },
+   {
+    "k": "num",
+    "b": 42,
+    "pre": "₹",
+    "lab": "tax on the fees"
+   },
+   {
+    "k": "num",
+    "a": 1000,
+    "b": 1274,
+    "pre": "₹",
+    "lab": "total"
+   },
+   {
+    "k": "line",
+    "d": [
+     1000,
+     1118,
+     1143,
+     1173,
+     1232,
+     1274
+    ],
+    "min": 900,
+    "pre": "₹"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.35,
+      "cheer",
+      "Front row!"
+     ],
+     [
+      0.6,
+      "cheer"
+     ],
+     [
+      0.72,
+      "cheer"
+     ]
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "square-x",
+      "insurance"
+     ],
+     [
+      "square-x",
+      "donation"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Check|yours",
+    "hl": "yours"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "says",
+    "coin"
+   ],
+   [
+    1,
+    "receipt",
+    "key"
+   ],
+   [
+    2,
+    "hundred",
+    "key"
+   ],
+   [
+    4,
+    "emailed",
+    "key"
+   ],
+   [
+    5,
+    "already",
+    "click"
+   ],
+   [
+    7,
+    "thousand",
+    "coin"
+   ],
+   [
+    8,
+    "secret",
+    "riser"
+   ],
+   [
+    10,
+    "last",
+    "pop"
+   ],
+   [
+    11,
+    "example",
+    "hit"
+   ]
+  ]
+ },
+ "x-day30-challenge-tracker": {
+  "css": [
+   "Gaegu:wght@700"
+  ],
+  "mood": "warm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Gaegu",
+   "bg": "desk",
+   "bgk": "#b9824a",
+   "ink": "#2d1a0b",
+   "ac": [
+    "#c43a2a",
+    "#2f7d5b",
+    "#f2c14e"
+   ],
+   "pan": "#fdf6e6",
+   "ps": "#2d1a0b",
+   "ph": "rgba(45,26,11,.35)",
+   "r": 8,
+   "trans": "flip",
+   "td": 0.6,
+   "sty": "hand",
+   "boil": 0,
+   "j": 3,
+   "lw": 7,
+   "dim": "rgba(45,26,11,.4)",
+   "pbg": "#fdf6e6",
+   "skin": "#fdf6e6",
+   "hcol": "#2d1a0b"
+  },
+  "lines": [
+   "Day one. No sugar in my tea, for thirty days.",
+   "Day one was fine. I told everyone.",
+   "Day two. The tea tastes like a wet road.",
+   "Day four. I'm eating jam, from the jar. That's not tea, so it's allowed.",
+   "Day seven. A headache, and a long argument with a colleague, about chairs.",
+   "Day nine. I broke it. One wedding. Two cups.",
+   "The rule book says, start again. I've decided that the rule book's wrong.",
+   "Day fourteen. I can taste the ginger. Was there always ginger?",
+   "Day twenty. Someone gives me the old tea, by accident. It's like drinking a cake.",
+   "Day thirty. I put half a spoon back. Because I want it. Not because I can't stop.",
+   "Twenty-eight days out of thirty.",
+   "That isn't failing. That's ninety-three percent."
+  ],
+  "scenes": [
+   {
+    "k": "num",
+    "b": 1,
+    "lab": "day"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "cheer",
+      "Easy!"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "coffee",
+    "lab": "wet road"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "check",
+      "jam",
+      1
+     ],
+     [
+      "check",
+      "dates",
+      1
+     ],
+     [
+      "x",
+      "sugar in tea",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.35,
+      "point",
+      "MY chair."
+     ],
+     [
+      0.65,
+      "shrug"
+     ]
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "square",
+    "n": 30,
+    "m": 9,
+    "c": 10,
+    "lab": "day 9: broken"
+   },
+   {
+    "k": "type",
+    "t": "Just carry on",
+    "hl": "on"
+   },
+   {
+    "k": "icon",
+    "i": "sprout",
+    "lab": "ginger!"
+   },
+   {
+    "k": "icon",
+    "i": "cake",
+    "lab": "too sweet"
+   },
+   {
+    "k": "bars",
+    "h": "Spoons in each cup",
+    "d": [
+     [
+      "before",
+      3
+     ],
+     [
+      "after",
+      0.5
+     ]
+    ],
+    "dec": 1
+   },
+   {
+    "k": "crowd",
+    "i": "square-check",
+    "n": 30,
+    "m": 28,
+    "c": 10,
+    "lab": "28 of 30"
+   },
+   {
+    "k": "ring",
+    "p": 0.93,
+    "lab": "a good mark"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "thirty",
+    "coin"
+   ],
+   [
+    1,
+    "told",
+    "pop"
+   ],
+   [
+    2,
+    "like",
+    "pop"
+   ],
+   [
+    4,
+    "headache",
+    "pop"
+   ],
+   [
+    5,
+    "broke",
+    "tick"
+   ],
+   [
+    7,
+    "taste",
+    "pop"
+   ],
+   [
+    8,
+    "someone",
+    "pop"
+   ],
+   [
+    10,
+    "thirty",
+    "tick"
+   ],
+   [
+    11,
+    "failing",
+    "riser"
+   ]
+  ]
+ },
+ "x-quote-highlighter-reel": {
+  "css": [
+   "Crimson Pro:wght@700"
+  ],
+  "mood": "calm",
+  "speed": 0.94,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Crimson Pro",
+   "bg": "paper",
+   "bgk": "#f5eeda",
+   "ink": "#2a2118",
+   "ac": [
+    "#2a2118",
+    "#b5651d",
+    "#8a7a5c"
+   ],
+   "hb": "#ffe45c",
+   "trans": "fade",
+   "td": 0.8,
+   "in": "rise",
+   "lw": 5,
+   "pan": "#fff9e8",
+   "r": 4
+  },
+  "lines": [
+   "I found this in a second-hand book. Page one hundred and twelve.",
+   "Somebody had drawn a line under one sentence.",
+   "It said, be kind to the person that you were.",
+   "That's not a famous line. The writer isn't famous.",
+   "I read it standing up, in the shop, next to the cookery books.",
+   "I thought about a photo of me, at nineteen. Terrible hair. So sure.",
+   "I've been laughing at that boy for years.",
+   "But he did the hard bit. He didn't know if it would work.",
+   "In the margin, in pencil, there's a date. The fourth of May. No year.",
+   "So on some fourth of May, a stranger needed this.",
+   "I bought the book. I didn't rub out the line.",
+   "I added a date of my own."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "book-open",
+    "lab": "page 112"
+   },
+   {
+    "k": "icon",
+    "i": "highlighter",
+    "lab": "one line"
+   },
+   {
+    "k": "type",
+    "t": "Be kind to|the person|you were",
+    "hl": "kind"
+   },
+   {
+    "k": "type",
+    "t": "Not famous",
+    "hl": "famous"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.4,
+      "hold"
+     ]
+    ],
+    "x": [
+     [
+      "library",
+      0.7,
+      0.62,
+      320
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "image",
+    "lab": "19, very sure"
+   },
+   {
+    "k": "type",
+    "t": "for years",
+    "size": 240
+   },
+   {
+    "k": "type",
+    "t": "He didn't know",
+    "hl": "know"
+   },
+   {
+    "k": "type",
+    "t": "4 May",
+    "hl": "4",
+    "size": 360
+   },
+   {
+    "k": "icon",
+    "i": "pencil",
+    "lab": "a stranger"
+   },
+   {
+    "k": "icon",
+    "i": "bookmark",
+    "lab": "kept"
+   },
+   {
+    "k": "type",
+    "t": "+ today",
+    "hl": "today"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "this",
+    "pop"
+   ],
+   [
+    1,
+    "drawn",
+    "pop"
+   ],
+   [
+    2,
+    "kind",
+    "hit"
+   ],
+   [
+    4,
+    "standing",
+    "pop"
+   ],
+   [
+    5,
+    "about",
+    "pop"
+   ],
+   [
+    7,
+    "know",
+    "hit"
+   ],
+   [
+    8,
+    "pencil",
+    "hit"
+   ],
+   [
+    10,
+    "book",
+    "pop"
+   ],
+   [
+    11,
+    "date",
+    "hit"
+   ]
+  ]
+ },
+ "x-viral-retention-hook": {
+  "css": [
+   "Titan One"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Titan One",
+   "w": 400,
+   "bgk": "#0ec4b0",
+   "bg": "dots",
+   "gl": "rgba(255,255,255,.2)",
+   "ink": "#10212b",
+   "ac": [
+    "#ff4d4d",
+    "#ffe14d",
+    "#ffffff"
+   ],
+   "pan": "#fff",
+   "ps": "#10212b",
+   "r": 26,
+   "trans": "zoom",
+   "td": 0.35,
+   "lw": 10,
+   "on": "#10212b",
+   "dr": [
+    "bar"
+   ]
+  },
+  "lines": [
+   "Don't look at the bottom of the screen.",
+   "You looked. There's a bar there. It's the length of this video.",
+   "Now, this machine's about to do something. Wait.",
+   "A ball rolls down. It hits a spoon.",
+   "The spoon rings a bell. The bell wakes the cat.",
+   "I'll tell you what the cat does in a second.",
+   "See? You're still here. That's called an open loop.",
+   "Your brain hates a door that's half open. It'll wait for a cat that it's never met.",
+   "Every video that you can't stop watching is doing this to you.",
+   "So, the good ones open a loop, and then really close it.",
+   "The cat stands up. She pushes the glass off the table.",
+   "Of course she does. Thank you for waiting."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "arrow-down",
+    "lab": "don't"
+   },
+   {
+    "k": "type",
+    "t": "You|looked",
+    "hl": "looked"
+   },
+   {
+    "k": "gears",
+    "d": [
+     [
+      "1",
+      180
+     ],
+     [
+      "2",
+      120
+     ],
+     [
+      "3",
+      160
+     ]
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "circle",
+      "ball"
+     ],
+     [
+      "utensils",
+      "spoon"
+     ],
+     [
+      "circle-question-mark",
+      "?"
+     ]
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "bell-ring",
+      "bell"
+     ],
+     [
+      "cat",
+      "cat"
+     ],
+     [
+      "circle-question-mark",
+      "?"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "In a second",
+    "hl": "second"
+   },
+   {
+    "k": "icon",
+    "i": "infinity",
+    "lab": "an open loop"
+   },
+   {
+    "k": "icon",
+    "i": "door-open",
+    "lab": "half open"
+   },
+   {
+    "k": "line",
+    "h": "People still watching",
+    "d": [
+     100,
+     96,
+     95,
+     94,
+     93,
+     93
+    ],
+    "suf": "%",
+    "max": 110
+   },
+   {
+    "k": "vs",
+    "a": [
+     "circle-dashed",
+     "bad video",
+     "no cat"
+    ],
+    "b": [
+     "circle-check",
+     "good video",
+     "cat"
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "cat",
+      "cat"
+     ],
+     [
+      "glass-water",
+      "glass"
+     ],
+     [
+      "arrow-down",
+      "floor"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "cat",
+    "lab": "closed."
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "bottom",
+    "pop"
+   ],
+   [
+    1,
+    "there",
+    "hit"
+   ],
+   [
+    2,
+    "about",
+    "tock"
+   ],
+   [
+    4,
+    "rings",
+    "pop"
+   ],
+   [
+    5,
+    "what",
+    "hit"
+   ],
+   [
+    7,
+    "brain",
+    "pop"
+   ],
+   [
+    8,
+    "video",
+    "riser"
+   ],
+   [
+    10,
+    "pushes",
+    "pop"
+   ],
+   [
+    11,
+    "does",
+    "pop"
+   ]
+  ]
+ },
+ "x-agent-swarm-orch": {
+  "css": [
+   "Syne:wght@800"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Syne",
+   "w": 800,
+   "bgk": "#0c0a14",
+   "bg": "aurora",
+   "bgc": [
+    "#0c0a14",
+    "#2a1b66",
+    "#0f4a55"
+   ],
+   "ink": "#fff",
+   "ac": [
+    "#b49bff",
+    "#5ff0d0",
+    "#ffb86b"
+   ],
+   "pan": "rgba(255,255,255,.08)",
+   "ps": "rgba(180,155,255,.5)",
+   "r": 60,
+   "trans": "fade",
+   "td": 0.7,
+   "fin": [
+    "bloom"
+   ],
+   "lw": 5,
+   "pr": 3.4,
+   "on": "#0c0a14"
+  },
+  "lines": [
+   "One question comes in. Plan my mother's birthday.",
+   "One AI could try to do all of it. It'd forget the cake.",
+   "So the first one doesn't do anything. It only cuts the job into pieces.",
+   "Each piece goes to a helper, with one tool, and a short note.",
+   "They work at the same time. That's the speed.",
+   "But they can't hear each other. That's the danger.",
+   "So everything comes back to the middle, and one of them checks.",
+   "It finds the problem. The cake comes a day late. It sends that one back.",
+   "Not everything. Only the cake.",
+   "Now the pieces fit.",
+   "Then it stops, and asks you. Shall I book it? That's the most important step.",
+   "You still have to ring her yourself."
+  ],
+  "scenes": [
+   {
+    "k": "parts",
+    "a": "ring",
+    "b": "gift"
+   },
+   {
+    "k": "icon",
+    "i": "bot",
+    "lab": "cake? what cake?"
+   },
+   {
+    "k": "net",
+    "i": "bot",
+    "o": [
+     [
+      "map-pin",
+      "place"
+     ],
+     [
+      "cake",
+      "cake"
+     ],
+     [
+      "users",
+      "guests"
+     ],
+     [
+      "wallet",
+      "money"
+     ]
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "map-pin",
+      "find 3 places, garden, under 40 people"
+     ],
+     [
+      "cake",
+      "eggless, chocolate, by Saturday"
+     ],
+     [
+      "users",
+      "ask everyone about the 14th"
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Minutes (example)",
+    "d": [
+     [
+      "one by one",
+      12
+     ],
+     [
+      "together",
+      4
+     ]
+    ],
+    "hl": 1
+   },
+   {
+    "k": "vs",
+    "a": [
+     "map-pin",
+     "place",
+     "the 14th"
+    ],
+    "b": [
+     "cake",
+     "cake",
+     "the 15th"
+    ],
+    "lab": "!"
+   },
+   {
+    "k": "flow",
+    "loop": 1,
+    "n": [
+     [
+      "split",
+      "cut up"
+     ],
+     [
+      "bot",
+      "work"
+     ],
+     [
+      "merge",
+      "bring back"
+     ],
+     [
+      "search-check",
+      "check"
+     ]
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "map-pin",
+      "place",
+      1
+     ],
+     [
+      "users",
+      "guests",
+      1
+     ],
+     [
+      "cake",
+      "cake",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "cake",
+    "lab": "again, please"
+   },
+   {
+    "k": "parts",
+    "a": "cake",
+    "b": "heart"
+   },
+   {
+    "k": "ui",
+    "t": "Shall I book it?",
+    "d": [
+     [
+      "calendar",
+      "14th, garden"
+     ],
+     [
+      "cake",
+      "Chocolate"
+     ],
+     [
+      "wallet",
+      "₹18,400"
+     ]
+    ],
+    "btn": "Yes, book it"
+   },
+   {
+    "k": "type",
+    "t": "Ring her|yourself",
+    "hl": "yourself"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "comes",
+    "swell"
+   ],
+   [
+    1,
+    "forget",
+    "pop"
+   ],
+   [
+    2,
+    "anything",
+    "pop"
+   ],
+   [
+    4,
+    "work",
+    "tick"
+   ],
+   [
+    5,
+    "hear",
+    "hit"
+   ],
+   [
+    7,
+    "problem",
+    "pop"
+   ],
+   [
+    8,
+    "only",
+    "pop"
+   ],
+   [
+    10,
+    "stops",
+    "click"
+   ],
+   [
+    11,
+    "have",
+    "hit"
+   ]
+  ]
+ },
+ "x-cinema-code-diff": {
+  "css": [
+   "Fira Code:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Fira Code",
+   "bgk": "#0f1117",
+   "bg": "grad",
+   "bgc": [
+    "#1a1d29",
+    "#0b0c11"
+   ],
+   "ink": "#e6e9f0",
+   "ac": [
+    "#ff7b72",
+    "#3fb950",
+    "#ffa657"
+   ],
+   "pan": "rgba(255,255,255,.07)",
+   "r": 10,
+   "trans": "push",
+   "td": 0.5,
+   "lw": 6,
+   "tbg": "#0a0c11",
+   "ps": "rgba(255,255,255,.12)"
+  },
+  "lines": [
+   "This page took eleven seconds to load. Nobody knew why.",
+   "So we took a picture of where the time goes.",
+   "The long bar isn't one slow thing. It's a quick thing, done four hundred times.",
+   "Here's the code. It looks innocent.",
+   "For each order, it goes to the database, and asks who bought it.",
+   "It's like walking to the shop four hundred times, for four hundred eggs.",
+   "So, take a list.",
+   "These lines go. These lines come in.",
+   "One trip. All the names at once.",
+   "Now look at the bar.",
+   "Eleven seconds, down to one point two.",
+   "The computer was never slow. It was just very obedient."
+  ],
+  "scenes": [
+   {
+    "k": "num",
+    "b": 11.2,
+    "dec": 1,
+    "suf": " s",
+    "lab": "one page"
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Where 11.2 seconds go",
+    "d": [
+     [
+      "draw",
+      0.2
+     ],
+     [
+      "login",
+      0.3
+     ],
+     [
+      "photos",
+      0.6
+     ],
+     [
+      "orders",
+      10.1
+     ]
+    ],
+    "dec": 1,
+    "suf": " s",
+    "hl": 3
+   },
+   {
+    "k": "crowd",
+    "i": "database",
+    "n": 100,
+    "m": 100,
+    "lab": "× 4"
+   },
+   {
+    "k": "term",
+    "f": "orders.py",
+    "d": [
+     "$ orders = db.orders()",
+     "$ for o in orders:",
+     "$     o.user = db.user(o.user_id)"
+    ]
+   },
+   {
+    "k": "flow",
+    "loop": 1,
+    "n": [
+     [
+      "receipt",
+      "order"
+     ],
+     [
+      "database",
+      "who?"
+     ],
+     [
+      "user-round",
+      "Asha"
+     ],
+     [
+      "repeat",
+      "next"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "egg",
+    "lab": "× 400 trips"
+   },
+   {
+    "k": "type",
+    "t": "Take|a list",
+    "hl": "list"
+   },
+   {
+    "k": "term",
+    "f": "orders.py",
+    "d": [
+     "$ orders = db.orders()",
+     "- for o in orders:",
+     "-     o.user = db.user(o.user_id)",
+     "+ ids = {o.user_id for o in orders}",
+     "+ users = db.users(ids)"
+    ]
+   },
+   {
+    "k": "num",
+    "a": 400,
+    "b": 1,
+    "lab": "trip"
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "After",
+    "d": [
+     [
+      "draw",
+      0.2
+     ],
+     [
+      "login",
+      0.3
+     ],
+     [
+      "photos",
+      0.6
+     ],
+     [
+      "orders",
+      0.1
+     ]
+    ],
+    "dec": 1,
+    "suf": " s",
+    "max": 10,
+    "hl": 3
+   },
+   {
+    "k": "num",
+    "a": 11.2,
+    "b": 1.2,
+    "dec": 1,
+    "suf": " s",
+    "lab": "same page"
+   },
+   {
+    "k": "type",
+    "t": "Very|obedient",
+    "hl": "obedient"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "page",
+    "coin"
+   ],
+   [
+    1,
+    "picture",
+    "tick"
+   ],
+   [
+    2,
+    "slow",
+    "tick"
+   ],
+   [
+    4,
+    "order",
+    "pop"
+   ],
+   [
+    5,
+    "walking",
+    "pop"
+   ],
+   [
+    7,
+    "lines",
+    "key"
+   ],
+   [
+    8,
+    "names",
+    "coin"
+   ],
+   [
+    10,
+    "seconds",
+    "coin"
+   ],
+   [
+    11,
+    "never",
+    "hit"
+   ]
+  ]
+ }
+}

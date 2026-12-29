@@ -1,0 +1,268 @@
+{
+ "css": [
+  "Neucha"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Neucha",
+  "w": 400,
+  "sty": "hand",
+  "j": 1.6,
+  "boil": 0,
+  "bgk": "#fbfcfd",
+  "ink": "#1b1f2a",
+  "ac": [
+   "#d62828",
+   "#1d5fd1",
+   "#1f9d55"
+  ],
+  "pan": null,
+  "ps": "#1b1f2a",
+  "fill": "rgba(0,0,0,0)",
+  "r": 10,
+  "dr": [
+   "pencil",
+   "frame"
+  ],
+  "pcl": "#1d5fd1",
+  "fw": 16,
+  "trans": "erase",
+  "td": 0.9,
+  "lw": 8,
+  "skin": "#fbfcfd",
+  "wall": "#1b1f2a",
+  "hf": 1
+ },
+ "lines": [
+  "So. Why does the shop near you sell milk so cheaply?",
+  "They buy it for fifty. They sell it for forty-nine.",
+  "They lose one, every time. On purpose.",
+  "Because where's the milk? It's at the back.",
+  "So you walk past the bread, the biscuits, and the tiny cactus.",
+  "You came for one thing. You leave with four.",
+  "They lost one on the milk. They made twenty on the rest.",
+  "There's a name for it. A loss leader.",
+  "Printers do it too. The printer's cheap. The ink isn't.",
+  "Is it a trick? A little. Is it bad? If you only buy the milk, you win.",
+  "Now, let me rub this out. Any questions?",
+  "Yes. The cactus was very nice."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "milk",
+   "lab": "so cheap?"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "store",
+     "buys: 50"
+    ],
+    [
+     "arrow-right",
+     "sells"
+    ],
+    [
+     "shopping-cart",
+     "49"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "− 1",
+   "hl": "1",
+   "size": 420
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.12,
+      0.2
+     ],
+     [
+      0.88,
+      0.2
+     ],
+     [
+      0.88,
+      0.8
+     ],
+     [
+      0.12,
+      0.8
+     ],
+     [
+      0.12,
+      0.2
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.2,
+     0.9,
+     0.78,
+     0.3,
+     -0.2,
+     0
+    ]
+   ],
+   "t": [
+    [
+     0.2,
+     0.97,
+     "door"
+    ],
+    [
+     0.8,
+     0.29,
+     "milk"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "croissant",
+     "bread"
+    ],
+    [
+     "cookie",
+     "biscuits"
+    ],
+    [
+     "sprout",
+     "tiny cactus"
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "shopping-bag",
+   "n": 4,
+   "m": 3,
+   "c": 4,
+   "lab": "+ 3"
+  },
+  {
+   "k": "bars",
+   "h": "Per visit (example)",
+   "d": [
+    [
+     "milk",
+     1
+    ],
+    [
+     "the rest",
+     20
+    ]
+   ],
+   "pre": "₹",
+   "hl": 1
+  },
+  {
+   "k": "type",
+   "t": "Loss leader",
+   "hl": "loss"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "printer",
+    "cheap"
+   ],
+   "b": [
+    "droplet",
+    "not cheap"
+   ],
+   "lab": "→"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.45,
+     "cheer",
+     "Just milk!"
+    ]
+   ],
+   "x": [
+    [
+     "milk",
+     0.62,
+     0.5,
+     150
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "?",
+   "hl": "?",
+   "size": 520
+  },
+  {
+   "k": "icon",
+   "i": "sprout",
+   "lab": "₹80"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "shop",
+   "pop"
+  ],
+  [
+   1,
+   "fifty",
+   "pop"
+  ],
+  [
+   2,
+   "lose",
+   "hit"
+  ],
+  [
+   4,
+   "past",
+   "pop"
+  ],
+  [
+   5,
+   "thing",
+   "tick"
+  ],
+  [
+   7,
+   "loss",
+   "hit"
+  ],
+  [
+   8,
+   "cheap",
+   "hit"
+  ],
+  [
+   10,
+   "questions",
+   "hit"
+  ],
+  [
+   11,
+   "very",
+   "pop"
+  ]
+ ]
+}

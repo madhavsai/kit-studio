@@ -1,0 +1,293 @@
+{
+ "css": [
+  "Playfair Display:wght@900",
+  "Inter:wght@600"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Playfair Display",
+  "w": 900,
+  "f2": "Inter",
+  "w2": 600,
+  "bg": "paper",
+  "bgk": "#dfe8da",
+  "ink": "#14301f",
+  "ac": [
+   "#1f7a45",
+   "#c9a227",
+   "#8fb996"
+  ],
+  "trans": "push",
+  "dr": [
+   "bar"
+  ],
+  "pan": "#f4f7ef",
+  "ph": "rgba(20,48,31,.18)",
+  "r": 4,
+  "br": 2
+ },
+ "lines": [
+  "Here's a boring story, about two sisters and one bank account each.",
+  "Asha starts at twenty-five. A hundred a month. Then, after ten years, she stops.",
+  "Bela waits until she's thirty-five. Then she saves the same, for thirty years.",
+  "So Asha has put in twelve thousand. Bela has put in thirty-six.",
+  "Say both accounts grow by eight percent a year.",
+  "At sixty-five, who has more?",
+  "Asha does. By quite a lot.",
+  "Because her money had ten extra years, and it wasn't sleeping.",
+  "Look at this curve. For years, it's flat, and you'd think that nothing's happening.",
+  "Then the growth starts to grow. That's all compounding is.",
+  "Real life isn't a smooth eight percent. Some years, it's minus twenty.",
+  "But the lesson stands. Start small, start early, and be very, very dull."
+ ],
+ "scenes": [
+  {
+   "k": "vs",
+   "a": [
+    "user-round",
+    "Asha"
+   ],
+   "b": [
+    "user-round",
+    "Bela"
+   ],
+   "lab": "&"
+  },
+  {
+   "k": "list",
+   "h": "Asha",
+   "d": [
+    [
+     "calendar",
+     "starts at twenty-five"
+    ],
+    [
+     "coins",
+     "100 a month"
+    ],
+    [
+     "circle-stop",
+     "ten years, then stops"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "h": "Bela",
+   "d": [
+    [
+     "calendar",
+     "waits until thirty-five"
+    ],
+    [
+     "coins",
+     "100 a month"
+    ],
+    [
+     "infinity",
+     "for thirty years"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "Money put in",
+   "d": [
+    [
+     "Asha",
+     12000
+    ],
+    [
+     "Bela",
+     36000
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "num",
+   "b": 8,
+   "suf": "%",
+   "lab": "growth every year, in this example"
+  },
+  {
+   "k": "type",
+   "t": "Who has|more?",
+   "hl": "more"
+  },
+  {
+   "k": "bars",
+   "h": "At 65",
+   "d": [
+    [
+     "Asha",
+     184000
+    ],
+    [
+     "Bela",
+     150000
+    ]
+   ],
+   "hl": 0,
+   "max": 200000
+  },
+  {
+   "k": "line",
+   "h": "Asha's account",
+   "d": [
+    0,
+    18,
+    40,
+    59,
+    87,
+    128,
+    184
+   ],
+   "x": [
+    "25",
+    "35",
+    "45",
+    "55",
+    "65"
+   ],
+   "suf": "k",
+   "area": 1
+  },
+  {
+   "k": "line",
+   "d": [
+    1,
+    1.5,
+    2.2,
+    3.2,
+    4.7,
+    6.8,
+    10,
+    14.7,
+    21.7,
+    31.9,
+    46.9
+   ],
+   "nonum": 1,
+   "m": [
+    [
+     3,
+     "boring"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    1,
+    1.5,
+    2.2,
+    3.2,
+    4.7,
+    6.8,
+    10,
+    14.7,
+    21.7,
+    31.9,
+    46.9
+   ],
+   "nonum": 1,
+   "m": [
+    [
+     3,
+     "boring"
+    ],
+    [
+     8,
+     "not boring"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "Y1",
+     12
+    ],
+    [
+     "Y2",
+     3
+    ],
+    [
+     "Y3",
+     18
+    ],
+    [
+     "Y4",
+     7
+    ],
+    [
+     "Y5",
+     1
+    ],
+    [
+     "Y6",
+     15
+    ]
+   ],
+   "suf": "%"
+  },
+  {
+   "k": "type",
+   "t": "Small. Early.|Dull.",
+   "hl": "dull"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "story",
+   "hit"
+  ],
+  [
+   1,
+   "starts",
+   "pop"
+  ],
+  [
+   2,
+   "waits",
+   "pop"
+  ],
+  [
+   4,
+   "accounts",
+   "coin"
+  ],
+  [
+   5,
+   "more",
+   "hit"
+  ],
+  [
+   7,
+   "money",
+   "riser"
+  ],
+  [
+   8,
+   "this",
+   "riser"
+  ],
+  [
+   10,
+   "life",
+   "tick"
+  ],
+  [
+   11,
+   "stands",
+   "hit"
+  ]
+ ]
+}

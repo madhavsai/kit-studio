@@ -1,0 +1,301 @@
+{
+ "css": [
+  "Sofia Sans:wght@900"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Sofia Sans",
+  "w": 900,
+  "bgk": "#f7f3ea",
+  "ink": "#111",
+  "ac": [
+   "#e4002b",
+   "#0047bb",
+   "#ffcd00",
+   "#111111"
+  ],
+  "al": "left",
+  "trans": "wipe",
+  "td": 0.5,
+  "bpm": 2,
+  "dr": [
+   "beat"
+  ],
+  "hit": 1,
+  "sp": -5,
+  "lw": 8,
+  "r": 0,
+  "in": "rise",
+  "lead": 0.96,
+  "pan": "#fff"
+ },
+ "lines": [
+  "Ten past nine. The train to the sea.",
+  "The poster has to sell you a smell.",
+  "You can't draw salt. So draw blue. A lot of it.",
+  "Then a circle. It's the Sun. Or a ball. Or an ice cream, from above.",
+  "Three lines are a deckchair.",
+  "Four are a crowd.",
+  "Put the time where a thumb will hide it, and nobody comes.",
+  "Put it at the top. Make it red. They'll run.",
+  "The price goes last. It should feel small. Even if it isn't.",
+  "Now step back, across the street. Squint.",
+  "Still the sea? Print it."
+ ],
+ "scenes": [
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "circle",
+     0.72,
+     0.44,
+     320,
+     0
+    ]
+   ],
+   "t": "9:10",
+   "tx": 0.09,
+   "al": "left",
+   "size": 260
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "half",
+     0.7,
+     0.5,
+     330,
+     1
+    ]
+   ],
+   "t": "Salt",
+   "tx": 0.09,
+   "al": "left",
+   "size": 240
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.72,
+     0.5,
+     420,
+     1
+    ]
+   ],
+   "t": "Blue",
+   "tx": 0.09,
+   "al": "left",
+   "size": 240
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.72,
+     0.7,
+     420,
+     1
+    ],
+    [
+     "circle",
+     0.72,
+     0.34,
+     170,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "bar",
+     0.42,
+     0.55,
+     260,
+     0,
+     0.8
+    ],
+    [
+     "bar",
+     0.55,
+     0.55,
+     260,
+     3,
+     -0.8
+    ],
+    [
+     "bar",
+     0.5,
+     0.4,
+     200,
+     2,
+     0.4
+    ]
+   ]
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "bar",
+     0.2,
+     0.5,
+     210,
+     0,
+     1.57
+    ],
+    [
+     "bar",
+     0.4,
+     0.5,
+     210,
+     1,
+     1.57
+    ],
+    [
+     "bar",
+     0.6000000000000001,
+     0.5,
+     210,
+     2,
+     1.57
+    ],
+    [
+     "bar",
+     0.8,
+     0.5,
+     210,
+     3,
+     1.57
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Nobody|comes",
+   "hl": "nobody"
+  },
+  {
+   "k": "type",
+   "t": "9:10",
+   "hl": "9:10",
+   "size": 430
+  },
+  {
+   "k": "num",
+   "b": 90,
+   "pre": "₹",
+   "size": 170
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.5,
+     0.62,
+     110,
+     1
+    ],
+    [
+     "circle",
+     0.5,
+     0.36,
+     60,
+     2
+    ],
+    [
+     "bar",
+     0.5,
+     0.78,
+     80,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.72,
+     0.7,
+     420,
+     1
+    ],
+    [
+     "circle",
+     0.72,
+     0.32,
+     170,
+     2
+    ],
+    [
+     "bar",
+     0.72,
+     0.78,
+     250,
+     0,
+     -0.2
+    ]
+   ],
+   "t": "The sea",
+   "tx": 0.09,
+   "al": "left",
+   "size": 170,
+   "tw": 800
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "nine",
+   "pop"
+  ],
+  [
+   1,
+   "sell",
+   "pop"
+  ],
+  [
+   2,
+   "salt",
+   "pop"
+  ],
+  [
+   4,
+   "lines",
+   "pop"
+  ],
+  [
+   5,
+   "crowd",
+   "pop"
+  ],
+  [
+   7,
+   "make",
+   "hit"
+  ],
+  [
+   8,
+   "goes",
+   "coin"
+  ],
+  [
+   10,
+   "print",
+   "pop"
+  ]
+ ]
+}

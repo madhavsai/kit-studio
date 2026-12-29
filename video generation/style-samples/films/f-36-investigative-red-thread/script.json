@@ -1,0 +1,196 @@
+{
+ "css": [
+  "Kalam:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Kalam",
+  "bg": "cork",
+  "bgk": "#b98d5a",
+  "ink": "#151311",
+  "ac": [
+   "#a81818",
+   "#e64942",
+   "#151311"
+  ],
+  "dr": [
+   "thread"
+  ],
+  "pan": "#f2efe6",
+  "pshadow": "rgba(40,20,0,.45)",
+  "r": 2,
+  "trans": "push",
+  "td": 0.5,
+  "lw": 6,
+  "tag": "#f2efe6",
+  "tagc": "#151311",
+  "fin": [
+   "vig"
+  ],
+  "on": "#fff"
+ },
+ "lines": [
+  "Somebody keeps moving the office plant.",
+  "On Monday, it was by the window. It was happy there.",
+  "On Tuesday, it was next to the printer. Nobody's happy there.",
+  "Let's look at what we know.",
+  "The cleaner? She waters it. She called it Gerald. She'd never.",
+  "The new boy? He's allergic. He sneezed when we asked.",
+  "Look at the days. Monday, Wednesday, Friday. Who's in late on those?",
+  "Follow the thread. The crumbs. The late nights. The missing chair.",
+  "It goes to accounts.",
+  "Mr Rao, from accounts, eats biscuits at eight o'clock, in the last patch of evening sun.",
+  "He takes the plant with him. He says that nobody should have to eat alone."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "lab": "the victim",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "p": 3
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "calendar",
+     "only at night"
+    ],
+    [
+     "footprints",
+     "wet footprints"
+    ],
+    [
+     "cookie",
+     "crumbs"
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "lab": "waters it",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "lab": "allergic",
+   "p": 5
+  },
+  {
+   "k": "time",
+   "d": [
+    [
+     "Mon",
+     "moved"
+    ],
+    [
+     "Wed",
+     "moved"
+    ],
+    [
+     "Fri",
+     "moved"
+    ]
+   ]
+  },
+  {
+   "k": "net",
+   "i": "circle-question-mark",
+   "o": [
+    [
+     "cookie",
+     "crumbs"
+    ],
+    [
+     "moon",
+     "late"
+    ],
+    [
+     "armchair",
+     "chair"
+    ],
+    [
+     "calculator",
+     "accounts"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Accounts",
+   "hl": "accounts"
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "lab": "case closed",
+   "p": 7
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "keeps",
+   "swell"
+  ],
+  [
+   1,
+   "window",
+   "swell"
+  ],
+  [
+   2,
+   "next",
+   "swell"
+  ],
+  [
+   4,
+   "waters",
+   "swell"
+  ],
+  [
+   5,
+   "sneezed",
+   "swell"
+  ],
+  [
+   7,
+   "thread",
+   "pop"
+  ],
+  [
+   8,
+   "accounts",
+   "hit"
+  ],
+  [
+   10,
+   "plant",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "polaroid photo of a large potted rubber plant alone in an empty office corridor, pinned on a corkboard",
+  "photo of a rubber plant beside a sunny office window",
+  "photo of a rubber plant squeezed beside a grey office printer, dim light",
+  "photo of a friendly cleaner in a blue uniform holding a small watering can in an office",
+  "photo of a young office worker sneezing into a tissue at his desk",
+  "photo of an older accountant with glasses sitting in an armchair beside a rubber plant in warm evening light, eating a biscuit, seen from the side",
+  "polaroid photo of an empty armchair and a rubber plant side by side in golden light"
+ ],
+ "art": "realistic photograph, office at evening, documentary look, invented people, no text, no letters, no watermark"
+}

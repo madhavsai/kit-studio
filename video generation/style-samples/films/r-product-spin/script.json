@@ -1,0 +1,98 @@
+{
+ "css": [
+  "Bodoni Moda:wght@600",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.7,
+ "tail": 2.4,
+ "target": 55,
+ "art": "luxury product photograph of a handmade brown leather shoe, seamless dark backdrop, big soft key light, faint floor reflection, glossy, no text, no letters, no watermark",
+ "look": {
+  "font": "Bodoni Moda",
+  "w": 600,
+  "col": "#f1dfc6",
+  "sb": 20,
+  "title": "One pair",
+  "ts": 170,
+  "trans": "light",
+  "td": 0.8,
+  "fx": [
+   "dust",
+   "grain"
+  ],
+  "gr": 0.05,
+  "words": [
+   [
+    3,
+    "sixty",
+    "60 cuts and stitches later",
+    "b"
+   ],
+   [
+    8,
+    "wax",
+    "wax, breath, cloth",
+    "b"
+   ],
+   [
+    11,
+    "pair",
+    "One pair.",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Turn it slowly.",
+  "Before this was a shoe, it was a drawing of somebody's foot.",
+  "Then a wooden foot, the same size, with the same difficult little toe.",
+  "The leather is cut by hand. There are more than sixty small steps after that.",
+  "It's pulled over the wood, wet, and left alone to remember.",
+  "You can't hurry leather. It'll hurry you back, later, on a long walk.",
+  "Two needles, one thread, from both sides, through the same hole.",
+  "The heel goes on in layers, like a small staircase.",
+  "Then wax. Then breath. Then a cloth, for an hour.",
+  "The person who made it has flat feet, and wears sandals.",
+  "The light goes round. There's nothing to hide.",
+  "One pair. For one person. Good morning, sir."
+ ],
+ "pics": [
+  "a brown leather shoe on a dark reflective floor, side view",
+  "a paper outline of a foot on a dark table with a pencil",
+  "a carved wooden shoe last on a dark background",
+  "hands cutting brown leather with a knife on a dark table",
+  "brown leather stretched over a wooden shoe last with small nails",
+  "close-up of the grain of brown leather, soft light",
+  "close-up of two needles stitching a leather shoe sole",
+  "close-up of a stacked leather heel of a shoe",
+  "a hand polishing a brown leather shoe with a cloth, dark background",
+  "an old shoemaker sitting in a dark workshop, warm lamp",
+  "a glossy brown leather shoe from the front, dramatic light",
+  "a pair of brown leather shoes side by side on a dark reflective floor"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "slowly",
+   "whoosh.long"
+  ],
+  [
+   3,
+   "cut",
+   "marker"
+  ],
+  [
+   8,
+   "wax",
+   "tick"
+  ],
+  [
+   11,
+   "pair",
+   "title"
+  ]
+ ]
+}

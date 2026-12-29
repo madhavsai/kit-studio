@@ -1,0 +1,258 @@
+{
+ "css": [
+  "Onest:wght@800"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Onest",
+  "w": 800,
+  "bg": "spot",
+  "bgc": [
+   "#ffffff",
+   "#cfd6dd"
+  ],
+  "bgk": "#dfe4e9",
+  "ink": "#141a21",
+  "ac": [
+   "#ff6a00",
+   "#2d3748",
+   "#0fa3b1",
+   "#e6b325"
+  ],
+  "trans": "fade",
+  "td": 0.6,
+  "lw": 6,
+  "side": "rgba(0,0,0,.25)",
+  "tag": "#141a21",
+  "r": 10,
+  "pan": "#fff",
+  "lc": "#ff6a00",
+  "ls": 46
+ },
+ "lines": [
+  "A power bank. It's a brick, and it's lying to you, a little.",
+  "Pull it apart. A shell. Then a board. Then the cells.",
+  "The cells are most of the weight. That's what you paid for.",
+  "It says ten thousand, on the box. Ten thousand what?",
+  "That's counted at three point seven volts. Your phone's fed at five.",
+  "So the board has to push it uphill. That costs something. It gets warm.",
+  "What comes out is closer to six and a half thousand.",
+  "They didn't lie. They measured it at the door, not at the table.",
+  "One more part. This tiny chip watches the heat, and says stop.",
+  "Very cheap ones leave that out. Don't buy those.",
+  "Heavy's good. Warm's normal. Fat isn't. If it swells, stop using it.",
+  "Put it back together. It's still a brick. You just know its number."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "stack",
+   "d": [
+    [
+     "shell",
+     "rectangle-vertical"
+    ],
+    [
+     "board",
+     "circuit-board"
+    ],
+    [
+     "cells",
+     "battery-full"
+    ],
+    [
+     "shell",
+     "rectangle-vertical"
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.6,
+     0.74,
+     0.82,
+     "cells"
+    ],
+    [
+     0.5,
+     0.3,
+     0.74,
+     0.16,
+     "board"
+    ]
+   ],
+   "p": 2
+  },
+  {
+   "k": "num",
+   "b": 10000,
+   "suf": " mAh",
+   "lab": "on the box"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "battery-full",
+    "cells",
+    "3.7 V"
+   ],
+   "b": [
+    "usb",
+    "cable",
+    "5 V"
+   ],
+   "lab": "→"
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.74,
+     0.24,
+     "warm = wasted"
+    ]
+   ],
+   "p": 3
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "mAh that reach your phone (rough)",
+   "d": [
+    [
+     "on the box",
+     10000
+    ],
+    [
+     "really",
+     6500
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "type",
+   "t": "Measured|early",
+   "hl": "early"
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.72,
+     0.25,
+     "the guard"
+    ]
+   ],
+   "p": 4
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "shield-check",
+     "has a guard",
+     1
+    ],
+    [
+     "flame",
+     "hasn't",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "weight",
+     "heavy",
+     1
+    ],
+    [
+     "thermometer",
+     "warm",
+     1
+    ],
+    [
+     "triangle-alert",
+     "swollen",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "p": 5
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "bank",
+   "swell"
+  ],
+  [
+   1,
+   "apart",
+   "land.light"
+  ],
+  [
+   2,
+   "most",
+   "swell"
+  ],
+  [
+   4,
+   "three",
+   "hit"
+  ],
+  [
+   5,
+   "push",
+   "swell"
+  ],
+  [
+   7,
+   "they",
+   "hit"
+  ],
+  [
+   8,
+   "part",
+   "swell"
+  ],
+  [
+   10,
+   "normal",
+   "pop"
+  ],
+  [
+   11,
+   "together",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "a plain dark grey power bank brick on a light grey studio background",
+  "exploded view of a power bank: grey shell halves, green circuit board and two silver battery cells floating apart, light background",
+  "macro of a small green circuit board with a coil and chips glowing slightly warm, light background",
+  "macro of one tiny black chip on a green circuit board, shallow focus, light background",
+  "a plain dark grey power bank brick standing upright on a light grey studio background"
+ ],
+ "art": "clean product render, soft studio light, no logos, no text, no letters, no watermark"
+}

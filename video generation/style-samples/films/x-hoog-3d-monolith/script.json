@@ -1,0 +1,96 @@
+{
+ "css": [
+  "Archivo:wght@800",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "stylised 3D render of monumental ancient Indian stepwell architecture, toy-like clean geometry, thousands of triangular steps, dramatic low sun, long shadows, tiny people, no text, no letters, no watermark",
+ "look": {
+  "font": "Archivo",
+  "w": 800,
+  "col": "#fff",
+  "sh": "rgba(60,25,5,.85)",
+  "title": "The staircase that goes down",
+  "ts": 112,
+  "trans": "fade",
+  "td": 0.9,
+  "fx": [
+   "dust"
+  ],
+  "words": [
+   [
+    2,
+    "thirteen",
+    "13 floors down",
+    "b"
+   ],
+   [
+    3,
+    "steps",
+    "about 3,500 steps",
+    "b"
+   ],
+   [
+    7,
+    "cooler",
+    "cooler",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Most towers go up. This one goes down.",
+  "It's in Rajasthan, in a village called Abhaneri. It's more than a thousand years old.",
+  "Thirteen floors, dug into the earth.",
+  "About three and a half thousand steps, on three sides, folded like paper.",
+  "At the bottom, water.",
+  "Here, the rain comes for a few weeks, and then it's gone for months.",
+  "So they made a shape that works at every level. Full or nearly empty, there's always a step at the edge.",
+  "As you walk down, the air gets cooler. In summer, that's half the reason to come.",
+  "People met here, and rested here, and argued here.",
+  "The steps are steep, and all the same. It's easy to forget which way you came.",
+  "They weren't trying to make it beautiful. Or maybe they were.",
+  "Either way, somebody carried every stone. Down."
+ ],
+ "pics": [
+  "aerial view of a huge square stepwell in the ground, tiny people at the edge",
+  "a wide dry Rajasthan landscape with a square stepwell opening, village houses",
+  "cross-section of a very deep stepwell with thirteen levels",
+  "geometric pattern of thousands of triangular stone steps, strong shadows",
+  "a small square of green water at the bottom of a giant stepwell",
+  "a dry cracked land with one dark rain cloud far away",
+  "a stepwell half full of water with people standing at the water's edge",
+  "people sitting in the shade deep inside a stepwell",
+  "small groups of people in colourful clothes on the steps of a stepwell",
+  "one tiny person lost among thousands of identical triangular steps",
+  "sunlight moving over a pattern of stone steps, very graphic",
+  "a line of tiny workers carrying stones down into a deep pit"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "down",
+   "drop"
+  ],
+  [
+   3,
+   "steps",
+   "tick"
+  ],
+  [
+   4,
+   "water",
+   "drop"
+  ],
+  [
+   11,
+   "down",
+   "land"
+  ]
+ ]
+}

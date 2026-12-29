@@ -1,0 +1,256 @@
+{
+ "css": [
+  "Syne:wght@800"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Syne",
+  "w": 800,
+  "bgk": "#0c0a14",
+  "bg": "aurora",
+  "bgc": [
+   "#0c0a14",
+   "#2a1b66",
+   "#0f4a55"
+  ],
+  "ink": "#fff",
+  "ac": [
+   "#b49bff",
+   "#5ff0d0",
+   "#ffb86b"
+  ],
+  "pan": "rgba(255,255,255,.08)",
+  "ps": "rgba(180,155,255,.5)",
+  "r": 60,
+  "trans": "fade",
+  "td": 0.7,
+  "fin": [
+   "bloom"
+  ],
+  "lw": 5,
+  "pr": 3.4,
+  "on": "#0c0a14"
+ },
+ "lines": [
+  "One question comes in. Plan my mother's birthday.",
+  "One AI could try to do all of it. It'd forget the cake.",
+  "So the first one doesn't do anything. It only cuts the job into pieces.",
+  "Each piece goes to a helper, with one tool, and a short note.",
+  "They work at the same time. That's the speed.",
+  "But they can't hear each other. That's the danger.",
+  "So everything comes back to the middle, and one of them checks.",
+  "It finds the problem. The cake comes a day late. It sends that one back.",
+  "Not everything. Only the cake.",
+  "Now the pieces fit.",
+  "Then it stops, and asks you. Shall I book it? That's the most important step.",
+  "You still have to ring her yourself."
+ ],
+ "scenes": [
+  {
+   "k": "parts",
+   "a": "ring",
+   "b": "gift"
+  },
+  {
+   "k": "icon",
+   "i": "bot",
+   "lab": "cake? what cake?"
+  },
+  {
+   "k": "net",
+   "i": "bot",
+   "o": [
+    [
+     "map-pin",
+     "place"
+    ],
+    [
+     "cake",
+     "cake"
+    ],
+    [
+     "users",
+     "guests"
+    ],
+    [
+     "wallet",
+     "money"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "map-pin",
+     "find 3 places, garden, under 40 people"
+    ],
+    [
+     "cake",
+     "eggless, chocolate, by Saturday"
+    ],
+    [
+     "users",
+     "ask everyone about the 14th"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Minutes (example)",
+   "d": [
+    [
+     "one by one",
+     12
+    ],
+    [
+     "together",
+     4
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "vs",
+   "a": [
+    "map-pin",
+    "place",
+    "the 14th"
+   ],
+   "b": [
+    "cake",
+    "cake",
+    "the 15th"
+   ],
+   "lab": "!"
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "split",
+     "cut up"
+    ],
+    [
+     "bot",
+     "work"
+    ],
+    [
+     "merge",
+     "bring back"
+    ],
+    [
+     "search-check",
+     "check"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "map-pin",
+     "place",
+     1
+    ],
+    [
+     "users",
+     "guests",
+     1
+    ],
+    [
+     "cake",
+     "cake",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "cake",
+   "lab": "again, please"
+  },
+  {
+   "k": "parts",
+   "a": "cake",
+   "b": "heart"
+  },
+  {
+   "k": "ui",
+   "t": "Shall I book it?",
+   "d": [
+    [
+     "calendar",
+     "14th, garden"
+    ],
+    [
+     "cake",
+     "Chocolate"
+    ],
+    [
+     "wallet",
+     "₹18,400"
+    ]
+   ],
+   "btn": "Yes, book it"
+  },
+  {
+   "k": "type",
+   "t": "Ring her|yourself",
+   "hl": "yourself"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "comes",
+   "swell"
+  ],
+  [
+   1,
+   "forget",
+   "pop"
+  ],
+  [
+   2,
+   "anything",
+   "pop"
+  ],
+  [
+   4,
+   "work",
+   "tick"
+  ],
+  [
+   5,
+   "hear",
+   "hit"
+  ],
+  [
+   7,
+   "problem",
+   "pop"
+  ],
+  [
+   8,
+   "only",
+   "pop"
+  ],
+  [
+   10,
+   "stops",
+   "click"
+  ],
+  [
+   11,
+   "have",
+   "hit"
+  ]
+ ]
+}

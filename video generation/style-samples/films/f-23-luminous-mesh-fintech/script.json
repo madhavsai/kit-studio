@@ -1,0 +1,203 @@
+{
+ "css": [
+  "Sora:wght@700"
+ ],
+ "mood": "warm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Sora",
+  "bg": "mesh",
+  "bgk": "#f6f9fc",
+  "ink": "#0a2540",
+  "ac": [
+   "#635bff",
+   "#a960ee",
+   "#ff705c"
+  ],
+  "pan": "rgba(255,255,255,.88)",
+  "pshadow": "rgba(40,30,120,.22)",
+  "r": 22,
+  "trans": "fade",
+  "td": 0.7,
+  "lw": 6,
+  "uib": "#fff",
+  "on": "#fff"
+ },
+ "lines": [
+  "Friday. Five in the afternoon. You've finished the job.",
+  "Now comes the second job. Asking for the money.",
+  "Just checking in. Just following up. Just wondering. You've become very polite.",
+  "On paper, they pay in thirty days. In life, it's fifty-one.",
+  "So let's put the card in the same place as the bill.",
+  "They open it. They see one number, and one button.",
+  "They don't need to find a form, or a stamp, or a man called Suresh.",
+  "Tap. It goes from their bank, to a checker, to yours.",
+  "Five oh four. Four minutes. You haven't even put your shoes on.",
+  "Paid.",
+  "Saturday belongs to you. Go and send nobody anything."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Friday|17:00",
+   "hl": "17:00"
+  },
+  {
+   "k": "ui",
+   "t": "New message",
+   "d": [
+    [
+     "pencil",
+     "Hi! Just checking in..."
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "mail",
+     "just checking in"
+    ],
+    [
+     "mail",
+     "just following up"
+    ],
+    [
+     "mail",
+     "just wondering"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Days (made up, but ask around)",
+   "d": [
+    [
+     "on paper",
+     30
+    ],
+    [
+     "in life",
+     51
+    ]
+   ]
+  },
+  {
+   "k": "card",
+   "t": "Paid on Friday",
+   "i": "wifi"
+  },
+  {
+   "k": "ui",
+   "t": "Invoice 118",
+   "d": [
+    [
+     "palette",
+     "Poster design",
+     "₹24,000"
+    ]
+   ],
+   "btn": "Pay now"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "file-text",
+     "a form",
+     0
+    ],
+    [
+     "stamp",
+     "a stamp",
+     0
+    ],
+    [
+     "user-round",
+     "Suresh",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "landmark",
+     "their bank"
+    ],
+    [
+     "shield-check",
+     "checked"
+    ],
+    [
+     "landmark",
+     "your bank"
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 4,
+   "lab": "minutes"
+  },
+  {
+   "k": "type",
+   "t": "Paid.",
+   "hl": "paid",
+   "size": 420
+  },
+  {
+   "k": "icon",
+   "i": "sun",
+   "lab": "Saturday"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "five",
+   "hit"
+  ],
+  [
+   1,
+   "second",
+   "click"
+  ],
+  [
+   2,
+   "checking",
+   "pop"
+  ],
+  [
+   4,
+   "same",
+   "whoosh.short"
+  ],
+  [
+   5,
+   "open",
+   "click"
+  ],
+  [
+   7,
+   "from",
+   "pop"
+  ],
+  [
+   8,
+   "four",
+   "coin"
+  ],
+  [
+   10,
+   "belongs",
+   "pop"
+  ]
+ ]
+}

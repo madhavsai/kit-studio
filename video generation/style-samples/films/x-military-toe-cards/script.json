@@ -1,0 +1,243 @@
+{
+ "css": [
+  "Saira Condensed:wght@800",
+  "Saira Condensed:wght@600"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Saira Condensed",
+  "w": 800,
+  "w2": 600,
+  "up": 1,
+  "bg": "paper",
+  "bgk": "#cfc8b0",
+  "ink": "#23281c",
+  "ac": [
+   "#4d5b32",
+   "#a8462a",
+   "#c79a2e"
+  ],
+  "pan": "#ece6d2",
+  "ps": "#23281c",
+  "ph": "rgba(35,40,28,.3)",
+  "r": 2,
+  "trans": "push",
+  "td": 0.4,
+  "lw": 6,
+  "fw": 6,
+  "dr": [
+   "frame"
+  ]
+ },
+ "lines": [
+  "How many people does it take to put out one house fire?",
+  "Start with one truck. A crew of about five.",
+  "One drives, and runs the pump. He never goes inside.",
+  "One's the officer. She looks before anybody runs.",
+  "Two take the hose. One of them holds the other's jacket.",
+  "But firefighters go in, in twos, and another two wait outside, just in case.",
+  "So one truck isn't enough. Two more come.",
+  "The ladder crew opens the roof, and looks for people.",
+  "Add an ambulance, and a chief, who mostly talks on the radio.",
+  "Count the cards. About eighteen people.",
+  "For one kitchen, and one forgotten pan.",
+  "Turn the gas off. You'll save eighteen people a trip."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "One|house fire",
+   "hl": "fire"
+  },
+  {
+   "k": "crowd",
+   "n": 5,
+   "m": 5,
+   "c": 5,
+   "i": "user-round",
+   "lab": "1 crew"
+  },
+  {
+   "k": "list",
+   "h": "Card 1: engine",
+   "d": [
+    [
+     "truck",
+     "driver and pump: 1"
+    ],
+    [
+     "user-star",
+     "officer: 1"
+    ],
+    [
+     "flame",
+     "hose team: 2"
+    ],
+    [
+     "droplets",
+     "water supply: 1"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "eye",
+   "lab": "officer: 1"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "hold"
+    ],
+    [
+     0.52,
+     "hold",
+     "Got you."
+    ]
+   ],
+   "x": [
+    [
+     "flame",
+     0.8,
+     0.6,
+     260
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "users-round",
+    "inside",
+    "2"
+   ],
+   "b": [
+    "users-round",
+    "outside, ready",
+    "2"
+   ],
+   "lab": "+"
+  },
+  {
+   "k": "flow",
+   "h": "First alarm",
+   "n": [
+    [
+     "truck",
+     "engine 1"
+    ],
+    [
+     "truck",
+     "engine 2"
+    ],
+    [
+     "truck",
+     "ladder"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "h": "Card 2: ladder",
+   "d": [
+    [
+     "house",
+     "roof: 2"
+    ],
+    [
+     "search",
+     "search: 2"
+    ],
+    [
+     "truck",
+     "driver: 1"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "ambulance",
+     "ambulance: 2"
+    ],
+    [
+     "radio",
+     "chief: 1"
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "n": 18,
+   "m": 18,
+   "c": 9,
+   "i": "user-round",
+   "lab": "18 people, 1 house"
+  },
+  {
+   "k": "icon",
+   "i": "cooking-pot",
+   "lab": "1 pan"
+  },
+  {
+   "k": "num",
+   "a": 18,
+   "b": 0,
+   "lab": "people needed"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "people",
+   "hit"
+  ],
+  [
+   1,
+   "with",
+   "tick"
+  ],
+  [
+   2,
+   "runs",
+   "pop"
+  ],
+  [
+   4,
+   "hose",
+   "pop"
+  ],
+  [
+   5,
+   "twos",
+   "hit"
+  ],
+  [
+   7,
+   "crew",
+   "pop"
+  ],
+  [
+   8,
+   "chief",
+   "pop"
+  ],
+  [
+   10,
+   "forgotten",
+   "pop"
+  ],
+  [
+   11,
+   "save",
+   "coin"
+  ]
+ ]
+}

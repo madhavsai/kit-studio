@@ -1,0 +1,103 @@
+{
+ "css": [
+  "Boogaloo",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.4,
+ "target": 55,
+ "art": "layered cut paper illustration, every shape a sheet of paper with hard drop shadow, torn edges, visible paper grain, bright garden colours, no text, no letters, no watermark",
+ "look": {
+  "font": "Boogaloo",
+  "w": 400,
+  "col": "#fff",
+  "out": "#2d5a3a",
+  "title": "Who watered the plants?",
+  "ts": 140,
+  "trans": "tear",
+  "td": 0.7,
+  "fps": 12,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.04,
+  "words": [
+   [
+    2,
+    "key",
+    "one key",
+    "b"
+   ],
+   [
+    7,
+    "tomato",
+    "one tomato",
+    "b"
+   ],
+   [
+    11,
+    "wednesdays",
+    "Wednesdays.",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "We went away for three weeks. We have eleven plants.",
+  "I asked the neighbour. I'd never really spoken to him.",
+  "I gave him a key, and a list. It was a long list.",
+  "On the beach, I worried about the fern.",
+  "When we came home, the door was locked, and the list was on the table.",
+  "He'd added notes. The fern likes music. The small one's lonely, so I moved it.",
+  "The balcony was like a jungle. A polite jungle.",
+  "And there, on the oldest plant, was a tomato. We don't grow tomatoes.",
+  "I knocked on his door, with the tomato, and a knife, and some salt.",
+  "He has no plants at all. He was watching ours, for years, from his window.",
+  "Now there's a chair for him, next to the fern.",
+  "He comes on Wednesdays. He says it's for the plants."
+ ],
+ "pics": [
+  "a balcony with eleven potted plants made of cut paper, suitcases",
+  "two paper apartment doors facing each other in a corridor",
+  "a paper hand giving a key and a long blank paper list to another hand",
+  "a paper person on a beach chair thinking about a fern",
+  "a long blank paper list on a table in a quiet paper room",
+  "close-up of a paper list with small drawn doodles of plants",
+  "a balcony overflowing with big green cut paper leaves and flowers",
+  "one bright red paper tomato on a green plant",
+  "a paper person knocking on a door holding a tomato on a plate",
+  "an old man made of cut paper looking out of a bare window at a green balcony",
+  "two paper chairs on a green balcony beside a fern, evening light",
+  "an old paper man and a paper person drinking tea on a green balcony"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "key",
+   "tick"
+  ],
+  [
+   6,
+   "jungle",
+   "swell"
+  ],
+  [
+   7,
+   "tomato",
+   "pop"
+  ],
+  [
+   8,
+   "knocked",
+   "tock"
+  ],
+  [
+   11,
+   "wednesdays",
+   "coin"
+  ]
+ ]
+}

@@ -1,36 +1,413 @@
 {
  "css": [
-  "Inter:wght@600;800"
+  "Red Hat Display:wght@800"
  ],
  "mood": "driving",
- "volume": "quiet",
+ "speed": 0.99,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Red Hat Display",
+  "w": 800,
+  "bgk": "#ffffff",
+  "ink": "#131d32",
+  "ac": [
+   "#f47358",
+   "#40b6b3",
+   "#265af1",
+   "#da407c",
+   "#f2b632",
+   "#6b5bd2"
+  ],
+  "rs": 0.004,
+  "ghost": "rgba(19,29,50,.12)",
+  "pan": "#f1f4f8",
+  "r": 6,
+  "trans": "cut",
+  "lw": 8,
+  "on": "#fff"
+ },
  "lines": [
-  "Nineteen fifty. China is far ahead, and India is second.",
-  "Japan is fifth. Keep an eye on it.",
-  "Indonesia climbs. Pakistan and Nigeria start at the bottom.",
-  "One by one, they all go past Japan.",
-  "And in twenty twenty-three, after seventy years of chasing, India goes past China."
+  "Nineteen fifty. China's far ahead. India's second. The numbers are in millions.",
+  "Watch the bottom of the chart. Nobody ever watches the bottom.",
+  "In the nineteen seventies, China starts to ask families for fewer children. Later, it stops asking.",
+  "Look at the gap at the top.",
+  "Through the eighties and nineties, India just keeps walking. It's not faster. It doesn't slow down.",
+  "Down here, Pakistan passes nobody, quietly. It's four times bigger than when we started.",
+  "Two thousand and ten. Nigeria's still at the bottom. But it's four times as big as it was.",
+  "Two thousand and twenty. A hair between them.",
+  "In twenty twenty-three, the United Nations said that India had gone past.",
+  "There wasn't a ceremony. It was probably a Tuesday. Somebody was born.",
+  "The figures are rounded, from UN estimates. The baby's asleep."
+ ],
+ "scenes": [
+  {
+   "k": "race",
+   "suf": " m",
+   "yrs": [
+    1950,
+    1960
+   ],
+   "d": [
+    [
+     "China",
+     544,
+     655
+    ],
+    [
+     "India",
+     346,
+     446
+    ],
+    [
+     "USA",
+     159,
+     187
+    ],
+    [
+     "Indonesia",
+     69,
+     88
+    ],
+    [
+     "Pakistan",
+     37,
+     46
+    ],
+    [
+     "Nigeria",
+     37,
+     45
+    ]
+   ]
+  },
+  {
+   "k": "race",
+   "suf": " m",
+   "yrs": [
+    1960,
+    1970
+   ],
+   "d": [
+    [
+     "China",
+     655,
+     823
+    ],
+    [
+     "India",
+     446,
+     545
+    ],
+    [
+     "USA",
+     187,
+     200
+    ],
+    [
+     "Indonesia",
+     88,
+     115
+    ],
+    [
+     "Pakistan",
+     46,
+     59
+    ],
+    [
+     "Nigeria",
+     45,
+     56
+    ]
+   ]
+  },
+  {
+   "k": "race",
+   "suf": " m",
+   "yrs": [
+    1970,
+    1980
+   ],
+   "d": [
+    [
+     "China",
+     823,
+     982
+    ],
+    [
+     "India",
+     545,
+     687
+    ],
+    [
+     "USA",
+     200,
+     223
+    ],
+    [
+     "Indonesia",
+     115,
+     148
+    ],
+    [
+     "Pakistan",
+     59,
+     81
+    ],
+    [
+     "Nigeria",
+     56,
+     73
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "1950",
+     198
+    ],
+    [
+     "1980",
+     295
+    ],
+    [
+     "2000",
+     204
+    ],
+    [
+     "2020",
+     29
+    ]
+   ],
+   "h": "China minus India (millions)",
+   "hl": 3
+  },
+  {
+   "k": "race",
+   "suf": " m",
+   "yrs": [
+    1980,
+    2000
+   ],
+   "d": [
+    [
+     "China",
+     982,
+     1153,
+     1264
+    ],
+    [
+     "India",
+     687,
+     865,
+     1060
+    ],
+    [
+     "USA",
+     223,
+     248,
+     282
+    ],
+    [
+     "Indonesia",
+     148,
+     182,
+     214
+    ],
+    [
+     "Pakistan",
+     81,
+     115,
+     154
+    ],
+    [
+     "Nigeria",
+     73,
+     95,
+     123
+    ]
+   ]
+  },
+  {
+   "k": "race",
+   "suf": " m",
+   "yrs": [
+    1990,
+    2000
+   ],
+   "d": [
+    [
+     "China",
+     1153,
+     1264
+    ],
+    [
+     "India",
+     865,
+     1060
+    ],
+    [
+     "USA",
+     248,
+     282
+    ],
+    [
+     "Indonesia",
+     182,
+     214
+    ],
+    [
+     "Pakistan",
+     115,
+     154
+    ],
+    [
+     "Nigeria",
+     95,
+     123
+    ]
+   ]
+  },
+  {
+   "k": "race",
+   "suf": " m",
+   "yrs": [
+    2000,
+    2010
+   ],
+   "d": [
+    [
+     "China",
+     1264,
+     1348
+    ],
+    [
+     "India",
+     1060,
+     1241
+    ],
+    [
+     "USA",
+     282,
+     311
+    ],
+    [
+     "Indonesia",
+     214,
+     244
+    ],
+    [
+     "Pakistan",
+     154,
+     194
+    ],
+    [
+     "Nigeria",
+     123,
+     161
+    ]
+   ]
+  },
+  {
+   "k": "race",
+   "suf": " m",
+   "yrs": [
+    2010,
+    2020
+   ],
+   "d": [
+    [
+     "China",
+     1348,
+     1425
+    ],
+    [
+     "India",
+     1241,
+     1396
+    ],
+    [
+     "USA",
+     311,
+     336
+    ],
+    [
+     "Indonesia",
+     244,
+     272
+    ],
+    [
+     "Pakistan",
+     194,
+     227
+    ],
+    [
+     "Nigeria",
+     161,
+     208
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "India",
+   "hl": "india",
+   "size": 420
+  },
+  {
+   "k": "icon",
+   "i": "baby",
+   "lab": "number one"
+  },
+  {
+   "k": "icon",
+   "i": "moon",
+   "lab": "shh"
+  }
  ],
  "fx": [
   [
+   0,
+   "fifty",
+   "riser"
+  ],
+  [
    1,
-   "fifth",
-   "tick"
+   "bottom",
+   "riser"
   ],
   [
    2,
-   "climbs",
-   "whoosh.short"
-  ],
-  [
-   3,
-   "past",
-   "whoosh.short"
+   "seventies",
+   "riser"
   ],
   [
    4,
-   "past",
-   "title"
+   "eighties",
+   "riser"
+  ],
+  [
+   5,
+   "here",
+   "riser"
+  ],
+  [
+   7,
+   "twenty",
+   "riser"
+  ],
+  [
+   8,
+   "united",
+   "hit"
+  ],
+  [
+   10,
+   "rounded",
+   "pop"
   ]
  ]
 }

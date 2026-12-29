@@ -1,0 +1,188 @@
+{
+ "css": [
+  "Doto:wght@900"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Doto",
+  "w": 900,
+  "bgk": "#000",
+  "ink": "#fff",
+  "ac": [
+   "#ffffff",
+   "#ffffff",
+   "#ff3b30"
+  ],
+  "fin": [
+   [
+    "led",
+    128
+   ]
+  ],
+  "led1": "255,255,255",
+  "lw": 26,
+  "ilw": 2.4,
+  "trans": "cut",
+  "sub": 1,
+  "subs": 48,
+  "subc": "#d8d8d8",
+  "box": {
+   "y1": 860
+  },
+  "cam": 0,
+  "pan": "rgba(255,255,255,.25)",
+  "r": 0,
+  "fill": null
+ },
+ "lines": [
+  "It's face down on the table. It isn't asleep.",
+  "There's a small light, on the back. That's all it's allowed to say.",
+  "Two short ones. That's a message. It can wait.",
+  "A long one. That's your mother. It can't.",
+  "A line that gets shorter. The rice is nearly ready.",
+  "An arrow. The taxi's here. It's on the left.",
+  "It doesn't show you a face, or a headline, or a sale.",
+  "So you look. You know. You go back to the person in front of you.",
+  "It's very hard to fall into a dot.",
+  "She's telling you about her week. It's a good story.",
+  "Two short ones. It can wait."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "smartphone",
+   "size": 560
+  },
+  {
+   "k": "icon",
+   "i": "dot",
+   "size": 700
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.38,
+     0.44,
+     90,
+     0
+    ],
+    [
+     "square",
+     0.62,
+     0.44,
+     90,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "bar",
+     0.5,
+     0.44,
+     460,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "clock",
+   "a": 60,
+   "b": 0
+  },
+  {
+   "k": "icon",
+   "i": "arrow-left",
+   "size": 640
+  },
+  {
+   "k": "icon",
+   "i": "x",
+   "size": 600
+  },
+  {
+   "k": "icon",
+   "i": "eye",
+   "size": 600
+  },
+  {
+   "k": "icon",
+   "i": "circle",
+   "size": 520
+  },
+  {
+   "k": "icon",
+   "i": "messages-square",
+   "size": 600
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.38,
+     0.44,
+     90,
+     0
+    ],
+    [
+     "square",
+     0.62,
+     0.44,
+     90,
+     0
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "down",
+   "pop"
+  ],
+  [
+   1,
+   "light",
+   "pop"
+  ],
+  [
+   2,
+   "ones",
+   "pop"
+  ],
+  [
+   4,
+   "that",
+   "tick"
+  ],
+  [
+   5,
+   "here",
+   "pop"
+  ],
+  [
+   7,
+   "know",
+   "pop"
+  ],
+  [
+   8,
+   "hard",
+   "pop"
+  ],
+  [
+   10,
+   "ones",
+   "pop"
+  ]
+ ]
+}

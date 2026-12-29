@@ -1,0 +1,292 @@
+{
+ "css": [
+  "Libre Baskerville:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Libre Baskerville",
+  "bgk": "#f4f4f2",
+  "ink": "#1a1a1a",
+  "ac": [
+   "#c9a227",
+   "#4a4a4a",
+   "#8c1c13"
+  ],
+  "skin": "#fff",
+  "trans": "cut",
+  "lw": 8,
+  "pan": "#fff",
+  "ps": "#1a1a1a",
+  "r": 0,
+  "bub": "#fff"
+ },
+ "lines": [
+  "The queue at the bank is a machine for making you angry.",
+  "There are three counters, so there are three queues. You pick one.",
+  "It's the slow one.",
+  "You think that you're unlucky. You aren't. You're doing sums.",
+  "There are three queues. Yours is only one of them. So two times out of three, another one's faster.",
+  "Now, there's a fix. One long queue, that feeds all three counters.",
+  "If one person has forty questions, only one counter's stuck.",
+  "Nobody's behind the wrong person. It's completely fair.",
+  "So why doesn't every shop do it?",
+  "Because it looks longer. People see one enormous queue, and leave.",
+  "It would've been quicker. They'd rather be slow, and hopeful.",
+  "So next time you're in the wrong queue, be calm. It's only arithmetic."
+ ],
+ "scenes": [
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.2,
+     "stand",
+     null,
+     "graduation-cap"
+    ],
+    [
+     0.33,
+     "stand",
+     null,
+     "hard-hat"
+    ],
+    [
+     0.46,
+     "stand",
+     null,
+     "crown"
+    ],
+    [
+     0.5900000000000001,
+     "stand",
+     null,
+     "chef-hat"
+    ],
+    [
+     0.72,
+     "stand",
+     null,
+     "hat-glasses"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "still": 1,
+   "n": [
+    [
+     "users",
+     "queue 1"
+    ],
+    [
+     "users",
+     "queue 2"
+    ],
+    [
+     "users",
+     "queue 3"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "The slow one.",
+   "hl": "slow"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "think",
+     "Hmm.",
+     "crown"
+    ]
+   ]
+  },
+  {
+   "k": "ring",
+   "d": [
+    [
+     "yours is fastest",
+     0.33
+    ],
+    [
+     "it isn't",
+     0.67
+    ]
+   ]
+  },
+  {
+   "k": "net",
+   "i": "users",
+   "o": [
+    [
+     "store",
+     "counter 1"
+    ],
+    [
+     "store",
+     "counter 2"
+    ],
+    [
+     "store",
+     "counter 3"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "message-circle-question-mark",
+     "counter 1: 40 questions",
+     0
+    ],
+    [
+     "check",
+     "counter 2: moving",
+     1
+    ],
+    [
+     "check",
+     "counter 3: moving",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "scale",
+   "lab": "fair"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "shrug",
+     "Well…",
+     "hat-glasses"
+    ]
+   ]
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "3 queues",
+     5,
+     "box",
+     0.3
+    ],
+    [
+     "1 queue",
+     15,
+     "box",
+     0.2
+    ]
+   ],
+   "suf": " people"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "timer",
+    "fast",
+    "looks bad"
+   ],
+   "b": [
+    "hourglass",
+    "slow",
+    "looks fine"
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.2,
+     "stand",
+     null,
+     "graduation-cap"
+    ],
+    [
+     0.33,
+     "stand",
+     null,
+     "hard-hat"
+    ],
+    [
+     0.46,
+     "wave",
+     "It's fine.",
+     "crown"
+    ],
+    [
+     0.5900000000000001,
+     "stand",
+     null,
+     "chef-hat"
+    ],
+    [
+     0.72,
+     "stand",
+     null,
+     "hat-glasses"
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "bank",
+   "pop"
+  ],
+  [
+   1,
+   "three",
+   "pop"
+  ],
+  [
+   2,
+   "slow",
+   "hit"
+  ],
+  [
+   4,
+   "three",
+   "riser"
+  ],
+  [
+   5,
+   "queue",
+   "pop"
+  ],
+  [
+   7,
+   "wrong",
+   "pop"
+  ],
+  [
+   8,
+   "shop",
+   "pop"
+  ],
+  [
+   10,
+   "quicker",
+   "hit"
+  ],
+  [
+   11,
+   "time",
+   "pop"
+  ]
+ ]
+}

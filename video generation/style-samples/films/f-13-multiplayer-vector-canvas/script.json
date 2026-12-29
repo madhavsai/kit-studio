@@ -1,0 +1,239 @@
+{
+ "css": [
+  "Rubik:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Rubik",
+  "w": 800,
+  "bg": "dots",
+  "bgk": "#f4f4f7",
+  "gl": "rgba(60,60,100,.2)",
+  "ink": "#1e1e2a",
+  "ac": [
+   "#7b61ff",
+   "#ff7262",
+   "#1abc9c",
+   "#ffb703"
+  ],
+  "dr": [
+   "cursors"
+  ],
+  "pan": "#fff",
+  "ps": "#7b61ff",
+  "r": 10,
+  "trans": "fade",
+  "td": 0.35,
+  "lw": 7
+ },
+ "lines": [
+  "Three people are designing one birthday card. At the same time.",
+  "Asha puts a cake in the middle. It's a good cake.",
+  "Ravi makes it bigger. Asha makes it smaller. Ravi makes it bigger.",
+  "Mei is moving a full stop.",
+  "She's been moving it for eleven minutes.",
+  "Somebody's added a dog. Nobody says who.",
+  "There's a comment on the dog. It says, why? There are nine replies.",
+  "Undo. Undo. Undo. That was somebody else's undo.",
+  "Then, for ten seconds, everybody moves at once. And it's good.",
+  "Stop! Don't touch it. Hands off. All three.",
+  "They print it. He opens it. He looks at it for a while. I like the dog, he says."
+ ],
+ "scenes": [
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "square",
+     0.5,
+     0.48,
+     290,
+     3
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "cake",
+   "size": 420
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Asha",
+     3,
+     "cake"
+    ],
+    [
+     "Ravi",
+     9,
+     "cake"
+    ],
+    [
+     "Asha",
+     3,
+     "cake"
+    ],
+    [
+     "Ravi",
+     10,
+     "cake"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Happy birthday.",
+   "hl": "",
+   "size": 190
+  },
+  {
+   "k": "clock",
+   "a": 11,
+   "b": 0,
+   "step": 1,
+   "lab": "minutes, one dot"
+  },
+  {
+   "k": "icon",
+   "i": "dog",
+   "lab": "?"
+  },
+  {
+   "k": "chat",
+   "d": [
+    [
+     "it",
+     "Why?"
+    ],
+    [
+     "me",
+     "Why not?"
+    ],
+    [
+     "it",
+     "He's allergic."
+    ],
+    [
+     "me",
+     "It's a drawing."
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "undo-2",
+   "lab": "whose?"
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "circle",
+     0.3,
+     0.4,
+     120,
+     0
+    ],
+    [
+     "star",
+     0.7,
+     0.36,
+     130,
+     3
+    ],
+    [
+     "heart",
+     0.5,
+     0.6,
+     170,
+     1
+    ],
+    [
+     "tri",
+     0.25,
+     0.72,
+     90,
+     2
+    ],
+    [
+     "flower",
+     0.76,
+     0.7,
+     110,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Stop!",
+   "hl": "stop"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.45,
+     "hold",
+     "I like the dog."
+    ]
+   ],
+   "x": [
+    [
+     "dog",
+     0.6,
+     0.68,
+     190
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "people",
+   "pop"
+  ],
+  [
+   1,
+   "puts",
+   "pop"
+  ],
+  [
+   2,
+   "makes",
+   "land.light"
+  ],
+  [
+   4,
+   "moving",
+   "tick"
+  ],
+  [
+   5,
+   "nobody",
+   "pop"
+  ],
+  [
+   7,
+   "undo",
+   "pop"
+  ],
+  [
+   8,
+   "seconds",
+   "pop"
+  ],
+  [
+   10,
+   "print",
+   "pop"
+  ]
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "css": [
+  "Itim"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Itim",
+  "w": 400,
+  "bg": "sky",
+  "bgc": [
+   "#6fd0ff",
+   "#e6f8ff"
+  ],
+  "gnd": "#7fd069",
+  "bgk": "#6fd0ff",
+  "ink": "#1c1c1c",
+  "ac": [
+   "#ff5a4f",
+   "#ffcc33",
+   "#7b5cff",
+   "#22a06b"
+  ],
+  "skin": "#fff",
+  "hr": 88,
+  "lw": 11,
+  "trans": "push",
+  "td": 0.4,
+  "pan": "#fff",
+  "ps": "#1c1c1c",
+  "r": 22,
+  "dim": "rgba(0,0,0,.25)"
+ },
+ "lines": [
+  "In this village, everyone's afraid of the box.",
+  "It came in the night. Nobody ordered it.",
+  "The mayor makes a law. Don't look at the box.",
+  "So of course, everybody looks at the box.",
+  "They build a fence. Then a bigger fence. Then a wall.",
+  "Taxes go up. The school closes. It's all for the wall.",
+  "A girl climbs over it. She's lost her ball.",
+  "She opens the box.",
+  "It's hats.",
+  "There's a note. Sorry, wrong village. Keep them.",
+  "Now they've got a very big wall, and very good hats.",
+  "Something else came last night. It's a bag."
+ ],
+ "scenes": [
+  {
+   "k": "stick",
+   "z": 1,
+   "p": [
+    [
+     0.16,
+     "shrug"
+    ],
+    [
+     0.32,
+     "sad",
+     "Not me."
+    ],
+    [
+     0.84,
+     "sad"
+    ]
+   ],
+   "x": [
+    [
+     "package",
+     0.58,
+     0.66,
+     230
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "think",
+     "Hmm."
+    ]
+   ],
+   "x": [
+    [
+     "package",
+     0.62,
+     0.64,
+     260
+    ],
+    [
+     "moon",
+     0.85,
+     0.15,
+     140
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "point",
+     "No looking!",
+     "crown",
+     1
+    ]
+   ],
+   "x": [
+    [
+     "package",
+     0.68,
+     0.66,
+     220
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "z": 0.85,
+   "p": [
+    [
+     0.12,
+     "stand"
+    ],
+    [
+     0.26,
+     "stand"
+    ],
+    [
+     0.4,
+     "stand"
+    ],
+    [
+     0.74,
+     "stand"
+    ],
+    [
+     0.88,
+     "stand"
+    ]
+   ],
+   "x": [
+    [
+     "package",
+     0.57,
+     0.68,
+     200
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "Height of the wall",
+   "d": [
+    [
+     "Mon",
+     1
+    ],
+    [
+     "Tue",
+     3
+    ],
+    [
+     "Wed",
+     9
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "school",
+     "school",
+     0
+    ],
+    [
+     "bus",
+     "bus",
+     0
+    ],
+    [
+     "brick-wall",
+     "wall",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "jump",
+     "My ball!",
+     null,
+     2
+    ]
+   ],
+   "x": [
+    [
+     "brick-wall",
+     0.66,
+     0.62,
+     300
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.38,
+     "hold",
+     null,
+     null,
+     2
+    ]
+   ],
+   "x": [
+    [
+     "package-open",
+     0.55,
+     0.66,
+     260
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "cheer",
+     "HATS!",
+     "party-popper",
+     2
+    ]
+   ],
+   "x": [
+    [
+     "package-open",
+     0.6,
+     0.66,
+     260
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Sorry!|Wrong village.",
+   "hl": "sorry"
+  },
+  {
+   "k": "stick",
+   "z": 0.9,
+   "p": [
+    [
+     0.15,
+     "wave",
+     null,
+     "crown",
+     0
+    ],
+    [
+     0.32,
+     "cheer",
+     null,
+     "chef-hat",
+     1
+    ],
+    [
+     0.5,
+     "stand",
+     null,
+     "hat-glasses",
+     2
+    ],
+    [
+     0.68,
+     "wave",
+     null,
+     "hard-hat",
+     3
+    ],
+    [
+     0.86,
+     "cheer",
+     null,
+     "crown",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "think",
+     "Hmm."
+    ]
+   ],
+   "x": [
+    [
+     "shopping-bag",
+     0.62,
+     0.64,
+     240
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "village",
+   "pop"
+  ],
+  [
+   1,
+   "night",
+   "pop"
+  ],
+  [
+   2,
+   "makes",
+   "pop"
+  ],
+  [
+   4,
+   "build",
+   "tick"
+  ],
+  [
+   5,
+   "school",
+   "pop"
+  ],
+  [
+   7,
+   "opens",
+   "pop"
+  ],
+  [
+   8,
+   "hats",
+   "pop"
+  ],
+  [
+   10,
+   "wall",
+   "pop"
+  ],
+  [
+   11,
+   "else",
+   "pop"
+  ]
+ ]
+}

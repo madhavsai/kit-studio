@@ -1,0 +1,111 @@
+{
+ "css": [
+  "Orbitron:wght@800",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 1.02,
+ "gap": 0.4,
+ "tail": 2.4,
+ "target": 55,
+ "art": "Y2K year 2000 aesthetic, liquid chrome, acid green and silver, sparkles, early mobile phones with buttons, glossy 3D render, lens flare, no text, no letters, no watermark",
+ "look": {
+  "font": "Orbitron",
+  "w": 800,
+  "col": "#d8ff3a",
+  "out": "#0b1a24",
+  "size": 88,
+  "title": "WHEN PHONES HAD BUTTONS",
+  "ts": 104,
+  "trans": "flash",
+  "flash": "#d8ff3a",
+  "td": 0.25,
+  "cut": 1,
+  "fx": [
+   "scan"
+  ],
+  "words": [
+   [
+    2,
+    "snake",
+    "SNAKE",
+    "tr"
+   ],
+   [
+    4,
+    "battery",
+    "BATTERY: 6 DAYS",
+    "b"
+   ],
+   [
+    6,
+    "hello",
+    "44 33 555 555 666",
+    "b"
+   ],
+   [
+    11,
+    "click",
+    "CLICK.",
+    "c",
+    220
+   ]
+  ]
+ },
+ "lines": [
+  "Before the glass, there were buttons.",
+  "Real ones. You could type under the table, without looking.",
+  "There was one game. A line that ate dots. We called it Snake.",
+  "Nobody finished it. Somebody's cousin finished it.",
+  "The battery lasted for six days. You lost the charger, and it didn't matter.",
+  "A message had 160 letters. You learned to say I love you in eleven.",
+  "Hello was forty-four, thirty-three, five five five, five five five, six six six.",
+  "If you dropped it, it broke into three parts. Then you put it back together.",
+  "Your ringtone was your whole personality.",
+  "The camera took a picture of something. Possibly a dog.",
+  "And when you were angry, you could end a call properly.",
+  "Click."
+ ],
+ "pics": [
+  "a silver flip phone with big round buttons on a chrome background",
+  "close-up of glossy phone number keys with green light",
+  "an old small phone with a green screen and simple blocks",
+  "a chrome trophy with green sparkles",
+  "a chunky silver phone standing on a chrome cube, sparkles",
+  "a glossy chrome heart with acid green sparkles",
+  "glossy phone keypad floating in the air, chrome, green",
+  "a chunky phone in three pieces, back cover, battery and body floating in the air",
+  "a chrome musical note with green sparkles above a phone",
+  "a very blurry blocky picture of a dog on a small phone screen",
+  "a hand snapping a silver flip phone closed, motion",
+  "a closed silver flip phone on chrome, one bright sparkle"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "buttons",
+   "key"
+  ],
+  [
+   2,
+   "snake",
+   "coin"
+  ],
+  [
+   6,
+   "hello",
+   "key"
+  ],
+  [
+   7,
+   "broke",
+   "hit"
+  ],
+  [
+   11,
+   "click",
+   "snap"
+  ]
+ ]
+}

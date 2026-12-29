@@ -1,0 +1,139 @@
+{
+ "css": [
+  "Josefin Sans:wght@600",
+  "Inter:wght@500"
+ ],
+ "mood": "driving",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "black and white 1920s city symphony documentary photograph, Indian city, strong geometry, motion, high contrast, film grain, no text, no letters, no watermark",
+ "look": {
+  "font": "Josefin Sans",
+  "w": 600,
+  "col": "#fff",
+  "size": 70,
+  "sp": 8,
+  "title": "ONE DAY",
+  "ts": 150,
+  "trans": "flash",
+  "flash": "#000",
+  "td": 0.2,
+  "cut": 1,
+  "fx": [
+   "scratch",
+   "grain"
+  ],
+  "gr": 0.16,
+  "words": [
+   [
+    0,
+    "five",
+    "5:00",
+    "tl"
+   ],
+   [
+    4,
+    "nine",
+    "9:00",
+    "tl"
+   ],
+   [
+    7,
+    "one",
+    "13:00",
+    "tl"
+   ],
+   [
+    10,
+    "seven",
+    "19:00",
+    "tl"
+   ],
+   [
+    13,
+    "midnight",
+    "00:00",
+    "tl"
+   ]
+  ]
+ },
+ "lines": [
+  "Five. The first shutter goes up.",
+  "Milk. Newspapers. Steam.",
+  "A tap runs. A bell rings. A bus coughs, and starts.",
+  "The birds leave the wires, all together.",
+  "Nine. Everyone's walking the same way.",
+  "Doors. Stairs. Keys. Stamps.",
+  "Horns, for no reason.",
+  "One. The whole city eats.",
+  "A man sleeps in his rickshaw, with one foot out in the sun.",
+  "Children, let out of a gate, like water.",
+  "Seven. Everyone's walking the other way.",
+  "Lamps. Frying. A radio. Somebody laughs on a roof.",
+  "The last bus has one passenger, and all of its lights on.",
+  "Midnight. The shutter comes down.",
+  "Five hours, until it all begins again."
+ ],
+ "pics": [
+  "a shop shutter being pulled up in an empty street at dawn, black and white",
+  "bicycles with milk cans and newspapers on a misty street, black and white",
+  "an old bus with smoke in early light, black and white",
+  "hundreds of birds flying from electric wires over rooftops, black and white",
+  "a huge crowd walking in one direction on a bridge, from above, black and white",
+  "hands typing on old typewriters in long rows, black and white",
+  "a traffic jam of old cars and rickshaws from above, black and white",
+  "steaming pots and many hands with plates at a street food stall, black and white",
+  "a man asleep in a parked rickshaw, black and white",
+  "school children running out of a big gate, black and white",
+  "silhouettes of a crowd walking home at sunset on a bridge, black and white",
+  "night street with food stalls and lamps, smoke, black and white",
+  "one lit empty bus on a dark street, black and white",
+  "a shop shutter closing at night, one lamp, black and white",
+  "an empty wide city street at night with one dog, black and white"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "shutter",
+   "whoosh.short"
+  ],
+  [
+   2,
+   "bell",
+   "bell"
+  ],
+  [
+   3,
+   "birds",
+   "swell"
+  ],
+  [
+   4,
+   "nine",
+   "hit"
+  ],
+  [
+   6,
+   "horns",
+   "hit"
+  ],
+  [
+   7,
+   "one",
+   "hit"
+  ],
+  [
+   10,
+   "seven",
+   "hit"
+  ],
+  [
+   13,
+   "midnight",
+   "hit"
+  ]
+ ]
+}

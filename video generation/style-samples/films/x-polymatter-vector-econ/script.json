@@ -1,0 +1,279 @@
+{
+ "css": [
+  "Poppins:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Poppins",
+  "bg": "shapes",
+  "ga": 0.1,
+  "bgk": "#fdf3ee",
+  "ink": "#38304c",
+  "ac": [
+   "#f2857d",
+   "#6c8ef5",
+   "#f7c873",
+   "#7ccba2"
+  ],
+  "pan": "#fff",
+  "pshadow": "rgba(80,60,110,.18)",
+  "r": 30,
+  "on": "#fff",
+  "trans": "up",
+  "td": 0.6,
+  "lw": 9,
+  "land": "#e6dcea",
+  "coast": "#fdf3ee"
+ },
+ "lines": [
+  "Why's your phone charger made in one city, and not in the next one?",
+  "It isn't wages. The next city's cheaper.",
+  "It's this. Everyone who makes a part of it lives on the same street.",
+  "In Shenzhen, if a screw doesn't fit, a new one can be there by lunch.",
+  "Somewhere else, it's three weeks, and an email.",
+  "So the next factory comes here, because of the last one.",
+  "Economists call that a cluster. Films have one. So do diamonds, and cricket bats.",
+  "Nobody chose Surat. Somebody started, and then his cousin did.",
+  "That's why a government can't just build an empty park, and wait.",
+  "It has to copy the street. The supplier, the repair shop, the lunch place.",
+  "Some do it. It takes about twenty years.",
+  "You can move a machine in a week. You can't move a neighbourhood."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "plug",
+   "lab": "one city",
+   "x": [
+    [
+     "map-pin",
+     -430,
+     -40
+    ],
+    [
+     "map-pin-off",
+     430,
+     -40
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "wallet",
+    "next city",
+    "cheaper"
+   ],
+   "b": [
+    "wallet",
+    "this city",
+    "still wins"
+   ],
+   "lab": "<"
+  },
+  {
+   "k": "net",
+   "i": "plug",
+   "o": [
+    [
+     "cable",
+     "cable"
+    ],
+    [
+     "cpu",
+     "chip"
+    ],
+    [
+     "box",
+     "plastic"
+    ],
+    [
+     "package",
+     "box"
+    ],
+    [
+     "wrench",
+     "moulds"
+    ],
+    [
+     "truck",
+     "trucks"
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "c": [
+    112,
+    24,
+    40
+   ],
+   "p": [
+    [
+     114.06,
+     22.54,
+     "Shenzhen"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Days to get a new screw",
+   "d": [
+    [
+     "here",
+     1
+    ],
+    [
+     "elsewhere",
+     21
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "factory",
+     "a factory"
+    ],
+    [
+     "cog",
+     "suppliers"
+    ],
+    [
+     "users",
+     "skilled people"
+    ],
+    [
+     "factory",
+     "more factories"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "clapperboard",
+     "Hollywood: films"
+    ],
+    [
+     "gem",
+     "Surat: diamonds"
+    ],
+    [
+     "trees",
+     "Kashmir: willow bats"
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "c": [
+    74,
+    21,
+    40
+   ],
+   "p": [
+    [
+     72.8,
+     21.2,
+     "Surat",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "fence",
+   "lab": "Industrial Park (empty)"
+  },
+  {
+   "k": "stack",
+   "d": [
+    [
+     "lunch place",
+     "soup"
+    ],
+    [
+     "repair shop",
+     "wrench"
+    ],
+    [
+     "suppliers",
+     "cog"
+    ],
+    [
+     "factory",
+     "factory"
+    ]
+   ],
+   "up": 1
+  },
+  {
+   "k": "num",
+   "b": 20,
+   "lab": "years, about"
+  },
+  {
+   "k": "type",
+   "t": "You can't move a|neighbourhood",
+   "hl": "neighbourhood"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "phone",
+   "pop"
+  ],
+  [
+   1,
+   "next",
+   "hit"
+  ],
+  [
+   2,
+   "everyone",
+   "pop"
+  ],
+  [
+   4,
+   "else",
+   "tick"
+  ],
+  [
+   5,
+   "factory",
+   "pop"
+  ],
+  [
+   7,
+   "chose",
+   "swell"
+  ],
+  [
+   8,
+   "just",
+   "pop"
+  ],
+  [
+   10,
+   "takes",
+   "coin"
+  ],
+  [
+   11,
+   "machine",
+   "hit"
+  ]
+ ]
+}

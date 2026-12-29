@@ -1,0 +1,233 @@
+{
+ "css": [
+  "Audiowide"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Audiowide",
+  "w": 400,
+  "bg": "floor",
+  "bgc": [
+   "#1a0b2e",
+   "#05020c"
+  ],
+  "gl": "rgba(255,60,200,.25)",
+  "bgk": "#05020c",
+  "ink": "#fff",
+  "ac": [
+   "#ff3cc8",
+   "#2de2e6",
+   "#f9c80e",
+   "#9d4edd",
+   "#3cff8f"
+  ],
+  "sty": "glow",
+  "glow": 20,
+  "trans": "up",
+  "td": 0.6,
+  "pan": "rgba(255,60,200,.08)",
+  "ps": "#ff3cc8",
+  "r": 10,
+  "lw": 6,
+  "fin": [
+   "bloom"
+  ],
+  "side": "rgba(0,0,0,.6)",
+  "on": "#fff"
+ },
+ "lines": [
+  "I make videos alone, in a bedroom. Here's everything, from the floor up.",
+  "Layer one. A desk, and a door that shuts.",
+  "Layer two. A microphone. People forgive a bad picture. They don't forgive bad sound.",
+  "Layer three. A text file. Every video starts as words.",
+  "Layer four. Something that draws. For me, that's code.",
+  "Layer five. Something that cuts.",
+  "Look at what isn't here. No camera that costs more than a scooter.",
+  "I bought one, once. It's holding up a shelf.",
+  "Every layer rests on the one below it. If the words are weak, nothing on top can save them.",
+  "So when a video feels wrong, I go down, not up.",
+  "It's nearly always layer three.",
+  "Sometimes, it's layer one. The neighbours have a drum kit."
+ ],
+ "scenes": [
+  {
+   "k": "stack",
+   "up": 1,
+   "d": [
+    [
+     "me",
+     "user-round"
+    ],
+    [
+     "edit",
+     "scissors"
+    ],
+    [
+     "voice",
+     "mic"
+    ],
+    [
+     "pictures",
+     "image"
+    ],
+    [
+     "the desk",
+     "lamp-desk"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "door-closed",
+   "lab": "1: a door"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "image-off",
+    "bad picture",
+    "fine"
+   ],
+   "b": [
+    "volume-x",
+    "bad sound",
+    "gone"
+   ]
+  },
+  {
+   "k": "term",
+   "f": "ideas.txt",
+   "d": [
+    "> why is the sky dark at night?",
+    "> how do lifts know?",
+    "# too boring: my new chair"
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "code-xml",
+   "lab": "4: code"
+  },
+  {
+   "k": "icon",
+   "i": "scissors",
+   "lab": "5: a cutter"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "camera",
+     "a big camera",
+     0
+    ],
+    [
+     "lamp",
+     "six lights",
+     0
+    ],
+    [
+     "users",
+     "a team",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "camera-off",
+   "lab": "a shelf"
+  },
+  {
+   "k": "stack",
+   "d": [
+    [
+     "cut",
+     "scissors"
+    ],
+    [
+     "draw",
+     "pen-tool"
+    ],
+    [
+     "words",
+     "file-text"
+    ],
+    [
+     "sound",
+     "mic"
+    ],
+    [
+     "door",
+     "door-closed"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Go down,|not up",
+   "hl": "down"
+  },
+  {
+   "k": "num",
+   "b": 3,
+   "lab": "the words"
+  },
+  {
+   "k": "icon",
+   "i": "drum",
+   "lab": "help"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "videos",
+   "land.light"
+  ],
+  [
+   1,
+   "desk",
+   "pop"
+  ],
+  [
+   2,
+   "microphone",
+   "hit"
+  ],
+  [
+   4,
+   "four",
+   "pop"
+  ],
+  [
+   5,
+   "five",
+   "pop"
+  ],
+  [
+   7,
+   "once",
+   "pop"
+  ],
+  [
+   8,
+   "layer",
+   "land.light"
+  ],
+  [
+   10,
+   "always",
+   "coin"
+  ],
+  [
+   11,
+   "layer",
+   "pop"
+  ]
+ ]
+}

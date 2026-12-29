@@ -1,41 +1,353 @@
 {
  "css": [
-  "Barlow:wght@600;700"
+  "Roboto Flex:wght@700"
  ],
  "mood": "focus",
- "speed": 0.96,
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Roboto Flex",
+  "bg": "spot",
+  "bgc": [
+   "#3a3a3a",
+   "#1e1e1e"
+  ],
+  "bgk": "#1e1e1e",
+  "ink": "#f3f1ea",
+  "ac": [
+   "#fbec65",
+   "#c77b4e",
+   "#58c08a",
+   "#bebfba"
+  ],
+  "pan": "rgba(255,255,255,.08)",
+  "r": 8,
+  "trans": "zoom",
+  "td": 0.7,
+  "cam": 2.4,
+  "lw": 7,
+  "tag": "rgba(20,20,20,.88)",
+  "tagc": "#fbec65",
+  "on": "#1e1e1e",
+  "side": "rgba(0,0,0,.45)"
+ },
  "lines": [
-  "Your photos live in here, and nothing inside moves.",
-  "Go closer. The chip is a tower of tiny cells, layer on layer.",
-  "Each cell is a trap for electrons. Fill it, and it reads as zero. Leave it empty, and it reads as one.",
-  "No wire touches the trap, so the electrons stay, even with the power off.",
-  "Billions of traps, full or empty. That is your holiday."
+  "Your photos live in here. And nothing inside ever moves.",
+  "Let's take the lid off. It's not one floor. It's a tower.",
+  "More than a hundred floors. All of it's thinner than your fingernail.",
+  "On every floor, there are rooms. Billions of them. Each one's a tiny trap.",
+  "To write, we push electrons through a wall that they can't get through.",
+  "They do get through. It's quantum physics. It's also Tuesday, for your phone.",
+  "Then we stop pushing, and they're stuck. For years. Even with the battery out.",
+  "We count roughly how many are in there. Eight different amounts, so three bits a room.",
+  "One photo needs about ten million rooms. You took nine of the same sandwich.",
+  "Every write wears the wall out, a little. So the chip keeps moving house, to be fair.",
+  "Delete eight sandwiches. You've just emptied eighty million rooms."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "lab": "the memory chip",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "iso",
+   "size": 150,
+   "b": [
+    [
+     -1,
+     -1,
+     0.0,
+     2,
+     2,
+     0.12,
+     0
+    ],
+    [
+     -1,
+     -1,
+     0.17,
+     2,
+     2,
+     0.12,
+     1
+    ],
+    [
+     -1,
+     -1,
+     0.34,
+     2,
+     2,
+     0.12,
+     2
+    ],
+    [
+     -1,
+     -1,
+     0.51,
+     2,
+     2,
+     0.12,
+     3
+    ],
+    [
+     -1,
+     -1,
+     0.68,
+     2,
+     2,
+     0.12,
+     0
+    ],
+    [
+     -1,
+     -1,
+     0.8500000000000001,
+     2,
+     2,
+     0.12,
+     1
+    ],
+    [
+     -1,
+     -1,
+     1.02,
+     2,
+     2,
+     0.12,
+     2
+    ],
+    [
+     -1,
+     -1,
+     1.1900000000000002,
+     2,
+     2,
+     0.12,
+     3
+    ],
+    [
+     -1,
+     -1,
+     1.36,
+     2,
+     2,
+     0.12,
+     0
+    ],
+    [
+     -1,
+     -1,
+     1.53,
+     2,
+     2,
+     0.12,
+     1
+    ],
+    [
+     -1,
+     -1,
+     1.7000000000000002,
+     2,
+     2,
+     0.12,
+     2
+    ],
+    [
+     -1,
+     -1,
+     1.87,
+     2,
+     2,
+     0.12,
+     3
+    ],
+    [
+     -1,
+     -1,
+     2.04,
+     2,
+     2,
+     0.12,
+     0
+    ],
+    [
+     -1,
+     -1,
+     2.21,
+     2,
+     2,
+     0.12,
+     1
+    ],
+    [
+     -1,
+     -1,
+     2.3800000000000003,
+     2,
+     2,
+     0.12,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "lab": "one room",
+   "p": 3
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "zap",
+     "a hard push"
+    ],
+    [
+     "brick-wall",
+     "the wall"
+    ],
+    [
+     "package",
+     "trapped"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "They do|get through",
+   "hl": "do"
+  },
+  {
+   "k": "icon",
+   "i": "battery",
+   "lab": "still there"
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "000",
+     1
+    ],
+    [
+     "001",
+     2
+    ],
+    [
+     "010",
+     3
+    ],
+    [
+     "011",
+     4
+    ],
+    [
+     "100",
+     5
+    ],
+    [
+     "101",
+     6
+    ],
+    [
+     "110",
+     7
+    ],
+    [
+     "111",
+     8
+    ]
+   ],
+   "v": "h",
+   "nonum": 1,
+   "h": "how full is the room?"
+  },
+  {
+   "k": "crowd",
+   "i": "sandwich",
+   "n": 9,
+   "m": 1,
+   "c": 9,
+   "lab": "1 is good"
+  },
+  {
+   "k": "line",
+   "d": [
+    100,
+    99,
+    97,
+    94,
+    89,
+    80,
+    66
+   ],
+   "h": "how good the wall is",
+   "nonum": 1,
+   "x": [
+    "new",
+    "thousands of writes"
+   ]
+  },
+  {
+   "k": "num",
+   "b": 80,
+   "suf": " million",
+   "lab": "rooms, free"
+  }
  ],
  "fx": [
   [
+   0,
+   "photos",
+   "swell"
+  ],
+  [
    1,
-   "closer",
-   "whoosh.long"
+   "floor",
+   "swell"
   ],
   [
    2,
-   "fill",
-   "pop"
-  ],
-  [
-   2,
-   "empty",
-   "pop"
-  ],
-  [
-   3,
-   "off",
-   "drop"
+   "than",
+   "land.light"
   ],
   [
    4,
-   "holiday",
-   "title"
+   "push",
+   "pop"
+  ],
+  [
+   5,
+   "through",
+   "hit"
+  ],
+  [
+   7,
+   "roughly",
+   "tick"
+  ],
+  [
+   8,
+   "needs",
+   "tick"
+  ],
+  [
+   10,
+   "eight",
+   "coin"
   ]
- ]
+ ],
+ "pics": [
+  "extreme close-up 3D render of a black memory chip lifted above a green circuit board, copper traces",
+  "cutaway 3D render of a memory chip showing many thin stacked silicon layers with gold wires",
+  "3D render cutaway of a grid of tiny glowing vertical cylinders passing through thin horizontal layers, copper and yellow"
+ ],
+ "art": "photorealistic 3D technical render, macro, studio light, dark grey background, copper and silicon, no text, no letters, no watermark"
 }

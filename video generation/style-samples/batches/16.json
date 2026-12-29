@@ -1,0 +1,5297 @@
+{
+ "r-landing-replay": {
+  "css": [
+   "Kode Mono:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Kode Mono",
+   "bg": [
+    "grad",
+    "floor"
+   ],
+   "bgc": [
+    "#101a2c",
+    "#24344f"
+   ],
+   "bgk": "#101a2c",
+   "gl": "rgba(160,200,255,.16)",
+   "ink": "#e6f0ff",
+   "ac": [
+    "#ffcf3f",
+    "#5ec8ff",
+    "#ff6a5e"
+   ],
+   "pan": "rgba(255,255,255,.08)",
+   "ps": "#5ec8ff",
+   "r": 4,
+   "trans": "cut",
+   "td": 0.3,
+   "lw": 5,
+   "dash": [
+    8,
+    14
+   ],
+   "dr": [
+    "hud",
+    "bar"
+   ],
+   "hud": "REPLAY 0.25x",
+   "on": "#101a2c",
+   "wall": "#8fa8cc"
+  },
+  "lines": [
+   "Replay one. A paper plane, thrown by a nine-year-old, in a school corridor.",
+   "Speed at launch, four metres a second. That's a gentle throw.",
+   "Second one. It climbs. Too much. The nose is up.",
+   "When the nose goes up, it slows down. When it slows down, the air lets go.",
+   "Here. It stops flying, for half a second, and it's only paper.",
+   "The nose drops. That's what saves it.",
+   "It picks up speed, and flies again. Then the same thing happens.",
+   "Each time, it loses a little height. Distance, eleven metres.",
+   "Replay two. The same plane. But she's put a paper clip on its nose.",
+   "No climb. No stall. Look at that line.",
+   "Twenty-three metres. Into the head teacher.",
+   "End of the replay. The plane was fine."
+  ],
+  "scenes": [
+   {
+    "k": "tac",
+    "u": [
+     [
+      1,
+      0.1,
+      0.6,
+      0.88,
+      0.72,
+      "",
+      "send-horizontal"
+     ]
+    ],
+    "l": [],
+    "a": [
+     [
+      0.1,
+      0.6,
+      0.88,
+      0.72,
+      -0.22,
+      0
+     ]
+    ],
+    "t": [
+     [
+      0.12,
+      0.52,
+      "throw"
+     ],
+     [
+      0.86,
+      0.82,
+      "wall"
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "b": 4,
+    "suf": " m/s",
+    "lab": "at launch (our example)"
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.12,
+       0.7
+      ],
+      [
+       0.3,
+       0.5
+      ],
+      [
+       0.42,
+       0.34
+      ],
+      [
+       0.5,
+       0.28
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.5,
+      0.28,
+      0.62,
+      0.2,
+      0,
+      2
+     ]
+    ],
+    "t": [
+     [
+      0.66,
+      0.18,
+      "nose too high"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "h": "Speed (m/s)",
+    "d": [
+     4,
+     3.7,
+     3.1,
+     2.3,
+     1.6
+    ],
+    "dec": 1,
+    "m": [
+     [
+      4,
+      "stall"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "0.5 s",
+    "hl": "0.5"
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.3,
+       0.5
+      ],
+      [
+       0.42,
+       0.34
+      ],
+      [
+       0.5,
+       0.28
+      ],
+      [
+       0.58,
+       0.34
+      ],
+      [
+       0.64,
+       0.5
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.64,
+      0.5,
+      0.7,
+      0.66,
+      0,
+      0
+     ]
+    ],
+    "t": [
+     [
+      0.5,
+      0.2,
+      "stall"
+     ],
+     [
+      0.8,
+      0.6,
+      "flying again"
+     ]
+    ]
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.08,
+       0.45
+      ],
+      [
+       0.09333333333333334,
+       0.41255728802737635
+      ],
+      [
+       0.10666666666666667,
+       0.38220235466958075
+      ],
+      [
+       0.12000000000000001,
+       0.36479096584094844
+      ],
+      [
+       0.13333333333333333,
+       0.3639290131135257
+      ],
+      [
+       0.14666666666666667,
+       0.3803457300017793
+      ],
+      [
+       0.16000000000000003,
+       0.4117669350475918
+      ],
+      [
+       0.17333333333333334,
+       0.4533103348611563
+      ],
+      [
+       0.18666666666666668,
+       0.49833417470540464
+      ],
+      [
+       0.2,
+       0.5395917223807765
+      ],
+      [
+       0.21333333333333332,
+       0.5704909105746921
+      ],
+      [
+       0.22666666666666668,
+       0.5862401839728912
+      ],
+      [
+       0.24000000000000005,
+       0.5846813775592609
+      ],
+      [
+       0.25333333333333335,
+       0.566664853432899
+      ],
+      [
+       0.26666666666666666,
+       0.5359016890658121
+      ],
+      [
+       0.28,
+       0.498318609951565
+      ],
+      [
+       0.29333333333333333,
+       0.4610277936190336
+      ],
+      [
+       0.3066666666666667,
+       0.4310906158609613
+      ],
+      [
+       0.32,
+       0.4142902274279583
+      ],
+      [
+       0.33333333333333337,
+       0.4141263145083635
+      ],
+      [
+       0.3466666666666667,
+       0.4312067758578387
+      ],
+      [
+       0.36000000000000004,
+       0.4631420565492931
+      ],
+      [
+       0.37333333333333335,
+       0.504960505474675
+      ],
+      [
+       0.3866666666666667,
+       0.5499725582773681
+      ],
+      [
+       0.4000000000000001,
+       0.5909335316063561
+      ],
+      [
+       0.41333333333333333,
+       0.6213029093305004
+      ],
+      [
+       0.4266666666666667,
+       0.6363812289142632
+      ],
+      [
+       0.44000000000000006,
+       0.6341269519555602
+      ],
+      [
+       0.45333333333333337,
+       0.6155113287175968
+      ],
+      [
+       0.46666666666666673,
+       0.5843495733496742
+      ],
+      [
+       0.48000000000000004,
+       0.5466376952778864
+      ],
+      [
+       0.49333333333333335,
+       0.5095102601388821
+      ],
+      [
+       0.5066666666666667,
+       0.48000024446008
+      ],
+      [
+       0.52,
+       0.4638165487741548
+      ],
+      [
+       0.5333333333333333,
+       0.4643516644291448
+      ],
+      [
+       0.5466666666666666,
+       0.4820919835523732
+      ],
+      [
+       0.56,
+       0.5145332533400298
+      ],
+      [
+       0.5733333333333334,
+       0.5566158705869797
+      ],
+      [
+       0.5866666666666667,
+       0.6016043526390799
+      ],
+      [
+       0.6,
+       0.6422581132631374
+      ],
+      [
+       0.6133333333333333,
+       0.6720900366914838
+      ],
+      [
+       0.6266666666666667,
+       0.6864940818333441
+      ],
+      [
+       0.64,
+       0.6835459140991664
+      ],
+      [
+       0.6533333333333333,
+       0.6643373973173641
+      ],
+      [
+       0.6666666666666666,
+       0.632786803649592
+      ],
+      [
+       0.6799999999999999,
+       0.5949577312193188
+      ],
+      [
+       0.6933333333333334,
+       0.5580051166349639
+      ],
+      [
+       0.7066666666666667,
+       0.5289315487446263
+      ],
+      [
+       0.7200000000000001,
+       0.513370063801393
+      ],
+      [
+       0.7333333333333334,
+       0.5146049991633097
+      ],
+      [
+       0.7466666666666666,
+       0.5330011028130611
+      ],
+      [
+       0.76,
+       0.5659401320905825
+      ],
+      [
+       0.7733333333333333,
+       0.6082759621812722
+      ],
+      [
+       0.7866666666666667,
+       0.6532290964378349
+      ],
+      [
+       0.8,
+       0.6935650928558135
+      ],
+      [
+       0.8133333333333332,
+       0.7228520701153014
+      ],
+      [
+       0.8266666666666667,
+       0.7365787108235406
+      ],
+      [
+       0.84,
+       0.7329384282653051
+      ],
+      [
+       0.8533333333333334,
+       0.713143391134577
+      ],
+      [
+       0.8666666666666667,
+       0.6812138218031192
+      ],
+      [
+       0.88,
+       0.6432791927474525
+      ]
+     ]
+    ],
+    "a": [],
+    "t": [
+     [
+      0.5,
+      0.86,
+      "up, stall, dive, repeat"
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "b": 11,
+    "suf": " m"
+   },
+   {
+    "k": "icon",
+    "i": "paperclip",
+    "lab": "one change"
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.08,
+       0.5
+      ],
+      [
+       0.9,
+       0.62
+      ]
+     ]
+    ],
+    "a": [],
+    "t": [
+     [
+      0.5,
+      0.46,
+      "a straight glide"
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Distance",
+    "d": [
+     [
+      "no clip",
+      11
+     ],
+     [
+      "clip",
+      23
+     ]
+    ],
+    "suf": " m",
+    "hl": 1
+   },
+   {
+    "k": "icon",
+    "i": "paperclip",
+    "lab": "evidence"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "paper",
+    "whoosh.short"
+   ],
+   [
+    1,
+    "launch",
+    "coin"
+   ],
+   [
+    2,
+    "climbs",
+    "whoosh.short"
+   ],
+   [
+    4,
+    "stops",
+    "hit"
+   ],
+   [
+    5,
+    "drops",
+    "whoosh.short"
+   ],
+   [
+    7,
+    "time",
+    "coin"
+   ],
+   [
+    8,
+    "same",
+    "pop"
+   ],
+   [
+    10,
+    "into",
+    "tick"
+   ],
+   [
+    11,
+    "plane",
+    "pop"
+   ]
+  ]
+ },
+ "r-bar-race": {
+  "css": [
+   "Alumni Sans:wght@800"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Alumni Sans",
+   "w": 800,
+   "up": 1,
+   "bgk": "#0e0f1a",
+   "ink": "#fff",
+   "ac": [
+    "#ff5d73",
+    "#29d3c2",
+    "#ffc83d",
+    "#8a7dff",
+    "#59b8ff"
+   ],
+   "ghost": "rgba(255,255,255,.12)",
+   "dim": "rgba(255,255,255,.2)",
+   "trans": "push",
+   "td": 0.4,
+   "lw": 8,
+   "br": 10,
+   "pan": "rgba(255,255,255,.1)"
+  },
+  "lines": [
+   "Five pets. One flat. Who's really in charge? The numbers are made up. The feelings aren't.",
+   "In year one, the dog wins. Everybody loves the dog.",
+   "In year four, the parrot learns to say, dinner.",
+   "Now it's getting food whenever it likes. It's up to second.",
+   "In year seven, the cat finds the warm laptop.",
+   "She doesn't do anything. She just sits there. It's unbeatable.",
+   "The fish has a quiet decade.",
+   "Year twenty. The dog's gone. We don't talk about that part.",
+   "And then there's the tortoise.",
+   "It's outlived everyone. It's owned the flat since year forty.",
+   "It didn't win anything. It just didn't stop."
+  ],
+  "scenes": [
+   {
+    "k": "crowd",
+    "i": "paw-print",
+    "n": 5,
+    "m": 5,
+    "c": 5,
+    "lab": "five pets"
+   },
+   {
+    "k": "race",
+    "yrs": [
+     1,
+     3
+    ],
+    "suf": " pts",
+    "d": [
+     [
+      "dog",
+      40,
+      62,
+      70
+     ],
+     [
+      "cat",
+      10,
+      18,
+      30
+     ],
+     [
+      "fish",
+      12,
+      13,
+      14
+     ],
+     [
+      "parrot",
+      5,
+      14,
+      28
+     ],
+     [
+      "tortoise",
+      3,
+      5,
+      8
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "bird",
+    "lab": "“Dinner!”"
+   },
+   {
+    "k": "race",
+    "yrs": [
+     4,
+     6
+    ],
+    "suf": " pts",
+    "d": [
+     [
+      "dog",
+      74,
+      76,
+      78
+     ],
+     [
+      "cat",
+      40,
+      52,
+      66
+     ],
+     [
+      "fish",
+      14,
+      15,
+      15
+     ],
+     [
+      "parrot",
+      45,
+      72,
+      88
+     ],
+     [
+      "tortoise",
+      9,
+      12,
+      15
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "cat",
+    "lab": "7:00 to 19:00"
+   },
+   {
+    "k": "race",
+    "yrs": [
+     7,
+     9
+    ],
+    "suf": " pts",
+    "d": [
+     [
+      "dog",
+      80,
+      82,
+      83
+     ],
+     [
+      "cat",
+      84,
+      120,
+      170
+     ],
+     [
+      "fish",
+      15,
+      16,
+      16
+     ],
+     [
+      "parrot",
+      96,
+      104,
+      110
+     ],
+     [
+      "tortoise",
+      18,
+      22,
+      26
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "h": "The fish",
+    "d": [
+     12,
+     13,
+     14,
+     15,
+     15,
+     16,
+     16
+    ],
+    "max": 60,
+    "nonum": 1
+   },
+   {
+    "k": "type",
+    "t": "good dog",
+    "hl": "good"
+   },
+   {
+    "k": "icon",
+    "i": "turtle",
+    "lab": "year 30"
+   },
+   {
+    "k": "race",
+    "yrs": [
+     20,
+     50
+    ],
+    "suf": " pts",
+    "d": [
+     [
+      "cat",
+      190,
+      60,
+      0
+     ],
+     [
+      "fish",
+      16,
+      0,
+      0
+     ],
+     [
+      "parrot",
+      120,
+      140,
+      70
+     ],
+     [
+      "tortoise",
+      60,
+      150,
+      260
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Didn't|stop",
+    "hl": "stop"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "pets",
+    "tick"
+   ],
+   [
+    1,
+    "wins",
+    "riser"
+   ],
+   [
+    2,
+    "four",
+    "pop"
+   ],
+   [
+    4,
+    "seven",
+    "pop"
+   ],
+   [
+    5,
+    "just",
+    "riser"
+   ],
+   [
+    7,
+    "twenty",
+    "hit"
+   ],
+   [
+    8,
+    "tortoise",
+    "pop"
+   ],
+   [
+    10,
+    "just",
+    "hit"
+   ]
+  ]
+ },
+ "r-data-3d": {
+  "css": [
+   "Wix Madefor Display:wght@800"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Wix Madefor Display",
+   "w": 800,
+   "bg": "floor",
+   "bgc": [
+    "#3a2a6b",
+    "#0d0822"
+   ],
+   "gl": "rgba(255,255,255,.1)",
+   "bgk": "#0d0822",
+   "ink": "#fff",
+   "ac": [
+    "#ffb84d",
+    "#c17bff",
+    "#4de0c8",
+    "#ff6f91"
+   ],
+   "d3": 1,
+   "tl": 1.3,
+   "cam": 1.8,
+   "trans": "zoom",
+   "td": 0.6,
+   "lw": 7,
+   "isoS": "rgba(0,0,0,.2)",
+   "pan": "rgba(255,255,255,.1)",
+   "r": 14
+  },
+  "lines": [
+   "One day's twenty-four blocks. Let's stack yours.",
+   "Sleep takes seven. That's a third, nearly gone.",
+   "Work, nine. The road, two.",
+   "Eating and washing and finding socks. Two and a half.",
+   "That leaves three and a half.",
+   "Now look at where they go.",
+   "The phone takes two point four. Not all at once. In crumbs.",
+   "Which leaves one block. About this big.",
+   "One hour a day's three hundred and sixty-five in a year.",
+   "Put them all together, and that's nine full weeks of work.",
+   "You don't need to find more time. You need to see the block."
+  ],
+  "scenes": [
+   {
+    "k": "iso",
+    "size": 70,
+    "b": [
+     [
+      -3,
+      -2,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      0
+     ],
+     [
+      -3,
+      -1,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      1
+     ],
+     [
+      -3,
+      0,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      2
+     ],
+     [
+      -3,
+      1,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      3
+     ],
+     [
+      -2,
+      -2,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      1
+     ],
+     [
+      -2,
+      -1,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      2
+     ],
+     [
+      -2,
+      0,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      3
+     ],
+     [
+      -2,
+      1,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      0
+     ],
+     [
+      -1,
+      -2,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      2
+     ],
+     [
+      -1,
+      -1,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      3
+     ],
+     [
+      -1,
+      0,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      0
+     ],
+     [
+      -1,
+      1,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      1
+     ],
+     [
+      0,
+      -2,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      3
+     ],
+     [
+      0,
+      -1,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      1
+     ],
+     [
+      0,
+      1,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      2
+     ],
+     [
+      1,
+      -2,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      0
+     ],
+     [
+      1,
+      -1,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      1
+     ],
+     [
+      1,
+      0,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      2
+     ],
+     [
+      1,
+      1,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      3
+     ],
+     [
+      2,
+      -2,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      1
+     ],
+     [
+      2,
+      -1,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      2
+     ],
+     [
+      2,
+      0,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      3
+     ],
+     [
+      2,
+      1,
+      0,
+      0.9,
+      0.9,
+      0.5,
+      0
+     ]
+    ],
+    "lab": "24 hours"
+   },
+   {
+    "k": "bars",
+    "h": "Hours (an example day)",
+    "d": [
+     [
+      "sleep",
+      7
+     ],
+     [
+      "left",
+      17
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "d": [
+     [
+      "sleep",
+      7
+     ],
+     [
+      "work",
+      9
+     ],
+     [
+      "road",
+      2
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "d": [
+     [
+      "sleep",
+      7
+     ],
+     [
+      "work",
+      9
+     ],
+     [
+      "road",
+      2
+     ],
+     [
+      "socks etc.",
+      2.5
+     ]
+    ],
+    "dec": 1
+   },
+   {
+    "k": "num",
+    "b": 3.5,
+    "dec": 1,
+    "lab": "blocks that are yours"
+   },
+   {
+    "k": "iso",
+    "size": 120,
+    "b": [
+     [
+      -2,
+      -0.6,
+      0,
+      1.2,
+      1.2,
+      1.1,
+      0
+     ],
+     [
+      -0.4,
+      -0.6,
+      0,
+      1.2,
+      1.2,
+      2.4,
+      3
+     ],
+     [
+      1.2,
+      -0.6,
+      0,
+      1.2,
+      1.2,
+      0.4,
+      2
+     ]
+    ],
+    "i": [
+     [
+      "smartphone",
+      0.2,
+      0,
+      3.1,
+      130
+     ]
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "smartphone",
+    "n": 72,
+    "m": 72,
+    "c": 18,
+    "lab": "two minutes at a time"
+   },
+   {
+    "k": "iso",
+    "size": 150,
+    "b": [
+     [
+      -0.5,
+      -0.5,
+      0,
+      1,
+      1,
+      1,
+      2
+     ]
+    ],
+    "lab": "one hour"
+   },
+   {
+    "k": "num",
+    "b": 365,
+    "lab": "hours"
+   },
+   {
+    "k": "iso",
+    "size": 74,
+    "b": [
+     [
+      -1.5,
+      -1.5,
+      0,
+      0.95,
+      0.95,
+      0.9,
+      0
+     ],
+     [
+      -1.5,
+      -0.5,
+      0,
+      0.95,
+      0.95,
+      0.9,
+      0
+     ],
+     [
+      -1.5,
+      0.5,
+      0,
+      0.95,
+      0.95,
+      0.9,
+      0
+     ],
+     [
+      -0.5,
+      -1.5,
+      0,
+      0.95,
+      0.95,
+      0.9,
+      1
+     ],
+     [
+      -0.5,
+      -0.5,
+      0,
+      0.95,
+      0.95,
+      0.9,
+      1
+     ],
+     [
+      -0.5,
+      0.5,
+      0,
+      0.95,
+      0.95,
+      0.9,
+      1
+     ],
+     [
+      0.5,
+      -1.5,
+      0,
+      0.95,
+      0.95,
+      0.9,
+      2
+     ],
+     [
+      0.5,
+      -0.5,
+      0,
+      0.95,
+      0.95,
+      0.9,
+      2
+     ],
+     [
+      0.5,
+      0.5,
+      0,
+      0.95,
+      0.95,
+      0.9,
+      2
+     ],
+     [
+      -1.5,
+      -1.5,
+      1,
+      0.95,
+      0.95,
+      0.9,
+      2
+     ],
+     [
+      -1.5,
+      -0.5,
+      1,
+      0.95,
+      0.95,
+      0.9,
+      2
+     ],
+     [
+      -0.5,
+      -1.5,
+      1,
+      0.95,
+      0.95,
+      0.9,
+      2
+     ],
+     [
+      -0.5,
+      -0.5,
+      1,
+      0.95,
+      0.95,
+      0.9,
+      2
+     ]
+    ],
+    "lab": "nine weeks"
+   },
+   {
+    "k": "type",
+    "t": "See|the block",
+    "hl": "block"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "stack",
+    "land.light"
+   ],
+   [
+    1,
+    "takes",
+    "tick"
+   ],
+   [
+    2,
+    "nine",
+    "tick"
+   ],
+   [
+    4,
+    "leaves",
+    "coin"
+   ],
+   [
+    5,
+    "where",
+    "land.light"
+   ],
+   [
+    7,
+    "leaves",
+    "land.light"
+   ],
+   [
+    8,
+    "three",
+    "coin"
+   ],
+   [
+    10,
+    "find",
+    "hit"
+   ]
+  ]
+ },
+ "r-kinetic-black": {
+  "css": [
+   "Boldonse"
+  ],
+  "mood": "driving",
+  "speed": 0.96,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Boldonse",
+   "w": 400,
+   "bgk": "#000000",
+   "ink": "#ffffff",
+   "ac": [
+    "#ff3b1f"
+   ],
+   "trans": "cut",
+   "hit": 1,
+   "lw": 14,
+   "lead": 1.5,
+   "in": "slam"
+  },
+  "lines": [
+   "Say no.",
+   "Not maybe.",
+   "Not, let me check, and I'll come back to you.",
+   "You won't come back. You both know.",
+   "A slow no takes two weeks, and it ruins both of them.",
+   "A fast no takes four seconds.",
+   "Try it. No. Thank you for asking me.",
+   "Don't say sorry nine times.",
+   "Don't invent a cousin.",
+   "If you give a reason, they'll try to fix the reason.",
+   "A clean no is a kind of present. Now they can ask somebody else.",
+   "And one day, your yes will mean something."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "Say|no",
+    "hl": "no"
+   },
+   {
+    "k": "type",
+    "t": "Not|maybe",
+    "hl": "maybe"
+   },
+   {
+    "k": "type",
+    "t": "Not “let|me check”",
+    "hl": "check"
+   },
+   {
+    "k": "type",
+    "t": "You won't",
+    "hl": "won't"
+   },
+   {
+    "k": "type",
+    "t": "Two|weeks",
+    "hl": "two"
+   },
+   {
+    "k": "type",
+    "t": "4|seconds",
+    "hl": "4"
+   },
+   {
+    "k": "type",
+    "t": "No.|Thank you.",
+    "hl": "no"
+   },
+   {
+    "k": "type",
+    "t": "sorry sorry|sorry sorry|sorry",
+    "hl": ""
+   },
+   {
+    "k": "type",
+    "t": "No fake|cousin",
+    "hl": "cousin"
+   },
+   {
+    "k": "type",
+    "t": "Reasons|get fixed",
+    "hl": "fixed"
+   },
+   {
+    "k": "type",
+    "t": "It's a|present",
+    "hl": "present"
+   },
+   {
+    "k": "type",
+    "t": "Yes",
+    "hl": "yes"
+   }
+  ],
+  "fx": [
+   [
+    1,
+    "maybe",
+    "hit"
+   ],
+   [
+    2,
+    "come",
+    "hit"
+   ],
+   [
+    4,
+    "takes",
+    "hit"
+   ],
+   [
+    5,
+    "takes",
+    "hit"
+   ],
+   [
+    7,
+    "nine",
+    "hit"
+   ],
+   [
+    8,
+    "cousin",
+    "hit"
+   ],
+   [
+    10,
+    "kind",
+    "hit"
+   ],
+   [
+    11,
+    "will",
+    "hit"
+   ]
+  ]
+ },
+ "r-line-graph": {
+  "css": [
+   "Familjen Grotesk:wght@700"
+  ],
+  "mood": "warm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Familjen Grotesk",
+   "bgk": "#0a2a2b",
+   "ink": "#f1f7ee",
+   "ac": [
+    "#ffb703",
+    "#8ecae6",
+    "#ff7f6a"
+   ],
+   "dim": "rgba(241,247,238,.16)",
+   "pbg": "#0a2a2b",
+   "area": 1,
+   "trans": "fade",
+   "td": 0.5,
+   "lw": 9,
+   "pan": "rgba(255,255,255,.09)",
+   "r": 16
+  },
+  "lines": [
+   "This is how brave I felt, from the day I was born.",
+   "At four, I jumped off the shed. That's the top of the graph.",
+   "At five, I found out about hospitals.",
+   "School. It goes down slowly. Nobody notices.",
+   "At thirteen, somebody laughed when I sang. One person. Once.",
+   "It stays there for eleven years. Look how flat that is.",
+   "At twenty-four, I got lost in a city where I couldn't read the signs.",
+   "I had to ask. I had to point, and act out the word chicken.",
+   "Everybody laughed. And I was still alive.",
+   "I sing in the kitchen now. Badly.",
+   "I'm not going back on the shed. But the line's going the right way."
+  ],
+  "scenes": [
+   {
+    "k": "line",
+    "d": [
+     2,
+     4,
+     7
+    ],
+    "x": [
+     "0",
+     "2",
+     "4"
+    ],
+    "max": 10,
+    "min": 0,
+    "nonum": 1
+   },
+   {
+    "k": "line",
+    "d": [
+     2,
+     4,
+     7,
+     9.4
+    ],
+    "x": [
+     "0",
+     "1",
+     "2",
+     "4"
+    ],
+    "max": 10,
+    "min": 0,
+    "dec": 1,
+    "m": [
+     [
+      3,
+      "the shed"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "d": [
+     9.4,
+     9,
+     4
+    ],
+    "x": [
+     "4",
+     "",
+     "5"
+    ],
+    "max": 10,
+    "min": 0,
+    "dec": 1,
+    "m": [
+     [
+      2,
+      "plaster"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "d": [
+     4,
+     3.6,
+     3,
+     2.6,
+     2.2
+    ],
+    "x": [
+     "6",
+     "9",
+     "12"
+    ],
+    "max": 10,
+    "min": 0,
+    "dec": 1
+   },
+   {
+    "k": "line",
+    "d": [
+     2.6,
+     2.2,
+     0.6,
+     0.5
+    ],
+    "x": [
+     "12",
+     "13",
+     "14"
+    ],
+    "max": 10,
+    "min": 0,
+    "dec": 1,
+    "m": [
+     [
+      2,
+      "ha"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "d": [
+     0.6,
+     0.6,
+     0.6,
+     0.6,
+     0.6,
+     0.6,
+     0.6,
+     0.6
+    ],
+    "x": [
+     "13",
+     "18",
+     "24"
+    ],
+    "max": 10,
+    "min": 0,
+    "dec": 1
+   },
+   {
+    "k": "icon",
+    "i": "signpost-big",
+    "lab": "24"
+   },
+   {
+    "k": "icon",
+    "i": "drumstick",
+    "lab": "this, please"
+   },
+   {
+    "k": "line",
+    "d": [
+     0.6,
+     0.7,
+     3,
+     5.4
+    ],
+    "x": [
+     "24",
+     "",
+     "24 and a day"
+    ],
+    "max": 10,
+    "min": 0,
+    "dec": 1,
+    "m": [
+     [
+      3,
+      "chicken"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "d": [
+     5.4,
+     5.8,
+     6.1,
+     6.6,
+     6.9
+    ],
+    "x": [
+     "25",
+     "30",
+     "36"
+    ],
+    "max": 10,
+    "min": 0,
+    "dec": 1
+   },
+   {
+    "k": "type",
+    "t": "Up, a bit",
+    "hl": "up"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "brave",
+    "riser"
+   ],
+   [
+    1,
+    "jumped",
+    "riser"
+   ],
+   [
+    2,
+    "found",
+    "riser"
+   ],
+   [
+    4,
+    "somebody",
+    "riser"
+   ],
+   [
+    5,
+    "there",
+    "riser"
+   ],
+   [
+    7,
+    "word",
+    "pop"
+   ],
+   [
+    8,
+    "laughed",
+    "riser"
+   ],
+   [
+    10,
+    "back",
+    "hit"
+   ]
+  ]
+ },
+ "r-map-route": {
+  "css": [
+   "Atkinson Hyperlegible:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Atkinson Hyperlegible",
+   "bgk": "#0b1020",
+   "land": "#1a2340",
+   "coast": "#33406b",
+   "cw": 2,
+   "ink": "#eaf0ff",
+   "ac": [
+    "#ff7a3d",
+    "#48d6c6",
+    "#ffd84d"
+   ],
+   "sty": "glow",
+   "glow": 16,
+   "tag": "#eaf0ff",
+   "tagc": "#0b1020",
+   "on": "#0b1020",
+   "trans": "fade",
+   "td": 0.7,
+   "lw": 7,
+   "pan": "rgba(255,255,255,.08)",
+   "r": 14
+  },
+  "lines": [
+   "One envelope is going to Antarctica. It's got a birthday card in it.",
+   "It starts in Mysuru, in a red post box.",
+   "Train to Bengaluru. Then Delhi, because that's how the post works.",
+   "Then a long flight, over the ocean, to Cape Town.",
+   "It waits there. For nine weeks. For the weather, and for a seat.",
+   "Nobody drives to where it's going. There's one ship, or a plane, in summer.",
+   "So it flies south, over water with no names on it.",
+   "This is Maitri. It's an Indian station. About twenty-five people live there in winter.",
+   "The card arrives four months after the birthday.",
+   "She'd turned forty in the dark, with a cake made of powder.",
+   "She opens it. Glitter goes everywhere. They'll find it for years.",
+   "Eleven thousand kilometres. Somebody licked a stamp."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "mail",
+    "lab": "fragile: glitter"
+   },
+   {
+    "k": "map",
+    "c": [
+     78,
+     18,
+     22
+    ],
+    "c2": [
+     77,
+     13,
+     40
+    ],
+    "p": [
+     [
+      76.65,
+      12.3,
+      "Mysuru",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "map",
+    "c": [
+     78,
+     20,
+     24
+    ],
+    "p": [
+     [
+      76.65,
+      12.3,
+      "Mysuru",
+      1
+     ],
+     [
+      77.6,
+      13,
+      "",
+      1
+     ],
+     [
+      77.2,
+      28.6,
+      "Delhi",
+      0
+     ]
+    ],
+    "r": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   {
+    "k": "map",
+    "c": [
+     50,
+     0,
+     9.5
+    ],
+    "p": [
+     [
+      77.2,
+      28.6,
+      "Delhi",
+      1
+     ],
+     [
+      18.4,
+      -33.9,
+      "Cape Town",
+      0
+     ]
+    ],
+    "r": [
+     [
+      0,
+      1
+     ]
+    ],
+    "v": "plane"
+   },
+   {
+    "k": "clock",
+    "a": 9,
+    "b": 0,
+    "step": 1,
+    "lab": "weeks"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "ship",
+     "a ship"
+    ],
+    "b": [
+     "plane",
+     "a plane"
+    ],
+    "lab": "or"
+   },
+   {
+    "k": "map",
+    "c": [
+     16,
+     -52,
+     14
+    ],
+    "p": [
+     [
+      18.4,
+      -33.9,
+      "Cape Town",
+      1
+     ],
+     [
+      11.7,
+      -70.8,
+      "Maitri",
+      0
+     ]
+    ],
+    "r": [
+     [
+      0,
+      1
+     ]
+    ],
+    "v": "plane"
+   },
+   {
+    "k": "crowd",
+    "i": "user",
+    "n": 25,
+    "m": 25,
+    "c": 13,
+    "lab": "around 25"
+   },
+   {
+    "k": "num",
+    "b": 4,
+    "lab": "months late"
+   },
+   {
+    "k": "icon",
+    "i": "cake-slice",
+    "lab": "powder cake"
+   },
+   {
+    "k": "icon",
+    "i": "sparkles",
+    "lab": "for years"
+   },
+   {
+    "k": "num",
+    "b": 11000,
+    "suf": " km",
+    "lab": "roughly, and one stamp"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "going",
+    "pop"
+   ],
+   [
+    1,
+    "mysuru",
+    "swell"
+   ],
+   [
+    2,
+    "bengaluru",
+    "swell"
+   ],
+   [
+    4,
+    "there",
+    "tick"
+   ],
+   [
+    5,
+    "drives",
+    "hit"
+   ],
+   [
+    7,
+    "maitri",
+    "tick"
+   ],
+   [
+    8,
+    "arrives",
+    "coin"
+   ],
+   [
+    10,
+    "glitter",
+    "pop"
+   ],
+   [
+    11,
+    "thousand",
+    "coin"
+   ]
+  ]
+ },
+ "r-probability-physics": {
+  "css": [
+   "Geologica:wght@800"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Geologica",
+   "w": 800,
+   "bgk": "#101114",
+   "ink": "#f5f5f0",
+   "ac": [
+    "#5ef2c2",
+    "#5a8cff",
+    "#ffd35a"
+   ],
+   "bright": false,
+   "pr": 5,
+   "trans": "fade",
+   "td": 0.5,
+   "lw": 6,
+   "pan": "rgba(255,255,255,.08)",
+   "r": 14,
+   "dim": "rgba(255,255,255,.18)",
+   "box": {
+    "y0": 130,
+    "y1": 960
+   }
+  },
+  "lines": [
+   "Drop one ball. Left or right? Nobody can say.",
+   "Drop ten. Still no idea.",
+   "Now, don't stop.",
+   "Look at that. Nobody told them to make a hill.",
+   "Each ball's free. The crowd isn't.",
+   "To land at the edge, you need ten lefts in a row. That's one in a thousand.",
+   "To land in the middle, five of each will do, in any order. There are hundreds of ways.",
+   "So the middle isn't special. It just has more roads to it.",
+   "That's heights. That's exam marks. That's how long the bus takes.",
+   "But not everything. Money isn't a hill. It's got one very long tail.",
+   "And the next ball? Left or right? Still nobody can say."
+  ],
+  "scenes": [
+   {
+    "k": "galton",
+    "n": 1
+   },
+   {
+    "k": "galton",
+    "n": 10
+   },
+   {
+    "k": "galton",
+    "n": 300
+   },
+   {
+    "k": "galton",
+    "n": 420,
+    "lab": "a hill"
+   },
+   {
+    "k": "type",
+    "t": "The crowd|isn't",
+    "hl": "crowd"
+   },
+   {
+    "k": "num",
+    "b": 1024,
+    "lab": "1 in …"
+   },
+   {
+    "k": "bars",
+    "h": "Ways to land there",
+    "d": [
+     [
+      "edge",
+      1
+     ],
+     [
+      "next",
+      10
+     ],
+     [
+      "",
+      45
+     ],
+     [
+      "",
+      120
+     ],
+     [
+      "",
+      210
+     ],
+     [
+      "middle",
+      252
+     ]
+    ],
+    "hl": 5
+   },
+   {
+    "k": "type",
+    "t": "More roads",
+    "hl": "roads"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "ruler",
+      "heights"
+     ],
+     [
+      "pencil",
+      "exam marks"
+     ],
+     [
+      "bus",
+      "the bus"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "d": [
+     2,
+     10,
+     7,
+     4.5,
+     3,
+     2.1,
+     1.5,
+     1.1,
+     0.9,
+     0.8
+    ],
+    "nonum": 1,
+    "h": "How money's shared (a sketch)"
+   },
+   {
+    "k": "galton",
+    "n": 1
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "ball",
+    "tick"
+   ],
+   [
+    1,
+    "still",
+    "tick"
+   ],
+   [
+    2,
+    "stop",
+    "tick"
+   ],
+   [
+    4,
+    "free",
+    "hit"
+   ],
+   [
+    5,
+    "edge",
+    "coin"
+   ],
+   [
+    7,
+    "special",
+    "hit"
+   ],
+   [
+    8,
+    "exam",
+    "pop"
+   ],
+   [
+    10,
+    "ball",
+    "tick"
+   ]
+  ]
+ },
+ "r-stat-reveal": {
+  "css": [
+   "Kumbh Sans:wght@900"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Kumbh Sans",
+   "w": 900,
+   "bgk": "#fff200",
+   "ink": "#0c0c0c",
+   "ac": [
+    "#0c0c0c",
+    "#ff2f6d",
+    "#0072ff"
+   ],
+   "dim": "rgba(0,0,0,.16)",
+   "trans": "zoom",
+   "td": 0.4,
+   "lw": 9,
+   "hit": 1,
+   "pan": "#fff",
+   "r": 16,
+   "vsc": "#fff200",
+   "sp": -6
+  },
+  "lines": [
+   "One hundred thousand.",
+   "That's how many times your heart beats in a day.",
+   "You didn't do any of them on purpose.",
+   "Each beat moves about a coffee cup of blood. A small one.",
+   "Add up a day of cups, and it's seven thousand litres.",
+   "That's forty-five bathtubs. Every day. Up the stairs, and everything.",
+   "The pump weighs less than a tin of beans.",
+   "It's never been switched off to be cleaned.",
+   "It started before you had a face.",
+   "By seventy, it's done two and a half billion.",
+   "It'd like you to take the stairs. Sometimes."
+  ],
+  "scenes": [
+   {
+    "k": "num",
+    "b": 100000,
+    "size": 400
+   },
+   {
+    "k": "icon",
+    "i": "heart-pulse",
+    "lab": "a day",
+    "col": 1
+   },
+   {
+    "k": "type",
+    "t": "On purpose:|0",
+    "hl": "0"
+   },
+   {
+    "k": "icon",
+    "i": "coffee",
+    "lab": "70 ml, roughly"
+   },
+   {
+    "k": "num",
+    "b": 7000,
+    "suf": " L",
+    "lab": "a day, or so"
+   },
+   {
+    "k": "crowd",
+    "i": "bath",
+    "n": 45,
+    "m": 45,
+    "c": 15,
+    "lab": "45 baths"
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Grams",
+    "d": [
+     [
+      "tin of beans",
+      400
+     ],
+     [
+      "your heart",
+      300
+     ]
+    ],
+    "hl": 1
+   },
+   {
+    "k": "icon",
+    "i": "power",
+    "lab": "never"
+   },
+   {
+    "k": "num",
+    "b": 6,
+    "lab": "weeks after you began, more or less"
+   },
+   {
+    "k": "num",
+    "b": 2500,
+    "suf": " million",
+    "lab": "beats"
+   },
+   {
+    "k": "icon",
+    "i": "footprints",
+    "lab": "sometimes",
+    "col": 1
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "thousand",
+    "coin"
+   ],
+   [
+    1,
+    "times",
+    "pop"
+   ],
+   [
+    2,
+    "purpose",
+    "hit"
+   ],
+   [
+    4,
+    "seven",
+    "coin"
+   ],
+   [
+    5,
+    "every",
+    "tick"
+   ],
+   [
+    7,
+    "been",
+    "pop"
+   ],
+   [
+    8,
+    "before",
+    "coin"
+   ],
+   [
+    10,
+    "take",
+    "pop"
+   ]
+  ]
+ },
+ "r-timeline-rail": {
+  "css": [
+   "Spline Sans:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Spline Sans",
+   "bg": "spot",
+   "bgc": [
+    "#1c2230",
+    "#0b0e15"
+   ],
+   "bgk": "#0b0e15",
+   "ink": "#f2f4f8",
+   "ac": [
+    "#ff9e3d",
+    "#59d0ff",
+    "#9be15d",
+    "#ff6f91"
+   ],
+   "on": "#0b0e15",
+   "pan": "rgba(255,255,255,.08)",
+   "r": 16,
+   "trans": "up",
+   "td": 0.6,
+   "lw": 8,
+   "ico": "#ff9e3d"
+  },
+  "lines": [
+   "How did the fork get to your table? It took about a thousand years.",
+   "Around the year one thousand, a princess comes to Venice, with small golden forks.",
+   "People are shocked. God gave us fingers, says a priest.",
+   "She gets ill, and dies. They blame the fork.",
+   "For four hundred years, most people wouldn't touch one.",
+   "Then came pasta. It's hot, it's long, and it runs away.",
+   "By fifteen hundred, Italians have forks. They're the only ones.",
+   "An Englishman brings one home, in sixteen eleven. His friends laugh at him.",
+   "Early ones have two spikes. Peas fall straight through.",
+   "So they add a third, and a fourth, and a little curve.",
+   "By eighteen hundred, it's rude not to have one.",
+   "And half of the world still says, but fingers taste better."
+  ],
+  "scenes": [
+   {
+    "k": "time",
+    "d": [
+     [
+      "1000",
+      "strange"
+     ],
+     [
+      "1500",
+      "Italy"
+     ],
+     [
+      "1700",
+      "normal"
+     ],
+     [
+      "now",
+      "yours"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "crown",
+    "lab": "about 1004"
+   },
+   {
+    "k": "icon",
+    "i": "hand",
+    "lab": "“natural forks”"
+   },
+   {
+    "k": "icon",
+    "i": "utensils-crossed",
+    "lab": "the fork did it"
+   },
+   {
+    "k": "num",
+    "b": 400,
+    "lab": "years of fingers"
+   },
+   {
+    "k": "icon",
+    "i": "soup",
+    "lab": "help"
+   },
+   {
+    "k": "map",
+    "c": [
+     10,
+     46,
+     28
+    ],
+    "p": [
+     [
+      12.3,
+      45.4,
+      "forks",
+      0
+     ],
+     [
+      2.3,
+      48.8,
+      "fingers",
+      1
+     ],
+     [
+      -0.1,
+      51.5,
+      "fingers",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.3,
+      "hold"
+     ],
+     [
+      0.56,
+      "cheer",
+      "Ha!"
+     ],
+     [
+      0.74,
+      "cheer"
+     ]
+    ],
+    "x": [
+     [
+      "utensils",
+      0.37,
+      0.52,
+      120
+     ]
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "minus",
+    "n": 2,
+    "m": 2,
+    "c": 2,
+    "lab": "two spikes"
+   },
+   {
+    "k": "bars",
+    "h": "Spikes",
+    "d": [
+     [
+      "1600",
+      2
+     ],
+     [
+      "1700",
+      3
+     ],
+     [
+      "1800",
+      4
+     ]
+    ]
+   },
+   {
+    "k": "vs",
+    "a": [
+     "hand",
+     "1000: fingers"
+    ],
+    "b": [
+     "utensils",
+     "1800: fork"
+    ],
+    "lab": "→"
+   },
+   {
+    "k": "type",
+    "t": "They do",
+    "hl": "do"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "your",
+    "tick"
+   ],
+   [
+    1,
+    "year",
+    "pop"
+   ],
+   [
+    2,
+    "shocked",
+    "pop"
+   ],
+   [
+    4,
+    "hundred",
+    "coin"
+   ],
+   [
+    5,
+    "came",
+    "pop"
+   ],
+   [
+    7,
+    "brings",
+    "pop"
+   ],
+   [
+    8,
+    "ones",
+    "tick"
+   ],
+   [
+    10,
+    "hundred",
+    "hit"
+   ],
+   [
+    11,
+    "world",
+    "hit"
+   ]
+  ]
+ },
+ "r-versus": {
+  "css": [
+   "Bungee Inline"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Bungee Inline",
+   "w": 400,
+   "f2": "Bungee",
+   "w2": 400,
+   "bg": "half",
+   "bgc": [
+    "#ff5a3c",
+    "#0aa6a6"
+   ],
+   "bgk": "#0aa6a6",
+   "ink": "#fff",
+   "ac": [
+    "#ffe45e",
+    "#ffffff",
+    "#1c1c1c"
+   ],
+   "vsc": "#fff",
+   "dim": "rgba(255,255,255,.35)",
+   "trans": "push",
+   "td": 0.4,
+   "lw": 10,
+   "hit": 1,
+   "pan": "rgba(0,0,0,.2)",
+   "r": 8,
+   "box": {
+    "x0": 140,
+    "x1": 1780
+   }
+  },
+  "lines": [
+   "In the red corner, tea. In the blue corner, coffee.",
+   "Round one. Which one wakes you up faster?",
+   "Coffee has about twice as much caffeine in a cup. Coffee wins.",
+   "Round two. How many people drink it? Nothing beats tea, except water.",
+   "Round three. The smell. This isn't fair.",
+   "Round four. Can you drink six in a day, and still sleep?",
+   "Round five. The stain on your shirt. Both of them lose.",
+   "Round six. What does it say, when somebody makes it for you?",
+   "Tea says, sit down. Coffee says, let's go.",
+   "After six rounds, it's a draw.",
+   "The judge is asleep. He had water."
+  ],
+  "scenes": [
+   {
+    "k": "vs",
+    "a": [
+     "leaf",
+     "tea"
+    ],
+    "b": [
+     "coffee",
+     "coffee"
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Round 1",
+    "hl": "1"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "leaf",
+     "tea",
+     "45 mg"
+    ],
+    "b": [
+     "coffee",
+     "coffee",
+     "95 mg"
+    ]
+   },
+   {
+    "k": "vs",
+    "a": [
+     "leaf",
+     "tea",
+     "WINS"
+    ],
+    "b": [
+     "coffee",
+     "coffee",
+     "no"
+    ]
+   },
+   {
+    "k": "vs",
+    "a": [
+     "leaf",
+     "tea",
+     "nice"
+    ],
+    "b": [
+     "coffee",
+     "coffee",
+     "oh wow"
+    ]
+   },
+   {
+    "k": "vs",
+    "a": [
+     "bed",
+     "tea",
+     "maybe"
+    ],
+    "b": [
+     "eye",
+     "coffee",
+     "ha ha"
+    ]
+   },
+   {
+    "k": "vs",
+    "a": [
+     "shirt",
+     "tea",
+     "lose"
+    ],
+    "b": [
+     "shirt",
+     "coffee",
+     "lose"
+    ],
+    "lab": "="
+   },
+   {
+    "k": "type",
+    "t": "Round 6",
+    "hl": "6"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "armchair",
+     "sit down"
+    ],
+    "b": [
+     "rocket",
+     "let's go"
+    ]
+   },
+   {
+    "k": "vs",
+    "a": [
+     "leaf",
+     "tea",
+     "2"
+    ],
+    "b": [
+     "coffee",
+     "coffee",
+     "2"
+    ],
+    "lab": "="
+   },
+   {
+    "k": "icon",
+    "i": "glass-water",
+    "lab": "the judge"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "blue",
+    "hit"
+   ],
+   [
+    1,
+    "which",
+    "hit"
+   ],
+   [
+    2,
+    "about",
+    "hit"
+   ],
+   [
+    4,
+    "three",
+    "hit"
+   ],
+   [
+    5,
+    "four",
+    "hit"
+   ],
+   [
+    7,
+    "what",
+    "hit"
+   ],
+   [
+    8,
+    "down",
+    "hit"
+   ],
+   [
+    10,
+    "asleep",
+    "pop"
+   ]
+  ]
+ },
+ "r-bauhaus-beat": {
+  "css": [
+   "Jost:wght@800"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.75,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Jost",
+   "w": 800,
+   "bgk": "#f2ead8",
+   "ink": "#141414",
+   "ac": [
+    "#d8281c",
+    "#f3b700",
+    "#1553a0",
+    "#141414"
+   ],
+   "trans": "flip",
+   "td": 0.35,
+   "dr": [
+    "beat"
+   ],
+   "bpm": 2,
+   "lw": 10,
+   "r": 0
+  },
+  "lines": [
+   "Boom.",
+   "Boom, tick.",
+   "Boom, tick, clap.",
+   "That's all you need. Everything else is where you put them.",
+   "Take one away. Now you lean forward.",
+   "The hole's the best part. Your foot fills it in.",
+   "Put the clap a tiny bit late, and it's lazy, and warm.",
+   "Put it early, and somebody's chasing you.",
+   "Double the ticks. Same speed. It feels twice as fast.",
+   "Now bring in something round, and low.",
+   "Three shapes. Four beats. You were nodding."
+  ],
+  "scenes": [
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.5,
+      0.48,
+      330,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.33,
+      0.48,
+      240,
+      0
+     ],
+     [
+      "square",
+      0.72,
+      0.48,
+      110,
+      3
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.22,
+      0.48,
+      200,
+      0
+     ],
+     [
+      "square",
+      0.52,
+      0.48,
+      90,
+      3
+     ],
+     [
+      "tri",
+      0.79,
+      0.5,
+      190,
+      1
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.14,
+      0.28,
+      110,
+      0
+     ],
+     [
+      "square",
+      0.38,
+      0.28,
+      110,
+      3
+     ],
+     [
+      "tri",
+      0.62,
+      0.28,
+      110,
+      1
+     ],
+     [
+      "square",
+      0.86,
+      0.28,
+      110,
+      3
+     ],
+     [
+      "circle",
+      0.14,
+      0.7,
+      110,
+      0
+     ],
+     [
+      "square",
+      0.38,
+      0.7,
+      110,
+      3
+     ],
+     [
+      "tri",
+      0.62,
+      0.7,
+      110,
+      1
+     ],
+     [
+      "square",
+      0.86,
+      0.7,
+      110,
+      3
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.14,
+      0.48,
+      130,
+      0
+     ],
+     [
+      "square",
+      0.38,
+      0.48,
+      60,
+      3
+     ],
+     [
+      "square",
+      0.86,
+      0.48,
+      60,
+      3
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.2,
+      0.48,
+      130,
+      0
+     ],
+     [
+      "circle",
+      0.5,
+      0.48,
+      130,
+      1
+     ],
+     [
+      "circle",
+      0.8,
+      0.48,
+      130,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.25,
+      0.48,
+      170,
+      0
+     ],
+     [
+      "tri",
+      0.64,
+      0.55,
+      170,
+      1,
+      0.2
+     ],
+     [
+      "bar",
+      0.88,
+      0.48,
+      100,
+      3,
+      1.57
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "tri",
+      0.16,
+      0.48,
+      80,
+      0,
+      1.57
+     ],
+     [
+      "tri",
+      0.28,
+      0.48,
+      80,
+      1,
+      1.57
+     ],
+     [
+      "tri",
+      0.4,
+      0.48,
+      80,
+      2,
+      1.57
+     ],
+     [
+      "tri",
+      0.52,
+      0.48,
+      80,
+      0,
+      1.57
+     ],
+     [
+      "tri",
+      0.64,
+      0.48,
+      80,
+      1,
+      1.57
+     ],
+     [
+      "tri",
+      0.76,
+      0.48,
+      80,
+      2,
+      1.57
+     ],
+     [
+      "tri",
+      0.88,
+      0.48,
+      80,
+      0,
+      1.57
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.1,
+      0.48,
+      30,
+      0
+     ],
+     [
+      "square",
+      0.1533,
+      0.48,
+      30,
+      3
+     ],
+     [
+      "square",
+      0.2066,
+      0.48,
+      30,
+      3
+     ],
+     [
+      "square",
+      0.2599,
+      0.48,
+      30,
+      3
+     ],
+     [
+      "square",
+      0.31320000000000003,
+      0.48,
+      30,
+      0
+     ],
+     [
+      "square",
+      0.36650000000000005,
+      0.48,
+      30,
+      3
+     ],
+     [
+      "square",
+      0.41979999999999995,
+      0.48,
+      30,
+      3
+     ],
+     [
+      "square",
+      0.47309999999999997,
+      0.48,
+      30,
+      3
+     ],
+     [
+      "square",
+      0.5264,
+      0.48,
+      30,
+      0
+     ],
+     [
+      "square",
+      0.5797,
+      0.48,
+      30,
+      3
+     ],
+     [
+      "square",
+      0.633,
+      0.48,
+      30,
+      3
+     ],
+     [
+      "square",
+      0.6863,
+      0.48,
+      30,
+      3
+     ],
+     [
+      "square",
+      0.7395999999999999,
+      0.48,
+      30,
+      0
+     ],
+     [
+      "square",
+      0.7928999999999999,
+      0.48,
+      30,
+      3
+     ],
+     [
+      "square",
+      0.8462,
+      0.48,
+      30,
+      3
+     ],
+     [
+      "square",
+      0.8995,
+      0.48,
+      30,
+      3
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "half",
+      0.5,
+      0.62,
+      420,
+      2
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.24,
+      0.48,
+      170,
+      0
+     ],
+     [
+      "square",
+      0.5,
+      0.48,
+      150,
+      2
+     ],
+     [
+      "tri",
+      0.77,
+      0.5,
+      190,
+      1
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "boom",
+    "pop"
+   ],
+   [
+    1,
+    "tick",
+    "pop"
+   ],
+   [
+    2,
+    "tick",
+    "pop"
+   ],
+   [
+    4,
+    "away",
+    "pop"
+   ],
+   [
+    5,
+    "part",
+    "pop"
+   ],
+   [
+    7,
+    "chasing",
+    "pop"
+   ],
+   [
+    8,
+    "ticks",
+    "pop"
+   ],
+   [
+    10,
+    "shapes",
+    "pop"
+   ]
+  ]
+ },
+ "r-cartoon-explainer": {
+  "css": [
+   "Sniglet:wght@800"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Sniglet",
+   "w": 800,
+   "bg": "sky",
+   "bgc": [
+    "#7fd4ff",
+    "#d9f5ff"
+   ],
+   "gnd": "#8bd35b",
+   "bgk": "#7fd4ff",
+   "ink": "#1b1b1b",
+   "ac": [
+    "#ff6b57",
+    "#ffd23f",
+    "#6c63ff",
+    "#2fbf71"
+   ],
+   "pan": "#fff",
+   "ps": "#1b1b1b",
+   "r": 34,
+   "ph": "rgba(0,0,0,.15)",
+   "trans": "drop",
+   "td": 0.5,
+   "lw": 13,
+   "ilw": 1.6,
+   "skin": "#ffe0bd",
+   "bob": 1,
+   "hr": 66
+  },
+  "lines": [
+   "This is Germaine. She's a cold. She's new here.",
+   "She comes in through your nose. She doesn't knock.",
+   "She finds one cell, and asks it to make copies. A lot of copies.",
+   "Then the alarm goes. The body's guards wake up.",
+   "They make it hot in here. Germaine hates that.",
+   "They open all the taps, to wash her out. That's your nose. Sorry.",
+   "So the runny nose isn't her. It's you, cleaning.",
+   "Can you take an antibiotic? No. That's for bacteria. She's a virus.",
+   "It's like calling a plumber, because of a wasp.",
+   "After about a week, the guards win. They also draw her picture, and keep it.",
+   "So she can never come back.",
+   "But she's got two hundred cousins."
+  ],
+  "scenes": [
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.45,
+      "wave",
+      "Hi!",
+      null,
+      3
+     ]
+    ],
+    "x": [
+     [
+      "sparkles",
+      0.65,
+      0.4,
+      130
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "door-open",
+    "lab": "the nose"
+   },
+   {
+    "k": "crowd",
+    "i": "bug",
+    "n": 44,
+    "m": 44,
+    "c": 11,
+    "lab": "Germaine, Germaine, Germaine"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.2,
+      "run",
+      null,
+      "shield",
+      2
+     ],
+     [
+      0.4,
+      "run",
+      "Hey!",
+      "shield",
+      2
+     ],
+     [
+      0.62,
+      "run",
+      null,
+      "shield",
+      2
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "thermometer-sun",
+    "lab": "warm on purpose"
+   },
+   {
+    "k": "icon",
+    "i": "droplets",
+    "lab": "sorry!"
+   },
+   {
+    "k": "type",
+    "t": "It's you!",
+    "hl": "you"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "pill",
+      "antibiotic",
+      0
+     ],
+     [
+      "bed",
+      "rest",
+      1
+     ],
+     [
+      "glass-water",
+      "water",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.4,
+      "shrug",
+      "Not my job.",
+      "wrench",
+      0
+     ]
+    ],
+    "x": [
+     [
+      "bug",
+      0.65,
+      0.35,
+      130
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "frame",
+    "lab": "WANTED: Germaine"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.4,
+      "sad",
+      "Bye.",
+      null,
+      3
+     ]
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "bug",
+    "n": 90,
+    "m": 90,
+    "c": 18,
+    "lab": "hello!"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "germaine",
+    "pop"
+   ],
+   [
+    1,
+    "through",
+    "pop"
+   ],
+   [
+    2,
+    "cell",
+    "tick"
+   ],
+   [
+    4,
+    "make",
+    "pop"
+   ],
+   [
+    5,
+    "open",
+    "pop"
+   ],
+   [
+    7,
+    "antibiotic",
+    "pop"
+   ],
+   [
+    8,
+    "calling",
+    "pop"
+   ],
+   [
+    10,
+    "come",
+    "pop"
+   ],
+   [
+    11,
+    "cousins",
+    "tick"
+   ]
+  ]
+ },
+ "r-flat-vector": {
+  "css": [
+   "Lexend Deca:wght@700"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Lexend Deca",
+   "bgk": "#fde8d0",
+   "ink": "#2b2d42",
+   "ac": [
+    "#ef8354",
+    "#4f9d8c",
+    "#f6c453",
+    "#5b5f97"
+   ],
+   "fill": null,
+   "ilw": 1.1,
+   "pan": "#fff",
+   "r": 30,
+   "trans": "up",
+   "td": 0.6,
+   "lw": 0.1,
+   "dim": "rgba(43,45,66,.18)"
+  },
+  "lines": [
+   "A house has a budget. Not money. Heat.",
+   "All winter, you pour it in, and it walks out.",
+   "Where does it go? Most people say, the windows.",
+   "It's the roof, often a quarter. Heat likes to climb.",
+   "The walls take the most. There's just more wall.",
+   "And the gaps. A gap under a door's like a small open window, all night.",
+   "So people buy a bigger heater.",
+   "That's like filling a bath with no plug.",
+   "Start with the cheap one. A long sausage of cloth, for the door.",
+   "Then the roof. A blanket for the top of the house.",
+   "Put the plug in first. Then turn on the tap."
+  ],
+  "scenes": [
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.5,
+      0.62,
+      210,
+      1
+     ],
+     [
+      "tri",
+      0.5,
+      0.27,
+      280,
+      0
+     ],
+     [
+      "square",
+      0.5,
+      0.72,
+      70,
+      2
+     ]
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "flame",
+      "heat in"
+     ],
+     [
+      "house",
+      "house"
+     ],
+     [
+      "wind",
+      "heat out"
+     ]
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "app-window",
+    "n": 6,
+    "m": 6,
+    "c": 3,
+    "lab": "not mostly"
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Heat lost (old house, rough)",
+    "d": [
+     [
+      "walls",
+      35
+     ],
+     [
+      "roof",
+      25
+     ],
+     [
+      "gaps",
+      15
+     ],
+     [
+      "floor",
+      15
+     ],
+     [
+      "windows",
+      10
+     ]
+    ],
+    "suf": "%"
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.3,
+      0.5,
+      250,
+      0
+     ],
+     [
+      "square",
+      0.72,
+      0.5,
+      70,
+      2
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "door-closed",
+    "lab": "a cold line"
+   },
+   {
+    "k": "size",
+    "d": [
+     [
+      "old",
+      1,
+      "heater"
+     ],
+     [
+      "new",
+      3,
+      "heater"
+     ]
+    ],
+    "h": "Bigger!",
+    "suf": "×"
+   },
+   {
+    "k": "icon",
+    "i": "bath",
+    "lab": "no plug"
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "bar",
+      0.5,
+      0.6,
+      330,
+      0
+     ]
+    ],
+    "t": "a cloth sausage",
+    "tx": 0.5,
+    "ty": 0.25,
+    "size": 100
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.5,
+      0.66,
+      190,
+      1
+     ],
+     [
+      "tri",
+      0.5,
+      0.34,
+      260,
+      0
+     ],
+     [
+      "bar",
+      0.5,
+      0.12,
+      300,
+      2
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Plug first",
+    "hl": "plug"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "budget",
+    "pop"
+   ],
+   [
+    1,
+    "pour",
+    "pop"
+   ],
+   [
+    2,
+    "does",
+    "tick"
+   ],
+   [
+    4,
+    "take",
+    "pop"
+   ],
+   [
+    5,
+    "under",
+    "pop"
+   ],
+   [
+    7,
+    "filling",
+    "pop"
+   ],
+   [
+    8,
+    "with",
+    "pop"
+   ],
+   [
+    10,
+    "first",
+    "hit"
+   ]
+  ]
+ },
+ "r-isometric-2-5d": {
+  "css": [
+   "Afacad:wght@700"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Afacad",
+   "bg": "grad",
+   "bgc": [
+    "#f9d5e5",
+    "#c7ceea"
+   ],
+   "bgk": "#dcd2ea",
+   "ink": "#3b2f5c",
+   "ac": [
+    "#ff8fab",
+    "#7bdff2",
+    "#ffd97d",
+    "#9d8df1"
+   ],
+   "isoS": "rgba(255,255,255,.35)",
+   "trans": "zoom",
+   "td": 0.6,
+   "lw": 7,
+   "pan": "#fff",
+   "r": 20,
+   "cam": 1.6
+  },
+  "lines": [
+   "This is the smallest post office in the world. It has one wall.",
+   "Then somebody sent a letter. So it needed a desk.",
+   "People came to the desk. They got wet. So it needed a roof.",
+   "They waited for a long time. So there was a bench. Then tea.",
+   "Because there was tea, there was gossip.",
+   "Because there was gossip, there was a newspaper.",
+   "The newspaper needed a road, for the van.",
+   "The road brought a baker, two schools, and a man who fixes clocks.",
+   "Now nobody sends letters.",
+   "But there's a town here, with one odd wall in the middle of it.",
+   "They paint it, every spring. Nobody remembers why."
+  ],
+  "scenes": [
+   {
+    "k": "iso",
+    "b": [
+     [
+      -3,
+      -3,
+      -0.4,
+      6,
+      6,
+      0.4,
+      "#bfe3b4",
+      0
+     ],
+     [
+      -1.4,
+      -1.4,
+      0,
+      2.8,
+      0.4,
+      2.4,
+      0
+     ]
+    ],
+    "i": [
+     [
+      "mail",
+      0,
+      -1,
+      3.2,
+      150
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "b": [
+     [
+      -3,
+      -3,
+      -0.4,
+      6,
+      6,
+      0.4,
+      "#bfe3b4",
+      0
+     ],
+     [
+      -1.4,
+      -1.4,
+      0,
+      2.8,
+      0.4,
+      2.4,
+      0
+     ],
+     [
+      -1,
+      0.2,
+      0,
+      2,
+      0.7,
+      0.8,
+      2
+     ]
+    ],
+    "i": [
+     [
+      "pen-line",
+      0,
+      0.5,
+      1.6,
+      120
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "b": [
+     [
+      -3,
+      -3,
+      -0.4,
+      6,
+      6,
+      0.4,
+      "#bfe3b4",
+      0
+     ],
+     [
+      -1.4,
+      -1.4,
+      0,
+      2.8,
+      2.6,
+      2.2,
+      0
+     ],
+     [
+      -1.7,
+      -1.7,
+      2.2,
+      3.4,
+      3.2,
+      0.3,
+      1
+     ]
+    ],
+    "i": [
+     [
+      "cloud-rain",
+      0,
+      0,
+      4.4,
+      160
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "b": [
+     [
+      -3,
+      -3,
+      -0.4,
+      6,
+      6,
+      0.4,
+      "#bfe3b4",
+      0
+     ],
+     [
+      -2,
+      -1.6,
+      0,
+      2.4,
+      2.4,
+      2.2,
+      0
+     ],
+     [
+      1,
+      1.2,
+      0,
+      1.6,
+      0.6,
+      0.5,
+      2
+     ]
+    ],
+    "i": [
+     [
+      "coffee",
+      1.8,
+      1.4,
+      1.5,
+      130
+     ]
+    ]
+   },
+   {
+    "k": "chat",
+    "d": [
+     [
+      "it",
+      "Did you hear about the bridge?"
+     ],
+     [
+      "me",
+      "No! Sit down."
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "b": [
+     [
+      -3,
+      -3,
+      -0.4,
+      6,
+      6,
+      0.4,
+      "#bfe3b4",
+      0
+     ],
+     [
+      -2.6,
+      -1.6,
+      0,
+      2,
+      2,
+      2.2,
+      0
+     ],
+     [
+      0.6,
+      -1.6,
+      0,
+      2,
+      2,
+      1.5,
+      3
+     ]
+    ],
+    "i": [
+     [
+      "mail",
+      -1.6,
+      -0.6,
+      3.2,
+      130
+     ],
+     [
+      "newspaper",
+      1.6,
+      -0.6,
+      2.5,
+      130
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "b": [
+     [
+      -3,
+      -3,
+      -0.4,
+      6,
+      6,
+      0.4,
+      "#bfe3b4",
+      0
+     ],
+     [
+      -3,
+      1.2,
+      0,
+      6,
+      1,
+      0.06,
+      "#6d6a80"
+     ],
+     [
+      -2.6,
+      -1.8,
+      0,
+      2,
+      2,
+      2.2,
+      0
+     ],
+     [
+      0.6,
+      -1.8,
+      0,
+      2,
+      2,
+      1.5,
+      3
+     ]
+    ],
+    "i": [
+     [
+      "truck",
+      0.4,
+      1.7,
+      0.8,
+      150
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "size": 88,
+    "b": [
+     [
+      -4,
+      -4,
+      -0.4,
+      8,
+      8,
+      0.4,
+      "#bfe3b4",
+      0
+     ],
+     [
+      -3.4,
+      -3.2,
+      0,
+      1.3,
+      1.3,
+      2.2,
+      0
+     ],
+     [
+      -1.4,
+      -3.2,
+      0,
+      1.3,
+      1.3,
+      1.4,
+      1
+     ],
+     [
+      0.6000000000000001,
+      -3.2,
+      0,
+      1.3,
+      1.3,
+      1.8,
+      2
+     ],
+     [
+      2.6,
+      -3.2,
+      0,
+      1.3,
+      1.3,
+      1,
+      3
+     ],
+     [
+      -3.4,
+      -0.8000000000000003,
+      0,
+      1.3,
+      1.3,
+      1.3,
+      0
+     ],
+     [
+      -1.4,
+      -0.8000000000000003,
+      0,
+      1.3,
+      1.3,
+      2.6,
+      1
+     ],
+     [
+      0.6000000000000001,
+      -0.8000000000000003,
+      0,
+      1.3,
+      1.3,
+      1,
+      2
+     ],
+     [
+      2.6,
+      -0.8000000000000003,
+      0,
+      1.3,
+      1.3,
+      1.7,
+      3
+     ]
+    ],
+    "lab": "a town"
+   },
+   {
+    "k": "crowd",
+    "i": "mail",
+    "n": 30,
+    "m": 1,
+    "c": 10,
+    "lab": "one, last week"
+   },
+   {
+    "k": "iso",
+    "size": 88,
+    "b": [
+     [
+      -4,
+      -4,
+      -0.4,
+      8,
+      8,
+      0.4,
+      "#bfe3b4",
+      0
+     ],
+     [
+      -1.2,
+      -0.3,
+      0,
+      2.4,
+      0.4,
+      2,
+      0
+     ],
+     [
+      -3.4,
+      -3.4,
+      0,
+      1.2,
+      1.2,
+      2.2,
+      1
+     ],
+     [
+      -0.6,
+      -3.4,
+      0,
+      1.2,
+      1.2,
+      1.6,
+      2
+     ],
+     [
+      2.2,
+      -3.4,
+      0,
+      1.2,
+      1.2,
+      2.4,
+      3
+     ],
+     [
+      -3.4,
+      2,
+      0,
+      1.2,
+      1.2,
+      1.2,
+      2
+     ],
+     [
+      2.2,
+      2,
+      0,
+      1.2,
+      1.2,
+      1.4,
+      1
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "paint-roller",
+    "lab": "every spring"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "smallest",
+    "land.light"
+   ],
+   [
+    1,
+    "somebody",
+    "land.light"
+   ],
+   [
+    2,
+    "came",
+    "land.light"
+   ],
+   [
+    4,
+    "there",
+    "pop"
+   ],
+   [
+    5,
+    "there",
+    "land.light"
+   ],
+   [
+    7,
+    "brought",
+    "land.light"
+   ],
+   [
+    8,
+    "sends",
+    "tick"
+   ],
+   [
+    10,
+    "paint",
+    "pop"
+   ]
+  ]
+ },
+ "r-shape-morph": {
+  "css": [
+   "Gluten:wght@700"
+  ],
+  "mood": "upbeat",
+  "speed": 0.93,
+  "gap": 0.8,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Gluten",
+   "bgk": "#1d1a39",
+   "ink": "#fff6e9",
+   "ac": [
+    "#f9a03f",
+    "#e75a7c",
+    "#66d9c2",
+    "#8c7ae6"
+   ],
+   "trail": 1,
+   "trans": "fade",
+   "td": 0.35,
+   "lw": 6
+  },
+  "lines": [
+   "A drop of water fell out of a cloud. It was very excited.",
+   "It landed on a leaf, and it was a leaf's hat.",
+   "It slid off, and it was a star, for about half a second.",
+   "Then it was part of a puddle. It didn't like that. Nobody knew its name.",
+   "The sun came out, and it was nothing at all. You couldn't see it.",
+   "But it went up.",
+   "High up, where it was cold, it grew six arms.",
+   "It was the only one like it in the world. It was very pleased.",
+   "A child caught it, on a red glove. She looked at it for a long time.",
+   "And it melted. Because it was warm.",
+   "Well, said the drop. Again!"
+  ],
+  "scenes": [
+   {
+    "k": "morph",
+    "s": [
+     "circle",
+     "drop"
+    ],
+    "lab": "hello"
+   },
+   {
+    "k": "morph",
+    "s": [
+     "drop",
+     "leaf"
+    ]
+   },
+   {
+    "k": "morph",
+    "s": [
+     "leaf",
+     "star"
+    ],
+    "lab": "splash"
+   },
+   {
+    "k": "morph",
+    "s": [
+     "star",
+     "bar"
+    ],
+    "lab": "who?"
+   },
+   {
+    "k": "morph",
+    "s": [
+     "bar",
+     "circle"
+    ],
+    "size": 200
+   },
+   {
+    "k": "morph",
+    "s": [
+     "circle",
+     "tri"
+    ],
+    "lab": "up"
+   },
+   {
+    "k": "morph",
+    "s": [
+     "tri",
+     "hex",
+     "flower"
+    ],
+    "lab": "snow"
+   },
+   {
+    "k": "morph",
+    "s": [
+     "flower",
+     "star",
+     "flower"
+    ]
+   },
+   {
+    "k": "morph",
+    "s": [
+     "flower",
+     "heart"
+    ]
+   },
+   {
+    "k": "morph",
+    "s": [
+     "heart",
+     "drop"
+    ]
+   },
+   {
+    "k": "morph",
+    "s": [
+     "drop",
+     "circle",
+     "drop"
+    ],
+    "lab": "again!"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "water",
+    "whoosh.short"
+   ],
+   [
+    1,
+    "leaf",
+    "whoosh.short"
+   ],
+   [
+    2,
+    "star",
+    "whoosh.short"
+   ],
+   [
+    4,
+    "nothing",
+    "whoosh.short"
+   ],
+   [
+    5,
+    "went",
+    "whoosh.short"
+   ],
+   [
+    7,
+    "like",
+    "whoosh.short"
+   ],
+   [
+    8,
+    "caught",
+    "whoosh.short"
+   ],
+   [
+    10,
+    "said",
+    "whoosh.short"
+   ]
+  ]
+ },
+ "r-sticker-explainer": {
+  "css": [
+   "Rubik Mono One",
+   "Noto Color Emoji"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Rubik Mono One",
+   "w": 400,
+   "bg": "dots",
+   "bgk": "#b8f2e6",
+   "gl": "rgba(0,80,80,.15)",
+   "ink": "#22223b",
+   "ac": [
+    "#ff6b6b",
+    "#ffa62b",
+    "#845ec2",
+    "#2c9c91"
+   ],
+   "pan": "#fff",
+   "ps": "#fff",
+   "pshadow": "rgba(0,50,60,.35)",
+   "r": 40,
+   "sh": "#fff",
+   "sx": 5,
+   "trans": "spin",
+   "td": 0.5,
+   "lw": 8,
+   "tl": 2.4,
+   "out": 1,
+   "ph": null
+  },
+  "lines": [
+   "How to pack one bag for a week.",
+   "First, put everything that you want on the bed. All of it.",
+   "Good. Now take away half.",
+   "Shoes are the enemy. Two pairs. You wear the big ones.",
+   "Roll the T-shirts. Don't fold them. They're sausages now.",
+   "Socks go inside the shoes. It's free space.",
+   "Liquids go in a bag inside a bag. You know why.",
+   "Pick clothes that are all friends. Any top, with any trousers.",
+   "Leave a gap. You're going to buy a small wooden elephant.",
+   "Then lift it up. If you make a noise, start again.",
+   "And the thing you've forgotten? It's the charger."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "🧳",
+    "lab": "one bag"
+   },
+   {
+    "k": "crowd",
+    "i": "👕",
+    "n": 14,
+    "m": 14,
+    "c": 7,
+    "lab": "wow"
+   },
+   {
+    "k": "crowd",
+    "i": "👕",
+    "n": 7,
+    "m": 7,
+    "c": 7,
+    "lab": "half"
+   },
+   {
+    "k": "icon",
+    "i": "👟",
+    "lab": "wear these"
+   },
+   {
+    "k": "icon",
+    "i": "🌭",
+    "lab": "a T-shirt"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "🧦",
+      "socks"
+     ],
+     [
+      "👟",
+      "shoes"
+     ],
+     [
+      "🧳",
+      "bag"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "🧴",
+    "lab": "it will leak"
+   },
+   {
+    "k": "bars",
+    "h": "Outfits",
+    "d": [
+     [
+      "3 tops",
+      3
+     ],
+     [
+      "× 3 trousers",
+      9
+     ]
+    ],
+    "hl": 1
+   },
+   {
+    "k": "icon",
+    "i": "🐘",
+    "lab": "you will"
+   },
+   {
+    "k": "type",
+    "t": "Oof?",
+    "hl": "oof"
+   },
+   {
+    "k": "icon",
+    "i": "🔌",
+    "lab": "told you"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "week",
+    "pop"
+   ],
+   [
+    1,
+    "everything",
+    "tick"
+   ],
+   [
+    2,
+    "take",
+    "tick"
+   ],
+   [
+    4,
+    "fold",
+    "pop"
+   ],
+   [
+    5,
+    "inside",
+    "pop"
+   ],
+   [
+    7,
+    "clothes",
+    "tick"
+   ],
+   [
+    8,
+    "going",
+    "pop"
+   ],
+   [
+    10,
+    "forgotten",
+    "pop"
+   ]
+  ]
+ },
+ "r-stickman": {
+  "css": [
+   "Just Another Hand"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Just Another Hand",
+   "w": 400,
+   "sty": "hand",
+   "j": 2.4,
+   "boil": 6,
+   "bgk": "#ffffff",
+   "ink": "#111",
+   "ac": [
+    "#e63946",
+    "#2a7de1",
+    "#f4a020"
+   ],
+   "skin": "#fff",
+   "trans": "push",
+   "td": 0.35,
+   "lw": 8,
+   "pan": "#fff",
+   "ps": "#111",
+   "r": 10
+  },
+  "lines": [
+   "Bob wants to be a morning person.",
+   "So he sets five alarms.",
+   "Five o'clock. He's up! He's done it! What now?",
+   "It's dark. The shop's closed. His friends are closed.",
+   "He goes for a run. A dog's also a morning person.",
+   "He's back by five nineteen.",
+   "He meditates.",
+   "He's asleep.",
+   "He wakes up at eleven, on the floor, late for work, but very calm.",
+   "That night, he goes to bed at eight. That's the trick. It was never about the morning.",
+   "Next day, five o'clock. He's awake. The dog's waiting.",
+   "They're friends now. Nobody else is up."
+  ],
+  "scenes": [
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.45,
+      "cheer",
+      "5 am!"
+     ]
+    ],
+    "x": [
+     [
+      "sun",
+      0.75,
+      0.25,
+      170
+     ]
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "alarm-clock",
+    "n": 5,
+    "m": 5,
+    "c": 5,
+    "lab": "to be sure"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "stand",
+      "…"
+     ]
+    ],
+    "x": [
+     [
+      "moon",
+      0.8,
+      0.2,
+      150
+     ]
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "store",
+      "shop",
+      0
+     ],
+     [
+      "users",
+      "friends",
+      0
+     ],
+     [
+      "sun",
+      "the sun",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.45,
+      "run",
+      "Good boy!"
+     ]
+    ],
+    "x": [
+     [
+      "dog",
+      0.25,
+      0.68,
+      200
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "5:19",
+    "hl": "5:19",
+    "size": 420
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "sit"
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "lie"
+     ]
+    ],
+    "x": [
+     [
+      "moon-star",
+      0.6,
+      0.4,
+      130
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.45,
+      "walk",
+      "It's fine."
+     ]
+    ],
+    "x": [
+     [
+      "clock-11",
+      0.75,
+      0.35,
+      170
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "bed",
+    "lab": "8 pm"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.35,
+      "wave",
+      "Oh no."
+     ]
+    ],
+    "x": [
+     [
+      "dog",
+      0.65,
+      0.66,
+      220
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.4,
+      "walk"
+     ]
+    ],
+    "x": [
+     [
+      "dog",
+      0.55,
+      0.68,
+      200
+     ],
+     [
+      "sunrise",
+      0.8,
+      0.3,
+      220
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "morning",
+    "pop"
+   ],
+   [
+    1,
+    "five",
+    "tick"
+   ],
+   [
+    2,
+    "done",
+    "pop"
+   ],
+   [
+    4,
+    "also",
+    "pop"
+   ],
+   [
+    5,
+    "five",
+    "hit"
+   ],
+   [
+    7,
+    "asleep",
+    "pop"
+   ],
+   [
+    8,
+    "eleven",
+    "pop"
+   ],
+   [
+    10,
+    "five",
+    "pop"
+   ],
+   [
+    11,
+    "nobody",
+    "pop"
+   ]
+  ]
+ },
+ "r-tool-reel-host": {
+  "css": [
+   "Nunito:wght@900"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Nunito",
+   "w": 900,
+   "bg": "grad",
+   "bgc": [
+    "#3730a3",
+    "#7c3aed"
+   ],
+   "bgk": "#4c1d95",
+   "ink": "#fff",
+   "ac": [
+    "#fbbf24",
+    "#34d399",
+    "#f472b6",
+    "#60a5fa"
+   ],
+   "pan": "rgba(255,255,255,.14)",
+   "r": 26,
+   "trans": "push",
+   "td": 0.4,
+   "lw": 8,
+   "dr": [
+    "mascot"
+   ],
+   "mc": "#fbbf24",
+   "box": {
+    "x1": 1660
+   },
+   "uib": "#ffffff"
+  },
+  "lines": [
+   "Four free things that are already on your phone. You've never opened them.",
+   "One. The level. It tells you if the shelf is straight.",
+   "It was the shelf. It wasn't the wall. Now you know.",
+   "Two. The magnifier. It's for the tiny words on medicine.",
+   "Also for looking at a biscuit. It's a planet.",
+   "Three. It can read a sign to you, in a language that you don't speak.",
+   "So the green door wasn't the toilet.",
+   "Four. Sounds. It can listen for the doorbell, or a baby, and shake.",
+   "It was made for deaf people. It's also good for people with headphones.",
+   "Look under settings, then accessibility. It depends on the phone.",
+   "You paid for all of it. Go and look."
+  ],
+  "scenes": [
+   {
+    "k": "crowd",
+    "i": "smartphone",
+    "n": 4,
+    "m": 4,
+    "c": 4,
+    "lab": "already there"
+   },
+   {
+    "k": "ui",
+    "dev": "phone",
+    "t": "0°",
+    "d": [
+     [
+      "ruler",
+      "Level"
+     ],
+     [
+      "check",
+      "Straight"
+     ]
+    ],
+    "dx": -120
+   },
+   {
+    "k": "type",
+    "t": "Oh.",
+    "hl": "oh"
+   },
+   {
+    "k": "ui",
+    "dev": "phone",
+    "t": "Magnify",
+    "d": [
+     [
+      "zoom-in",
+      "8× bigger"
+     ],
+     [
+      "flashlight",
+      "Light on"
+     ]
+    ],
+    "dx": -120
+   },
+   {
+    "k": "icon",
+    "i": "cookie",
+    "lab": "a planet",
+    "dx": -100
+   },
+   {
+    "k": "ui",
+    "dev": "phone",
+    "t": "Camera",
+    "d": [
+     [
+      "scan-text",
+      "出口"
+     ],
+     [
+      "languages",
+      "Exit"
+     ]
+    ],
+    "dx": -120
+   },
+   {
+    "k": "icon",
+    "i": "door-open",
+    "lab": "exit",
+    "dx": -100
+   },
+   {
+    "k": "ui",
+    "dev": "phone",
+    "t": "Listening",
+    "d": [
+     [
+      "bell",
+      "Doorbell"
+     ],
+     [
+      "baby",
+      "Baby"
+     ],
+     [
+      "vibrate",
+      "Shake me"
+     ]
+    ],
+    "dx": -120
+   },
+   {
+    "k": "icon",
+    "i": "ear",
+    "lab": "for everyone",
+    "dx": -100
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "settings",
+      "settings"
+     ],
+     [
+      "accessibility",
+      "accessibility"
+     ],
+     [
+      "gift",
+      "free things"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Go look",
+    "hl": "go"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "free",
+    "tick"
+   ],
+   [
+    1,
+    "tells",
+    "click"
+   ],
+   [
+    2,
+    "wall",
+    "hit"
+   ],
+   [
+    4,
+    "looking",
+    "pop"
+   ],
+   [
+    5,
+    "read",
+    "click"
+   ],
+   [
+    7,
+    "sounds",
+    "click"
+   ],
+   [
+    8,
+    "deaf",
+    "pop"
+   ],
+   [
+    10,
+    "look",
+    "hit"
+   ]
+  ]
+ }
+}

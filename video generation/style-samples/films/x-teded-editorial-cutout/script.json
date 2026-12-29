@@ -1,0 +1,97 @@
+{
+ "css": [
+  "Gaegu:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "soft layered paper-cut storybook illustration, textured coloured paper, gentle shadows, warm desert colours, no text, no letters, no watermark",
+ "look": {
+  "font": "Gaegu",
+  "w": 700,
+  "col": "#fff",
+  "out": "#5a3320",
+  "title": "The crow and the empty pot",
+  "ts": 130,
+  "trans": "page",
+  "td": 0.9,
+  "fps": 12,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.04,
+  "words": [
+   [
+    4,
+    "pebble",
+    "one pebble",
+    "b"
+   ],
+   [
+    8,
+    "rising",
+    "the water is rising",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "It hadn't rained for ninety days.",
+  "A crow found a pot. At the bottom, there was water.",
+  "Her neck was too short. She tried twice, to be sure.",
+  "She pushed the pot. The pot didn't move. It was a serious pot.",
+  "So she sat down, and looked at a pebble.",
+  "You know this story. Everybody tells you about the clever part.",
+  "They don't tell you about pebble number nine, when nothing had changed.",
+  "Or pebble twenty, when a goat came by and laughed.",
+  "The water was rising. But only she could see it, and only a little.",
+  "Pebble thirty-one. Pebble thirty-two.",
+  "And then, one drink. The best one anybody's ever had.",
+  "She left the pebbles in. For the goat."
+ ],
+ "pics": [
+  "a dry paper-cut desert landscape with a big orange sun and a dead tree",
+  "a small clever black crow made of cut paper looking into a tall clay pot",
+  "a small clever black crow made of cut paper with its head stuck in a tall clay pot",
+  "a small clever black crow made of cut paper pushing against a big heavy clay pot",
+  "a small clever black crow made of cut paper staring at one small round pebble",
+  "a small paper-cut audience of animals listening to a storyteller",
+  "a small clever black crow made of cut paper very tired holding a pebble in its beak beside a pot, hot sun",
+  "a laughing paper-cut goat beside a tired crow and a pot",
+  "cutaway of a clay pot with pebbles at the bottom and water rising",
+  "a small clever black crow made of cut paper dropping a pebble into a clay pot, big sun setting",
+  "a small clever black crow made of cut paper happily drinking from a full clay pot",
+  "a paper-cut goat drinking from a clay pot full of pebbles, a crow flying away at sunset"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   4,
+   "pebble",
+   "pop"
+  ],
+  [
+   6,
+   "nine",
+   "drop"
+  ],
+  [
+   7,
+   "laughed",
+   "pop"
+  ],
+  [
+   9,
+   "pebble",
+   "tick"
+  ],
+  [
+   10,
+   "drink",
+   "swell"
+  ]
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "css": [
+  "Just Another Hand"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Just Another Hand",
+  "w": 400,
+  "sty": "hand",
+  "j": 2.4,
+  "boil": 6,
+  "bgk": "#ffffff",
+  "ink": "#111",
+  "ac": [
+   "#e63946",
+   "#2a7de1",
+   "#f4a020"
+  ],
+  "skin": "#fff",
+  "trans": "push",
+  "td": 0.35,
+  "lw": 8,
+  "pan": "#fff",
+  "ps": "#111",
+  "r": 10
+ },
+ "lines": [
+  "Bob wants to be a morning person.",
+  "So he sets five alarms.",
+  "Five o'clock. He's up! He's done it! What now?",
+  "It's dark. The shop's closed. His friends are closed.",
+  "He goes for a run. A dog's also a morning person.",
+  "He's back by five nineteen.",
+  "He meditates.",
+  "He's asleep.",
+  "He wakes up at eleven, on the floor, late for work, but very calm.",
+  "That night, he goes to bed at eight. That's the trick. It was never about the morning.",
+  "Next day, five o'clock. He's awake. The dog's waiting.",
+  "They're friends now. Nobody else is up."
+ ],
+ "scenes": [
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.45,
+     "cheer",
+     "5 am!"
+    ]
+   ],
+   "x": [
+    [
+     "sun",
+     0.75,
+     0.25,
+     170
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "alarm-clock",
+   "n": 5,
+   "m": 5,
+   "c": 5,
+   "lab": "to be sure"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "stand",
+     "…"
+    ]
+   ],
+   "x": [
+    [
+     "moon",
+     0.8,
+     0.2,
+     150
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "store",
+     "shop",
+     0
+    ],
+    [
+     "users",
+     "friends",
+     0
+    ],
+    [
+     "sun",
+     "the sun",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.45,
+     "run",
+     "Good boy!"
+    ]
+   ],
+   "x": [
+    [
+     "dog",
+     0.25,
+     0.68,
+     200
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "5:19",
+   "hl": "5:19",
+   "size": 420
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "sit"
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "lie"
+    ]
+   ],
+   "x": [
+    [
+     "moon-star",
+     0.6,
+     0.4,
+     130
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.45,
+     "walk",
+     "It's fine."
+    ]
+   ],
+   "x": [
+    [
+     "clock-11",
+     0.75,
+     0.35,
+     170
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "bed",
+   "lab": "8 pm"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "wave",
+     "Oh no."
+    ]
+   ],
+   "x": [
+    [
+     "dog",
+     0.65,
+     0.66,
+     220
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "walk"
+    ]
+   ],
+   "x": [
+    [
+     "dog",
+     0.55,
+     0.68,
+     200
+    ],
+    [
+     "sunrise",
+     0.8,
+     0.3,
+     220
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "morning",
+   "pop"
+  ],
+  [
+   1,
+   "five",
+   "tick"
+  ],
+  [
+   2,
+   "done",
+   "pop"
+  ],
+  [
+   4,
+   "also",
+   "pop"
+  ],
+  [
+   5,
+   "five",
+   "hit"
+  ],
+  [
+   7,
+   "asleep",
+   "pop"
+  ],
+  [
+   8,
+   "eleven",
+   "pop"
+  ],
+  [
+   10,
+   "five",
+   "pop"
+  ],
+  [
+   11,
+   "nobody",
+   "pop"
+  ]
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "css": [
+  "Limelight",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "1920s black and white silent comedy film frame, sepia, soft vignette, actor with a bowler hat and small moustache, old city street, slapstick, no text, no letters, no watermark",
+ "look": {
+  "font": "Limelight",
+  "w": 400,
+  "col": "#f4ecd8",
+  "box": "rgba(12,10,8,.9)",
+  "size": 76,
+  "title": "THE UMBRELLA THIEF",
+  "ts": 96,
+  "trans": "iris",
+  "td": 0.9,
+  "fps": 16,
+  "frame": "film",
+  "fx": [
+   "scratch",
+   "grain",
+   "vig",
+   [
+    "rain",
+    7,
+    10
+   ]
+  ],
+  "gr": 0.2,
+  "words": [
+   [
+    3,
+    "foolish",
+    "HOW FOOLISH!",
+    "b"
+   ],
+   [
+    6,
+    "thunder",
+    "THUNDER",
+    "b"
+   ],
+   [
+    10,
+    "sorry",
+    "SORRY.",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   11,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "A sunny street. A man with no umbrella, and no plans.",
+  "Outside a cafe, an umbrella is standing all alone.",
+  "He looks left. He looks right. He takes it.",
+  "Everybody laughs. An umbrella, in this weather? How foolish!",
+  "He walks proudly. He even opens it.",
+  "A small dog follows him. The dog has understood everything.",
+  "Then, thunder.",
+  "Now everybody runs. And everybody looks at him.",
+  "Eleven people are under one umbrella. He's not one of them.",
+  "And among them, dry and smiling, is the owner.",
+  "He lifts his hat. A lot of water comes out. Sorry.",
+  "She holds the umbrella a little higher. There's room for twelve."
+ ],
+ "pics": [
+  "a man in a bowler hat strolling down a sunny old city street",
+  "a single black umbrella leaning against a cafe wall",
+  "a man in a bowler hat sneaking away with an umbrella on tiptoe",
+  "elegant people laughing and pointing at a man with an open umbrella in the sun",
+  "a man in a bowler hat walking proudly with an open umbrella in bright sunshine",
+  "dark storm clouds above old city rooftops, lightning",
+  "people running in heavy rain on an old street",
+  "a crowd of people squeezed under one small umbrella, a wet man in a bowler hat outside",
+  "a smiling large lady holding an umbrella in the rain with a crowd around her",
+  "a wet man lifting his bowler hat, water pouring out of it",
+  "a lady sharing an umbrella with a wet man in a bowler hat, both smiling, rain",
+  "a small white dog following a man in a bowler hat with an open umbrella"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "takes",
+   "pop"
+  ],
+  [
+   3,
+   "laughs",
+   "coin"
+  ],
+  [
+   6,
+   "thunder",
+   "hit"
+  ],
+  [
+   10,
+   "water",
+   "drop"
+  ],
+  [
+   11,
+   "twelve",
+   "swell"
+  ]
+ ]
+}

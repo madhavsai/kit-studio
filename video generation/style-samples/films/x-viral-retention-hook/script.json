@@ -1,0 +1,221 @@
+{
+ "css": [
+  "Titan One"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Titan One",
+  "w": 400,
+  "bgk": "#0ec4b0",
+  "bg": "dots",
+  "gl": "rgba(255,255,255,.2)",
+  "ink": "#10212b",
+  "ac": [
+   "#ff4d4d",
+   "#ffe14d",
+   "#ffffff"
+  ],
+  "pan": "#fff",
+  "ps": "#10212b",
+  "r": 26,
+  "trans": "zoom",
+  "td": 0.35,
+  "lw": 10,
+  "on": "#10212b",
+  "dr": [
+   "bar"
+  ]
+ },
+ "lines": [
+  "Don't look at the bottom of the screen.",
+  "You looked. There's a bar there. It's the length of this video.",
+  "Now, this machine's about to do something. Wait.",
+  "A ball rolls down. It hits a spoon.",
+  "The spoon rings a bell. The bell wakes the cat.",
+  "I'll tell you what the cat does in a second.",
+  "See? You're still here. That's called an open loop.",
+  "Your brain hates a door that's half open. It'll wait for a cat that it's never met.",
+  "Every video that you can't stop watching is doing this to you.",
+  "So, the good ones open a loop, and then really close it.",
+  "The cat stands up. She pushes the glass off the table.",
+  "Of course she does. Thank you for waiting."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "arrow-down",
+   "lab": "don't"
+  },
+  {
+   "k": "type",
+   "t": "You|looked",
+   "hl": "looked"
+  },
+  {
+   "k": "gears",
+   "d": [
+    [
+     "1",
+     180
+    ],
+    [
+     "2",
+     120
+    ],
+    [
+     "3",
+     160
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "circle",
+     "ball"
+    ],
+    [
+     "utensils",
+     "spoon"
+    ],
+    [
+     "circle-question-mark",
+     "?"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "bell-ring",
+     "bell"
+    ],
+    [
+     "cat",
+     "cat"
+    ],
+    [
+     "circle-question-mark",
+     "?"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "In a second",
+   "hl": "second"
+  },
+  {
+   "k": "icon",
+   "i": "infinity",
+   "lab": "an open loop"
+  },
+  {
+   "k": "icon",
+   "i": "door-open",
+   "lab": "half open"
+  },
+  {
+   "k": "line",
+   "h": "People still watching",
+   "d": [
+    100,
+    96,
+    95,
+    94,
+    93,
+    93
+   ],
+   "suf": "%",
+   "max": 110
+  },
+  {
+   "k": "vs",
+   "a": [
+    "circle-dashed",
+    "bad video",
+    "no cat"
+   ],
+   "b": [
+    "circle-check",
+    "good video",
+    "cat"
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "cat",
+     "cat"
+    ],
+    [
+     "glass-water",
+     "glass"
+    ],
+    [
+     "arrow-down",
+     "floor"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "cat",
+   "lab": "closed."
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "bottom",
+   "pop"
+  ],
+  [
+   1,
+   "there",
+   "hit"
+  ],
+  [
+   2,
+   "about",
+   "tock"
+  ],
+  [
+   4,
+   "rings",
+   "pop"
+  ],
+  [
+   5,
+   "what",
+   "hit"
+  ],
+  [
+   7,
+   "brain",
+   "pop"
+  ],
+  [
+   8,
+   "video",
+   "riser"
+  ],
+  [
+   10,
+   "pushes",
+   "pop"
+  ],
+  [
+   11,
+   "does",
+   "pop"
+  ]
+ ]
+}

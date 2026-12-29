@@ -1,0 +1,105 @@
+{
+ "css": [
+  "Alfa Slab One",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 1.0,
+ "gap": 0.45,
+ "tail": 2.4,
+ "target": 55,
+ "art": "bold flat vector history illustration, simple characters with no outlines, deep green and orange palette, medieval Venice, clean shapes, no text, no letters, no watermark",
+ "look": {
+  "font": "Alfa Slab One",
+  "w": 400,
+  "col": "#fff4dc",
+  "out": "#143d33",
+  "title": "Why Venice got so rich",
+  "ts": 120,
+  "trans": "push",
+  "td": 0.45,
+  "fx": [],
+  "words": [
+   [
+    1,
+    "mud",
+    "mud",
+    "b"
+   ],
+   [
+    3,
+    "salt",
+    "SALT",
+    "b"
+   ],
+   [
+    5,
+    "pepper",
+    "PEPPER",
+    "b"
+   ],
+   [
+    8,
+    "one",
+    "one ship a day",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "A thousand years ago, some of the richest people in Europe lived on mud.",
+  "There was no farmland here. No forest. No gold. Only mud, and water.",
+  "So what do you do, if you've nothing to sell?",
+  "First, you sell salt. The sea gives it to you, and everyone needs it.",
+  "Then you buy a boat, and you carry other people's things.",
+  "Pepper, silk and glass came from the East. Venice stood exactly in the middle.",
+  "Kings took their money from land. Venice took a little from every passing ship.",
+  "If one voyage was too risky for one man, ten men shared it.",
+  "Their shipyard was so quick that, people said, it could finish one ship in a day.",
+  "Then other countries found a sea road around Africa.",
+  "The middle wasn't the middle any more.",
+  "They still sell something nobody else has, though. The view."
+ ],
+ "pics": [
+  "flat illustration of a medieval city built on small islands in a lagoon",
+  "flat illustration of muddy islands with wooden poles and a few huts",
+  "flat illustration of a puzzled medieval fisherman on a small island",
+  "flat illustration of salt pans with workers raking white salt",
+  "flat illustration of a merchant sailing ship with orange sails",
+  "flat illustration of a busy harbour with sacks of pepper and rolls of silk",
+  "flat illustration of a king on a hill of farmland facing a merchant beside ships",
+  "flat illustration of ten medieval merchants around a table putting coins together",
+  "flat illustration of a huge medieval shipyard with many galleys in a row",
+  "flat illustration of a big sailing ship passing the tip of Africa",
+  "flat illustration of an empty quiet harbour with one small boat",
+  "flat illustration of tourists on a gondola in Venice at sunset"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   3,
+   "salt",
+   "pop"
+  ],
+  [
+   5,
+   "pepper",
+   "coin"
+  ],
+  [
+   8,
+   "finish",
+   "hit"
+  ],
+  [
+   9,
+   "africa",
+   "whoosh.long"
+  ],
+  [
+   11,
+   "view",
+   "snap"
+  ]
+ ]
+}

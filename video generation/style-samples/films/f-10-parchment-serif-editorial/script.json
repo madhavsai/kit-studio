@@ -1,0 +1,161 @@
+{
+ "css": [
+  "EB Garamond:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.92,
+ "gap": 0.75,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "EB Garamond",
+  "bg": "paper",
+  "bgk": "#f4ecdb",
+  "ink": "#33291c",
+  "ac": [
+   "#a4552e",
+   "#33291c",
+   "#6f7d5c"
+  ],
+  "trans": "fade",
+  "td": 1.1,
+  "in": "rise",
+  "lw": 5,
+  "ilw": 0.9,
+  "fill": "rgba(0,0,0,0)",
+  "pan": "rgba(255,255,255,.4)",
+  "r": 4
+ },
+ "lines": [
+  "Dear whoever lives here next,",
+  "The third stair makes a noise. It isn't broken. It's how we knew that the children were home.",
+  "The kitchen window sticks. Push at the bottom, and say something nice to it.",
+  "There's a lemon tree at the back. It'll look dead every January. Leave it alone.",
+  "If you hear walking in the roof, it's a pigeon called Edward.",
+  "The man next door will come over with soup. You have to take it.",
+  "There are pencil marks on the pantry door. We couldn't paint over them. You can.",
+  "We were very happy in the small room, and quite sad in the big one. It's a good house for both.",
+  "The key to the shed's on a nail, behind the thing.",
+  "We've left the light on.",
+  "Yours, the people before you."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Dear whoever|lives here next,",
+   "hl": "next",
+   "size": 200
+  },
+  {
+   "k": "icon",
+   "i": "house",
+   "lab": "the third stair"
+  },
+  {
+   "k": "icon",
+   "i": "app-window",
+   "lab": "at the bottom"
+  },
+  {
+   "k": "icon",
+   "i": "tree-deciduous",
+   "lab": "not dead"
+  },
+  {
+   "k": "type",
+   "t": "Edward",
+   "hl": "edward"
+  },
+  {
+   "k": "icon",
+   "i": "soup",
+   "lab": "take it"
+  },
+  {
+   "k": "bars",
+   "h": "on the pantry door",
+   "d": [
+    [
+     "1994",
+     88
+    ],
+    [
+     "1998",
+     112
+    ],
+    [
+     "2003",
+     141
+    ],
+    [
+     "2009",
+     170
+    ]
+   ],
+   "suf": " cm"
+  },
+  {
+   "k": "type",
+   "t": "Good|for both",
+   "hl": "both"
+  },
+  {
+   "k": "icon",
+   "i": "key-round",
+   "lab": "you'll see it"
+  },
+  {
+   "k": "icon",
+   "i": "lamp",
+   "lab": "for you"
+  },
+  {
+   "k": "type",
+   "t": "Yours,|the people before",
+   "hl": "before",
+   "size": 200
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "whoever",
+   "hit"
+  ],
+  [
+   1,
+   "stair",
+   "pop"
+  ],
+  [
+   2,
+   "window",
+   "pop"
+  ],
+  [
+   4,
+   "walking",
+   "hit"
+  ],
+  [
+   5,
+   "door",
+   "pop"
+  ],
+  [
+   7,
+   "very",
+   "hit"
+  ],
+  [
+   8,
+   "behind",
+   "pop"
+  ],
+  [
+   10,
+   "people",
+   "hit"
+  ]
+ ]
+}

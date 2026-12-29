@@ -10,12 +10,14 @@ import * as K from "/kit.js";Object.assign(window,K);window.ST=K.L.map((l,i)=>i?
 const f=await import("./film.js");if(f.init)await f.init();await K.go(f.fonts,f.draw)</script>'''
 mode, n = sys.argv[1:3]; B = json.loads((D / f"batches/{n}.json").read_text(encoding="utf-8")); only = [a for a in sys.argv[3:] if not a.startswith("--")] or list(B)
 def run(*a): return subprocess.run(a, cwd=D, capture_output=True, text=True, encoding="utf-8", errors="replace")
-if mode == "setup":
+if mode in ("setup", "look"):        # look: only the drawing data, the voice stays
     for k in only:
         s = B[k]; p = D / "films" / k; p.mkdir(parents=True, exist_ok=True)
         (p / "script.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
-        if "pics" in s: (p / "film.js").write_text('export * from "/paint.js"\n')          # a picture film: see paint.js
+        if "scenes" in s: (p / "film.js").write_text('export * from "/draw.js"\n')          # a drawn film: see draw.js
+        elif "pics" in s: (p / "film.js").write_text('export * from "/paint.js"\n')          # a picture film: see paint.js
         (p / "index.html").write_text(PAGE % (k, "&".join("family=" + x.replace(" ", "+") for x in s["css"])), encoding="utf-8")
+    if mode == "look": sys.exit()
     r = run(sys.executable, "sound.py", *only); print(r.stdout, r.stderr[-1500:])
 else:
     still = "--stills" in sys.argv

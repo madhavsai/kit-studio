@@ -1,0 +1,197 @@
+{
+ "css": [
+  "Instrument Sans:wght@700"
+ ],
+ "mood": "warm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Instrument Sans",
+  "bg": "grad",
+  "bgc": [
+   "#f3f1ec",
+   "#dcd8cf"
+  ],
+  "bgk": "#eae7e0",
+  "ink": "#22252b",
+  "ac": [
+   "#e2703a",
+   "#3f7d6e",
+   "#4a6fd0"
+  ],
+  "pan": "#fff",
+  "pshadow": "rgba(50,40,30,.22)",
+  "r": 30,
+  "trans": "zoom",
+  "td": 0.8,
+  "cam": 2.4,
+  "lw": 7,
+  "uib": "#fff",
+  "tag": "rgba(255,255,255,.92)",
+  "tagc": "#22252b",
+  "on": "#fff",
+  "ls": 60
+ },
+ "lines": [
+  "You're looking at a room, on a phone.",
+  "Tap it. And don't stop. Go in.",
+  "You're standing in it. The picture didn't change. You just got closer.",
+  "That lamp's a real one. Touch it, and it tells you what it is.",
+  "The card grows out of the lamp. So you never ask, where did this come from?",
+  "Turn it on, on the card. It turns on, in the room.",
+  "Look out of the window. It's a street. It's also a map.",
+  "The bakery's four minutes away. It opens at seven.",
+  "Most apps cut. They show you a page, and then another page. Your eyes start again each time.",
+  "If one thing stays on the screen, you never get lost.",
+  "Now step back. The room gets small. And it's a phone, in your hand, on a bus."
+ ],
+ "scenes": [
+  {
+   "k": "ui",
+   "t": "Room 4",
+   "d": [
+    [
+     "bed-double",
+     "One bed"
+    ],
+    [
+     "sun",
+     "Faces east"
+    ]
+   ],
+   "btn": "Go in",
+   "dev": "phone"
+  },
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "lab": "paper lamp",
+   "p": 3
+  },
+  {
+   "k": "ui",
+   "t": "Paper lamp",
+   "d": [
+    [
+     "lamp",
+     "Warm light"
+    ],
+    [
+     "indian-rupee",
+     "1,250"
+    ]
+   ],
+   "btn": "Turn on"
+  },
+  {
+   "k": "button",
+   "t": "",
+   "slide": 1,
+   "c": 0,
+   "on": "room",
+   "w": 900,
+   "hh": 360
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "bed-double",
+     "room 4"
+    ],
+    [
+     "footprints",
+     "4 min"
+    ],
+    [
+     "croissant",
+     "bakery"
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "scissors",
+    "cut"
+   ],
+   "b": [
+    "move-right",
+    "carry on"
+   ],
+   "lab": "or"
+  },
+  {
+   "k": "type",
+   "t": "One thing|stays",
+   "hl": "stays"
+  },
+  {
+   "k": "pic",
+   "p": 5
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "room",
+   "click"
+  ],
+  [
+   1,
+   "stop",
+   "swell"
+  ],
+  [
+   2,
+   "picture",
+   "swell"
+  ],
+  [
+   4,
+   "grows",
+   "click"
+  ],
+  [
+   5,
+   "card",
+   "click"
+  ],
+  [
+   7,
+   "minutes",
+   "pop"
+  ],
+  [
+   8,
+   "apps",
+   "hit"
+  ],
+  [
+   10,
+   "back",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "photo of a hand holding a phone, behind it the open door of a bright bedroom, warm morning light",
+  "photo of a bright simple bedroom with a wooden bed and a tall window, view from the doorway",
+  "close photo of a paper lamp on a wooden bedside table, warm light",
+  "photo looking out of a tall window onto a quiet tree-lined street from the second floor, morning",
+  "photo of a hand holding a phone on a city bus, blurred window and seats behind, soft morning light"
+ ],
+ "art": "realistic photograph, natural light, clean interior, 35mm, no text, no letters, no watermark"
+}

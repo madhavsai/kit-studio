@@ -1,0 +1,422 @@
+{
+ "css": [
+  "Orbitron:wght@800"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Orbitron",
+  "w": 800,
+  "bgk": "#050505",
+  "bg": "floor",
+  "bgc": [
+   "#2b2b2b",
+   "#050505"
+  ],
+  "ink": "#fff",
+  "ac": [
+   "#bdbdbd",
+   "#9c8f86",
+   "#d1603d",
+   "#3f86d9",
+   "#3a5fd0",
+   "#e0c890",
+   "#d2a679",
+   "#ffb52e",
+   "#8fc4ff",
+   "#e2502f"
+  ],
+  "trans": "push",
+  "td": 0.6,
+  "lw": 5,
+  "fin": [
+   "vig"
+  ]
+ },
+ "lines": [
+  "Our moon.",
+  "Mercury. Hardly bigger.",
+  "Mars. Everyone thinks that it's larger.",
+  "Earth. Hello.",
+  "Neptune. Four earths across.",
+  "Saturn, without the rings. We'd need a wider screen.",
+  "Jupiter. All of the other planets would fit inside.",
+  "And then, the sun. Jupiter's a tenth of it. We're a dot.",
+  "It isn't even a big star. This is Rigel. It's blue, and very angry.",
+  "And this is Betelgeuse. If it were our sun, we'd be inside it.",
+  "Let's go back. Slowly.",
+  "Everyone you've ever met is on this one."
+ ],
+ "scenes": [
+  {
+   "k": "size",
+   "d": [
+    [
+     "Moon",
+     3474,
+     "ball",
+     1,
+     null,
+     0
+    ]
+   ],
+   "suf": " km"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Moon",
+     3474,
+     "ball",
+     1,
+     null,
+     0
+    ],
+    [
+     "Mercury",
+     4879,
+     "ball",
+     1,
+     null,
+     1
+    ]
+   ],
+   "suf": " km"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Moon",
+     3474,
+     "ball",
+     1,
+     null,
+     0
+    ],
+    [
+     "Mercury",
+     4879,
+     "ball",
+     1,
+     null,
+     1
+    ],
+    [
+     "Mars",
+     6779,
+     "ball",
+     1,
+     null,
+     2
+    ]
+   ],
+   "suf": " km"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Moon",
+     3474,
+     "ball",
+     1,
+     null,
+     0
+    ],
+    [
+     "Mars",
+     6779,
+     "ball",
+     1,
+     null,
+     2
+    ],
+    [
+     "Earth",
+     12742,
+     "ball",
+     1,
+     null,
+     3
+    ]
+   ],
+   "suf": " km"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Mars",
+     6779,
+     "ball",
+     1,
+     null,
+     2
+    ],
+    [
+     "Earth",
+     12742,
+     "ball",
+     1,
+     null,
+     3
+    ],
+    [
+     "Neptune",
+     49244,
+     "ball",
+     1,
+     null,
+     4
+    ]
+   ],
+   "suf": " km"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Earth",
+     12742,
+     "ball",
+     1,
+     null,
+     3
+    ],
+    [
+     "Neptune",
+     49244,
+     "ball",
+     1,
+     null,
+     4
+    ],
+    [
+     "Saturn",
+     116460,
+     "ball",
+     1,
+     null,
+     5
+    ]
+   ],
+   "suf": " km"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Earth",
+     12742,
+     "ball",
+     1,
+     null,
+     3
+    ],
+    [
+     "Neptune",
+     49244,
+     "ball",
+     1,
+     null,
+     4
+    ],
+    [
+     "Saturn",
+     116460,
+     "ball",
+     1,
+     null,
+     5
+    ],
+    [
+     "Jupiter",
+     139820,
+     "ball",
+     1,
+     null,
+     6
+    ]
+   ],
+   "suf": " km"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Earth",
+     12742,
+     "ball",
+     1,
+     null,
+     3
+    ],
+    [
+     "Jupiter",
+     139820,
+     "ball",
+     1,
+     null,
+     6
+    ],
+    [
+     "Sun",
+     1392700,
+     "ball",
+     1,
+     null,
+     7
+    ]
+   ],
+   "suf": " km"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Sun",
+     1,
+     "ball",
+     1,
+     null,
+     7
+    ],
+    [
+     "Rigel",
+     75,
+     "ball",
+     1,
+     null,
+     8
+    ]
+   ],
+   "suf": "x"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Sun",
+     1,
+     "ball",
+     1,
+     null,
+     7
+    ],
+    [
+     "Rigel",
+     75,
+     "ball",
+     1,
+     null,
+     8
+    ],
+    [
+     "Betelgeuse",
+     760,
+     "ball",
+     1,
+     null,
+     9
+    ]
+   ],
+   "suf": "x"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Earth",
+     12742,
+     "ball",
+     1,
+     null,
+     3
+    ],
+    [
+     "Jupiter",
+     139820,
+     "ball",
+     1,
+     null,
+     6
+    ],
+    [
+     "Sun",
+     1392700,
+     "ball",
+     1,
+     null,
+     7
+    ]
+   ],
+   "suf": " km"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "Earth",
+     12742,
+     "ball",
+     1,
+     null,
+     3
+    ]
+   ],
+   "suf": " km"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "moon",
+   "land.light"
+  ],
+  [
+   1,
+   "hardly",
+   "land.light"
+  ],
+  [
+   2,
+   "everyone",
+   "land.light"
+  ],
+  [
+   4,
+   "four",
+   "land.light"
+  ],
+  [
+   5,
+   "without",
+   "land.light"
+  ],
+  [
+   7,
+   "tenth",
+   "land.light"
+  ],
+  [
+   8,
+   "star",
+   "land.light"
+  ],
+  [
+   10,
+   "slowly",
+   "land.light"
+  ],
+  [
+   11,
+   "ever",
+   "land.light"
+  ]
+ ]
+}

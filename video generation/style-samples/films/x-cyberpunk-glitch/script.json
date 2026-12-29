@@ -1,0 +1,239 @@
+{
+ "css": [
+  "Big Shoulders Display:wght@900",
+  "Share Tech Mono"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Big Shoulders Display",
+  "w": 900,
+  "f2": "Share Tech Mono",
+  "w2": 400,
+  "up": 1,
+  "bg": [
+   "spot",
+   "circuit"
+  ],
+  "bgc": [
+   "#2a0d10",
+   "#060304"
+  ],
+  "gl": "rgba(255,50,40,.12)",
+  "bgk": "#060304",
+  "ink": "#f3e9e6",
+  "ac": [
+   "#ff2e2e",
+   "#ffb000",
+   "#7a1010"
+  ],
+  "trans": "cut",
+  "hit": 1,
+  "fin": [
+   "glitch",
+   "scan",
+   "vig"
+  ],
+  "dr": [
+   "hud"
+  ],
+  "hud": "GRID-7",
+  "hudc": "#ff2e2e",
+  "pan": "rgba(255,46,46,.10)",
+  "ps": "#ff2e2e",
+  "r": 0,
+  "lw": 8,
+  "tbg": "#0a0405",
+  "tc": "#ffb000",
+  "tc3": "#ff8a7a"
+ },
+ "lines": [
+  "Three seventeen in the morning. The city goes dark, one block at a time.",
+  "It isn't a storm. It isn't an attack. It's arithmetic.",
+  "A power grid has one rule. What you make must equal what you use. Every second.",
+  "The heartbeat's fifty. If you use too much, it slows down.",
+  "Forty-nine point eight. Fine. Forty-nine point five. Not fine.",
+  "A machine at a power station feels it, and saves itself. It lets go.",
+  "Now there's even less power. So the heartbeat drops, again.",
+  "The next one lets go. And the next.",
+  "To save the rest, the grid cuts off a district. On purpose. It's yours.",
+  "Then, somebody has to start it all again. With no power.",
+  "They use a dam. Water doesn't need electricity to fall.",
+  "Five forty. Your fridge coughs. You never knew."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "03:17",
+   "hl": "03:17",
+   "size": 460
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "cloud-lightning",
+     "storm",
+     0
+    ],
+    [
+     "bug",
+     "attack",
+     0
+    ],
+    [
+     "calculator",
+     "arithmetic",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "factory",
+    "made"
+   ],
+   "b": [
+    "lamp",
+    "used"
+   ],
+   "lab": "="
+  },
+  {
+   "k": "wave",
+   "w": [
+    [
+     1,
+     7,
+     1.3
+    ]
+   ],
+   "lab": "50 Hz"
+  },
+  {
+   "k": "line",
+   "h": "Heartbeat",
+   "d": [
+    50,
+    49.9,
+    49.8,
+    49.5,
+    49.1,
+    48.8
+   ],
+   "dec": 1,
+   "min": 48,
+   "max": 50.3,
+   "suf": " Hz"
+  },
+  {
+   "k": "icon",
+   "i": "unplug",
+   "lab": "unit 4: offline"
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "trending-down",
+     "slower"
+    ],
+    [
+     "unplug",
+     "one lets go"
+    ],
+    [
+     "battery-low",
+     "less power"
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "factory",
+   "n": 24,
+   "m": 17,
+   "c": 8,
+   "lab": "17 of 24 lost"
+  },
+  {
+   "k": "type",
+   "t": "Sorry",
+   "hl": "sorry",
+   "size": 420
+  },
+  {
+   "k": "term",
+   "f": "black start",
+   "d": [
+    "> diesel generator: ok",
+    "> dam 2: opening",
+    "> line 11: live",
+    "> district 7: wait"
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "dam",
+   "lab": "falling water"
+  },
+  {
+   "k": "type",
+   "t": "05:40",
+   "hl": "05:40",
+   "size": 460
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "seventeen",
+   "hit"
+  ],
+  [
+   1,
+   "attack",
+   "pop"
+  ],
+  [
+   2,
+   "grid",
+   "hit"
+  ],
+  [
+   4,
+   "eight",
+   "riser"
+  ],
+  [
+   5,
+   "power",
+   "pop"
+  ],
+  [
+   7,
+   "lets",
+   "tick"
+  ],
+  [
+   8,
+   "rest",
+   "hit"
+  ],
+  [
+   10,
+   "water",
+   "pop"
+  ],
+  [
+   11,
+   "forty",
+   "hit"
+  ]
+ ]
+}

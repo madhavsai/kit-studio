@@ -1,0 +1,388 @@
+{
+ "css": [
+  "Arimo:wght@700"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Arimo",
+  "bgk": "#f3f5f7",
+  "ink": "#1c2733",
+  "ac": [
+   "#1a7f4b",
+   "#c0392b",
+   "#e0a800"
+  ],
+  "trans": "cut",
+  "box": {
+   "x0": 110,
+   "x1": 1810,
+   "y0": 90,
+   "y1": 990
+  },
+  "cam": 0.3
+ },
+ "lines": [
+  "Mina opens a new sheet. It's for the holiday. Four friends.",
+  "She pays for the house. Eight thousand.",
+  "Joe pays for the taxi. Tia buys breakfast. Every day.",
+  "Sam buys one coconut.",
+  "Add it up, and divide by four. Three thousand, five hundred and fifteen each.",
+  "So who owes what? Green is owed. Red owes.",
+  "Sam's cell is very red.",
+  "Somebody adds a comment. It was a big coconut, Sam says.",
+  "Tia adds a new row. Who cooked? Who drove? Who found the keys in the sea?",
+  "Sam. Sam. Sam. Nobody had made a column for that.",
+  "Mina selects the red cell. She presses delete.",
+  "Then she renames the file. Goa, final. Next year, bring Sam."
+ ],
+ "scenes": [
+  {
+   "k": "sheet",
+   "f": "",
+   "d": [
+    [
+     "Goa trip",
+     "Mina",
+     "Joe",
+     "Sam",
+     "Tia"
+    ],
+    [
+     "paid",
+     null,
+     null,
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "k": "sheet",
+   "pre": "₹",
+   "f": "=C2",
+   "d": [
+    [
+     "Goa trip",
+     "Mina",
+     "Joe",
+     "Sam",
+     "Tia"
+    ],
+    [
+     "house",
+     8000,
+     null,
+     null,
+     null
+    ]
+   ],
+   "hl": [
+    1,
+    1
+   ]
+  },
+  {
+   "k": "sheet",
+   "pre": "₹",
+   "f": "",
+   "d": [
+    [
+     "Goa trip",
+     "Mina",
+     "Joe",
+     "Sam",
+     "Tia"
+    ],
+    [
+     "house",
+     8000,
+     null,
+     null,
+     null
+    ],
+    [
+     "taxi",
+     null,
+     2400,
+     null,
+     null
+    ],
+    [
+     "breakfast",
+     null,
+     null,
+     null,
+     3600
+    ]
+   ]
+  },
+  {
+   "k": "sheet",
+   "pre": "₹",
+   "f": "",
+   "d": [
+    [
+     "Goa trip",
+     "Mina",
+     "Joe",
+     "Sam",
+     "Tia"
+    ],
+    [
+     "house",
+     8000,
+     null,
+     null,
+     null
+    ],
+    [
+     "taxi",
+     null,
+     2400,
+     null,
+     null
+    ],
+    [
+     "breakfast",
+     null,
+     null,
+     null,
+     3600
+    ],
+    [
+     "coconut",
+     null,
+     null,
+     60,
+     null
+    ]
+   ],
+   "hl": [
+    4,
+    3
+   ]
+  },
+  {
+   "k": "sheet",
+   "pre": "₹",
+   "f": "=SUM(B2:E5)/4",
+   "d": [
+    [
+     "total",
+     14060
+    ],
+    [
+     "each",
+     3515
+    ]
+   ],
+   "hl": [
+    1,
+    1
+   ]
+  },
+  {
+   "k": "sheet",
+   "pre": "₹",
+   "f": "=paid-each",
+   "d": [
+    [
+     "Mina",
+     "Joe",
+     "Sam",
+     "Tia"
+    ],
+    [
+     4485,
+     -1115,
+     -3455,
+     85
+    ]
+   ]
+  },
+  {
+   "k": "sheet",
+   "pre": "₹",
+   "f": "=60-3515",
+   "d": [
+    [
+     "Mina",
+     "Joe",
+     "Sam",
+     "Tia"
+    ],
+    [
+     4485,
+     -1115,
+     -3455,
+     85
+    ]
+   ],
+   "hl": [
+    1,
+    2
+   ]
+  },
+  {
+   "k": "sheet",
+   "f": "it was a BIG coconut",
+   "d": [
+    [
+     "item",
+     "comment"
+    ],
+    [
+     "coconut",
+     "it was a BIG coconut"
+    ]
+   ],
+   "hl": [
+    1,
+    1
+   ]
+  },
+  {
+   "k": "sheet",
+   "f": "",
+   "d": [
+    [
+     "not money",
+     "who"
+    ],
+    [
+     "cooked",
+     "Sam"
+    ],
+    [
+     "drove",
+     "Sam"
+    ],
+    [
+     "found keys",
+     "Sam"
+    ]
+   ]
+  },
+  {
+   "k": "sheet",
+   "f": "=COUNTIF(B2:B4,\"Sam\")",
+   "d": [
+    [
+     "not money",
+     "who"
+    ],
+    [
+     "cooked",
+     "Sam"
+    ],
+    [
+     "drove",
+     "Sam"
+    ],
+    [
+     "found keys",
+     "Sam"
+    ],
+    [
+     "count",
+     3
+    ]
+   ],
+   "hl": [
+    4,
+    1
+   ]
+  },
+  {
+   "k": "sheet",
+   "f": "",
+   "d": [
+    [
+     "Mina",
+     "Joe",
+     "Sam",
+     "Tia"
+    ],
+    [
+     4485,
+     -1115,
+     null,
+     85
+    ]
+   ],
+   "hl": [
+    1,
+    2
+   ]
+  },
+  {
+   "k": "sheet",
+   "f": "next year: bring Sam",
+   "d": [
+    [
+     "Goa_final",
+     null
+    ],
+    [
+     "next year",
+     "bring Sam"
+    ]
+   ],
+   "hl": [
+    1,
+    1
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "opens",
+   "key"
+  ],
+  [
+   1,
+   "house",
+   "key"
+  ],
+  [
+   2,
+   "taxi",
+   "key"
+  ],
+  [
+   4,
+   "four",
+   "key"
+  ],
+  [
+   5,
+   "what",
+   "key"
+  ],
+  [
+   7,
+   "adds",
+   "key"
+  ],
+  [
+   8,
+   "cooked",
+   "key"
+  ],
+  [
+   10,
+   "selects",
+   "key"
+  ],
+  [
+   11,
+   "renames",
+   "key"
+  ]
+ ]
+}

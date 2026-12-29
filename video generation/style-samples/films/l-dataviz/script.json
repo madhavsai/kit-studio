@@ -1,0 +1,277 @@
+{
+ "css": [
+  "Source Serif 4:wght@700",
+  "Short Stack"
+ ],
+ "mood": "warm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Source Serif 4",
+  "f2": "Short Stack",
+  "w2": 400,
+  "bg": "flat",
+  "bgk": "#fbf8f1",
+  "ink": "#22262b",
+  "ac": [
+   "#d1495b",
+   "#2f6690",
+   "#edae49"
+  ],
+  "dim": "rgba(34,38,43,.15)",
+  "pan": "#fff",
+  "r": 8,
+  "trans": "fade",
+  "td": 0.7,
+  "lw": 7,
+  "area": 1
+ },
+ "lines": [
+  "I wrote down when I went to sleep, every night, for a year. Here's all of it.",
+  "January looks fine. Everybody's good in January.",
+  "Then there's this. The line falls off a table in July.",
+  "I thought that it was work. So I drew work on top.",
+  "It's flat. It wasn't work.",
+  "I tried coffee. No. Heat? A little.",
+  "Then I drew one more thing. The number of nights with the phone in bed.",
+  "One goes up. The other comes down. Like two children on a seesaw.",
+  "Now be careful. Two lines that move together don't prove anything.",
+  "So I tested it. In October, the phone slept in the kitchen.",
+  "A chart can't tell you why. It can only point, and say, look there.",
+  "The phone still sleeps in the kitchen. It's doing very well."
+ ],
+ "scenes": [
+  {
+   "k": "line",
+   "h": "Hours of sleep (my example year)",
+   "d": [
+    7.4,
+    7.2,
+    7.5,
+    7.1,
+    6.8,
+    6.1,
+    5.2,
+    4.9,
+    5.6,
+    6.4,
+    7.0,
+    7.3
+   ],
+   "dec": 1,
+   "min": 3,
+   "max": 9,
+   "x": [
+    "Jan",
+    "Apr",
+    "Jul",
+    "Oct",
+    "Dec"
+   ]
+  },
+  {
+   "k": "num",
+   "b": 7.4,
+   "dec": 1,
+   "lab": "hours, in January"
+  },
+  {
+   "k": "line",
+   "d": [
+    7.1,
+    6.8,
+    6.1,
+    5.2,
+    4.9
+   ],
+   "dec": 1,
+   "min": 3,
+   "max": 9,
+   "m": [
+    [
+     4,
+     "here"
+    ]
+   ],
+   "x": [
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep"
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    7.1,
+    6.8,
+    6.1,
+    5.2,
+    4.9
+   ],
+   "d2": [
+    6,
+    6.2,
+    5.9,
+    6.1,
+    6
+   ],
+   "n": [
+    "sleep",
+    "work, flat"
+   ],
+   "nonum": 1,
+   "min": 3,
+   "max": 9
+  },
+  {
+   "k": "type",
+   "t": "Not work",
+   "hl": "not"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "briefcase",
+     "work",
+     0
+    ],
+    [
+     "coffee",
+     "coffee",
+     0
+    ],
+    [
+     "thermometer-sun",
+     "heat",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    4,
+    8,
+    17,
+    26,
+    28
+   ],
+   "d2": [
+    21,
+    20,
+    18,
+    15,
+    14
+   ],
+   "n": [
+    "phone nights",
+    "sleep x 3"
+   ],
+   "nonum": 1,
+   "min": 0,
+   "max": 32
+  },
+  {
+   "k": "icon",
+   "i": "scale",
+   "lab": "up and down"
+  },
+  {
+   "k": "type",
+   "t": "Together|isn't proof",
+   "hl": "proof"
+  },
+  {
+   "k": "bars",
+   "h": "Hours of sleep",
+   "d": [
+    [
+     "phone in bed",
+     5.1
+    ],
+    [
+     "in the kitchen",
+     6.9
+    ]
+   ],
+   "dec": 1,
+   "suf": " h",
+   "hl": 1
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "point",
+     "There."
+    ]
+   ],
+   "x": [
+    [
+     "chart-line",
+     0.68,
+     0.52,
+     330
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "smartphone-charging",
+   "lab": "8 hours a night"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "down",
+   "riser"
+  ],
+  [
+   1,
+   "looks",
+   "coin"
+  ],
+  [
+   2,
+   "this",
+   "riser"
+  ],
+  [
+   4,
+   "work",
+   "hit"
+  ],
+  [
+   5,
+   "coffee",
+   "pop"
+  ],
+  [
+   7,
+   "other",
+   "pop"
+  ],
+  [
+   8,
+   "lines",
+   "hit"
+  ],
+  [
+   10,
+   "tell",
+   "pop"
+  ],
+  [
+   11,
+   "still",
+   "pop"
+  ]
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "css": [
+  "Tenor Sans"
+ ],
+ "mood": "calm",
+ "speed": 0.94,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Tenor Sans",
+  "w": 400,
+  "bgk": "#07060c",
+  "bg": "mesh",
+  "ink": "#fff",
+  "ac": [
+   "#6d5bff",
+   "#ff7ad9",
+   "#4be3ff"
+  ],
+  "trans": "fade",
+  "td": 1.1,
+  "fin": [
+   "bloom"
+  ],
+  "lw": 5,
+  "sp": 3,
+  "pr": 3.6,
+  "dim": "rgba(255,255,255,.18)"
+ },
+ "lines": [
+  "Put some sand on a metal plate.",
+  "Now pull a violin bow along the edge.",
+  "The plate sings. And the sand begins to walk.",
+  "It runs away from the places that shake, and it collects where nothing moves.",
+  "Play a higher note, and it all breaks up.",
+  "And settles again, as something new.",
+  "Nobody drew this. It was already there, inside the plate, waiting for that note.",
+  "A German called Chladni showed it to Napoleon.",
+  "Napoleon gave a prize to anyone who could explain it. It took a woman called Sophie Germain three tries, and eight years.",
+  "She was right, mostly. She wasn't invited to many dinners.",
+  "People who make violins still do this, to hear with their eyes.",
+  "Every sound has a shape. Usually, there just isn't any sand."
+ ],
+ "scenes": [
+  {
+   "k": "parts",
+   "a": "ball",
+   "b": "ball"
+  },
+  {
+   "k": "wave",
+   "w": [
+    [
+     1,
+     5,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "parts",
+   "a": "ball",
+   "b": "ring"
+  },
+  {
+   "k": "parts",
+   "a": "ring",
+   "b": "snowflake"
+  },
+  {
+   "k": "wave",
+   "w": [
+    [
+     1,
+     14,
+     1.6
+    ]
+   ]
+  },
+  {
+   "k": "parts",
+   "a": "snowflake",
+   "b": "flower-2"
+  },
+  {
+   "k": "parts",
+   "a": "flower-2",
+   "b": "aperture"
+  },
+  {
+   "k": "type",
+   "t": "Chladni, 1809",
+   "hl": "chladni"
+  },
+  {
+   "k": "type",
+   "t": "Sophie|Germain",
+   "hl": "sophie"
+  },
+  {
+   "k": "parts",
+   "a": "aperture",
+   "b": "sigma"
+  },
+  {
+   "k": "parts",
+   "a": "sigma",
+   "b": "music"
+  },
+  {
+   "k": "wave",
+   "w": [
+    [
+     0.6,
+     3,
+     1
+    ],
+    [
+     0.4,
+     7,
+     1.4
+    ],
+    [
+     0.2,
+     13,
+     2
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "sand",
+   "swell"
+  ],
+  [
+   1,
+   "violin",
+   "swell"
+  ],
+  [
+   2,
+   "sings",
+   "swell"
+  ],
+  [
+   4,
+   "higher",
+   "swell"
+  ],
+  [
+   5,
+   "again",
+   "swell"
+  ],
+  [
+   7,
+   "called",
+   "hit"
+  ],
+  [
+   8,
+   "gave",
+   "hit"
+  ],
+  [
+   10,
+   "make",
+   "swell"
+  ],
+  [
+   11,
+   "sound",
+   "swell"
+  ]
+ ]
+}

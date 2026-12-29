@@ -1,0 +1,177 @@
+{
+ "css": [
+  "Rubik Mono One",
+  "Noto Color Emoji"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Rubik Mono One",
+  "w": 400,
+  "bg": "dots",
+  "bgk": "#b8f2e6",
+  "gl": "rgba(0,80,80,.15)",
+  "ink": "#22223b",
+  "ac": [
+   "#ff6b6b",
+   "#ffa62b",
+   "#845ec2",
+   "#2c9c91"
+  ],
+  "pan": "#fff",
+  "ps": "#fff",
+  "pshadow": "rgba(0,50,60,.35)",
+  "r": 40,
+  "sh": "#fff",
+  "sx": 5,
+  "trans": "spin",
+  "td": 0.5,
+  "lw": 8,
+  "tl": 2.4,
+  "out": 1,
+  "ph": null
+ },
+ "lines": [
+  "How to pack one bag for a week.",
+  "First, put everything that you want on the bed. All of it.",
+  "Good. Now take away half.",
+  "Shoes are the enemy. Two pairs. You wear the big ones.",
+  "Roll the T-shirts. Don't fold them. They're sausages now.",
+  "Socks go inside the shoes. It's free space.",
+  "Liquids go in a bag inside a bag. You know why.",
+  "Pick clothes that are all friends. Any top, with any trousers.",
+  "Leave a gap. You're going to buy a small wooden elephant.",
+  "Then lift it up. If you make a noise, start again.",
+  "And the thing you've forgotten? It's the charger."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "🧳",
+   "lab": "one bag"
+  },
+  {
+   "k": "crowd",
+   "i": "👕",
+   "n": 14,
+   "m": 14,
+   "c": 7,
+   "lab": "wow"
+  },
+  {
+   "k": "crowd",
+   "i": "👕",
+   "n": 7,
+   "m": 7,
+   "c": 7,
+   "lab": "half"
+  },
+  {
+   "k": "icon",
+   "i": "👟",
+   "lab": "wear these"
+  },
+  {
+   "k": "icon",
+   "i": "🌭",
+   "lab": "a T-shirt"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "🧦",
+     "socks"
+    ],
+    [
+     "👟",
+     "shoes"
+    ],
+    [
+     "🧳",
+     "bag"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "🧴",
+   "lab": "it will leak"
+  },
+  {
+   "k": "bars",
+   "h": "Outfits",
+   "d": [
+    [
+     "3 tops",
+     3
+    ],
+    [
+     "× 3 trousers",
+     9
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "icon",
+   "i": "🐘",
+   "lab": "you will"
+  },
+  {
+   "k": "type",
+   "t": "Oof?",
+   "hl": "oof"
+  },
+  {
+   "k": "icon",
+   "i": "🔌",
+   "lab": "told you"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "week",
+   "pop"
+  ],
+  [
+   1,
+   "everything",
+   "tick"
+  ],
+  [
+   2,
+   "take",
+   "tick"
+  ],
+  [
+   4,
+   "fold",
+   "pop"
+  ],
+  [
+   5,
+   "inside",
+   "pop"
+  ],
+  [
+   7,
+   "clothes",
+   "tick"
+  ],
+  [
+   8,
+   "going",
+   "pop"
+  ],
+  [
+   10,
+   "forgotten",
+   "pop"
+  ]
+ ]
+}

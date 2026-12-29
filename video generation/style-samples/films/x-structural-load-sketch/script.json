@@ -1,0 +1,543 @@
+{
+ "css": [
+  "Architects Daughter"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Architects Daughter",
+  "w": 400,
+  "sty": "hand",
+  "boil": 0,
+  "bg": "grid",
+  "bgk": "#dfeaf6",
+  "gl": "rgba(40,90,170,.22)",
+  "gs": 48,
+  "ink": "#173a6b",
+  "ac": [
+   "#d2452f",
+   "#2b6cb8",
+   "#c98a1a"
+  ],
+  "wall": "#173a6b",
+  "trans": "push",
+  "td": 0.5,
+  "pan": "rgba(255,255,255,.6)",
+  "ps": "#173a6b",
+  "lw": 7,
+  "j": 3,
+  "d3": 0,
+  "hf": 1
+ },
+ "lines": [
+  "A pile of soil has an opinion. It wants to be a slope.",
+  "For dry sand, that slope's about thirty-four degrees.",
+  "Now you'd like a flat garden, with a straight edge. So you build a wall.",
+  "The soil doesn't agree. It leans on the wall, and it leans harder at the bottom.",
+  "Make the wall twice as high, and the push isn't two times bigger. It's four.",
+  "The wall can fail in three ways. It can slide.",
+  "It can tip over.",
+  "Or the ground under it can give up.",
+  "But the real enemy's water. Wet soil is heavier, and it pushes like a lake.",
+  "So look for small holes at the bottom of a wall. They aren't a mistake.",
+  "A blocked drain has knocked down more walls than bad concrete.",
+  "If yours is leaning, look for the water first."
+ ],
+ "scenes": [
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.15,
+      0.8
+     ],
+     [
+      0.85,
+      0.8
+     ]
+    ],
+    [
+     [
+      0.3,
+      0.8
+     ],
+     [
+      0.5,
+      0.42
+     ],
+     [
+      0.7,
+      0.8
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.45,
+     0.55,
+     0.34,
+     0.72,
+     0,
+     0
+    ],
+    [
+     0.55,
+     0.55,
+     0.66,
+     0.72,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 34,
+   "suf": "°",
+   "lab": "dry sand, roughly"
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.1,
+      0.4
+     ],
+     [
+      0.5,
+      0.4
+     ],
+     [
+      0.5,
+      0.8
+     ]
+    ],
+    [
+     [
+      0.5,
+      0.38
+     ],
+     [
+      0.55,
+      0.38
+     ],
+     [
+      0.58,
+      0.8
+     ],
+     [
+      0.5,
+      0.8
+     ]
+    ],
+    [
+     [
+      0.5,
+      0.8
+     ],
+     [
+      0.9,
+      0.8
+     ]
+    ]
+   ],
+   "t": [
+    [
+     0.3,
+     0.34,
+     "garden"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.55,
+      0.3
+     ],
+     [
+      0.58,
+      0.8
+     ],
+     [
+      0.5,
+      0.8
+     ],
+     [
+      0.5,
+      0.3
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.42,
+     0.4,
+     0.49,
+     0.4,
+     0,
+     0
+    ],
+    [
+     0.36,
+     0.52,
+     0.49,
+     0.52,
+     0,
+     0
+    ],
+    [
+     0.3,
+     0.64,
+     0.49,
+     0.64,
+     0,
+     0
+    ],
+    [
+     0.22,
+     0.76,
+     0.49,
+     0.76,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "1 m",
+     1
+    ],
+    [
+     "2 m",
+     4
+    ],
+    [
+     "3 m",
+     9
+    ]
+   ],
+   "suf": "x",
+   "h": "Push on the wall"
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.44,
+      0.3
+     ],
+     [
+      0.52,
+      0.3
+     ],
+     [
+      0.54,
+      0.8
+     ],
+     [
+      0.44,
+      0.8
+     ],
+     [
+      0.44,
+      0.3
+     ]
+    ],
+    [
+     [
+      0.15,
+      0.8
+     ],
+     [
+      0.85,
+      0.8
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.58,
+     0.74,
+     0.76,
+     0.74,
+     0,
+     0
+    ]
+   ],
+   "t": [
+    [
+     0.68,
+     0.66,
+     "slide"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.5,
+      0.3
+     ],
+     [
+      0.58,
+      0.34
+     ],
+     [
+      0.54,
+      0.8
+     ],
+     [
+      0.45,
+      0.76
+     ],
+     [
+      0.5,
+      0.3
+     ]
+    ],
+    [
+     [
+      0.15,
+      0.8
+     ],
+     [
+      0.85,
+      0.8
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.5,
+     0.24,
+     0.74,
+     0.42,
+     -0.25,
+     0
+    ]
+   ],
+   "t": [
+    [
+     0.74,
+     0.5,
+     "tip"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.44,
+      0.34
+     ],
+     [
+      0.52,
+      0.34
+     ],
+     [
+      0.54,
+      0.84
+     ],
+     [
+      0.44,
+      0.84
+     ],
+     [
+      0.44,
+      0.34
+     ]
+    ],
+    [
+     [
+      0.15,
+      0.78
+     ],
+     [
+      0.42,
+      0.78
+     ]
+    ],
+    [
+     [
+      0.56,
+      0.78
+     ],
+     [
+      0.85,
+      0.78
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.49,
+     0.86,
+     0.49,
+     0.97,
+     0,
+     0
+    ]
+   ],
+   "t": [
+    [
+     0.72,
+     0.9,
+     "sink"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "Push behind the wall (example)",
+   "d": [
+    [
+     "dry",
+     10
+    ],
+    [
+     "wet",
+     22
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.44,
+      0.25
+     ],
+     [
+      0.52,
+      0.25
+     ],
+     [
+      0.54,
+      0.8
+     ],
+     [
+      0.44,
+      0.8
+     ],
+     [
+      0.44,
+      0.25
+     ]
+    ],
+    [
+     [
+      0.15,
+      0.8
+     ],
+     [
+      0.85,
+      0.8
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.44,
+     0.72,
+     0.68,
+     0.76,
+     -0.1,
+     1
+    ]
+   ],
+   "t": [
+    [
+     0.74,
+     0.7,
+     "drain"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "droplets",
+   "lab": "let it out"
+  },
+  {
+   "k": "type",
+   "t": "Look for|water",
+   "hl": "water"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "soil",
+   "whoosh.short"
+  ],
+  [
+   1,
+   "that",
+   "coin"
+  ],
+  [
+   2,
+   "flat",
+   "whoosh.short"
+  ],
+  [
+   4,
+   "wall",
+   "tick"
+  ],
+  [
+   5,
+   "fail",
+   "whoosh.short"
+  ],
+  [
+   7,
+   "under",
+   "whoosh.short"
+  ],
+  [
+   8,
+   "water",
+   "tick"
+  ],
+  [
+   10,
+   "drain",
+   "pop"
+  ],
+  [
+   11,
+   "leaning",
+   "hit"
+  ]
+ ]
+}

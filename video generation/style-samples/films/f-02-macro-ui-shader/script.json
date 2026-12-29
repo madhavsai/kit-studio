@@ -1,0 +1,183 @@
+{
+ "css": [
+  "Outfit:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Outfit",
+  "bg": "spot",
+  "bgc": [
+   "#16161c",
+   "#000000"
+  ],
+  "bgk": "#000",
+  "ink": "#fff",
+  "ac": [
+   "#ff5a1f",
+   "#3ddc84",
+   "#5b8cff"
+  ],
+  "track": "#24242b",
+  "depth": 60,
+  "trans": "fade",
+  "td": 0.5,
+  "lw": 6,
+  "sty": "glow",
+  "glow": 30,
+  "fin": [
+   "bloom"
+  ],
+  "pan": "#1b1b22",
+  "r": 20
+ },
+ "lines": [
+  "A button has one job. It has to make you sure.",
+  "Look at how thick it is. That tells your thumb that it goes down.",
+  "It goes down by two millimetres. If it didn't, you'd press it again.",
+  "That's what's wrong with the lift. It gives you nothing. So you press it nine times.",
+  "Now, a switch. It's better than a button, because it stays.",
+  "You can look at it later, and see what you decided.",
+  "The knob should be a little late. Not slow. Just heavy.",
+  "A hundred milliseconds feels like now. Three hundred feels like work.",
+  "And a dangerous one should be far away, and a bit ugly.",
+  "The best button's the one that you don't remember pressing.",
+  "You pressed about four hundred of them today. How many can you name?"
+ ],
+ "scenes": [
+  {
+   "k": "button",
+   "t": "",
+   "w": 1300,
+   "hh": 560
+  },
+  {
+   "k": "button",
+   "t": "",
+   "w": 1500,
+   "hh": 600,
+   "on": "thumb"
+  },
+  {
+   "k": "button",
+   "t": "",
+   "w": 1300,
+   "hh": 520,
+   "on": "down"
+  },
+  {
+   "k": "crowd",
+   "i": "arrow-up",
+   "n": 9,
+   "m": 9,
+   "c": 9,
+   "lab": "it heard you the first time"
+  },
+  {
+   "k": "button",
+   "t": "",
+   "slide": 1,
+   "w": 1300,
+   "hh": 560,
+   "on": "stays",
+   "c": 1
+  },
+  {
+   "k": "icon",
+   "i": "eye"
+  },
+  {
+   "k": "button",
+   "t": "",
+   "slide": 1,
+   "w": 1300,
+   "hh": 560,
+   "on": "heavy",
+   "c": 2
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Feels like (ms)",
+   "d": [
+    [
+     "now",
+     100
+    ],
+    [
+     "work",
+     300
+    ],
+    [
+     "broken",
+     1000
+    ]
+   ]
+  },
+  {
+   "k": "button",
+   "t": "Delete",
+   "w": 1100,
+   "c": 0,
+   "on": "ugly"
+  },
+  {
+   "k": "button",
+   "t": "OK",
+   "w": 700,
+   "c": 1,
+   "on": "pressing"
+  },
+  {
+   "k": "type",
+   "t": "400",
+   "hl": "400",
+   "size": 420
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "make",
+   "click"
+  ],
+  [
+   1,
+   "thick",
+   "click"
+  ],
+  [
+   2,
+   "down",
+   "click"
+  ],
+  [
+   4,
+   "better",
+   "click"
+  ],
+  [
+   5,
+   "later",
+   "pop"
+  ],
+  [
+   7,
+   "milliseconds",
+   "tick"
+  ],
+  [
+   8,
+   "should",
+   "click"
+  ],
+  [
+   10,
+   "about",
+   "hit"
+  ]
+ ]
+}

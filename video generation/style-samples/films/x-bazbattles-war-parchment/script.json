@@ -1,0 +1,652 @@
+{
+ "css": [
+  "Metamorphous",
+  "Cardo:wght@700"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Metamorphous",
+  "w": 400,
+  "f2": "Cardo",
+  "w2": 700,
+  "bg": "parch",
+  "bgk": "#7c2c22",
+  "ink": "#f7e6c4",
+  "on": "#2a0d08",
+  "ac": [
+   "#e8b23a",
+   "#dfe3ea",
+   "#c9603f"
+  ],
+  "dim": "rgba(255,220,170,.22)",
+  "river": "rgba(60,90,130,.6)",
+  "tree": "rgba(30,10,5,.3)",
+  "pan": "rgba(40,10,5,.45)",
+  "ps": "#e8b23a",
+  "trans": "wipe",
+  "td": 0.7,
+  "lw": 6,
+  "vsc": "#2a0d08"
+ },
+ "lines": [
+  "Panipat, fifteen twenty-six. A flat field, north of Delhi.",
+  "Sultan Ibrahim Lodi has perhaps a hundred thousand men, and a lot of elephants.",
+  "Babur has about twelve thousand, and something new. Cannons.",
+  "He ties seven hundred carts together with ropes, and puts the guns between them.",
+  "On his right, there's the town. On his left, he digs ditches.",
+  "So the big army has only one way in. The front. And it's narrow.",
+  "The front rows stop. The back rows keep pushing.",
+  "Then, Babur's horsemen ride around both ends, and attack from behind.",
+  "The cannons fire. The elephants have never heard anything like it.",
+  "They turn around, and run. Through their own army.",
+  "It's over by noon. The Mughal empire begins in one morning.",
+  "The bigger army had more of everything. Except space."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Panipat|1526",
+   "hl": "1526"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "crown",
+    "Lodi",
+    "100,000?"
+   ],
+   "b": [
+    "shield",
+    "Babur",
+    "12,000?"
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "bomb",
+     "field cannons"
+    ],
+    [
+     "target",
+     "matchlock guns"
+    ],
+    [
+     "rabbit",
+     "fast horse archers"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "f": "hills",
+   "l": [
+    [
+     [
+      0.3,
+      0.62
+     ],
+     [
+      0.7,
+      0.62
+     ]
+    ]
+   ],
+   "u": [
+    [
+     0,
+     0.32,
+     0.62,
+     null,
+     null,
+     "",
+     "cav"
+    ],
+    [
+     0,
+     0.395,
+     0.62,
+     null,
+     null,
+     "",
+     "cav"
+    ],
+    [
+     0,
+     0.47,
+     0.62,
+     null,
+     null,
+     "carts",
+     "cav"
+    ],
+    [
+     0,
+     0.5449999999999999,
+     0.62,
+     null,
+     null,
+     "",
+     "cav"
+    ],
+    [
+     0,
+     0.62,
+     0.62,
+     null,
+     null,
+     "",
+     "cav"
+    ],
+    [
+     0,
+     0.6950000000000001,
+     0.62,
+     null,
+     null,
+     "",
+     "cav"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "f": "hills",
+   "l": [
+    [
+     [
+      0.3,
+      0.62
+     ],
+     [
+      0.7,
+      0.62
+     ]
+    ],
+    [
+     [
+      0.16,
+      0.5
+     ],
+     [
+      0.24,
+      0.6
+     ]
+    ],
+    [
+     [
+      0.14,
+      0.6
+     ],
+     [
+      0.22,
+      0.7
+     ]
+    ]
+   ],
+   "u": [
+    [
+     0,
+     0.5,
+     0.7,
+     null,
+     null,
+     "Babur",
+     "cav"
+    ],
+    [
+     2,
+     0.82,
+     0.62,
+     null,
+     null,
+     "Panipat",
+     "castle"
+    ]
+   ],
+   "t": [
+    [
+     0.17,
+     0.8,
+     "ditches"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "f": "hills",
+   "u": [
+    [
+     1,
+     0.3,
+     0.16,
+     0.4,
+     0.42,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.38,
+     0.16,
+     0.44,
+     0.42,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.45999999999999996,
+     0.16,
+     0.48000000000000004,
+     0.42,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.54,
+     0.16,
+     0.52,
+     0.42,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.62,
+     0.16,
+     0.56,
+     0.42,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.7,
+     0.16,
+     0.6000000000000001,
+     0.42,
+     "",
+     "x"
+    ],
+    [
+     0,
+     0.5,
+     0.7,
+     null,
+     null,
+     "",
+     "cav"
+    ]
+   ],
+   "a": [
+    [
+     0.3,
+     0.24,
+     0.42,
+     0.5,
+     0,
+     1
+    ],
+    [
+     0.7,
+     0.24,
+     0.58,
+     0.5,
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "f": "hills",
+   "wait": 0,
+   "u": [
+    [
+     1,
+     0.4,
+     0.3,
+     0.42,
+     0.44,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.44,
+     0.3,
+     0.44999999999999996,
+     0.44,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.48000000000000004,
+     0.3,
+     0.48,
+     0.44,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.52,
+     0.3,
+     0.51,
+     0.44,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.56,
+     0.3,
+     0.54,
+     0.44,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.6000000000000001,
+     0.3,
+     0.57,
+     0.44,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.36,
+     0.12,
+     0.4,
+     0.36,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.415,
+     0.12,
+     0.44,
+     0.36,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.47,
+     0.12,
+     0.48000000000000004,
+     0.36,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.525,
+     0.12,
+     0.52,
+     0.36,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.58,
+     0.12,
+     0.56,
+     0.36,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.635,
+     0.12,
+     0.6000000000000001,
+     0.36,
+     "",
+     "x"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "f": "hills",
+   "u": [
+    [
+     1,
+     0.42,
+     0.44,
+     null,
+     null,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.44999999999999996,
+     0.44,
+     null,
+     null,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.48,
+     0.44,
+     null,
+     null,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.51,
+     0.44,
+     null,
+     null,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.54,
+     0.44,
+     null,
+     null,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.57,
+     0.44,
+     null,
+     null,
+     "",
+     "x"
+    ],
+    [
+     0,
+     0.2,
+     0.66,
+     0.3,
+     0.24,
+     "",
+     "cav"
+    ],
+    [
+     0,
+     0.8,
+     0.66,
+     0.7,
+     0.24,
+     "",
+     "cav"
+    ]
+   ],
+   "a": [
+    [
+     0.2,
+     0.62,
+     0.4,
+     0.2,
+     -0.3,
+     0
+    ],
+    [
+     0.8,
+     0.62,
+     0.6,
+     0.2,
+     0.3,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "bomb",
+   "lab": "Boom"
+  },
+  {
+   "k": "tac",
+   "f": "hills",
+   "u": [
+    [
+     1,
+     0.4,
+     0.44,
+     0.3,
+     0.1,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.44,
+     0.44,
+     0.38,
+     0.1,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.48000000000000004,
+     0.44,
+     0.45999999999999996,
+     0.1,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.52,
+     0.44,
+     0.54,
+     0.1,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.56,
+     0.44,
+     0.62,
+     0.1,
+     "",
+     "x"
+    ],
+    [
+     1,
+     0.6000000000000001,
+     0.44,
+     0.7,
+     0.1,
+     "",
+     "x"
+    ],
+    [
+     0,
+     0.5,
+     0.66,
+     null,
+     null,
+     "Babur",
+     "cav"
+    ]
+   ]
+  },
+  {
+   "k": "clock",
+   "a": 360,
+   "b": 720,
+   "f": "hm",
+   "lab": "sunrise to noon"
+  },
+  {
+   "k": "type",
+   "t": "Except|space",
+   "hl": "space"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "fifteen",
+   "hit"
+  ],
+  [
+   1,
+   "ibrahim",
+   "hit"
+  ],
+  [
+   2,
+   "about",
+   "pop"
+  ],
+  [
+   4,
+   "town",
+   "whoosh.short"
+  ],
+  [
+   5,
+   "only",
+   "whoosh.short"
+  ],
+  [
+   7,
+   "horsemen",
+   "whoosh.short"
+  ],
+  [
+   8,
+   "fire",
+   "pop"
+  ],
+  [
+   10,
+   "noon",
+   "tick"
+  ],
+  [
+   11,
+   "army",
+   "hit"
+  ]
+ ]
+}

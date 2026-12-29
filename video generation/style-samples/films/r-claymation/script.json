@@ -1,0 +1,90 @@
+{
+ "css": [
+  "Chewy",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.4,
+ "target": 55,
+ "art": "claymation stop motion photograph, lumpy matte plasticine, fingerprint marks, slightly crooked shapes, warm soft light, miniature garden set, no text, no letters, no watermark",
+ "look": {
+  "font": "Chewy",
+  "w": 400,
+  "col": "#fff6d8",
+  "out": "#4a5a1e",
+  "title": "The snail taxi",
+  "ts": 170,
+  "trans": "push",
+  "td": 0.4,
+  "fps": 12,
+  "cut": 1,
+  "fx": [],
+  "words": [
+   [
+    2,
+    "arrive",
+    "WE ARRIVE.",
+    "b"
+   ],
+   [
+    11,
+    "sunday",
+    "SEE YOU SUNDAY",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "A snail opened a taxi service. Everybody laughed.",
+  "The grasshopper has a faster one, they said. It's green, and it jumps.",
+  "The snail painted a sign. We are slow, but we arrive.",
+  "On Monday, nobody came. On Tuesday, it rained.",
+  "On Wednesday, a very old beetle climbed on. I'm in no hurry, she said.",
+  "They went past the roses. She'd lived here all her life, and never seen the roses.",
+  "They stopped to look at a drop of water. It had the whole garden in it.",
+  "She told him about the winter of the big frost.",
+  "By evening, they had travelled four metres.",
+  "How much is it? she asked. He said, I forgot to look.",
+  "The next day, there was a queue.",
+  "The grasshopper was in it, too. See you on Sunday, said the snail."
+ ],
+ "pics": [
+  "a clay snail with a yellow taxi sign on its shell waiting proudly beside a clay garden path, laughing clay ants",
+  "a clay grasshopper jumping with a frightened clay beetle on its back",
+  "a clay snail with a yellow taxi sign on its shell painting a small blank wooden sign",
+  "a clay snail with a yellow taxi sign on its shell alone under a clay leaf in the rain",
+  "an old clay beetle with glasses climbing onto a snail's shell",
+  "a clay snail carrying an old beetle past huge clay roses",
+  "a big shiny water drop on a clay leaf, a snail and a beetle looking at it",
+  "a clay snail and an old beetle talking under clay stars",
+  "a clay garden path at sunset with a small snail and a long shiny trail",
+  "a clay snail with a yellow taxi sign on its shell smiling shyly at an old clay beetle",
+  "a long queue of clay insects waiting beside a clay snail taxi",
+  "a clay grasshopper waiting politely in a queue behind clay ants"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "jumps",
+   "pop"
+  ],
+  [
+   3,
+   "rained",
+   "drop"
+  ],
+  [
+   8,
+   "metres",
+   "swell"
+  ],
+  [
+   10,
+   "queue",
+   "coin"
+  ]
+ ]
+}

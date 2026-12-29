@@ -1,0 +1,102 @@
+{
+ "css": [
+  "Marcellus",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "stylised aerial landscape, layered fog ridges in atmospheric perspective, big gradient sky with a pale sun disc, Himalayan mountains, painterly 3D, no text, no letters, no watermark",
+ "look": {
+  "font": "Marcellus",
+  "w": 400,
+  "col": "#fff",
+  "sh": "rgba(20,30,60,.7)",
+  "title": "Where the Ganga starts",
+  "ts": 120,
+  "trans": "fade",
+  "td": 1.2,
+  "fx": [
+   "fog"
+  ],
+  "words": [
+   [
+    3,
+    "gaumukh",
+    "Gaumukh",
+    "b"
+   ],
+   [
+    5,
+    "bhagirathi",
+    "Bhagirathi",
+    "b"
+   ],
+   [
+    8,
+    "devprayag",
+    "Devprayag",
+    "b"
+   ],
+   [
+    11,
+    "ganga",
+    "Ganga",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Fly north, until the fields run out.",
+  "The hills come first. Then the real mountains stand up behind them.",
+  "Up here there's a long river of ice. It's called the Gangotri glacier.",
+  "At its end, there's a dark mouth in the ice. People call it Gaumukh.",
+  "The water comes out grey and loud, and too cold to hold.",
+  "But this isn't the Ganga yet. Its name here is Bhagirathi.",
+  "It cuts down through stone, past pine trees, past small temples.",
+  "From another valley, another river is coming. The Alaknanda.",
+  "At Devprayag, they meet. For a while, you can see two colours.",
+  "And from here, it has the name everyone knows.",
+  "It'll pass hundreds of millions of people before it finds the sea.",
+  "All that, from one cold mouth in the ice. Ganga."
+ ],
+ "pics": [
+  "aerial view of green plains meeting the first hills at sunrise",
+  "layers of misty blue mountain ridges at sunrise",
+  "a long glacier winding between high Himalayan peaks",
+  "an ice cave at the snout of a glacier with grey water rushing out",
+  "a rushing grey mountain stream among boulders and ice",
+  "a turquoise river in a deep pine valley, aerial view",
+  "a small stone temple beside a mountain river, pine trees, mist",
+  "two deep mountain valleys with rivers, aerial view",
+  "two rivers of different colours meeting below a small hill town, aerial view",
+  "one wide green river leaving the mountains, aerial, golden light",
+  "a very wide calm river in a flat plain at sunset with small boats",
+  "a pale sun over endless misty mountain ridges and a shining river"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "north",
+   "whoosh.long"
+  ],
+  [
+   3,
+   "gaumukh",
+   "tick"
+  ],
+  [
+   8,
+   "meet",
+   "swell"
+  ],
+  [
+   11,
+   "ganga",
+   "title"
+  ]
+ ]
+}

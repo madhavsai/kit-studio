@@ -1,0 +1,214 @@
+{
+ "css": [
+  "Bungee Inline"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Bungee Inline",
+  "w": 400,
+  "f2": "Bungee",
+  "w2": 400,
+  "bg": "half",
+  "bgc": [
+   "#ff5a3c",
+   "#0aa6a6"
+  ],
+  "bgk": "#0aa6a6",
+  "ink": "#fff",
+  "ac": [
+   "#ffe45e",
+   "#ffffff",
+   "#1c1c1c"
+  ],
+  "vsc": "#fff",
+  "dim": "rgba(255,255,255,.35)",
+  "trans": "push",
+  "td": 0.4,
+  "lw": 10,
+  "hit": 1,
+  "pan": "rgba(0,0,0,.2)",
+  "r": 8,
+  "box": {
+   "x0": 140,
+   "x1": 1780
+  }
+ },
+ "lines": [
+  "In the red corner, tea. In the blue corner, coffee.",
+  "Round one. Which one wakes you up faster?",
+  "Coffee has about twice as much caffeine in a cup. Coffee wins.",
+  "Round two. How many people drink it? Nothing beats tea, except water.",
+  "Round three. The smell. This isn't fair.",
+  "Round four. Can you drink six in a day, and still sleep?",
+  "Round five. The stain on your shirt. Both of them lose.",
+  "Round six. What does it say, when somebody makes it for you?",
+  "Tea says, sit down. Coffee says, let's go.",
+  "After six rounds, it's a draw.",
+  "The judge is asleep. He had water."
+ ],
+ "scenes": [
+  {
+   "k": "vs",
+   "a": [
+    "leaf",
+    "tea"
+   ],
+   "b": [
+    "coffee",
+    "coffee"
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Round 1",
+   "hl": "1"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "leaf",
+    "tea",
+    "45 mg"
+   ],
+   "b": [
+    "coffee",
+    "coffee",
+    "95 mg"
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "leaf",
+    "tea",
+    "WINS"
+   ],
+   "b": [
+    "coffee",
+    "coffee",
+    "no"
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "leaf",
+    "tea",
+    "nice"
+   ],
+   "b": [
+    "coffee",
+    "coffee",
+    "oh wow"
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "bed",
+    "tea",
+    "maybe"
+   ],
+   "b": [
+    "eye",
+    "coffee",
+    "ha ha"
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "shirt",
+    "tea",
+    "lose"
+   ],
+   "b": [
+    "shirt",
+    "coffee",
+    "lose"
+   ],
+   "lab": "="
+  },
+  {
+   "k": "type",
+   "t": "Round 6",
+   "hl": "6"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "armchair",
+    "sit down"
+   ],
+   "b": [
+    "rocket",
+    "let's go"
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "leaf",
+    "tea",
+    "2"
+   ],
+   "b": [
+    "coffee",
+    "coffee",
+    "2"
+   ],
+   "lab": "="
+  },
+  {
+   "k": "icon",
+   "i": "glass-water",
+   "lab": "the judge"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "blue",
+   "hit"
+  ],
+  [
+   1,
+   "which",
+   "hit"
+  ],
+  [
+   2,
+   "about",
+   "hit"
+  ],
+  [
+   4,
+   "three",
+   "hit"
+  ],
+  [
+   5,
+   "four",
+   "hit"
+  ],
+  [
+   7,
+   "what",
+   "hit"
+  ],
+  [
+   8,
+   "down",
+   "hit"
+  ],
+  [
+   10,
+   "asleep",
+   "pop"
+  ]
+ ]
+}

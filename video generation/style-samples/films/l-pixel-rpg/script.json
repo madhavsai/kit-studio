@@ -1,0 +1,205 @@
+{
+ "css": [
+  "Press Start 2P"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Press Start 2P",
+  "w": 400,
+  "bgk": "#18204a",
+  "ink": "#fff",
+  "ac": [
+   "#ffd84a",
+   "#ff5a5a",
+   "#5ad1ff"
+  ],
+  "fin": [
+   [
+    "pixel",
+    384
+   ]
+  ],
+  "lev": 9,
+  "sub": 1,
+  "subs": 34,
+  "subc": "#fff",
+  "subo": "#000",
+  "subh": "#ffd84a",
+  "tag": "#141b46",
+  "tagc": "#fff",
+  "r": 0,
+  "trans": "blocks",
+  "blk": "#0b1030",
+  "td": 0.5,
+  "cam": 0.5,
+  "box": {
+   "y1": 860
+  }
+ },
+ "lines": [
+  "You wake up in a small village. An old man's standing by your bed.",
+  "Hero! he says. We've no salt.",
+  "You were hoping for a dragon. New quest. Fetch salt.",
+  "You walk through the dark forest. It takes four seconds.",
+  "A slime appears! It looks at you. You look at it.",
+  "Fight, magic, talk, or run? You pick talk. Nobody's ever picked talk.",
+  "The slime's lonely. It joins your team.",
+  "The salt cave has a guard. She's a very large crab.",
+  "The slime's her cousin. You're let in, with a discount.",
+  "You carry the salt home. The old man tastes the soup.",
+  "Pepper, he says.",
+  "You turn around. The slime's already packed a bag."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "flame",
+     "dragon",
+     0
+    ],
+    [
+     "package",
+     "salt",
+     1
+    ]
+   ],
+   "p": 3,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "p": 5
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "sword",
+     "fight"
+    ],
+    [
+     "wand-sparkles",
+     "magic"
+    ],
+    [
+     "message-circle",
+     "talk",
+     1
+    ],
+    [
+     "footprints",
+     "run"
+    ]
+   ],
+   "p": 6,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "p": 10
+  },
+  {
+   "k": "type",
+   "t": "NEW QUEST",
+   "hl": "new",
+   "p": 11,
+   "pic": 1
+  },
+  {
+   "k": "pic",
+   "p": 12
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "small",
+   "swell"
+  ],
+  [
+   1,
+   "says",
+   "swell"
+  ],
+  [
+   2,
+   "hoping",
+   "pop"
+  ],
+  [
+   4,
+   "appears",
+   "swell"
+  ],
+  [
+   5,
+   "magic",
+   "pop"
+  ],
+  [
+   7,
+   "cave",
+   "swell"
+  ],
+  [
+   8,
+   "with",
+   "swell"
+  ],
+  [
+   10,
+   "says",
+   "hit"
+  ],
+  [
+   11,
+   "around",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "a cosy wooden bedroom in a small village house, an old wizard standing beside a bed, seen from above at an angle",
+  "an old bearded villager in a brown robe talking, village square behind him, from above at an angle",
+  "a wooden table with an old scroll, top view, dark",
+  "a path through a dark green forest, high angle view, tiny hero with a red cape",
+  "a round shiny green slime monster in a grass clearing facing a tiny hero with a red cape, high angle view",
+  "a dark grass battlefield, high angle view, evening",
+  "a tiny hero with a red cape walking beside a happy round green slime over a stone bridge, high angle view",
+  "a giant red crab guarding the glowing entrance of a crystal salt cave, high angle view",
+  "a glittering white salt crystal cave with a small green slime and a large red crab, high angle view",
+  "a big iron soup pot on a fire in a village square, villagers around it, evening, high angle view",
+  "a village at night with lit windows, high angle view",
+  "a round green slime with a tiny backpack waiting at the village gate at sunrise, high angle view"
+ ],
+ "art": "colourful 16-bit role-playing game scene, simple clear shapes, no text, no letters, no watermark"
+}

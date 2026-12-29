@@ -1,15 +1,1 @@
-export const fonts=['400 40px "Permanent Marker"'];const F={font:"Permanent Marker",w:400},RED="#ff4b4b",CY="#37e0e6",YE="#ffd84a";
-const chalk=(p,k,col,lw=7)=>{c.save();c.shadowBlur=22;c.shadowColor=col;trace(p.map(([x,y],i)=>[x+(hash(i+x)-.5)*4,y+(hash(i*3+y)-.5)*4]),k,col,lw);c.restore()};
-const ring=(x,y,r,k,col,lw=7,n=40)=>chalk(Array.from({length:n+1},(_,i)=>[x+Math.cos(i/n*TAU-1.6)*r,y+Math.sin(i/n*TAU-1.6)*r]),k,col,lw);
-const box=(x,y,w,h,k,col,lw)=>chalk([[x,y],[x+w,y],[x+w,y+h],[x,y+h],[x,y]],k,col,lw);
-function head(a,b,t){const j=Math.sin(t*9)*2;txt(a,W/2,170+j,{...F,size:92,col:"#fff"});txt(b,W/2,290-j,{...F,size:124,col:RED})}
-function cal(x,y,s,n,t,mood){G(x,y,()=>{box(-260,-230,520,470,1,RED,9);chalk([[-260,-120],[260,-120]],1,RED,9);[-150,150].forEach(q=>chalk([[q,-265],[q,-200]],1,"#fff",12));for(let i=0;i<12;i++){const cx=-195+i%4*130,cy=-60+Math.floor(i/4)*98;box(cx-48,cy-36,96,72,1,"#7a2a2a",4);if(i<n)G(cx,cy+14,()=>txt("MEET",0,0,{...F,size:36,col:YE}),{r:(hash(i)-.5)*.3,s:back(clamp(n-i))})}
-[-70,70].forEach(q=>{circ(q,-168,17,"#fff");circ(q+Math.sin(t*2)*6,-166,8,"#000");chalk([[q-26,-205],[q+26,-205+(q>0?-1:1)*(mood?18:-6)]],1,"#fff",7)})},{s,r:Math.sin(t*7)*.012})}
-function snail(x,y,s,t,label){G(x,y,()=>{ring(0,-60,70,1,CY,9);ring(8,-52,40,1,CY,7);ring(12,-48,16,1,CY,6);chalk([[-110,18],[120,18],[165,-20],[160,-80]],1,CY,10);[[150,-84,140,-130],[166,-84,184,-128]].forEach(([a,b,d,e])=>{chalk([[a,b],[d,e]],1,CY,6);circ(d,e,9,"#fff")});G(0,-170,()=>txt(label,0,0,{...F,size:64,col:"#fff"}))},{s})}
-export function draw(t){c.fillStyle="#060606";c.fillRect(0,0,W,H);const[i,u]=scene(t,ST);
-if(i==0){head("Work is slow.",t>at(0,"add")?"ADD A MEETING!":"",t);cal(1330,690,1,clamp((t-at(0,"meeting"))*3,0,1),t,1);snail(520+u*14,830,1.5,t,"WORK")}
-if(i==1){head("No time to work.",t>at(1,"slower")-.1?"WORK GETS SLOWER":"",t);cal(1330,690,1,clamp(1+u*1.6,1,5),t,1);const z=R(t,at(1,"slower"),.5);snail(520,830+z*20,1.5-z*.35,t,"WORK");chalk([[330,900],[330+60*Math.sin(u*3),940]],1,"#555",5)}
-if(i==2){head(t>at(2,"news")-.4?"Good news!":"",t>at(2,"meeting")-.2?"THERE'S A MEETING":"",t);const k=back((t-at(2,"meeting")+.1)/.5);G(W/2,680,()=>{ring(0,0,230,1,YE,12);circ(-80,-50,20,"#fff");circ(80,-50,20,"#fff");chalk(Array.from({length:21},(_,q)=>[-120+q*12,50+Math.sin(q/20*Math.PI)*80]),1,YE,14);if(k>0)G(330,-150,()=>{rr(-150,-70,300,140,10,YE);txt("MEETING",0,-4,{...F,size:52,col:"#111"});txt("about meetings",0,42,{...F,size:30,col:"#111"})},{r:.12,s:k})},{r:Math.sin(t*6)*.05})}
-if(i==3){head("By Friday:",t>at(3,"no",0)?"11 MEETINGS, 0 WORK":"",t);cal(960,720,1.15,clamp(4+u*3.4,4,11),t,0);if(t>at(3,"no")-.1)[-1,1].forEach(q=>G(960+q*640,760,()=>{snail(0,60,1.1,t,"zzz");},{sx:q}))}
-if(i==4){head(t>at(4,"cancel")-.1?"Cancel one.":"My advice?",t>at(4,"see")?"WHO NOTICES?":"",t);cal(960,720,1.15,11,t,1);const k=R(t,at(4,"cancel"),.45);chalk([[690,480],[1230,960]],k,CY,26);chalk([[1230,480],[690,960]],R(t,at(4,"cancel")+.35,.4),CY,26);if(t>at(4,"see"))[[330,640],[1590,640]].forEach(([x,y],q)=>txt("?",x,y+Math.sin(t*4+q)*16,{...F,size:260,col:YE}))}
-c.save();c.shadowBlur=26;c.shadowColor=CY;rr(18,18,W-36,H-36,26,null,CY,12);c.restore();grain(t,.08)}
+export * from "/draw.js"

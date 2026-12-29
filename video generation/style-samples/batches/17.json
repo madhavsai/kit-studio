@@ -1,0 +1,8128 @@
+{
+ "x-glb-3d-showcase": {
+  "css": [
+   "Unbounded:wght@700"
+  ],
+  "mood": "calm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Unbounded",
+   "bg": "spot",
+   "bgc": [
+    "#e8dccb",
+    "#a08a72"
+   ],
+   "bgk": "#a08a72",
+   "ink": "#2e2118",
+   "ac": [
+    "#c9683c",
+    "#e9c46a",
+    "#3f7d78"
+   ],
+   "trans": "fade",
+   "td": 0.7,
+   "lw": 7,
+   "pan": "#fff8ee",
+   "r": 22,
+   "on": "#fff",
+   "in": "rise"
+  },
+  "lines": [
+   "Turn it round slowly. It's a clay pot. It's about to be a fridge.",
+   "Fired clay's full of tiny holes. Too small to see. Not too small for water.",
+   "Fill it up. The water creeps through the wall, and the outside gets damp.",
+   "Dry air takes the water away. And water never leaves for free.",
+   "It takes heat with it. The heat comes out of your drink.",
+   "Fifteen degrees cooler. No plug.",
+   "It works best when you most need it. Hot, dry, and windy.",
+   "In the rainy season, it's a pot.",
+   "Two pots and some wet sand between them will keep tomatoes for weeks.",
+   "A teacher in Nigeria called Mohammed Bah Abba gave out thousands.",
+   "It's five thousand years old, and it has no moving parts.",
+   "Well. One. You have to fill it up."
+  ],
+  "scenes": [
+   {
+    "k": "solid",
+    "m": "pot",
+    "lab": "an ordinary pot"
+   },
+   {
+    "k": "crowd",
+    "i": "circle",
+    "n": 120,
+    "m": 120,
+    "c": 24,
+    "lab": "holes, much too big"
+   },
+   {
+    "k": "solid",
+    "m": "pot",
+    "lab": "damp",
+    "c": 2
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "droplet",
+      "water"
+     ],
+     [
+      "wind",
+      "dry air"
+     ],
+     [
+      "thermometer-snowflake",
+      "heat goes too"
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "h": "Water in the pot (rough)",
+    "d": [
+     35,
+     30,
+     26,
+     23,
+     21,
+     20
+    ],
+    "suf": "°",
+    "min": 10,
+    "max": 40,
+    "x": [
+     "noon",
+     "2 pm",
+     "4 pm"
+    ]
+   },
+   {
+    "k": "num",
+    "b": 15,
+    "suf": "°",
+    "lab": "cooler, on a dry day"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "sun",
+      "hot",
+      1
+     ],
+     [
+      "wind",
+      "windy",
+      1
+     ],
+     [
+      "cloud-rain",
+      "wet air",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "solid",
+    "m": "pot",
+    "c": 0
+   },
+   {
+    "k": "solid",
+    "m": "pot",
+    "lab": "a pot in a pot",
+    "c": 0,
+    "ex": 0.9
+   },
+   {
+    "k": "map",
+    "c": [
+     9,
+     10,
+     26
+    ],
+    "p": [
+     [
+      8.5,
+      11.5,
+      "northern Nigeria",
+      0
+     ]
+    ],
+    "a": []
+   },
+   {
+    "k": "solid",
+    "m": "vase",
+    "lab": "no moving parts",
+    "sp": 1.1
+   },
+   {
+    "k": "icon",
+    "i": "droplets",
+    "lab": "that's you"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "round",
+    "swell"
+   ],
+   [
+    1,
+    "full",
+    "tick"
+   ],
+   [
+    2,
+    "water",
+    "swell"
+   ],
+   [
+    4,
+    "heat",
+    "riser"
+   ],
+   [
+    5,
+    "degrees",
+    "coin"
+   ],
+   [
+    7,
+    "season",
+    "swell"
+   ],
+   [
+    8,
+    "some",
+    "swell"
+   ],
+   [
+    10,
+    "thousand",
+    "swell"
+   ],
+   [
+    11,
+    "have",
+    "pop"
+   ]
+  ]
+ },
+ "r-case-file-moody": {
+  "css": [
+   "Special Elite"
+  ],
+  "mood": "calm",
+  "speed": 0.94,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Special Elite",
+   "w": 400,
+   "bgk": "#0c0d0f",
+   "ink": "#e9e2d0",
+   "ac": [
+    "#c1272d",
+    "#d8c9a3",
+    "#6c7a89"
+   ],
+   "dr": [
+    "thread"
+   ],
+   "fin": [
+    "vig",
+    "grain"
+   ],
+   "tag": "rgba(10,10,12,.85)",
+   "tagc": "#e9e2d0",
+   "r": 2,
+   "trans": "fade",
+   "td": 0.9,
+   "lw": 6,
+   "pan": "rgba(12,12,14,.82)",
+   "ps": "#6c7a89",
+   "ls": 60
+  },
+  "lines": [
+   "Case nineteen. Somebody ate the wedding cake.",
+   "Nobody left the building. There were eighty guests, and one locked kitchen.",
+   "The groom's uncle was seen near the door. He says that he was lost.",
+   "Exhibit one. A fork. It's clean. Too clean.",
+   "Exhibit two. Crumbs. They go to the window.",
+   "The window's nine inches wide. The uncle isn't.",
+   "So who's small, and quiet, and knew about the cake?",
+   "Exhibit three. A child's shoe, under the table.",
+   "We lifted the cloth.",
+   "Three children. Asleep. One had a sugar rose in her hand.",
+   "The uncle had known all night. He was guarding the door for them.",
+   "Case closed. He asked if there was any left."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "lab": "case 19",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "lab": "the uncle",
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "lab": "exhibit 1",
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "lab": "exhibit 2",
+    "p": 5
+   },
+   {
+    "k": "pic",
+    "p": 6
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "user-round",
+      "the uncle",
+      0
+     ],
+     [
+      "chef-hat",
+      "the baker",
+      0
+     ],
+     [
+      "circle-question-mark",
+      "somebody small"
+     ]
+    ],
+    "p": 7,
+    "pic": 1
+   },
+   {
+    "k": "pic",
+    "lab": "exhibit 3",
+    "p": 8
+   },
+   {
+    "k": "pic",
+    "p": 9
+   },
+   {
+    "k": "pic",
+    "p": 10
+   },
+   {
+    "k": "pic",
+    "p": 11
+   },
+   {
+    "k": "pic",
+    "p": 12
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "nineteen",
+    "swell"
+   ],
+   [
+    1,
+    "left",
+    "swell"
+   ],
+   [
+    2,
+    "seen",
+    "swell"
+   ],
+   [
+    4,
+    "crumbs",
+    "swell"
+   ],
+   [
+    5,
+    "inches",
+    "swell"
+   ],
+   [
+    7,
+    "three",
+    "swell"
+   ],
+   [
+    8,
+    "cloth",
+    "swell"
+   ],
+   [
+    10,
+    "known",
+    "swell"
+   ],
+   [
+    11,
+    "closed",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "a ruined three-tier wedding cake on a table in a dark empty hall, one hard beam of light through fog",
+   "a heavy closed kitchen door in a dark corridor with light under it, fog, film noir",
+   "a stout older Indian man in a dark suit half in shadow, hard side light, film noir portrait",
+   "a single shining silver fork on black velvet, one hard beam of light",
+   "a trail of white cake crumbs across a dark wooden floor toward a window with moonlight",
+   "a very small high open window in a dark kitchen, moonlight and fog coming in",
+   "a dark cork board with blank pinned papers, one lamp",
+   "one small child's shiny shoe under a long white tablecloth, dark room, single beam of light",
+   "a hand lifting the edge of a white tablecloth in a dark hall, flashlight beam",
+   "three children in party clothes asleep on the floor under a table, soft warm light, icing on their faces",
+   "an older Indian man in a suit sitting on a chair in front of a closed door, faint smile, film noir light",
+   "one last slice of white cake on a plate in a dark room under a lamp"
+  ],
+  "art": "moody low-key cinematic photograph, desaturated, fog, one hard light beam, no text, no letters, no watermark"
+ },
+ "r-blueprint": {
+  "css": [
+   "Stick No Bills:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Stick No Bills",
+   "up": 1,
+   "bg": "blue",
+   "bgk": "#0d3b78",
+   "gl": "rgba(255,255,255,.1)",
+   "ink": "#e8f1ff",
+   "ac": [
+    "#e8f1ff",
+    "#ffcf56",
+    "#8fc7ff"
+   ],
+   "fill": "rgba(0,0,0,0)",
+   "pan": "rgba(255,255,255,.04)",
+   "ps": "#e8f1ff",
+   "r": 0,
+   "trans": "wipe",
+   "td": 0.6,
+   "lw": 5,
+   "on": "#0d3b78",
+   "wall": "#e8f1ff",
+   "block": "PAPER BOAT, 1:1",
+   "sp": 2
+  },
+  "lines": [
+   "Project, one paper boat. Budget, one sheet.",
+   "Fold one. In half, top to bottom.",
+   "Folds two and three. The corners come to the middle. It's a house.",
+   "Four and five. Turn the bottom up. Now it's a hat.",
+   "You may wear the hat. For ten seconds.",
+   "Open it, and flatten it. A square, on its corner.",
+   "Turn both bottoms up. A small hat. Don't get attached.",
+   "Open it again. Now hold two corners, and pull.",
+   "There. A boat.",
+   "It floats, because it pushes aside its own weight in water. That's five grams.",
+   "Life in water, about four minutes. Then it's a sheet again.",
+   "Rub it with a crayon first, and it'll reach the bridge."
+  ],
+  "scenes": [
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.2,
+       0.3
+      ],
+      [
+       0.8,
+       0.3
+      ],
+      [
+       0.8,
+       0.74
+      ],
+      [
+       0.2,
+       0.74
+      ],
+      [
+       0.2,
+       0.3
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.2,
+      0.8,
+      0.8,
+      0.8,
+      0,
+      1
+     ],
+     [
+      0.85,
+      0.3,
+      0.85,
+      0.74,
+      0,
+      1
+     ]
+    ],
+    "t": [
+     [
+      0.5,
+      0.87,
+      "297 mm"
+     ],
+     [
+      0.92,
+      0.53,
+      "210"
+     ]
+    ]
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.2,
+       0.4
+      ],
+      [
+       0.8,
+       0.4
+      ],
+      [
+       0.8,
+       0.74
+      ],
+      [
+       0.2,
+       0.74
+      ],
+      [
+       0.2,
+       0.4
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.88,
+      0.2,
+      0.88,
+      0.56,
+      -0.2,
+      1
+     ]
+    ],
+    "t": [
+     [
+      0.5,
+      0.34,
+      "fold 1"
+     ]
+    ]
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.5,
+       0.2
+      ],
+      [
+       0.74,
+       0.6
+      ],
+      [
+       0.26,
+       0.6
+      ],
+      [
+       0.5,
+       0.2
+      ]
+     ],
+     [
+      [
+       0.26,
+       0.6
+      ],
+      [
+       0.26,
+       0.74
+      ],
+      [
+       0.74,
+       0.74
+      ],
+      [
+       0.74,
+       0.6
+      ]
+     ],
+     [
+      [
+       0.5,
+       0.2
+      ],
+      [
+       0.5,
+       0.6
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.2,
+      0.24,
+      0.44,
+      0.34,
+      -0.2,
+      1
+     ],
+     [
+      0.8,
+      0.24,
+      0.56,
+      0.34,
+      0.2,
+      1
+     ]
+    ],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.5,
+       0.18
+      ],
+      [
+       0.76,
+       0.7
+      ],
+      [
+       0.24,
+       0.7
+      ],
+      [
+       0.5,
+       0.18
+      ]
+     ],
+     [
+      [
+       0.29,
+       0.6
+      ],
+      [
+       0.71,
+       0.6
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.5,
+      0.84,
+      0.5,
+      0.64,
+      0,
+      1
+     ]
+    ],
+    "t": []
+   },
+   {
+    "k": "clock",
+    "a": 10,
+    "b": 0,
+    "step": 1,
+    "lab": "hat time"
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.5,
+       0.18
+      ],
+      [
+       0.72,
+       0.5
+      ],
+      [
+       0.5,
+       0.82
+      ],
+      [
+       0.28,
+       0.5
+      ],
+      [
+       0.5,
+       0.18
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.5,
+      0.5,
+      0.68,
+      0.5,
+      0,
+      1
+     ],
+     [
+      0.5,
+      0.5,
+      0.32,
+      0.5,
+      0,
+      1
+     ]
+    ],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.5,
+       0.24
+      ],
+      [
+       0.7,
+       0.62
+      ],
+      [
+       0.3,
+       0.62
+      ],
+      [
+       0.5,
+       0.24
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.42,
+      0.8,
+      0.42,
+      0.6,
+      0,
+      1
+     ],
+     [
+      0.58,
+      0.8,
+      0.58,
+      0.6,
+      0,
+      1
+     ]
+    ],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.5,
+       0.22
+      ],
+      [
+       0.7,
+       0.5
+      ],
+      [
+       0.5,
+       0.78
+      ],
+      [
+       0.3,
+       0.5
+      ],
+      [
+       0.5,
+       0.22
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.52,
+      0.26,
+      0.78,
+      0.3,
+      0,
+      1
+     ],
+     [
+      0.48,
+      0.26,
+      0.22,
+      0.3,
+      0,
+      1
+     ]
+    ],
+    "t": [
+     [
+      0.5,
+      0.92,
+      "pull"
+     ]
+    ]
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.16,
+       0.46
+      ],
+      [
+       0.36,
+       0.46
+      ],
+      [
+       0.5,
+       0.22
+      ],
+      [
+       0.64,
+       0.46
+      ],
+      [
+       0.84,
+       0.46
+      ],
+      [
+       0.7,
+       0.72
+      ],
+      [
+       0.3,
+       0.72
+      ],
+      [
+       0.16,
+       0.46
+      ]
+     ],
+     [
+      [
+       0.36,
+       0.46
+      ],
+      [
+       0.5,
+       0.72
+      ],
+      [
+       0.64,
+       0.46
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "num",
+    "b": 5,
+    "suf": " g",
+    "lab": "one sheet, ready for sea"
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Minutes afloat (rough)",
+    "d": [
+     [
+      "plain",
+      4
+     ],
+     [
+      "with crayon",
+      25
+     ]
+    ],
+    "hl": 1
+   },
+   {
+    "k": "icon",
+    "i": "sailboat",
+    "lab": "the bridge!"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "paper",
+    "whoosh.short"
+   ],
+   [
+    1,
+    "half",
+    "whoosh.short"
+   ],
+   [
+    2,
+    "three",
+    "whoosh.short"
+   ],
+   [
+    4,
+    "seconds",
+    "tick"
+   ],
+   [
+    5,
+    "flatten",
+    "whoosh.short"
+   ],
+   [
+    7,
+    "again",
+    "whoosh.short"
+   ],
+   [
+    8,
+    "boat",
+    "whoosh.short"
+   ],
+   [
+    10,
+    "water",
+    "tick"
+   ],
+   [
+    11,
+    "crayon",
+    "pop"
+   ]
+  ]
+ },
+ "r-chalkboard": {
+  "css": [
+   "Fredericka the Great"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Fredericka the Great",
+   "w": 400,
+   "f2": "Neucha",
+   "w2": 400,
+   "sty": "chalk",
+   "boil": 0,
+   "j": 2.4,
+   "bg": "chalk",
+   "bgk": "#1f2b28",
+   "ink": "#f3f2ea",
+   "ac": [
+    "#ffe08a",
+    "#8fd3ff",
+    "#ff9e9e"
+   ],
+   "on": "#1f2b28",
+   "pan": null,
+   "ps": "#f3f2ea",
+   "fill": "rgba(255,255,255,.06)",
+   "rim": "#5a3b22",
+   "trans": "erase",
+   "td": 0.7,
+   "lw": 7,
+   "skin": "#1f2b28",
+   "eye": "#f3f2ea",
+   "bub": "#1f2b28",
+   "bubc": "#f3f2ea",
+   "wall": "#f3f2ea"
+  },
+  "lines": [
+   "Why's bread full of holes? Write this down.",
+   "Four things go in. Flour, water, salt. And something alive.",
+   "Yeast's a tiny fungus. It eats sugar. It burps gas.",
+   "But gas would just float away. So we need a bag.",
+   "That's why you knead it. The pulling joins the flour into long, stretchy threads.",
+   "Now every burp's trapped. The dough grows. Leave it alone.",
+   "In the oven, the gas gets hot, and it pushes even harder.",
+   "Then the walls go hard. The yeast's gone. The holes stay.",
+   "So a hole in your toast is a burp, from last night.",
+   "Why's flat bread flat? Nobody burped.",
+   "Homework. Eat some toast, and say thank you."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "croissant",
+    "lab": "Bread: the holes"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "wheat",
+      "flour"
+     ],
+     [
+      "droplet",
+      "water"
+     ],
+     [
+      "sparkles",
+      "salt"
+     ],
+     [
+      "bug",
+      "yeast (alive!)"
+     ]
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "candy",
+      "sugar in"
+     ],
+     [
+      "bug",
+      "yeast"
+     ],
+     [
+      "cloud",
+      "gas out"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "shopping-bag",
+    "lab": "a stretchy bag"
+   },
+   {
+    "k": "wave",
+    "w": [
+     [
+      0.7,
+      5,
+      0.4
+     ],
+     [
+      0.5,
+      9,
+      0.6
+     ]
+    ],
+    "lab": "gluten"
+   },
+   {
+    "k": "line",
+    "h": "Size of the dough",
+    "d": [
+     1,
+     1.05,
+     1.2,
+     1.5,
+     1.85,
+     2
+    ],
+    "dec": 1,
+    "suf": "×",
+    "x": [
+     "0",
+     "30 min",
+     "60 min"
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "flame",
+    "lab": "push!"
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.66875,
+       0.5
+      ],
+      [
+       0.6650624076238297,
+       0.5623735072453278
+      ],
+      [
+       0.6541607959771889,
+       0.62202099292274
+      ],
+      [
+       0.6365216178007724,
+       0.6763355756877419
+      ],
+      [
+       0.6129157898230573,
+       0.7229434476432183
+      ],
+      [
+       0.584375,
+       0.7598076211353315
+      ],
+      [
+       0.5521466178007723,
+       0.785316954888546
+      ],
+      [
+       0.5176391781764165,
+       0.798356568610482
+      ],
+      [
+       0.4823608218235835,
+       0.798356568610482
+      ],
+      [
+       0.44785338219922766,
+       0.7853169548885461
+      ],
+      [
+       0.415625,
+       0.7598076211353316
+      ],
+      [
+       0.38708421017694267,
+       0.7229434476432183
+      ],
+      [
+       0.3634783821992277,
+       0.6763355756877419
+      ],
+      [
+       0.3458392040228111,
+       0.6220209929227402
+      ],
+      [
+       0.33493759237617027,
+       0.5623735072453278
+      ],
+      [
+       0.33125000000000004,
+       0.5
+      ],
+      [
+       0.3349375923761703,
+       0.43762649275467214
+      ],
+      [
+       0.3458392040228111,
+       0.37797900707725995
+      ],
+      [
+       0.3634783821992276,
+       0.32366442431225806
+      ],
+      [
+       0.3870842101769427,
+       0.2770565523567817
+      ],
+      [
+       0.4156249999999999,
+       0.2401923788646685
+      ],
+      [
+       0.4478533821992276,
+       0.21468304511145397
+      ],
+      [
+       0.4823608218235835,
+       0.201643431389518
+      ],
+      [
+       0.5176391781764165,
+       0.201643431389518
+      ],
+      [
+       0.5521466178007723,
+       0.21468304511145392
+      ],
+      [
+       0.584375,
+       0.24019237886466843
+      ],
+      [
+       0.6129157898230573,
+       0.2770565523567816
+      ],
+      [
+       0.6365216178007723,
+       0.323664424312258
+      ],
+      [
+       0.6541607959771889,
+       0.37797900707725995
+      ],
+      [
+       0.6650624076238296,
+       0.437626492754672
+      ],
+      [
+       0.66875,
+       0.49999999999999994
+      ]
+     ],
+     [
+      [
+       0.469375,
+       0.4
+      ],
+      [
+       0.4685145617788936,
+       0.4145538183572432
+      ],
+      [
+       0.4659708523946774,
+       0.42847156501530603
+      ],
+      [
+       0.4618550441535135,
+       0.4411449676604732
+      ],
+      [
+       0.45634701762538005,
+       0.45202013778341765
+      ],
+      [
+       0.4496875,
+       0.46062177826491074
+      ],
+      [
+       0.44216754415351356,
+       0.4665739561406608
+      ],
+      [
+       0.43411580824116386,
+       0.4696165326757792
+      ],
+      [
+       0.42588419175883613,
+       0.4696165326757792
+      ],
+      [
+       0.41783245584648643,
+       0.4665739561406608
+      ],
+      [
+       0.4103125,
+       0.46062177826491074
+      ],
+      [
+       0.40365298237461994,
+       0.45202013778341765
+      ],
+      [
+       0.39814495584648646,
+       0.4411449676604732
+      ],
+      [
+       0.3940291476053226,
+       0.42847156501530603
+      ],
+      [
+       0.3914854382211064,
+       0.4145538183572432
+      ],
+      [
+       0.390625,
+       0.4
+      ],
+      [
+       0.3914854382211064,
+       0.38544618164275685
+      ],
+      [
+       0.3940291476053226,
+       0.371528434984694
+      ],
+      [
+       0.39814495584648646,
+       0.3588550323395269
+      ],
+      [
+       0.40365298237461994,
+       0.3479798622165824
+      ],
+      [
+       0.41031249999999997,
+       0.3393782217350893
+      ],
+      [
+       0.41783245584648643,
+       0.33342604385933927
+      ],
+      [
+       0.42588419175883613,
+       0.33038346732422086
+      ],
+      [
+       0.4341158082411638,
+       0.33038346732422086
+      ],
+      [
+       0.44216754415351356,
+       0.33342604385933927
+      ],
+      [
+       0.4496875,
+       0.3393782217350893
+      ],
+      [
+       0.45634701762538005,
+       0.3479798622165824
+      ],
+      [
+       0.4618550441535135,
+       0.35885503233952687
+      ],
+      [
+       0.4659708523946774,
+       0.371528434984694
+      ],
+      [
+       0.4685145617788936,
+       0.38544618164275685
+      ],
+      [
+       0.469375,
+       0.4
+      ]
+     ],
+     [
+      [
+       0.578125,
+       0.38
+      ],
+      [
+       0.5775104012706384,
+       0.39039558454088796
+      ],
+      [
+       0.5756934659961982,
+       0.40033683215379
+      ],
+      [
+       0.5727536029667954,
+       0.40938926261462366
+      ],
+      [
+       0.5688192983038429,
+       0.4171572412738697
+      ],
+      [
+       0.5640625,
+       0.4233012701892219
+      ],
+      [
+       0.5586911029667955,
+       0.4275528258147577
+      ],
+      [
+       0.5529398630294028,
+       0.42972609476841367
+      ],
+      [
+       0.5470601369705973,
+       0.42972609476841367
+      ],
+      [
+       0.5413088970332046,
+       0.4275528258147577
+      ],
+      [
+       0.5359375000000001,
+       0.4233012701892219
+      ],
+      [
+       0.5311807016961572,
+       0.4171572412738697
+      ],
+      [
+       0.5272463970332046,
+       0.40938926261462366
+      ],
+      [
+       0.5243065340038019,
+       0.40033683215379
+      ],
+      [
+       0.5224895987293617,
+       0.39039558454088796
+      ],
+      [
+       0.5218750000000001,
+       0.38
+      ],
+      [
+       0.5224895987293617,
+       0.36960441545911205
+      ],
+      [
+       0.5243065340038019,
+       0.35966316784621
+      ],
+      [
+       0.5272463970332046,
+       0.35061073738537635
+      ],
+      [
+       0.5311807016961572,
+       0.3428427587261303
+      ],
+      [
+       0.5359375000000001,
+       0.3366987298107781
+      ],
+      [
+       0.5413088970332046,
+       0.33244717418524233
+      ],
+      [
+       0.5470601369705973,
+       0.33027390523158634
+      ],
+      [
+       0.5529398630294028,
+       0.33027390523158634
+      ],
+      [
+       0.5586911029667955,
+       0.33244717418524233
+      ],
+      [
+       0.5640625,
+       0.3366987298107781
+      ],
+      [
+       0.5688192983038429,
+       0.3428427587261303
+      ],
+      [
+       0.5727536029667954,
+       0.35061073738537635
+      ],
+      [
+       0.5756934659961982,
+       0.35966316784621
+      ],
+      [
+       0.5775104012706384,
+       0.369604415459112
+      ],
+      [
+       0.578125,
+       0.38
+      ]
+     ],
+     [
+      [
+       0.625,
+       0.55
+      ],
+      [
+       0.6240166420330212,
+       0.5666329352654208
+      ],
+      [
+       0.621109545593917,
+       0.5825389314460641
+      ],
+      [
+       0.6164057647468726,
+       0.5970228201833979
+      ],
+      [
+       0.6101108772861485,
+       0.6094515860381916
+      ],
+      [
+       0.6024999999999999,
+       0.6192820323027551
+      ],
+      [
+       0.5939057647468726,
+       0.6260845213036124
+      ],
+      [
+       0.5847037808470443,
+       0.6295617516294619
+      ],
+      [
+       0.5752962191529556,
+       0.6295617516294619
+      ],
+      [
+       0.5660942352531273,
+       0.6260845213036124
+      ],
+      [
+       0.5575,
+       0.6192820323027551
+      ],
+      [
+       0.5498891227138514,
+       0.6094515860381916
+      ],
+      [
+       0.5435942352531273,
+       0.5970228201833979
+      ],
+      [
+       0.538890454406083,
+       0.5825389314460641
+      ],
+      [
+       0.5359833579669787,
+       0.5666329352654208
+      ],
+      [
+       0.5349999999999999,
+       0.55
+      ],
+      [
+       0.5359833579669787,
+       0.5333670647345793
+      ],
+      [
+       0.538890454406083,
+       0.517461068553936
+      ],
+      [
+       0.5435942352531273,
+       0.5029771798166022
+      ],
+      [
+       0.5498891227138514,
+       0.4905484139618085
+      ],
+      [
+       0.5574999999999999,
+       0.48071796769724495
+      ],
+      [
+       0.5660942352531273,
+       0.4739154786963877
+      ],
+      [
+       0.5752962191529556,
+       0.47043824837053816
+      ],
+      [
+       0.5847037808470443,
+       0.47043824837053816
+      ],
+      [
+       0.5939057647468726,
+       0.4739154786963877
+      ],
+      [
+       0.6024999999999999,
+       0.48071796769724495
+      ],
+      [
+       0.6101108772861485,
+       0.4905484139618085
+      ],
+      [
+       0.6164057647468726,
+       0.5029771798166022
+      ],
+      [
+       0.621109545593917,
+       0.517461068553936
+      ],
+      [
+       0.6240166420330212,
+       0.5333670647345793
+      ],
+      [
+       0.625,
+       0.55
+      ]
+     ],
+     [
+      [
+       0.48375,
+       0.58
+      ],
+      [
+       0.48301248152476595,
+       0.5924747014490656
+      ],
+      [
+       0.4808321591954378,
+       0.604404198584548
+      ],
+      [
+       0.4773043235601545,
+       0.6152671151375484
+      ],
+      [
+       0.4725831579646115,
+       0.6245886895286437
+      ],
+      [
+       0.46687500000000004,
+       0.6319615242270663
+      ],
+      [
+       0.4604293235601545,
+       0.6370633909777091
+      ],
+      [
+       0.4535278356352833,
+       0.6396713137220964
+      ],
+      [
+       0.4464721643647167,
+       0.6396713137220964
+      ],
+      [
+       0.43957067643984554,
+       0.6370633909777091
+      ],
+      [
+       0.43312500000000004,
+       0.6319615242270663
+      ],
+      [
+       0.42741684203538854,
+       0.6245886895286437
+      ],
+      [
+       0.4226956764398455,
+       0.6152671151375484
+      ],
+      [
+       0.4191678408045622,
+       0.604404198584548
+      ],
+      [
+       0.4169875184752341,
+       0.5924747014490656
+      ],
+      [
+       0.41625,
+       0.58
+      ],
+      [
+       0.4169875184752341,
+       0.5675252985509344
+      ],
+      [
+       0.4191678408045622,
+       0.555595801415452
+      ],
+      [
+       0.4226956764398455,
+       0.5447328848624515
+      ],
+      [
+       0.42741684203538854,
+       0.5354113104713563
+      ],
+      [
+       0.433125,
+       0.5280384757729336
+      ],
+      [
+       0.43957067643984554,
+       0.5229366090222908
+      ],
+      [
+       0.4464721643647167,
+       0.5203286862779035
+      ],
+      [
+       0.4535278356352833,
+       0.5203286862779035
+      ],
+      [
+       0.4604293235601545,
+       0.5229366090222908
+      ],
+      [
+       0.46687500000000004,
+       0.5280384757729336
+      ],
+      [
+       0.4725831579646115,
+       0.5354113104713563
+      ],
+      [
+       0.4773043235601545,
+       0.5447328848624515
+      ],
+      [
+       0.4808321591954378,
+       0.555595801415452
+      ],
+      [
+       0.48301248152476595,
+       0.5675252985509344
+      ],
+      [
+       0.48375,
+       0.58
+      ]
+     ],
+     [
+      [
+       0.5225,
+       0.48
+      ],
+      [
+       0.5220083210165106,
+       0.48831646763271036
+      ],
+      [
+       0.5205547727969585,
+       0.496269465723032
+      ],
+      [
+       0.5182028823734364,
+       0.5035114100916989
+      ],
+      [
+       0.5150554386430743,
+       0.5097257930190957
+      ],
+      [
+       0.51125,
+       0.5146410161513775
+      ],
+      [
+       0.5069528823734363,
+       0.5180422606518061
+      ],
+      [
+       0.5023518904235222,
+       0.5197808758147309
+      ],
+      [
+       0.4976481095764778,
+       0.5197808758147309
+      ],
+      [
+       0.49304711762656367,
+       0.5180422606518061
+      ],
+      [
+       0.48875,
+       0.5146410161513775
+      ],
+      [
+       0.4849445613569257,
+       0.5097257930190957
+      ],
+      [
+       0.4817971176265637,
+       0.5035114100916989
+      ],
+      [
+       0.4794452272030415,
+       0.496269465723032
+      ],
+      [
+       0.4779916789834894,
+       0.48831646763271036
+      ],
+      [
+       0.4775,
+       0.48
+      ],
+      [
+       0.4779916789834894,
+       0.4716835323672896
+      ],
+      [
+       0.4794452272030415,
+       0.463730534276968
+      ],
+      [
+       0.4817971176265637,
+       0.45648858990830105
+      ],
+      [
+       0.4849445613569257,
+       0.4502742069809042
+      ],
+      [
+       0.48875,
+       0.44535898384862244
+      ],
+      [
+       0.49304711762656367,
+       0.4419577393481938
+      ],
+      [
+       0.4976481095764778,
+       0.44021912418526904
+      ],
+      [
+       0.5023518904235222,
+       0.44021912418526904
+      ],
+      [
+       0.5069528823734363,
+       0.4419577393481938
+      ],
+      [
+       0.51125,
+       0.44535898384862244
+      ],
+      [
+       0.5150554386430743,
+       0.4502742069809042
+      ],
+      [
+       0.5182028823734364,
+       0.45648858990830105
+      ],
+      [
+       0.5205547727969585,
+       0.463730534276968
+      ],
+      [
+       0.5220083210165106,
+       0.4716835323672896
+      ],
+      [
+       0.5225,
+       0.48
+      ]
+     ],
+     [
+      [
+       0.41968750000000005,
+       0.53
+      ],
+      [
+       0.4192572808894468,
+       0.5372769091786216
+      ],
+      [
+       0.41798542619733875,
+       0.544235782507653
+      ],
+      [
+       0.4159275220767568,
+       0.5505724838302366
+      ],
+      [
+       0.41317350881269005,
+       0.5560100688917088
+      ],
+      [
+       0.40984375,
+       0.5603108891324554
+      ],
+      [
+       0.4060837720767568,
+       0.5632869780703305
+      ],
+      [
+       0.40205790412058195,
+       0.5648082663378896
+      ],
+      [
+       0.3979420958794181,
+       0.5648082663378896
+      ],
+      [
+       0.39391622792324327,
+       0.5632869780703305
+      ],
+      [
+       0.39015625000000004,
+       0.5603108891324554
+      ],
+      [
+       0.38682649118731,
+       0.5560100688917088
+      ],
+      [
+       0.3840724779232432,
+       0.5505724838302366
+      ],
+      [
+       0.3820145738026613,
+       0.544235782507653
+      ],
+      [
+       0.38074271911055324,
+       0.5372769091786216
+      ],
+      [
+       0.3803125,
+       0.53
+      ],
+      [
+       0.38074271911055324,
+       0.5227230908213785
+      ],
+      [
+       0.3820145738026613,
+       0.515764217492347
+      ],
+      [
+       0.3840724779232432,
+       0.5094275161697635
+      ],
+      [
+       0.38682649118731,
+       0.5039899311082913
+      ],
+      [
+       0.39015625000000004,
+       0.4996891108675447
+      ],
+      [
+       0.39391622792324327,
+       0.49671302192966965
+      ],
+      [
+       0.3979420958794181,
+       0.49519173366211044
+      ],
+      [
+       0.40205790412058195,
+       0.49519173366211044
+      ],
+      [
+       0.4060837720767568,
+       0.49671302192966965
+      ],
+      [
+       0.40984375,
+       0.4996891108675447
+      ],
+      [
+       0.41317350881269005,
+       0.5039899311082913
+      ],
+      [
+       0.4159275220767568,
+       0.5094275161697635
+      ],
+      [
+       0.41798542619733875,
+       0.515764217492347
+      ],
+      [
+       0.4192572808894468,
+       0.5227230908213785
+      ],
+      [
+       0.41968750000000005,
+       0.53
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "type",
+    "t": "a burp",
+    "hl": "burp"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "croissant",
+     "yeast"
+    ],
+    "b": [
+     "pizza",
+     "no yeast"
+    ],
+    "lab": "≠"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.45,
+      "hold",
+      "Thanks, yeast."
+     ]
+    ],
+    "x": [
+     [
+      "sandwich",
+      0.55,
+      0.58,
+      130
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "full",
+    "pop"
+   ],
+   [
+    1,
+    "things",
+    "pop"
+   ],
+   [
+    2,
+    "fungus",
+    "pop"
+   ],
+   [
+    4,
+    "pulling",
+    "swell"
+   ],
+   [
+    5,
+    "trapped",
+    "riser"
+   ],
+   [
+    7,
+    "walls",
+    "whoosh.short"
+   ],
+   [
+    8,
+    "your",
+    "hit"
+   ],
+   [
+    10,
+    "some",
+    "pop"
+   ]
+  ]
+ },
+ "r-collage-annotated": {
+  "css": [
+   "Abril Fatface",
+   "JetBrains Mono:wght@700"
+  ],
+  "mood": "warm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Abril Fatface",
+   "w": 400,
+   "f2": "JetBrains Mono",
+   "w2": 700,
+   "bg": "paper",
+   "bgk": "#e8d9b8",
+   "ink": "#2a1d12",
+   "ac": [
+    "#d1342f",
+    "#1f6f78",
+    "#e0a030"
+   ],
+   "lc": "#d1342f",
+   "tag": "#2a1d12",
+   "tagc": "#f7ecd2",
+   "r": 0,
+   "trans": "flip",
+   "td": 0.6,
+   "lw": 6,
+   "ls": 40,
+   "pan": "#f7ecd2",
+   "ph": "rgba(0,0,0,.25)"
+  },
+  "lines": [
+   "Here's a postcard of a city that was never built.",
+   "It's got a train that runs through a teapot.",
+   "The mayor's a heron. He was elected on a promise of more fish.",
+   "Buildings lean toward the sun, like plants.",
+   "Every house has a door on the second floor, for balloons.",
+   "The clock's the only honest man in town. He's wrong, but he's sorry.",
+   "On Mondays, it rains letters.",
+   "People catch the ones that aren't for them. Those are better.",
+   "There's one tree. It's used for meetings.",
+   "We found the plans in a box, with a note. Too expensive, it says.",
+   "So we built it here. It cost some paper, and a Tuesday."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.35,
+      0.72,
+      0.18,
+      "tower  h=40 cm"
+     ],
+     [
+      0.3,
+      0.6,
+      0.12,
+      0.8,
+      "bridge  sway=2"
+     ]
+    ],
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.45,
+      0.45,
+      0.72,
+      0.2,
+      "teapot  steam=on"
+     ]
+    ],
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.3,
+      0.72,
+      0.2,
+      "mayor  blink=4s"
+     ]
+    ],
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.74,
+      0.75,
+      "lean  +12 deg"
+     ]
+    ],
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.55,
+      0.3,
+      0.76,
+      0.14,
+      "balloon  y=sin(t)"
+     ]
+    ],
+    "p": 5
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.4,
+      0.72,
+      0.2,
+      "clock  late=9min"
+     ]
+    ],
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.4,
+      0.3,
+      0.12,
+      0.14,
+      "rain  n=300"
+     ]
+    ],
+    "p": 7
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.55,
+      0.35,
+      0.76,
+      0.18,
+      "net  r=0.4"
+     ]
+    ],
+    "p": 8
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.4,
+      0.74,
+      0.22,
+      "tree  grow=0"
+     ]
+    ],
+    "p": 9
+   },
+   {
+    "k": "pic",
+    "p": 10
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.74,
+      0.25,
+      "cost  1 Tuesday"
+     ]
+    ],
+    "p": 11
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "city",
+    "swell"
+   ],
+   [
+    1,
+    "that",
+    "swell"
+   ],
+   [
+    2,
+    "elected",
+    "swell"
+   ],
+   [
+    4,
+    "house",
+    "swell"
+   ],
+   [
+    5,
+    "honest",
+    "swell"
+   ],
+   [
+    7,
+    "catch",
+    "swell"
+   ],
+   [
+    8,
+    "used",
+    "swell"
+   ],
+   [
+    10,
+    "here",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "vintage paper collage of a fantastical city with towers, balloons and bridges, cut-out engravings on cream paper",
+   "vintage collage: old steam train emerging from the spout of a giant porcelain teapot, cream paper",
+   "vintage collage: a heron in a black victorian suit standing at a balcony, engraved style, cream paper",
+   "vintage collage: leaning old townhouses with flower stems for foundations under a large paper sun",
+   "vintage collage: hot air balloons docking at upper doors of an old city street, cut paper",
+   "vintage collage: a big clock face with human legs in trousers and shoes walking along a street, engraved",
+   "vintage collage: envelopes falling like rain on an old city square with people under umbrellas",
+   "vintage collage: a woman in an old dress catching an envelope with a butterfly net, cut paper",
+   "vintage collage: one enormous tree with office chairs and people sitting in its branches, engraved, cream paper",
+   "vintage flat lay: an old wooden box with blank folded blueprints and dried flowers, cream paper background",
+   "vintage collage workspace: scissors, glue and paper cut-out buildings on a table, top view"
+  ],
+  "art": "vintage paper cut-out collage, visible paper edges and small shadows, muted colours, no text, no letters, no watermark"
+ },
+ "r-ink-zine": {
+  "css": [
+   "Rubik Dirt"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Rubik Dirt",
+   "w": 400,
+   "sty": "riso",
+   "bg": "paper",
+   "bgk": "#f4ecd8",
+   "ink": "#1c1c2b",
+   "ac": [
+    "#ff4d3d",
+    "#00a59b",
+    "#ffc400"
+   ],
+   "sh": "#ff4d3d",
+   "sx": -8,
+   "trans": "drop",
+   "td": 0.4,
+   "lw": 12,
+   "fin": [
+    "half",
+    [
+     "grain",
+     0.16
+    ]
+   ],
+   "pan": "#ffe27a",
+   "r": 0,
+   "on": "#f4ecd8",
+   "skin": "#f4ecd8",
+   "hit": 1
+  },
+  "lines": [
+   "Issue four. How to fix things, instead of buying them again.",
+   "Page one. The zip's stuck. Rub a pencil on it. That's it. That's the page.",
+   "Page two. Wobbly table? Don't fold paper. Turn the table a little.",
+   "Page three. A hole in your sock. Sew it in a colour that shows.",
+   "A mend that you can see is a medal.",
+   "Page four. The fan's noisy. It isn't angry. It's dusty.",
+   "Page five's by Lata, who's eleven. Glue isn't a plan, she says.",
+   "Find out why it broke. Then fix that.",
+   "Page six. When to give up. If it's electric, and wet.",
+   "The back page is empty. It's for your fix.",
+   "Copy this. Staple it. Leave it on a bus.",
+   "No rights reserved. Four pages were printed upside down. Fix it."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "FIX IT|no. 4",
+    "hl": "fix"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "pencil",
+      "pencil"
+     ],
+     [
+      "move-vertical",
+      "zip"
+     ],
+     [
+      "thumbs-up",
+      "ha"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "rotate-cw",
+    "lab": "a quarter turn, usually"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.45,
+      "cheer",
+      "Look at my sock!"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "medal",
+    "lab": "for socks"
+   },
+   {
+    "k": "icon",
+    "i": "fan",
+    "lab": "clean me"
+   },
+   {
+    "k": "type",
+    "t": "Glue isn't|a plan",
+    "hl": "plan"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "search",
+      "why?"
+     ],
+     [
+      "wrench",
+      "that"
+     ],
+     [
+      "droplet",
+      "then glue"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "zap",
+    "lab": "stop!"
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.5,
+      0.48,
+      300,
+      2
+     ]
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "copy",
+      "copy"
+     ],
+     [
+      "paperclip",
+      "staple"
+     ],
+     [
+      "bus",
+      "bus"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "dn ǝpᴉsdn",
+    "hl": "",
+    "size": 200
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "four",
+    "hit"
+   ],
+   [
+    1,
+    "stuck",
+    "pop"
+   ],
+   [
+    2,
+    "wobbly",
+    "pop"
+   ],
+   [
+    4,
+    "that",
+    "pop"
+   ],
+   [
+    5,
+    "four",
+    "pop"
+   ],
+   [
+    7,
+    "broke",
+    "pop"
+   ],
+   [
+    8,
+    "when",
+    "pop"
+   ],
+   [
+    10,
+    "this",
+    "pop"
+   ],
+   [
+    11,
+    "reserved",
+    "hit"
+   ]
+  ]
+ },
+ "r-paper-relief-map": {
+  "css": [
+   "Bona Nova:wght@700"
+  ],
+  "mood": "calm",
+  "speed": 0.94,
+  "gap": 0.7,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Bona Nova",
+   "bgk": "#efe6d5",
+   "ink": "#3a2e22",
+   "ac": [
+    "#c8553d",
+    "#3b7d8c",
+    "#d9a441"
+   ],
+   "lc": "#3a2e22",
+   "tag": "#fffaf0",
+   "tagc": "#3a2e22",
+   "r": 6,
+   "trans": "fade",
+   "td": 0.9,
+   "lw": 6,
+   "ls": 50,
+   "dash": [
+    4,
+    16
+   ]
+  },
+  "lines": [
+   "The island's made of forty sheets of paper. Each one's ten metres of hill.",
+   "The post boat comes to this side, on Tuesdays, if it feels like it.",
+   "From here, you walk. There's one path, and it goes round.",
+   "First, there's the school. It has nine children, and a goat.",
+   "Then, the bend where everybody stops. It isn't tired legs. It's the view.",
+   "A well. A wall. A dog who thinks that he owns both.",
+   "Higher up, the sheets get close together. So do your breaths.",
+   "At two hundred and ten metres, the trees stop.",
+   "At four hundred, there's one house. Smoke. A light.",
+   "The letter's for her. It's from the harbour. She can see him from here.",
+   "He could've waved. He did wave. She wanted it in writing."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.55,
+      0.7,
+      0.25,
+      "the harbour"
+     ]
+    ],
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "a": [
+     [
+      0.15,
+      0.8,
+      0.6,
+      0.45,
+      0.2,
+      0
+     ],
+     [
+      0.6,
+      0.45,
+      0.85,
+      0.2,
+      -0.2,
+      0
+     ]
+    ],
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.7,
+      0.25,
+      "the school"
+     ]
+    ],
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.45,
+      0.5,
+      0.68,
+      0.22,
+      "the bend"
+     ]
+    ],
+    "p": 5
+   },
+   {
+    "k": "pic",
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "p": 7
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.55,
+      0.7,
+      0.28,
+      "210 m"
+     ]
+    ],
+    "p": 8
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.7,
+      0.25,
+      "400 m"
+     ]
+    ],
+    "p": 9
+   },
+   {
+    "k": "pic",
+    "p": 10
+   },
+   {
+    "k": "pic",
+    "p": 11
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "forty",
+    "swell"
+   ],
+   [
+    1,
+    "boat",
+    "swell"
+   ],
+   [
+    2,
+    "here",
+    "swell"
+   ],
+   [
+    4,
+    "bend",
+    "swell"
+   ],
+   [
+    5,
+    "wall",
+    "swell"
+   ],
+   [
+    7,
+    "metres",
+    "swell"
+   ],
+   [
+    8,
+    "hundred",
+    "swell"
+   ],
+   [
+    10,
+    "wave",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "a small mountain island made of stacked layered cut paper contour sheets, blue paper sea, soft real shadows, top angle view",
+   "a tiny paper boat arriving at a small harbour on a layered cut paper island, blue paper waves",
+   "layered cut paper hillside with terraces from above, soft shadows",
+   "a tiny paper school house with a small paper goat on a layered paper hill terrace",
+   "view from layered paper cliffs over a blue paper sea with small paper clouds, soft shadows",
+   "a small paper stone well and wall with a paper dog on a layered paper terrace",
+   "very steep stacked paper contour layers close together, a narrow path, soft side light",
+   "upper paper mountain slope where small paper pine trees end and bare cream layers begin",
+   "one tiny paper house with a warm glowing window near the summit of a layered paper mountain at dusk",
+   "a tiny paper woman at the door of a paper house, small harbour far below, layered paper landscape at dusk",
+   "a paper envelope with a red wax heart resting on layered cream paper hills, soft shadows"
+  ],
+  "art": "layered cut paper relief diorama, cream, green and blue paper, soft realistic shadows, no text, no letters, no watermark"
+ },
+ "r-single-line-art": {
+  "css": [
+   "Italiana"
+  ],
+  "mood": "calm",
+  "speed": 0.92,
+  "gap": 0.9,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Italiana",
+   "w": 400,
+   "bgk": "#ffffff",
+   "ink": "#101010",
+   "ac": [
+    "#101010",
+    "#e4572e",
+    "#101010"
+   ],
+   "fill": "rgba(0,0,0,0)",
+   "trans": "fade",
+   "td": 1,
+   "lw": 3,
+   "ilw": 0.4,
+   "wall": "#101010",
+   "in": "rise"
+  },
+  "lines": [
+   "She learned to dance from a drawing.",
+   "It was in a library book. One line, and an arrow.",
+   "There was nobody to hold. So she held a coat.",
+   "One. Two. Three. Turn.",
+   "The coat was very good. It never stepped on her.",
+   "Forty years later, there's a hall, and a band, and a man who can't dance at all.",
+   "He looks at his feet. He counts out loud. He gets to five.",
+   "She says, I learned with a coat.",
+   "He says, what was it like?",
+   "Quiet, she says. And then they turn. Badly, and all the way round.",
+   "The line never lifts. It only comes round again."
+  ],
+  "scenes": [
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.1,
+       0.8
+      ],
+      [
+       0.42,
+       0.8
+      ],
+      [
+       0.47,
+       0.6
+      ],
+      [
+       0.46,
+       0.45
+      ],
+      [
+       0.5,
+       0.34
+      ],
+      [
+       0.5,
+       0.23000000000000004
+      ],
+      [
+       0.5114172926856679,
+       0.23434555298438461
+      ],
+      [
+       0.5208500073591841,
+       0.2466268587079346
+      ],
+      [
+       0.5266585295645344,
+       0.26470915458108557
+      ],
+      [
+       0.5278332096615461,
+       0.2854493376119936
+      ],
+      [
+       0.5241698622661685,
+       0.3052423052299929
+      ],
+      [
+       0.5163052581866743,
+       0.3206476018549945
+      ],
+      [
+       0.5056064395722095,
+       0.3289874461780342
+      ],
+      [
+       0.4939330977491534,
+       0.3288121887836205
+      ],
+      [
+       0.4833143177333826,
+       0.3201522932834866
+      ],
+      [
+       0.4755958783724195,
+       0.30451304106703503
+      ],
+      [
+       0.47211941515425715,
+       0.2846128800999756
+      ],
+      [
+       0.47348921428340696,
+       0.2639108985375139
+      ],
+      [
+       0.4794671743721216,
+       0.24600555869010718
+      ],
+      [
+       0.4890141937282393,
+       0.23400920467816808
+      ],
+      [
+       0.5004707892135618,
+       0.23000706818082928
+      ],
+      [
+       0.5,
+       0.36
+      ],
+      [
+       0.62,
+       0.24
+      ],
+      [
+       0.5,
+       0.4
+      ],
+      [
+       0.38,
+       0.3
+      ],
+      [
+       0.5,
+       0.42
+      ],
+      [
+       0.54,
+       0.6
+      ],
+      [
+       0.66,
+       0.7
+      ],
+      [
+       0.54,
+       0.62
+      ],
+      [
+       0.52,
+       0.8
+      ],
+      [
+       0.9,
+       0.8
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.2,
+       0.6
+      ],
+      [
+       0.35,
+       0.6
+      ],
+      [
+       0.35,
+       0.6
+      ],
+      [
+       0.3575,
+       0.5687131069919538
+      ],
+      [
+       0.365,
+       0.5381966011250106
+      ],
+      [
+       0.3725,
+       0.5092019000520907
+      ],
+      [
+       0.38,
+       0.48244294954150535
+      ],
+      [
+       0.38749999999999996,
+       0.4585786437626904
+      ],
+      [
+       0.39499999999999996,
+       0.43819660112501047
+      ],
+      [
+       0.40249999999999997,
+       0.4217986951623264
+      ],
+      [
+       0.41,
+       0.4097886967409693
+      ],
+      [
+       0.4175,
+       0.4024623318809724
+      ],
+      [
+       0.425,
+       0.39999999999999997
+      ],
+      [
+       0.4325,
+       0.40246233188097247
+      ],
+      [
+       0.43999999999999995,
+       0.40978869674096924
+      ],
+      [
+       0.4475,
+       0.4217986951623264
+      ],
+      [
+       0.45499999999999996,
+       0.43819660112501047
+      ],
+      [
+       0.46249999999999997,
+       0.4585786437626904
+      ],
+      [
+       0.47,
+       0.48244294954150535
+      ],
+      [
+       0.4775,
+       0.5092019000520907
+      ],
+      [
+       0.485,
+       0.5381966011250104
+      ],
+      [
+       0.4925,
+       0.5687131069919538
+      ],
+      [
+       0.5,
+       0.6
+      ],
+      [
+       0.5075,
+       0.6312868930080461
+      ],
+      [
+       0.5149999999999999,
+       0.6618033988749895
+      ],
+      [
+       0.5225,
+       0.6907980999479092
+      ],
+      [
+       0.53,
+       0.7175570504584946
+      ],
+      [
+       0.5375,
+       0.7414213562373095
+      ],
+      [
+       0.5449999999999999,
+       0.7618033988749895
+      ],
+      [
+       0.5525,
+       0.7782013048376736
+      ],
+      [
+       0.56,
+       0.7902113032590307
+      ],
+      [
+       0.5674999999999999,
+       0.7975376681190275
+      ],
+      [
+       0.575,
+       0.8
+      ],
+      [
+       0.5825,
+       0.7975376681190276
+      ],
+      [
+       0.59,
+       0.7902113032590308
+      ],
+      [
+       0.5974999999999999,
+       0.7782013048376736
+      ],
+      [
+       0.605,
+       0.7618033988749895
+      ],
+      [
+       0.6125,
+       0.7414213562373095
+      ],
+      [
+       0.6199999999999999,
+       0.7175570504584947
+      ],
+      [
+       0.6275,
+       0.6907980999479094
+      ],
+      [
+       0.635,
+       0.6618033988749895
+      ],
+      [
+       0.6425,
+       0.6312868930080462
+      ],
+      [
+       0.6499999999999999,
+       0.6
+      ],
+      [
+       0.8,
+       0.6
+      ]
+     ]
+    ],
+    "a": [
+     [
+      0.7,
+      0.42,
+      0.82,
+      0.42,
+      0,
+      1
+     ]
+    ],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.12,
+       0.8
+      ],
+      [
+       0.36,
+       0.8
+      ],
+      [
+       0.4,
+       0.34
+      ],
+      [
+       0.46,
+       0.26
+      ],
+      [
+       0.54,
+       0.26
+      ],
+      [
+       0.6,
+       0.34
+      ],
+      [
+       0.72,
+       0.62
+      ],
+      [
+       0.66,
+       0.64
+      ],
+      [
+       0.59,
+       0.44
+      ],
+      [
+       0.62,
+       0.8
+      ],
+      [
+       0.4,
+       0.8
+      ],
+      [
+       0.42,
+       0.44
+      ],
+      [
+       0.34,
+       0.64
+      ],
+      [
+       0.28,
+       0.62
+      ],
+      [
+       0.4,
+       0.34
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.52,
+       0.5
+      ],
+      [
+       0.5216594713702914,
+       0.5076885031017688
+      ],
+      [
+       0.5222896760548699,
+       0.5165113377138868
+      ],
+      [
+       0.5217063266721246,
+       0.5260300180235111
+      ],
+      [
+       0.5197864705454595,
+       0.5357243333267963
+      ],
+      [
+       0.5164792203289783,
+       0.5450186976872224
+      ],
+      [
+       0.5118128627959395,
+       0.5533126357173254
+      ],
+      [
+       0.5058978598586383,
+       0.5600138885562972
+      ],
+      [
+       0.49892545757931256,
+       0.5645724547564812
+      ],
+      [
+       0.4911618385164389,
+       0.5665137931889808
+      ],
+      [
+       0.48293797970156715,
+       0.5654694147314491
+      ],
+      [
+       0.4746356018462946,
+       0.561203177769143
+      ],
+      [
+       0.46666980405753566,
+       0.5536317765357613
+      ],
+      [
+       0.4594691619656488,
+       0.5428381639983637
+      ],
+      [
+       0.4534542163709683,
+       0.5290769714335325
+      ],
+      [
+       0.44901538642507705,
+       0.512771360729418
+      ],
+      [
+       0.44649140001740123,
+       0.49450115568912195
+      ],
+      [
+       0.446149340673324,
+       0.47498252611157316
+      ],
+      [
+       0.4481673635358863,
+       0.45503992296124296
+      ],
+      [
+       0.4526210340563265,
+       0.43557136408373165
+      ],
+      [
+       0.45947409550645607,
+       0.4175085280114358
+      ],
+      [
+       0.46857428135206114,
+       0.4017734104489886
+      ],
+      [
+       0.4796545640074286,
+       0.3892335185992603
+      ],
+      [
+       0.49233998241033583,
+       0.3806577104636209
+      ],
+      [
+       0.506159928434137,
+       0.37667482142612296
+      ],
+      [
+       0.5205655084460838,
+       0.37773715498044985
+      ],
+      [
+       0.5349513436790081,
+       0.3840907491695159
+      ],
+      [
+       0.5486809435848001,
+       0.39575407062869733
+      ],
+      [
+       0.5611145912266077,
+       0.4125064439908963
+      ],
+      [
+       0.5716385289205528,
+       0.4338871098694224
+      ],
+      [
+       0.5796941337919804,
+       0.4592053372629568
+      ],
+      [
+       0.5848057324566758,
+       0.48756151639822076
+      ],
+      [
+       0.5866057249157144,
+       0.5178786480240657
+      ],
+      [
+       0.5848557704618966,
+       0.5489431482079518
+      ],
+      [
+       0.5794629306179739,
+       0.5794534268630883
+      ],
+      [
+       0.570489860781099,
+       0.6080742954892409
+      ],
+      [
+       0.5581583856692836,
+       0.6334949346994275
+      ],
+      [
+       0.542846073904018,
+       0.6544879216700187
+      ],
+      [
+       0.525075732289709,
+       0.669966694408729
+      ],
+      [
+       0.5054980573553339,
+       0.6790388218256667
+      ],
+      [
+       0.4848679964839042,
+       0.6810525591320788
+      ],
+      [
+       0.46401566924961496,
+       0.6756343949321135
+      ],
+      [
+       0.4438129676245746,
+       0.6627156321000086
+      ],
+      [
+       0.42513717878060264,
+       0.6425464766973654
+      ],
+      [
+       0.4088331452194699,
+       0.6156966207539905
+      ],
+      [
+       0.39567558501420447,
+       0.5830418747762139
+      ],
+      [
+       0.3863332337442745,
+       0.5457370103733705
+      ],
+      [
+       0.381336435910421,
+       0.5051755863772064
+      ],
+      [
+       0.38104970702006946,
+       0.46293812631199416
+      ],
+      [
+       0.38565061115832583,
+       0.42073056434280787
+      ],
+      [
+       0.39511605886544343,
+       0.38031535560433866
+      ],
+      [
+       0.409216835627343,
+       0.3434380323853243
+      ],
+      [
+       0.4275208339404021,
+       0.31175226092992236
+      ],
+      [
+       0.449405095551659,
+       0.2867466000652802
+      ],
+      [
+       0.47407639047885836,
+       0.2696761731803878
+      ],
+      [
+       0.5005996820773809,
+       0.26150233573765724
+      ],
+      [
+       0.5279334692614603,
+       0.26284315399955105
+      ],
+      [
+       0.5549706740288004,
+       0.2739371155390562
+      ],
+      [
+       0.5805834695010988,
+       0.2946219826958105
+      ],
+      [
+       0.6036702337267816,
+       0.32433009602595486
+      ],
+      [
+       0.6232026779749439,
+       0.36210076007388825
+      ],
+      [
+       0.6382711426874539,
+       0.40660962612085916
+      ],
+      [
+       0.6481260838022853,
+       0.456214256011467
+      ],
+      [
+       0.652213887371803,
+       0.5090143389599873
+      ],
+      [
+       0.650205348143684,
+       0.5629243704625984
+      ],
+      [
+       0.6420154212969557,
+       0.6157560186457396
+      ],
+      [
+       0.6278131956817753,
+       0.6653069253062571
+      ],
+      [
+       0.6080214285270423,
+       0.7094523392675478
+      ],
+      [
+       0.5833054099713724,
+       0.746235776137872
+      ],
+      [
+       0.5545513733737979,
+       0.7739548528396236
+      ],
+      [
+       0.5228351154407083,
+       0.7912385625742919
+      ],
+      [
+       0.4893819196535375,
+       0.7971125345136608
+      ],
+      [
+       0.455519268616205,
+       0.7910492538519522
+      ],
+      [
+       0.4226241683182541,
+       0.7730007866200677
+      ],
+      [
+       0.392067174489742,
+       0.7434122384054976
+      ],
+      [
+       0.36515539546755926,
+       0.703214950049099
+      ],
+      [
+       0.34307683785120985,
+       0.653799265415571
+      ],
+      [
+       0.32684845500159937,
+       0.5969675623229501
+      ],
+      [
+       0.3172701524912147,
+       0.5348690818840995
+      ],
+      [
+       0.31488680151045567,
+       0.4699188879204798
+      ],
+      [
+       0.3199600176992037,
+       0.4047040021838634
+      ],
+      [
+       0.3324510895821392,
+       0.34188036115243337
+      ],
+      [
+       0.3520160019838142,
+       0.28406469869345363
+      ],
+      [
+       0.37801301275162724,
+       0.23372575393341644
+      ],
+      [
+       0.4095227254324084,
+       0.19307931978751575
+      ],
+      [
+       0.445380077396758,
+       0.16399157658809488
+      ],
+      [
+       0.4842171541367929,
+       0.1478948966741082
+      ],
+      [
+       0.5245152677055024,
+       0.1457198671100312
+      ],
+      [
+       0.564664321007461,
+       0.15784667405072444
+      ],
+      [
+       0.6030271383569231,
+       0.18407824601340267
+      ],
+      [
+       0.6380061920230128,
+       0.22363669318802315
+      ],
+      [
+       0.668110006478625,
+       0.2751836399115842
+      ],
+      [
+       0.6920164847524329,
+       0.3368640654742111
+      ],
+      [
+       0.7086304781397774,
+       0.406372284835647
+      ],
+      [
+       0.7171331103220595,
+       0.48103775667176096
+      ],
+      [
+       0.7170206636919738,
+       0.5579275415347311
+      ],
+      [
+       0.7081312288280263,
+       0.6339614852255244
+      ],
+      [
+       0.6906577928487039,
+       0.7060356048956178
+      ],
+      [
+       0.6651469803967531,
+       0.7711487353390908
+      ],
+      [
+       0.6324832409125098,
+       0.8265272708616014
+      ],
+      [
+       0.5938588742170802,
+       0.8697428265446892
+      ],
+      [
+       0.5507308786629587,
+       0.8988178456113634
+      ],
+      [
+       0.5047661675082793,
+       0.9123145920188368
+      ],
+      [
+       0.45777720591265525,
+       0.9094035756308062
+      ],
+      [
+       0.4116505511203063,
+       0.8899082392656256
+      ],
+      [
+       0.3682711129160635,
+       0.8543236629200197
+      ],
+      [
+       0.3294451749188968,
+       0.8038080744254347
+      ],
+      [
+       0.2968253186990234,
+       0.7401470565607591
+      ],
+      [
+       0.27184036595119476,
+       0.665691463673237
+      ],
+      [
+       0.25563329813735347,
+       0.5832711600011403
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "icon",
+    "i": "shirt"
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.08,
+       0.74
+      ],
+      [
+       0.08,
+       0.74
+      ],
+      [
+       0.094,
+       0.74
+      ],
+      [
+       0.108,
+       0.74
+      ],
+      [
+       0.122,
+       0.74
+      ],
+      [
+       0.136,
+       0.74
+      ],
+      [
+       0.15000000000000002,
+       0.74
+      ],
+      [
+       0.164,
+       0.74
+      ],
+      [
+       0.178,
+       0.74
+      ],
+      [
+       0.192,
+       0.74
+      ],
+      [
+       0.20600000000000002,
+       0.74
+      ],
+      [
+       0.22000000000000003,
+       0.74
+      ],
+      [
+       0.23399999999999999,
+       0.74
+      ],
+      [
+       0.248,
+       0.74
+      ],
+      [
+       0.262,
+       0.74
+      ],
+      [
+       0.276,
+       0.74
+      ],
+      [
+       0.29,
+       0.7066741722879494
+      ],
+      [
+       0.304,
+       0.6736692905145164
+      ],
+      [
+       0.318,
+       0.6413032097334828
+      ],
+      [
+       0.332,
+       0.6098876329958695
+      ],
+      [
+       0.346,
+       0.5797251094791608
+      ],
+      [
+       0.36000000000000004,
+       0.5511061207733352
+      ],
+      [
+       0.374,
+       0.5243062833843605
+      ],
+      [
+       0.388,
+       0.4995836943965738
+      ],
+      [
+       0.402,
+       0.4771764458566694
+      ],
+      [
+       0.41600000000000004,
+       0.4573003318171346
+      ],
+      [
+       0.43,
+       0.4401467701215593
+      ],
+      [
+       0.444,
+       0.42588095894616246
+      ],
+      [
+       0.458,
+       0.41464028585104895
+      ],
+      [
+       0.47200000000000003,
+       0.4065330046629016
+      ],
+      [
+       0.486,
+       0.40163719293145306
+      ],
+      [
+       0.5,
+       0.39999999999999997
+      ],
+      [
+       0.514,
+       0.401637192931453
+      ],
+      [
+       0.528,
+       0.4065330046629016
+      ],
+      [
+       0.5419999999999999,
+       0.41464028585104895
+      ],
+      [
+       0.5559999999999999,
+       0.42588095894616246
+      ],
+      [
+       0.57,
+       0.4401467701215592
+      ],
+      [
+       0.584,
+       0.45730033181713453
+      ],
+      [
+       0.598,
+       0.47717644585666935
+      ],
+      [
+       0.6119999999999999,
+       0.4995836943965738
+      ],
+      [
+       0.6259999999999999,
+       0.5243062833843605
+      ],
+      [
+       0.64,
+       0.5511061207733352
+      ],
+      [
+       0.6539999999999999,
+       0.5797251094791607
+      ],
+      [
+       0.6679999999999999,
+       0.6098876329958695
+      ],
+      [
+       0.6819999999999999,
+       0.6413032097334828
+      ],
+      [
+       0.696,
+       0.6736692905145163
+      ],
+      [
+       0.71,
+       0.7066741722879493
+      ],
+      [
+       0.724,
+       0.74
+      ],
+      [
+       0.7379999999999999,
+       0.74
+      ],
+      [
+       0.752,
+       0.74
+      ],
+      [
+       0.7659999999999999,
+       0.74
+      ],
+      [
+       0.7799999999999999,
+       0.74
+      ],
+      [
+       0.7939999999999999,
+       0.74
+      ],
+      [
+       0.8079999999999999,
+       0.74
+      ],
+      [
+       0.8219999999999998,
+       0.74
+      ],
+      [
+       0.836,
+       0.74
+      ],
+      [
+       0.8499999999999999,
+       0.74
+      ],
+      [
+       0.864,
+       0.74
+      ],
+      [
+       0.8779999999999999,
+       0.74
+      ],
+      [
+       0.8919999999999999,
+       0.74
+      ],
+      [
+       0.9059999999999999,
+       0.74
+      ],
+      [
+       0.9199999999999999,
+       0.74
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "type",
+    "t": "1 2 3 5",
+    "hl": "5"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "user-round",
+     "he"
+    ],
+    "b": [
+     "shirt",
+     "a coat"
+    ],
+    "nv": 1
+   },
+   {
+    "k": "type",
+    "t": "What was|it like?",
+    "hl": ""
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.7,
+       0.5
+      ],
+      [
+       0.7110639546882205,
+       0.5379531873240582
+      ],
+      [
+       0.7174547026978739,
+       0.5721134734500105
+      ],
+      [
+       0.7173165972583099,
+       0.6001932172026827
+      ],
+      [
+       0.7098472836860525,
+       0.6223383102937935
+      ],
+      [
+       0.6954734602724216,
+       0.6411140687568869
+      ],
+      [
+       0.6757216771748926,
+       0.6605303758323583
+      ],
+      [
+       0.6528222534930623,
+       0.6844450501413246
+      ],
+      [
+       0.629153888324919,
+       0.7149226995816064
+      ],
+      [
+       0.6066769476937538,
+       0.7511582500555872
+      ],
+      [
+       0.5865040834664392,
+       0.7893860802489763
+      ],
+      [
+       0.5687178300791321,
+       0.8238521888136152
+      ],
+      [
+       0.5524768318258066,
+       0.8485490144066616
+      ],
+      [
+       0.5363738322622139,
+       0.8591345927662174
+      ],
+      [
+       0.5189407308063764,
+       0.8543794260183474
+      ],
+      [
+       0.49915714743701906,
+       0.8366355209131846
+      ],
+      [
+       0.47681942653946086,
+       0.8111514253660863
+      ],
+      [
+       0.4526665803361415,
+       0.7844505447101953
+      ],
+      [
+       0.4282274669481404,
+       0.7623103530641693
+      ],
+      [
+       0.4054310278632626,
+       0.74801547157143
+      ],
+      [
+       0.38608755118771865,
+       0.7414608659746547
+      ],
+      [
+       0.3713856373913421,
+       0.7393868577278706
+      ],
+      [
+       0.36154674265112186,
+       0.7366386784592994
+      ],
+      [
+       0.3557374773513266,
+       0.7279960127482711
+      ],
+      [
+       0.35227040417414535,
+       0.7099331049945299
+      ],
+      [
+       0.34904561713081944,
+       0.6817104711074454
+      ],
+      [
+       0.3441191019211389,
+       0.645448237299864
+      ],
+      [
+       0.33624777649087234,
+       0.6051984209760619
+      ],
+      [
+       0.3252651092726132,
+       0.5653877818843739
+      ],
+      [
+       0.31218446384217013,
+       0.5292185763869531
+      ],
+      [
+       0.2989984125377941,
+       0.4976162512843638
+      ],
+      [
+       0.2882222750255159,
+       0.46910224208862455
+      ],
+      [
+       0.282297709620842,
+       0.4406240196304132
+      ],
+      [
+       0.2830092507598641,
+       0.409018902702529
+      ],
+      [
+       0.2910633296121865,
+       0.3725516012499024
+      ],
+      [
+       0.3059364336726397,
+       0.33193373167526874
+      ],
+      [
+       0.326028124389822,
+       0.29041877160020224
+      ],
+      [
+       0.3490745991911071,
+       0.2529021415616918
+      ],
+      [
+       0.3727107135134345,
+       0.22432273275128756
+      ],
+      [
+       0.3950308924220431,
+       0.2079270267705723
+      ],
+      [
+       0.415002016018218,
+       0.2040233797924612
+      ],
+      [
+       0.4326232161197884,
+       0.20969578313499815
+      ],
+      [
+       0.44879710976262877,
+       0.2196172361004584
+      ],
+      [
+       0.4649554386657022,
+       0.22771788603566678
+      ],
+      [
+       0.4825481867666792,
+       0.2291581606133069
+      ],
+      [
+       0.5025412130088007,
+       0.22194073515884655
+      ],
+      [
+       0.5250636583183363,
+       0.20760992713358206
+      ],
+      [
+       0.5493040297293861,
+       0.19079434855357963
+      ],
+      [
+       0.573684538936822,
+       0.17774190249209953
+      ],
+      [
+       0.5962658814257324,
+       0.1743385759526873
+      ],
+      [
+       0.6152702715067726,
+       0.1842748044191242
+      ],
+      [
+       0.629576762240568,
+       0.20796599307640085
+      ],
+      [
+       0.6390489667590316,
+       0.24256813858308268
+      ],
+      [
+       0.644599752823413,
+       0.28304940421592817
+      ],
+      [
+       0.647968396605845,
+       0.32391757555477285
+      ],
+      [
+       0.651263944051442,
+       0.3609875629555564
+      ],
+      [
+       0.6563929750493,
+       0.3925765024313883
+      ],
+      [
+       0.6645230889186609,
+       0.41973264105754216
+      ],
+      [
+       0.675726107503875,
+       0.4454580991554106
+      ],
+      [
+       0.6888989655095976,
+       0.4732474769584223
+      ],
+      [
+       0.7019876844291614,
+       0.5055049394443348
+      ],
+      [
+       0.7124600300429661,
+       0.5424367821665067
+      ],
+      [
+       0.717906740492058,
+       0.5818337092395985
+      ],
+      [
+       0.7166171513468809,
+       0.6198241820448815
+      ],
+      [
+       0.7079817480633367,
+       0.6523180164498412
+      ],
+      [
+       0.6926198519041401,
+       0.6765991778361287
+      ],
+      [
+       0.6722030766495313,
+       0.6924631643223658
+      ],
+      [
+       0.6490250227464085,
+       0.7024516692659447
+      ],
+      [
+       0.6254336032222628,
+       0.7110601992825776
+      ],
+      [
+       0.6032768970128317,
+       0.7231679377877094
+      ],
+      [
+       0.5835074480755957,
+       0.7422293555497871
+      ],
+      [
+       0.5660453076088282,
+       0.7688686690844134
+      ],
+      [
+       0.5499290574742145,
+       0.8003925319273086
+      ],
+      [
+       0.5337058259760645,
+       0.8314252622658805
+      ],
+      [
+       0.5159470444340973,
+       0.855482585738272
+      ],
+      [
+       0.4957436900218768,
+       0.8669705732267234
+      ],
+      [
+       0.4730418190237456,
+       0.8629424645523349
+      ],
+      [
+       0.44872426108619307,
+       0.8440225045881036
+      ],
+      [
+       0.42441507776649645,
+       0.8141870886683071
+      ],
+      [
+       0.40206050289089607,
+       0.7794818227829725
+      ],
+      [
+       0.38340256704581055,
+       0.7461133527042241
+      ],
+      [
+       0.36949240994060484,
+       0.7185617919447669
+      ],
+      [
+       0.36038092080794304,
+       0.6983420921131042
+      ],
+      [
+       0.3550772120042973,
+       0.6838085053635854
+      ],
+      [
+       0.3517931611609562,
+       0.6710290946803162
+      ],
+      [
+       0.34841433440817593,
+       0.6553869106986361
+      ],
+      [
+       0.34307510526794516,
+       0.6333209580320454
+      ],
+      [
+       0.3346856986198099,
+       0.6035876161503935
+      ],
+      [
+       0.32326952354581734,
+       0.5676106246655059
+      ],
+      [
+       0.310017881201793,
+       0.5288258861629566
+      ],
+      [
+       0.29704305986286705,
+       0.49129388537543783
+      ],
+      [
+       0.2868902688567909,
+       0.4581158458413067
+      ],
+      [
+       0.2819326019776975,
+       0.43025584716896514
+      ],
+      [
+       0.2838042167922997,
+       0.40621708770959847
+      ],
+      [
+       0.2930168764664294,
+       0.38270250847289017
+      ],
+      [
+       0.3088566106512206,
+       0.35602324442762545
+      ],
+      [
+       0.32958345322289767,
+       0.32373570142366526
+      ],
+      [
+       0.3528777284239324,
+       0.28589246941213375
+      ],
+      [
+       0.376412387290295,
+       0.24541993739689377
+      ],
+      [
+       0.39839943899700464,
+       0.20744251733077557
+      ],
+      [
+       0.4179678096409395,
+       0.17775128366756732
+      ],
+      [
+       0.43527726972859887,
+       0.16092884423500464
+      ],
+      [
+       0.45134547560293437,
+       0.1587793359318883
+      ],
+      [
+       0.4676430417197705,
+       0.16962162295016348
+      ],
+      [
+       0.48557386970200545,
+       0.18871462689926133
+      ],
+      [
+       0.505987943224357,
+       0.20969624030977135
+      ],
+      [
+       0.5288634721422709,
+       0.2265668185740064
+      ],
+      [
+       0.5532475733803519,
+       0.23555779945937694
+      ],
+      [
+       0.5774726628302258,
+       0.23626274900341543
+      ],
+      [
+       0.5995890330562765,
+       0.2316596734410733
+      ],
+      [
+       0.6178936046828596,
+       0.22703207936182296
+      ],
+      [
+       0.6314070784983685,
+       0.22816991579556017
+      ],
+      [
+       0.6401643392381844,
+       0.23947023061181522
+      ],
+      [
+       0.6452326937962831,
+       0.2625790111621948
+      ],
+      [
+       0.648446024300251,
+       0.2960147436768875
+      ],
+      [
+       0.6519203815031608,
+       0.33586342457919316
+      ],
+      [
+       0.6574769814878983,
+       0.37725899273153474
+      ],
+      [
+       0.6661255612833117,
+       0.4160951266151735
+      ],
+      [
+       0.6777471196505491,
+       0.4503475632239233
+      ],
+      [
+       0.6910637357796928,
+       0.48054190357245885
+      ],
+      [
+       0.7039080090596306,
+       0.5092222698332667
+      ],
+      [
+       0.7137257194746867,
+       0.5396448124133647
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.5,
+       0.16999999999999998
+      ],
+      [
+       0.5385936076080466,
+       0.17721129175784417
+      ],
+      [
+       0.5755004893709454,
+       0.1985299989779417
+      ],
+      [
+       0.6091076374567903,
+       0.23302439185626733
+      ],
+      [
+       0.6379462582292413,
+       0.27918689990157675
+      ],
+      [
+       0.6607559655774864,
+       0.335
+      ],
+      [
+       0.6765398658372879,
+       0.39802439185626737
+      ],
+      [
+       0.6846081268277358,
+       0.4655056071216743
+      ],
+      [
+       0.6846081268277358,
+       0.5344943928783257
+      ],
+      [
+       0.6765398658372879,
+       0.6019756081437326
+      ],
+      [
+       0.6607559655774864,
+       0.665
+      ],
+      [
+       0.6379462582292413,
+       0.7208131000984233
+      ],
+      [
+       0.6091076374567903,
+       0.7669756081437327
+      ],
+      [
+       0.5755004893709454,
+       0.8014700010220583
+      ],
+      [
+       0.5385936076080466,
+       0.8227887082421559
+      ],
+      [
+       0.5,
+       0.8300000000000001
+      ],
+      [
+       0.4614063923919534,
+       0.8227887082421559
+      ],
+      [
+       0.42449951062905456,
+       0.8014700010220583
+      ],
+      [
+       0.3908923625432097,
+       0.7669756081437327
+      ],
+      [
+       0.36205374177075866,
+       0.7208131000984233
+      ],
+      [
+       0.33924403442251355,
+       0.665
+      ],
+      [
+       0.32346013416271213,
+       0.6019756081437326
+      ],
+      [
+       0.31539187317226425,
+       0.5344943928783258
+      ],
+      [
+       0.31539187317226425,
+       0.4655056071216743
+      ],
+      [
+       0.32346013416271213,
+       0.39802439185626737
+      ],
+      [
+       0.3392440344225136,
+       0.33499999999999996
+      ],
+      [
+       0.36205374177075866,
+       0.27918689990157675
+      ],
+      [
+       0.39089236254320964,
+       0.2330243918562674
+      ],
+      [
+       0.4244995106290546,
+       0.19852999897794166
+      ],
+      [
+       0.46140639239195336,
+       0.17721129175784417
+      ],
+      [
+       0.49999999999999994,
+       0.16999999999999998
+      ]
+     ]
+    ],
+    "a": [],
+    "t": []
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "dance",
+    "whoosh.short"
+   ],
+   [
+    1,
+    "book",
+    "whoosh.short"
+   ],
+   [
+    2,
+    "nobody",
+    "whoosh.short"
+   ],
+   [
+    4,
+    "very",
+    "pop"
+   ],
+   [
+    5,
+    "years",
+    "whoosh.short"
+   ],
+   [
+    7,
+    "learned",
+    "hit"
+   ],
+   [
+    8,
+    "what",
+    "hit"
+   ],
+   [
+    10,
+    "never",
+    "whoosh.short"
+   ]
+  ]
+ },
+ "r-ascii-art": {
+  "css": [
+   "Sixtyfour"
+  ],
+  "mood": "calm",
+  "speed": 0.94,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Sixtyfour",
+   "w": 400,
+   "f2": "Share Tech Mono",
+   "w2": 400,
+   "bgk": "#050308",
+   "ink": "#ffd9a0",
+   "ac": [
+    "#ff9a4d",
+    "#ffe08a",
+    "#7fb8ff"
+   ],
+   "fill": null,
+   "lw": 24,
+   "ilw": 2.4,
+   "trans": "fade",
+   "td": 0.6,
+   "fin": [
+    "ascii",
+    "scan"
+   ],
+   "sub": 1,
+   "subc": "#ffd9a0",
+   "box": {
+    "y1": 870
+   },
+   "tint": "rgba(0,0,0,0)"
+  },
+  "lines": [
+   "A candle, made of letters. Look closely. It's mostly the letter o.",
+   "It doesn't give any heat. But you leaned in a little.",
+   "Here's a face. There isn't one word in it.",
+   "Come closer, and it's gone. It's only punctuation.",
+   "Go back, and he's looking at you again.",
+   "A dark place gets nothing. A bright place gets an at sign.",
+   "That's the whole trick. Every picture's a list of how dark, how dark, how dark.",
+   "A hand.",
+   "A bird, for as long as the letters hold.",
+   "In the old days, people sent these to each other at night, one line at a time.",
+   "You had to wait for the bottom, to find out what it was.",
+   "Blow it out."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "p": 3
+   },
+   {
+    "k": "type",
+    "t": "@ % # :",
+    "hl": ""
+   },
+   {
+    "k": "pic",
+    "p": 4
+   },
+   {
+    "k": "bars",
+    "h": "Ink in each letter",
+    "d": [
+     [
+      "dot",
+      5
+     ],
+     [
+      "colon",
+      12
+     ],
+     [
+      "plus",
+      25
+     ],
+     [
+      "hash",
+      60
+     ],
+     [
+      "at",
+      85
+     ]
+    ],
+    "suf": "%"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "eye",
+      "look"
+     ],
+     [
+      "gauge",
+      "how dark?"
+     ],
+     [
+      "at-sign",
+      "a letter"
+     ]
+    ]
+   },
+   {
+    "k": "pic",
+    "p": 5
+   },
+   {
+    "k": "pic",
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "p": 7
+   },
+   {
+    "k": "pic",
+    "p": 8
+   },
+   {
+    "k": "pic",
+    "p": 9
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "made",
+    "swell"
+   ],
+   [
+    1,
+    "heat",
+    "swell"
+   ],
+   [
+    2,
+    "there",
+    "swell"
+   ],
+   [
+    4,
+    "looking",
+    "swell"
+   ],
+   [
+    5,
+    "place",
+    "tick"
+   ],
+   [
+    7,
+    "hand",
+    "swell"
+   ],
+   [
+    8,
+    "long",
+    "swell"
+   ],
+   [
+    10,
+    "bottom",
+    "swell"
+   ],
+   [
+    11,
+    "blow",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "a single burning candle in complete darkness, bright flame, high contrast",
+   "close-up of a bright candle flame on pure black, high contrast",
+   "strongly side-lit portrait of an old man on pure black background, high contrast",
+   "strongly lit portrait of an old man looking straight ahead, pure black background, high contrast",
+   "an open hand lit brightly against pure black, high contrast",
+   "a white dove with spread wings flying on pure black background, high contrast",
+   "a full bright moon on a pure black sky, high contrast",
+   "a bright white cat sitting on pure black background, high contrast",
+   "a thin wisp of white smoke rising from a candle wick on pure black, high contrast"
+  ],
+  "art": "very high contrast photograph, pure black background, no text, no letters, no watermark"
+ },
+ "r-code-live-split": {
+  "css": [
+   "Red Hat Mono:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Red Hat Mono",
+   "bg": "spot",
+   "bgc": [
+    "#173b57",
+    "#0a1826"
+   ],
+   "bgk": "#0a1826",
+   "ink": "#eaf6ff",
+   "ac": [
+    "#4fd1ff",
+    "#ffb454",
+    "#a6e22e"
+   ],
+   "trans": "fade",
+   "td": 0.35,
+   "lw": 8,
+   "dr": [
+    "mascot"
+   ],
+   "mc": "#a6e22e",
+   "tbg": "#0b111a",
+   "pan": "rgba(255,255,255,.1)",
+   "r": 14,
+   "bright": false,
+   "pr": 5
+  },
+  "lines": [
+   "Let's grow a tree with code. Start with a line.",
+   "At the top, turn left, and draw a smaller one.",
+   "Then turn right, and do the same.",
+   "Run it. Oh. It never stops.",
+   "Every branch asks for two more, for ever. It needs a rule for when to stop.",
+   "If it's shorter than five, go home.",
+   "Now, run it.",
+   "Eight lines. Two hundred branches. It's a real tree.",
+   "Change one number, and the wind blows.",
+   "Change another, and it's a fern. Or a lung. Or a river.",
+   "They're all the same eight lines. You only need to know when to stop."
+  ],
+  "scenes": [
+   {
+    "k": "split",
+    "d": [
+     "def branch(length):",
+     "    forward(length)"
+    ],
+    "s": {
+     "k": "tac",
+     "u": [],
+     "l": [
+      [
+       [
+        0.5,
+        0.9
+       ],
+       [
+        0.5,
+        0.3
+       ]
+      ]
+     ],
+     "a": [],
+     "t": []
+    }
+   },
+   {
+    "k": "split",
+    "d": [
+     "def branch(length):",
+     "    forward(length)",
+     "    left(25)",
+     "    branch(length * 0.7)"
+    ],
+    "s": {
+     "k": "tac",
+     "u": [],
+     "l": [
+      [
+       [
+        0.5,
+        0.95
+       ],
+       [
+        0.5,
+        0.55
+       ]
+      ],
+      [
+       [
+        0.5,
+        0.55
+       ],
+       [
+        0.4,
+        0.25
+       ]
+      ]
+     ],
+     "a": [],
+     "t": []
+    }
+   },
+   {
+    "k": "split",
+    "d": [
+     "    left(25)",
+     "    branch(length * 0.7)",
+     "    right(50)",
+     "    branch(length * 0.7)"
+    ],
+    "s": {
+     "k": "tac",
+     "u": [],
+     "l": [
+      [
+       [
+        0.5,
+        0.95
+       ],
+       [
+        0.5,
+        0.55
+       ]
+      ],
+      [
+       [
+        0.5,
+        0.55
+       ],
+       [
+        0.4,
+        0.25
+       ]
+      ],
+      [
+       [
+        0.5,
+        0.55
+       ],
+       [
+        0.6,
+        0.25
+       ]
+      ]
+     ],
+     "a": [],
+     "t": []
+    }
+   },
+   {
+    "k": "split",
+    "d": [
+     "$ python tree.py",
+     "# RecursionError: too deep"
+    ],
+    "s": {
+     "k": "icon",
+     "i": "infinity"
+    }
+   },
+   {
+    "k": "split",
+    "d": [
+     "def branch(length):",
+     "    if length < 5:",
+     "        return"
+    ],
+    "s": {
+     "k": "icon",
+     "i": "octagon-x"
+    }
+   },
+   {
+    "k": "split",
+    "d": [
+     "def branch(length):",
+     "    if length < 5:",
+     "        return",
+     "    forward(length)"
+    ],
+    "s": {
+     "k": "icon",
+     "i": "house"
+    }
+   },
+   {
+    "k": "split",
+    "d": [
+     "branch(120)"
+    ],
+    "s": {
+     "k": "tac",
+     "u": [],
+     "l": [
+      [
+       [
+        0.5,
+        0.98
+       ],
+       [
+        0.5,
+        0.6799999999999999
+       ]
+      ],
+      [
+       [
+        0.5,
+        0.6799999999999999
+       ],
+       [
+        0.448651881198505,
+        0.4842375180000835
+       ]
+      ],
+      [
+       [
+        0.448651881198505,
+        0.4842375180000835
+       ],
+       [
+        0.38163831331445686,
+        0.3842711889416329
+       ]
+      ],
+      [
+       [
+        0.38163831331445686,
+        0.3842711889416329
+       ],
+       [
+        0.32079889559014413,
+        0.3552900816577052
+       ]
+      ],
+      [
+       [
+        0.32079889559014413,
+        0.3552900816577052
+       ],
+       [
+        0.2761382264002936,
+        0.3692898700215557
+       ]
+      ],
+      [
+       [
+        0.2761382264002936,
+        0.3692898700215557
+       ],
+       [
+        0.2493914908926951,
+        0.4025845648214167
+       ]
+      ],
+      [
+       [
+        0.2761382264002936,
+        0.3692898700215557
+       ],
+       [
+        0.24459907225200989,
+        0.3542660640055676
+       ]
+      ],
+      [
+       [
+        0.32079889559014413,
+        0.3552900816577052
+       ],
+       [
+        0.28605906199905357,
+        0.30346753667380444
+       ]
+      ],
+      [
+       [
+        0.28605906199905357,
+        0.30346753667380444
+       ],
+       [
+        0.25451990785076983,
+        0.2884437306578163
+       ]
+      ],
+      [
+       [
+        0.28605906199905357,
+        0.30346753667380444
+       ],
+       [
+        0.2722598424936309,
+        0.250858609159121
+       ]
+      ],
+      [
+       [
+        0.38163831331445686,
+        0.3842711889416329
+       ],
+       [
+        0.35501944852776185,
+        0.28278791827287625
+       ]
+      ],
+      [
+       [
+        0.35501944852776185,
+        0.28278791827287625
+       ],
+       [
+        0.3202796149366713,
+        0.23096537328897546
+       ]
+      ],
+      [
+       [
+        0.3202796149366713,
+        0.23096537328897546
+       ],
+       [
+        0.28874046078838755,
+        0.21594156727298733
+       ]
+      ],
+      [
+       [
+        0.3202796149366713,
+        0.23096537328897546
+       ],
+       [
+        0.3064803954312486,
+        0.178356445774292
+       ]
+      ],
+      [
+       [
+        0.35501944852776185,
+        0.28278791827287625
+       ],
+       [
+        0.35501944852776185,
+        0.20216635027287627
+       ]
+      ],
+      [
+       [
+        0.35501944852776185,
+        0.20216635027287627
+       ],
+       [
+        0.34122022902233917,
+        0.14955742275819284
+       ]
+      ],
+      [
+       [
+        0.35501944852776185,
+        0.20216635027287627
+       ],
+       [
+        0.3688186680331845,
+        0.14955742275819284
+       ]
+      ],
+      [
+       [
+        0.448651881198505,
+        0.4842375180000835
+       ],
+       [
+        0.448651881198505,
+        0.32871751800008353
+       ]
+      ],
+      [
+       [
+        0.448651881198505,
+        0.32871751800008353
+       ],
+       [
+        0.42203301641181,
+        0.22723424733132686
+       ]
+      ],
+      [
+       [
+        0.42203301641181,
+        0.22723424733132686
+       ],
+       [
+        0.38729318282071945,
+        0.17541170234742606
+       ]
+      ],
+      [
+       [
+        0.38729318282071945,
+        0.17541170234742606
+       ],
+       [
+        0.3557540286724357,
+        0.16038789633143793
+       ]
+      ],
+      [
+       [
+        0.38729318282071945,
+        0.17541170234742606
+       ],
+       [
+        0.3734939633152968,
+        0.12280277483274261
+       ]
+      ],
+      [
+       [
+        0.42203301641181,
+        0.22723424733132686
+       ],
+       [
+        0.42203301641181,
+        0.14661267933132688
+       ]
+      ],
+      [
+       [
+        0.42203301641181,
+        0.14661267933132688
+       ],
+       [
+        0.40823379690638734,
+        0.09400375181664343
+       ]
+      ],
+      [
+       [
+        0.42203301641181,
+        0.14661267933132688
+       ],
+       [
+        0.4358322359172327,
+        0.09400375181664344
+       ]
+      ],
+      [
+       [
+        0.448651881198505,
+        0.32871751800008353
+       ],
+       [
+        0.4752707459852,
+        0.22723424733132688
+       ]
+      ],
+      [
+       [
+        0.4752707459852,
+        0.22723424733132688
+       ],
+       [
+        0.4752707459852,
+        0.14661267933132688
+       ]
+      ],
+      [
+       [
+        0.4752707459852,
+        0.14661267933132688
+       ],
+       [
+        0.46147152647977735,
+        0.09400375181664343
+       ]
+      ],
+      [
+       [
+        0.4752707459852,
+        0.14661267933132688
+       ],
+       [
+        0.4890699654906227,
+        0.09400375181664344
+       ]
+      ],
+      [
+       [
+        0.4752707459852,
+        0.22723424733132688
+       ],
+       [
+        0.5100105795762906,
+        0.1754117023474261
+       ]
+      ],
+      [
+       [
+        0.5100105795762906,
+        0.1754117023474261
+       ],
+       [
+        0.5238097990817133,
+        0.12280277483274266
+       ]
+      ],
+      [
+       [
+        0.5100105795762906,
+        0.1754117023474261
+       ],
+       [
+        0.5415497337245743,
+        0.16038789633143796
+       ]
+      ],
+      [
+       [
+        0.5,
+        0.6799999999999999
+       ],
+       [
+        0.551348118801495,
+        0.4842375180000835
+       ]
+      ],
+      [
+       [
+        0.551348118801495,
+        0.4842375180000835
+       ],
+       [
+        0.551348118801495,
+        0.32871751800008353
+       ]
+      ],
+      [
+       [
+        0.551348118801495,
+        0.32871751800008353
+       ],
+       [
+        0.5247292540148001,
+        0.22723424733132686
+       ]
+      ],
+      [
+       [
+        0.5247292540148001,
+        0.22723424733132686
+       ],
+       [
+        0.4899894204237095,
+        0.17541170234742606
+       ]
+      ],
+      [
+       [
+        0.4899894204237095,
+        0.17541170234742606
+       ],
+       [
+        0.4584502662754258,
+        0.16038789633143793
+       ]
+      ],
+      [
+       [
+        0.4899894204237095,
+        0.17541170234742606
+       ],
+       [
+        0.47619020091828684,
+        0.12280277483274261
+       ]
+      ],
+      [
+       [
+        0.5247292540148001,
+        0.22723424733132686
+       ],
+       [
+        0.5247292540148001,
+        0.14661267933132688
+       ]
+      ],
+      [
+       [
+        0.5247292540148001,
+        0.14661267933132688
+       ],
+       [
+        0.5109300345093774,
+        0.09400375181664343
+       ]
+      ],
+      [
+       [
+        0.5247292540148001,
+        0.14661267933132688
+       ],
+       [
+        0.5385284735202228,
+        0.09400375181664344
+       ]
+      ],
+      [
+       [
+        0.551348118801495,
+        0.32871751800008353
+       ],
+       [
+        0.57796698358819,
+        0.22723424733132688
+       ]
+      ],
+      [
+       [
+        0.57796698358819,
+        0.22723424733132688
+       ],
+       [
+        0.57796698358819,
+        0.14661267933132688
+       ]
+      ],
+      [
+       [
+        0.57796698358819,
+        0.14661267933132688
+       ],
+       [
+        0.5641677640827673,
+        0.09400375181664343
+       ]
+      ],
+      [
+       [
+        0.57796698358819,
+        0.14661267933132688
+       ],
+       [
+        0.5917662030936127,
+        0.09400375181664344
+       ]
+      ],
+      [
+       [
+        0.57796698358819,
+        0.22723424733132688
+       ],
+       [
+        0.6127068171792805,
+        0.1754117023474261
+       ]
+      ],
+      [
+       [
+        0.6127068171792805,
+        0.1754117023474261
+       ],
+       [
+        0.6265060366847033,
+        0.12280277483274266
+       ]
+      ],
+      [
+       [
+        0.6127068171792805,
+        0.1754117023474261
+       ],
+       [
+        0.6442459713275642,
+        0.16038789633143796
+       ]
+      ],
+      [
+       [
+        0.551348118801495,
+        0.4842375180000835
+       ],
+       [
+        0.6183616866855433,
+        0.3842711889416329
+       ]
+      ],
+      [
+       [
+        0.6183616866855433,
+        0.3842711889416329
+       ],
+       [
+        0.6449805514722382,
+        0.2827879182728763
+       ]
+      ],
+      [
+       [
+        0.6449805514722382,
+        0.2827879182728763
+       ],
+       [
+        0.6449805514722382,
+        0.20216635027287633
+       ]
+      ],
+      [
+       [
+        0.6449805514722382,
+        0.20216635027287633
+       ],
+       [
+        0.6311813319668155,
+        0.1495574227581929
+       ]
+      ],
+      [
+       [
+        0.6449805514722382,
+        0.20216635027287633
+       ],
+       [
+        0.6587797709776609,
+        0.1495574227581929
+       ]
+      ],
+      [
+       [
+        0.6449805514722382,
+        0.2827879182728763
+       ],
+       [
+        0.6797203850633288,
+        0.23096537328897554
+       ]
+      ],
+      [
+       [
+        0.6797203850633288,
+        0.23096537328897554
+       ],
+       [
+        0.6935196045687515,
+        0.1783564457742921
+       ]
+      ],
+      [
+       [
+        0.6797203850633288,
+        0.23096537328897554
+       ],
+       [
+        0.7112595392116124,
+        0.2159415672729874
+       ]
+      ],
+      [
+       [
+        0.6183616866855433,
+        0.3842711889416329
+       ],
+       [
+        0.679201104409856,
+        0.3552900816577052
+       ]
+      ],
+      [
+       [
+        0.679201104409856,
+        0.3552900816577052
+       ],
+       [
+        0.7139409380009466,
+        0.30346753667380444
+       ]
+      ],
+      [
+       [
+        0.7139409380009466,
+        0.30346753667380444
+       ],
+       [
+        0.7277401575063693,
+        0.250858609159121
+       ]
+      ],
+      [
+       [
+        0.7139409380009466,
+        0.30346753667380444
+       ],
+       [
+        0.7454800921492303,
+        0.2884437306578163
+       ]
+      ],
+      [
+       [
+        0.679201104409856,
+        0.3552900816577052
+       ],
+       [
+        0.7238617735997066,
+        0.3692898700215557
+       ]
+      ],
+      [
+       [
+        0.7238617735997066,
+        0.3692898700215557
+       ],
+       [
+        0.7554009277479903,
+        0.3542660640055676
+       ]
+      ],
+      [
+       [
+        0.7238617735997066,
+        0.3692898700215557
+       ],
+       [
+        0.7506085091073051,
+        0.40258456482141664
+       ]
+      ]
+     ],
+     "a": [],
+     "t": []
+    }
+   },
+   {
+    "k": "split",
+    "d": [
+     "# lines:     8",
+     "# branches:  255"
+    ],
+    "s": {
+     "k": "icon",
+     "i": "tree-deciduous"
+    }
+   },
+   {
+    "k": "split",
+    "d": [
+     "    left(25 + wind)"
+    ],
+    "s": {
+     "k": "wave",
+     "w": [
+      [
+       1,
+       2,
+       1
+      ],
+      [
+       0.4,
+       5,
+       1.5
+      ]
+     ]
+    }
+   },
+   {
+    "k": "split",
+    "d": [
+     "    branch(length * 0.86)"
+    ],
+    "s": {
+     "k": "flow",
+     "n": [
+      [
+       "leafy-green",
+       "fern"
+      ],
+      [
+       "wind",
+       "lung"
+      ],
+      [
+       "waves",
+       "river"
+      ]
+     ]
+    }
+   },
+   {
+    "k": "split",
+    "d": [
+     "    if length < 5:",
+     "        return"
+    ],
+    "s": {
+     "k": "type",
+     "t": "stop",
+     "hl": "stop"
+    }
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "tree",
+    "key"
+   ],
+   [
+    1,
+    "left",
+    "key"
+   ],
+   [
+    2,
+    "turn",
+    "key"
+   ],
+   [
+    4,
+    "branch",
+    "key"
+   ],
+   [
+    5,
+    "than",
+    "key"
+   ],
+   [
+    7,
+    "lines",
+    "key"
+   ],
+   [
+    8,
+    "number",
+    "key"
+   ],
+   [
+    10,
+    "eight",
+    "key"
+   ]
+  ]
+ },
+ "r-dot-matrix-art": {
+  "css": [
+   "Workbench"
+  ],
+  "mood": "calm",
+  "speed": 0.92,
+  "gap": 0.8,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Workbench",
+   "w": 400,
+   "bgk": "#000",
+   "ink": "#fff",
+   "ac": [
+    "#ffb347",
+    "#6ec6ff",
+    "#ff6b6b"
+   ],
+   "fin": [
+    [
+     "led",
+     150
+    ]
+   ],
+   "lw": 26,
+   "ilw": 2.4,
+   "trans": "fade",
+   "td": 0.9,
+   "sub": 1,
+   "subc": "#e9e4d8",
+   "subs": 44,
+   "tint": "rgba(0,0,0,0)",
+   "box": {
+    "y1": 860
+   }
+  },
+  "lines": [
+   "From here, it's only lights.",
+   "Take three steps back. It's a field, with the wind in it.",
+   "Someone stood there, with sixty tubes of paint, and lost his hat.",
+   "He painted the same pond, again and again.",
+   "It was never the same pond. The light had moved.",
+   "His eyes got worse. The pond got redder.",
+   "People said that it wasn't finished. They stood too close.",
+   "A painting's a way of telling your eye, you do the rest.",
+   "So are these. Twelve thousand lights, and not one of them knows about boats.",
+   "Come close again, and it's gone.",
+   "Go back. There it is."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "p": 5
+   },
+   {
+    "k": "pic",
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "p": 7
+   },
+   {
+    "k": "pic",
+    "p": 8
+   },
+   {
+    "k": "num",
+    "b": 12600,
+    "lab": "lights"
+   },
+   {
+    "k": "pic",
+    "p": 9
+   },
+   {
+    "k": "pic",
+    "p": 10
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "here",
+    "swell"
+   ],
+   [
+    1,
+    "three",
+    "swell"
+   ],
+   [
+    2,
+    "stood",
+    "swell"
+   ],
+   [
+    4,
+    "same",
+    "swell"
+   ],
+   [
+    5,
+    "worse",
+    "swell"
+   ],
+   [
+    7,
+    "your",
+    "swell"
+   ],
+   [
+    8,
+    "twelve",
+    "coin"
+   ],
+   [
+    10,
+    "there",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "abstract swirl of bright orange and blue brush strokes, thick paint",
+   "impressionist oil painting of a golden wheat field under a swirling blue sky, bold colours, original composition",
+   "impressionist oil painting of a painter with an easel in a windy yellow field, hat flying, bold colours",
+   "impressionist oil painting of a pond with pink water lilies and green reflections, bold colours",
+   "impressionist oil painting of the same lily pond at orange sunset, bold colours",
+   "impressionist oil painting of a pond, blurred, deep red and brown colours, thick paint",
+   "impressionist painting of people in long coats standing very near a large painting in a gallery",
+   "impressionist oil painting of a sailing boat at sunrise with orange sun reflection, bold colours",
+   "macro of thick blue and orange oil paint strokes, abstract",
+   "impressionist oil painting of a red poppy field with a woman holding a white parasol, bold colours"
+  ],
+  "art": "impressionist oil painting, bright saturated colours, strong contrast, no text, no letters, no watermark"
+ },
+ "r-pixel-science-3d": {
+  "css": [
+   "Jersey 15",
+   "Noto Color Emoji"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.55,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Jersey 15",
+   "w": 400,
+   "bg": "spot",
+   "bgc": [
+    "#3a2f6b",
+    "#120d2b"
+   ],
+   "bgk": "#120d2b",
+   "ink": "#ffffff",
+   "ac": [
+    "#ff7a5c",
+    "#ffd166",
+    "#5ce1e6",
+    "#9d7bff"
+   ],
+   "fin": [
+    [
+     "pixel",
+     384
+    ]
+   ],
+   "lev": 6,
+   "trans": "blocks",
+   "blk": "#5ce1e6",
+   "td": 0.4,
+   "lw": 12,
+   "d3": 1,
+   "pan": "#2b2356",
+   "ps": "#5ce1e6",
+   "r": 0,
+   "box": {
+    "y1": 900
+   },
+   "sub": 1,
+   "subo": "#000",
+   "subs": 48
+  },
+  "lines": [
+   "A volcano's a bottle of fizzy drink, with a hill on.",
+   "Deep down, the rock's so hot that it's soft.",
+   "There's gas in it, squeezed in, very small.",
+   "Pressure. High. The gas can't grow.",
+   "Then it finds a crack, and it goes up.",
+   "Less rock on top. Less pressure. The bubbles wake up.",
+   "They get bigger. They push. They all want to leave.",
+   "Runny magma lets them go. It glugs. You can walk away from it.",
+   "Sticky magma doesn't. It holds on, and holds on, and.",
+   "Boom.",
+   "So don't shake it. That's all the science there is.",
+   "The ash comes down. In a few years, it's a very good tomato farm."
+  ],
+  "scenes": [
+   {
+    "k": "solid",
+    "m": "bell",
+    "sp": 0.9
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "d": [
+     [
+      "oven",
+      250
+     ],
+     [
+      "magma",
+      1100
+     ]
+    ],
+    "suf": "°",
+    "hl": 1
+   },
+   {
+    "k": "solid",
+    "m": "ball",
+    "c": 0,
+    "sp": 1.4
+   },
+   {
+    "k": "ring",
+    "p": 0.95,
+    "lab": "pressure"
+   },
+   {
+    "k": "solid",
+    "m": "bottle",
+    "c": 2
+   },
+   {
+    "k": "size",
+    "d": [
+     [
+      "deep",
+      1,
+      "ball"
+     ],
+     [
+      "higher",
+      3,
+      "ball"
+     ],
+     [
+      "top",
+      9,
+      "ball"
+     ]
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "circle",
+    "n": 60,
+    "m": 60,
+    "c": 15
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "How thick is it?",
+    "d": [
+     [
+      "runny",
+      15
+     ],
+     [
+      "sticky",
+      95
+     ]
+    ],
+    "hl": 0
+   },
+   {
+    "k": "ring",
+    "p": 0.99,
+    "lab": "uh oh"
+   },
+   {
+    "k": "type",
+    "t": "BOOM",
+    "hl": "boom",
+    "size": 460
+   },
+   {
+    "k": "solid",
+    "m": "bottle",
+    "c": 0,
+    "sp": 4
+   },
+   {
+    "k": "icon",
+    "i": "🍅"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "fizzy",
+    "swell"
+   ],
+   [
+    1,
+    "down",
+    "tick"
+   ],
+   [
+    2,
+    "very",
+    "swell"
+   ],
+   [
+    4,
+    "finds",
+    "swell"
+   ],
+   [
+    5,
+    "rock",
+    "land.light"
+   ],
+   [
+    7,
+    "magma",
+    "tick"
+   ],
+   [
+    8,
+    "magma",
+    "riser"
+   ],
+   [
+    10,
+    "science",
+    "swell"
+   ],
+   [
+    11,
+    "down",
+    "pop"
+   ]
+  ]
+ },
+ "r-audio-viz": {
+  "css": [
+   "Audiowide"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.6,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Audiowide",
+   "w": 400,
+   "bg": "spot",
+   "bgc": [
+    "#2a0f45",
+    "#07030f"
+   ],
+   "bgk": "#07030f",
+   "ink": "#fff",
+   "ac": [
+    "#ff3d81",
+    "#8a5bff",
+    "#2fe6ff"
+   ],
+   "sty": "glow",
+   "glow": 18,
+   "trans": "flash",
+   "flash": "#8a5bff",
+   "td": 0.25,
+   "lw": 6,
+   "dr": [
+    "beat"
+   ],
+   "bpm": 1.93,
+   "disc": "#150a26",
+   "pan": "rgba(255,255,255,.08)",
+   "fin": [
+    "bloom"
+   ]
+  },
+  "lines": [
+   "Turn it down, until it's nearly gone.",
+   "There. That low one's the heart of it. You feel it in the chair.",
+   "Your ears are bad at this note. So engineers make it very loud.",
+   "Up here, there's the voice. It lives where a baby cries. We can't ignore it.",
+   "And right at the top, there's air. Cymbals. Breath. Spit.",
+   "You lose that part first. At fifty, most people can't hear it.",
+   "So your grandfather's record sounds fine to him. He's hearing the bit that's left.",
+   "Now, silence. For one beat.",
+   "The best producers use that more than anything.",
+   "Because when it comes back.",
+   "You turned it up. I didn't ask you to."
+  ],
+  "scenes": [
+   {
+    "k": "radial",
+    "i": "volume-1"
+   },
+   {
+    "k": "radial",
+    "t": "60 Hz"
+   },
+   {
+    "k": "line",
+    "h": "How loud it must be, to sound the same",
+    "d": [
+     78,
+     58,
+     46,
+     40,
+     38,
+     40,
+     45
+    ],
+    "nonum": 1,
+    "x": [
+     "20 Hz",
+     "100",
+     "1k",
+     "10k"
+    ]
+   },
+   {
+    "k": "radial",
+    "t": "3 kHz",
+    "lab": "where a baby cries"
+   },
+   {
+    "k": "radial",
+    "t": "12 kHz"
+   },
+   {
+    "k": "bars",
+    "h": "Highest note you hear (rough)",
+    "d": [
+     [
+      "age 10",
+      20
+     ],
+     [
+      "30",
+      16
+     ],
+     [
+      "50",
+      12
+     ],
+     [
+      "70",
+      8
+     ]
+    ],
+    "suf": "k"
+   },
+   {
+    "k": "radial",
+    "i": "disc-3"
+   },
+   {
+    "k": "wave",
+    "w": [
+     [
+      0.02,
+      3,
+      1
+     ]
+    ]
+   },
+   {
+    "k": "radial",
+    "i": "pause"
+   },
+   {
+    "k": "radial",
+    "i": "play"
+   },
+   {
+    "k": "radial",
+    "i": "volume-2"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "down",
+    "hit"
+   ],
+   [
+    1,
+    "that",
+    "hit"
+   ],
+   [
+    2,
+    "ears",
+    "riser"
+   ],
+   [
+    4,
+    "cymbals",
+    "hit"
+   ],
+   [
+    5,
+    "that",
+    "tick"
+   ],
+   [
+    7,
+    "beat",
+    "swell"
+   ],
+   [
+    8,
+    "producers",
+    "hit"
+   ],
+   [
+    10,
+    "turned",
+    "hit"
+   ]
+  ]
+ },
+ "r-aurora-glass": {
+  "css": [
+   "Albert Sans:wght@700"
+  ],
+  "mood": "calm",
+  "speed": 0.93,
+  "gap": 0.8,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Albert Sans",
+   "bg": "aurora",
+   "bgc": [
+    "#0a1330",
+    "#1fd1a5",
+    "#5b5bff",
+    "#e65bd0"
+   ],
+   "bgk": "#0a1330",
+   "ink": "#fff",
+   "ac": [
+    "#aef7de",
+    "#ffffff",
+    "#ffd1f4"
+   ],
+   "pan": "rgba(255,255,255,.16)",
+   "ps": "rgba(255,255,255,.45)",
+   "r": 44,
+   "trans": "fade",
+   "td": 1,
+   "lw": 5,
+   "on": "#0a1330",
+   "vsc": "#0a1330",
+   "in": "rise"
+  },
+  "lines": [
+   "Good evening. It's minus nineteen, and the sky's about to move.",
+   "Two days ago, the Sun coughed.",
+   "It threw out a cloud of tiny, electric pieces, at two million kilometres an hour.",
+   "Most of it misses us. The Earth's a magnet, and it bends them away.",
+   "But at the top, and at the bottom, the magnet has a door.",
+   "They fall in, and hit the air. The air's surprised. It glows.",
+   "Green's oxygen, about a hundred kilometres up.",
+   "Red's oxygen too, but higher, where there's nobody to bump into.",
+   "Nobody can promise it. You stand in the snow, and you look up.",
+   "The cameras see more colour than you do. That's all right.",
+   "They don't gasp."
+  ],
+  "scenes": [
+   {
+    "k": "num",
+    "b": -19,
+    "suf": "°",
+    "lab": "Tromsø, tonight"
+   },
+   {
+    "k": "icon",
+    "i": "sun",
+    "lab": "two days ago"
+   },
+   {
+    "k": "num",
+    "b": 2,
+    "suf": " million km/h",
+    "size": 220,
+    "lab": "more or less"
+   },
+   {
+    "k": "icon",
+    "i": "magnet",
+    "lab": "mostly, they miss"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "sun",
+      "Sun"
+     ],
+     [
+      "earth",
+      "pole"
+     ],
+     [
+      "sparkles",
+      "sky"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "sparkles",
+    "lab": "surprise"
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "How high",
+    "d": [
+     [
+      "planes",
+      11
+     ],
+     [
+      "green",
+      110
+     ],
+     [
+      "red",
+      250
+     ]
+    ],
+    "suf": " km",
+    "hl": 1
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "circle",
+      "green: oxygen, low"
+     ],
+     [
+      "circle",
+      "red: oxygen, high"
+     ],
+     [
+      "circle",
+      "purple: nitrogen"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Look up",
+    "hl": "up"
+   },
+   {
+    "k": "icon",
+    "i": "camera",
+    "lab": "it isn't cold"
+   },
+   {
+    "k": "type",
+    "t": "They don't|gasp",
+    "hl": "gasp"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "evening",
+    "coin"
+   ],
+   [
+    1,
+    "coughed",
+    "pop"
+   ],
+   [
+    2,
+    "cloud",
+    "coin"
+   ],
+   [
+    4,
+    "magnet",
+    "pop"
+   ],
+   [
+    5,
+    "fall",
+    "pop"
+   ],
+   [
+    7,
+    "higher",
+    "pop"
+   ],
+   [
+    8,
+    "promise",
+    "hit"
+   ],
+   [
+    10,
+    "gasp",
+    "hit"
+   ]
+  ]
+ },
+ "r-cyber-hud": {
+  "css": [
+   "Bruno Ace SC"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Bruno Ace SC",
+   "w": 400,
+   "bg": "grid",
+   "gs": 80,
+   "gl": "rgba(0,255,200,.09)",
+   "bgk": "#030b10",
+   "ink": "#d6fff6",
+   "ac": [
+    "#00ffc8",
+    "#ff2e88",
+    "#ffe600"
+   ],
+   "sty": "glow",
+   "glow": 22,
+   "fill": "rgba(0,255,200,.07)",
+   "pan": "rgba(0,255,200,.07)",
+   "ps": "#00ffc8",
+   "r": 2,
+   "trans": "flash",
+   "flash": "#00ffc8",
+   "td": 0.25,
+   "lw": 5,
+   "ilw": 0.9,
+   "dr": [
+    "hud"
+   ],
+   "hud": "TARGET: MOSQUITO",
+   "on": "#030b10",
+   "fin": [
+    "scan",
+    "bloom"
+   ]
+  },
+  "lines": [
+   "Target acquired. One mosquito. Bedroom. Two a.m.",
+   "Weight, two and a half milligrams. Threat level, high.",
+   "She found you by your breath. She can smell it from the garden.",
+   "At ten metres, she sees you. At one, she feels your heat.",
+   "That noise is her wings. Five hundred beats a second.",
+   "Only the females bite. They need your blood for the eggs.",
+   "Counter-measure one. Slap. Success rate, low.",
+   "Counter-measure two. A fan. She flies at two kilometres an hour. The fan doesn't.",
+   "Counter-measure three. A net. It's four thousand years old. It's undefeated.",
+   "Long range. Look for still water. One bottle cap's enough.",
+   "Tip it out. That's three hundred fewer.",
+   "Lights off. She's still here."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "bug",
+    "x": [
+     [
+      "crosshair",
+      0,
+      0,
+      720
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "b": 2.5,
+    "dec": 1,
+    "suf": " mg",
+    "lab": "threat: high"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "wind",
+      "your breath"
+     ],
+     [
+      "radar",
+      "50 m"
+     ],
+     [
+      "bug",
+      "incoming"
+     ]
+    ]
+   },
+   {
+    "k": "tac",
+    "u": [],
+    "l": [
+     [
+      [
+       0.5675,
+       0.5
+      ],
+      [
+       0.5660249630495319,
+       0.5249494028981311
+      ],
+      [
+       0.5616643183908756,
+       0.548808397169096
+      ],
+      [
+       0.554608647120309,
+       0.5705342302750968
+      ],
+      [
+       0.5451663159292229,
+       0.5891773790572873
+      ],
+      [
+       0.5337500000000001,
+       0.6039230484541326
+      ],
+      [
+       0.5208586471203089,
+       0.6141267819554184
+      ],
+      [
+       0.5070556712705666,
+       0.6193426274441928
+      ],
+      [
+       0.4929443287294334,
+       0.6193426274441928
+      ],
+      [
+       0.47914135287969106,
+       0.6141267819554185
+      ],
+      [
+       0.46625,
+       0.6039230484541327
+      ],
+      [
+       0.45483368407077707,
+       0.5891773790572873
+      ],
+      [
+       0.44539135287969106,
+       0.5705342302750968
+      ],
+      [
+       0.43833568160912445,
+       0.548808397169096
+      ],
+      [
+       0.43397503695046813,
+       0.5249494028981311
+      ],
+      [
+       0.4325,
+       0.5
+      ],
+      [
+       0.43397503695046813,
+       0.47505059710186887
+      ],
+      [
+       0.43833568160912445,
+       0.451191602830904
+      ],
+      [
+       0.44539135287969106,
+       0.42946576972490325
+      ],
+      [
+       0.45483368407077707,
+       0.4108226209427127
+      ],
+      [
+       0.46624999999999994,
+       0.3960769515458674
+      ],
+      [
+       0.47914135287969106,
+       0.3858732180445816
+      ],
+      [
+       0.4929443287294334,
+       0.3806573725558072
+      ],
+      [
+       0.5070556712705666,
+       0.3806573725558072
+      ],
+      [
+       0.5208586471203089,
+       0.3858732180445816
+      ],
+      [
+       0.5337500000000001,
+       0.39607695154586736
+      ],
+      [
+       0.5451663159292229,
+       0.41082262094271266
+      ],
+      [
+       0.554608647120309,
+       0.4294657697249032
+      ],
+      [
+       0.5616643183908756,
+       0.451191602830904
+      ],
+      [
+       0.5660249630495319,
+       0.4750505971018688
+      ],
+      [
+       0.5675,
+       0.49999999999999994
+      ]
+     ],
+     [
+      [
+       0.651875,
+       0.5
+      ],
+      [
+       0.6485561668614468,
+       0.5561361565207951
+      ],
+      [
+       0.6387447163794701,
+       0.609818893630466
+      ],
+      [
+       0.6228694560206951,
+       0.6587020181189678
+      ],
+      [
+       0.6016242108407516,
+       0.7006491028788965
+      ],
+      [
+       0.5759375,
+       0.7338268590217984
+      ],
+      [
+       0.5469319560206951,
+       0.7567852593996915
+      ],
+      [
+       0.5158752603587748,
+       0.7685209117494338
+      ],
+      [
+       0.4841247396412251,
+       0.7685209117494338
+      ],
+      [
+       0.4530680439793049,
+       0.7567852593996915
+      ],
+      [
+       0.4240625,
+       0.7338268590217984
+      ],
+      [
+       0.39837578915924843,
+       0.7006491028788965
+      ],
+      [
+       0.37713054397930484,
+       0.6587020181189678
+      ],
+      [
+       0.36125528362053,
+       0.6098188936304662
+      ],
+      [
+       0.35144383313855326,
+       0.5561361565207951
+      ],
+      [
+       0.348125,
+       0.5
+      ],
+      [
+       0.35144383313855326,
+       0.44386384347920493
+      ],
+      [
+       0.36125528362052994,
+       0.39018110636953396
+      ],
+      [
+       0.37713054397930484,
+       0.3412979818810323
+      ],
+      [
+       0.39837578915924843,
+       0.2993508971211035
+      ],
+      [
+       0.4240624999999999,
+       0.2661731409782016
+      ],
+      [
+       0.45306804397930484,
+       0.2432147406003085
+      ],
+      [
+       0.48412473964122515,
+       0.23147908825056618
+      ],
+      [
+       0.5158752603587748,
+       0.23147908825056618
+      ],
+      [
+       0.5469319560206951,
+       0.2432147406003085
+      ],
+      [
+       0.5759375,
+       0.26617314097820155
+      ],
+      [
+       0.6016242108407516,
+       0.2993508971211034
+      ],
+      [
+       0.6228694560206951,
+       0.3412979818810322
+      ],
+      [
+       0.6387447163794701,
+       0.39018110636953396
+      ],
+      [
+       0.6485561668614468,
+       0.4438638434792048
+      ],
+      [
+       0.651875,
+       0.49999999999999994
+      ]
+     ],
+     [
+      [
+       0.73625,
+       0.5
+      ],
+      [
+       0.7310873706733616,
+       0.5873229101434589
+      ],
+      [
+       0.7158251143680645,
+       0.6708293900918361
+      ],
+      [
+       0.6911302649210813,
+       0.7468698059628387
+      ],
+      [
+       0.6580821057522802,
+       0.8121208267005056
+      ],
+      [
+       0.618125,
+       0.8637306695894642
+      ],
+      [
+       0.5730052649210813,
+       0.8994437368439645
+      ],
+      [
+       0.5246948494469831,
+       0.9176991960546748
+      ],
+      [
+       0.47530515055301686,
+       0.9176991960546748
+      ],
+      [
+       0.4269947350789187,
+       0.8994437368439645
+      ],
+      [
+       0.3818750000000001,
+       0.8637306695894642
+      ],
+      [
+       0.3419178942477198,
+       0.8121208267005056
+      ],
+      [
+       0.3088697350789187,
+       0.7468698059628387
+      ],
+      [
+       0.2841748856319356,
+       0.6708293900918362
+      ],
+      [
+       0.2689126293266384,
+       0.5873229101434589
+      ],
+      [
+       0.26375000000000004,
+       0.5
+      ],
+      [
+       0.26891262932663845,
+       0.412677089856541
+      ],
+      [
+       0.28417488563193555,
+       0.32917060990816394
+      ],
+      [
+       0.3088697350789187,
+       0.2531301940371613
+      ],
+      [
+       0.3419178942477198,
+       0.18787917329949438
+      ],
+      [
+       0.3818749999999999,
+       0.13626933041053585
+      ],
+      [
+       0.4269947350789186,
+       0.10055626315603555
+      ],
+      [
+       0.4753051505530169,
+       0.08230080394532518
+      ],
+      [
+       0.524694849446983,
+       0.08230080394532518
+      ],
+      [
+       0.5730052649210813,
+       0.1005562631560355
+      ],
+      [
+       0.618125,
+       0.1362693304105358
+      ],
+      [
+       0.6580821057522801,
+       0.18787917329949427
+      ],
+      [
+       0.6911302649210813,
+       0.2531301940371612
+      ],
+      [
+       0.7158251143680645,
+       0.32917060990816394
+      ],
+      [
+       0.7310873706733616,
+       0.41267708985654084
+      ],
+      [
+       0.73625,
+       0.4999999999999999
+      ]
+     ]
+    ],
+    "a": [],
+    "t": [
+     [
+      0.5,
+      0.52,
+      "you"
+     ],
+     [
+      0.5,
+      0.3,
+      "1 m: heat"
+     ],
+     [
+      0.5,
+      0.13,
+      "10 m: eyes"
+     ]
+    ]
+   },
+   {
+    "k": "wave",
+    "w": [
+     [
+      1,
+      24,
+      3
+     ]
+    ],
+    "lab": "500 Hz, by your ear"
+   },
+   {
+    "k": "icon",
+    "i": "egg",
+    "lab": "mission: eggs"
+   },
+   {
+    "k": "ring",
+    "p": 0.12,
+    "lab": "slap"
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "km/h",
+    "d": [
+     [
+      "mosquito",
+      2
+     ],
+     [
+      "fan",
+      12
+     ]
+    ],
+    "hl": 1
+   },
+   {
+    "k": "icon",
+    "i": "hash",
+    "lab": "undefeated"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "flower-2",
+      "plant pots"
+     ],
+     [
+      "paint-bucket",
+      "buckets"
+     ],
+     [
+      "cup-soda",
+      "bottle caps"
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "a": 300,
+    "b": 0,
+    "lab": "next week"
+   },
+   {
+    "k": "icon",
+    "i": "bug",
+    "lab": "…"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "acquired",
+    "pop"
+   ],
+   [
+    1,
+    "half",
+    "coin"
+   ],
+   [
+    2,
+    "your",
+    "pop"
+   ],
+   [
+    4,
+    "noise",
+    "swell"
+   ],
+   [
+    5,
+    "females",
+    "pop"
+   ],
+   [
+    7,
+    "kilometres",
+    "tick"
+   ],
+   [
+    8,
+    "four",
+    "pop"
+   ],
+   [
+    10,
+    "hundred",
+    "coin"
+   ],
+   [
+    11,
+    "still",
+    "pop"
+   ]
+  ]
+ },
+ "r-glitch-cut": {
+  "css": [
+   "Rubik Glitch"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Rubik Glitch",
+   "w": 400,
+   "bg": "spot",
+   "bgc": [
+    "#1b1b24",
+    "#08080c"
+   ],
+   "bgk": "#08080c",
+   "ink": "#ffffff",
+   "ac": [
+    "#00f0ff",
+    "#ff2bd6",
+    "#f9f871"
+   ],
+   "trans": "cut",
+   "hit": 1,
+   "fin": [
+    "glitch",
+    "scan"
+   ],
+   "lw": 10,
+   "in": "slam",
+   "pan": "#17171f",
+   "r": 0
+  },
+  "lines": [
+   "Your memory isn't a video.",
+   "You think it's a video.",
+   "Every time you remember, you build it again. From bits.",
+   "The kitchen was yellow. Was it?",
+   "Your sister says that it was green.",
+   "In one study, people were asked about a car crash that they'd just watched.",
+   "How fast were they going, when they hit? About thirty-four.",
+   "How fast, when they smashed? Forty-one.",
+   "One word. The same film.",
+   "A week later, some of them remembered broken glass. There wasn't any.",
+   "So be kind to your sister. She's sure too.",
+   "The kitchen was blue."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "not a|video",
+    "hl": "not"
+   },
+   {
+    "k": "icon",
+    "i": "video",
+    "lab": "REC"
+   },
+   {
+    "k": "crowd",
+    "i": "square",
+    "n": 40,
+    "m": 27,
+    "c": 10,
+    "lab": "bits"
+   },
+   {
+    "k": "type",
+    "t": "Yellow?",
+    "hl": "yellow"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "house",
+     "you",
+     "yellow"
+    ],
+    "b": [
+     "house",
+     "her",
+     "green"
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "car",
+    "lab": "1974"
+   },
+   {
+    "k": "num",
+    "b": 34,
+    "lab": "mph, “hit”"
+   },
+   {
+    "k": "num",
+    "b": 41,
+    "lab": "mph, “smashed”"
+   },
+   {
+    "k": "type",
+    "t": "1 word",
+    "hl": "1"
+   },
+   {
+    "k": "icon",
+    "i": "glass-water",
+    "lab": "there wasn't any"
+   },
+   {
+    "k": "type",
+    "t": "Both|sure",
+    "hl": "both"
+   },
+   {
+    "k": "type",
+    "t": "Blue",
+    "hl": "blue"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "memory",
+    "hit"
+   ],
+   [
+    1,
+    "video",
+    "pop"
+   ],
+   [
+    2,
+    "time",
+    "tick"
+   ],
+   [
+    4,
+    "sister",
+    "hit"
+   ],
+   [
+    5,
+    "people",
+    "pop"
+   ],
+   [
+    7,
+    "when",
+    "coin"
+   ],
+   [
+    8,
+    "same",
+    "hit"
+   ],
+   [
+    10,
+    "your",
+    "hit"
+   ],
+   [
+    11,
+    "blue",
+    "hit"
+   ]
+  ]
+ },
+ "r-glow-particles": {
+  "css": [
+   "Syncopate:wght@700"
+  ],
+  "mood": "calm",
+  "speed": 0.92,
+  "gap": 0.8,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Syncopate",
+   "bg": "stars",
+   "bgk": "#03040c",
+   "ink": "#eef3ff",
+   "ac": [
+    "#7aa8ff",
+    "#c79bff",
+    "#ffd9a0"
+   ],
+   "pr": 3.4,
+   "trans": "fade",
+   "td": 0.7,
+   "lw": 5,
+   "fin": [
+    "bloom"
+   ],
+   "up": 1
+  },
+  "lines": [
+   "Nothing. Not even dark.",
+   "Then everything, all in one place, and very hot.",
+   "For three minutes, it's a kitchen. It cooks the first two things.",
+   "Then it cools down, and for a long time, nothing happens.",
+   "But gas has weight. It falls together, very slowly.",
+   "Until the middle's so squeezed that it lights.",
+   "Stars make carbon, and oxygen, and iron. Then they break.",
+   "Everything they made is thrown out, into the dark.",
+   "And it falls together again. This time, there's enough for rock. And water.",
+   "And a small thing that asks where it came from.",
+   "The iron in your blood was in a star.",
+   "You're not looking at the sky. You're looking back."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "·",
+    "hl": "",
+    "size": 300
+   },
+   {
+    "k": "parts",
+    "a": "ball",
+    "b": "ball"
+   },
+   {
+    "k": "parts",
+    "a": "ball",
+    "b": "H  He"
+   },
+   {
+    "k": "num",
+    "b": 100,
+    "suf": " million",
+    "lab": "years, roughly"
+   },
+   {
+    "k": "parts",
+    "a": "H  He",
+    "b": "ring"
+   },
+   {
+    "k": "parts",
+    "a": "ring",
+    "b": "star"
+   },
+   {
+    "k": "parts",
+    "a": "star",
+    "b": "C O Fe"
+   },
+   {
+    "k": "parts",
+    "a": "C O Fe",
+    "b": "spiral"
+   },
+   {
+    "k": "parts",
+    "a": "spiral",
+    "b": "earth"
+   },
+   {
+    "k": "parts",
+    "a": "earth",
+    "b": "baby"
+   },
+   {
+    "k": "parts",
+    "a": "baby",
+    "b": "heart"
+   },
+   {
+    "k": "parts",
+    "a": "heart",
+    "b": "eye"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "even",
+    "hit"
+   ],
+   [
+    1,
+    "everything",
+    "swell"
+   ],
+   [
+    2,
+    "minutes",
+    "swell"
+   ],
+   [
+    4,
+    "falls",
+    "swell"
+   ],
+   [
+    5,
+    "squeezed",
+    "swell"
+   ],
+   [
+    7,
+    "they",
+    "swell"
+   ],
+   [
+    8,
+    "together",
+    "swell"
+   ],
+   [
+    10,
+    "your",
+    "swell"
+   ],
+   [
+    11,
+    "looking",
+    "swell"
+   ]
+  ]
+ },
+ "r-kinetic-quote": {
+  "css": [
+   "DM Serif Display"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "DM Serif Display",
+   "w": 400,
+   "bgk": "#1f3d36",
+   "ink": "#f6efdf",
+   "ac": [
+    "#ffb35c"
+   ],
+   "trans": "up",
+   "td": 0.6,
+   "lw": 7,
+   "in": "rise",
+   "f2": "DM Serif Display",
+   "w2": 400,
+   "tag": "#ffb35c",
+   "tagc": "#1f3d36",
+   "pan": "rgba(255,255,255,.08)"
+  },
+  "lines": [
+   "My grandfather fixed bicycles, and he had one sentence for everything.",
+   "Oil it before it squeaks.",
+   "He said it about chains.",
+   "He said it about knees.",
+   "When my cousin got married, he said it at the wedding. Into the microphone.",
+   "People laughed. He wasn't joking.",
+   "Call your friend before you need something.",
+   "Say thank you before they stop.",
+   "Sleep before you're ill.",
+   "I found his oil can last month. It was full.",
+   "Of course it was.",
+   "Oil it before it squeaks. Mohan Lal, bicycles."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "bike",
+    "lab": "Grandfather"
+   },
+   {
+    "k": "type",
+    "t": "Oil it before|it squeaks",
+    "hl": "before",
+    "size": 230
+   },
+   {
+    "k": "icon",
+    "i": "link-2",
+    "lab": "chains"
+   },
+   {
+    "k": "icon",
+    "i": "person-standing",
+    "lab": "knees"
+   },
+   {
+    "k": "type",
+    "t": "Oil it before|it squeaks",
+    "hl": "squeaks",
+    "size": 230
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "stand"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Call|before you need",
+    "hl": "before"
+   },
+   {
+    "k": "type",
+    "t": "Thank them|before they stop",
+    "hl": "before"
+   },
+   {
+    "k": "type",
+    "t": "Sleep before|you're ill",
+    "hl": "before"
+   },
+   {
+    "k": "icon",
+    "i": "spray-can",
+    "lab": "full"
+   },
+   {
+    "k": "type",
+    "t": "Of course",
+    "hl": "course"
+   },
+   {
+    "k": "type",
+    "t": "Oil it before|it squeaks",
+    "hl": "before",
+    "size": 210,
+    "no": "Mohan Lal  ·  bicycles  ·  an invented grandfather"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "fixed",
+    "pop"
+   ],
+   [
+    1,
+    "squeaks",
+    "hit"
+   ],
+   [
+    2,
+    "about",
+    "pop"
+   ],
+   [
+    4,
+    "cousin",
+    "hit"
+   ],
+   [
+    5,
+    "laughed",
+    "pop"
+   ],
+   [
+    7,
+    "before",
+    "hit"
+   ],
+   [
+    8,
+    "before",
+    "hit"
+   ],
+   [
+    10,
+    "course",
+    "hit"
+   ],
+   [
+    11,
+    "squeaks",
+    "hit"
+   ]
+  ]
+ },
+ "r-liquid-motion": {
+  "css": [
+   "Rubik Bubbles"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Rubik Bubbles",
+   "w": 400,
+   "bg": "grad",
+   "bgc": [
+    "#ffd9ec",
+    "#cfe6ff"
+   ],
+   "bgk": "#e7def5",
+   "ink": "#3b2a6b",
+   "ac": [
+    "#ff7ac3",
+    "#8f7bff",
+    "#4fd2ff",
+    "#ffd36e"
+   ],
+   "trans": "fade",
+   "td": 0.9,
+   "lw": 6,
+   "pan": "rgba(255,255,255,.6)",
+   "r": 60
+  },
+  "lines": [
+   "Soap has two ends, and they don't agree about anything.",
+   "One end loves water. The other's afraid of it.",
+   "Put soap in water, and the frightened ends look for somewhere to hide.",
+   "They hide in grease. Head first.",
+   "Now the grease has a coat of soap, and the water can carry it away.",
+   "That's washing. It's not killing. It's moving house.",
+   "But some germs have a skin made of fat.",
+   "Soap gets into the skin, and pulls. And it falls apart.",
+   "It needs time. Twenty seconds.",
+   "Warm or cold, it doesn't matter very much. Your thumbs matter.",
+   "And a bubble's only soap, holding hands, with air in the middle."
+  ],
+  "scenes": [
+   {
+    "k": "blob"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "droplet",
+     "loves it"
+    ],
+    "b": [
+     "ghost",
+     "hates it"
+    ],
+    "lab": "+"
+   },
+   {
+    "k": "blob",
+    "n": 7,
+    "size": 150,
+    "sp": 460
+   },
+   {
+    "k": "blob",
+    "n": 3,
+    "size": 260,
+    "sp": 200,
+    "lab": "grease"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "pizza",
+      "grease"
+     ],
+     [
+      "bubbles",
+      "soap coat"
+     ],
+     [
+      "shower-head",
+      "gone"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Moving|house",
+    "hl": "house"
+   },
+   {
+    "k": "icon",
+    "i": "bug",
+    "lab": "a fat skin"
+   },
+   {
+    "k": "blob",
+    "n": 9,
+    "size": 110,
+    "sp": 560
+   },
+   {
+    "k": "clock",
+    "a": 20,
+    "b": 0,
+    "step": 1,
+    "lab": "seconds"
+   },
+   {
+    "k": "icon",
+    "i": "thumbs-up",
+    "lab": "wash them"
+   },
+   {
+    "k": "blob",
+    "n": 1,
+    "size": 330,
+    "sp": 30
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "ends",
+    "swell"
+   ],
+   [
+    1,
+    "water",
+    "hit"
+   ],
+   [
+    2,
+    "water",
+    "swell"
+   ],
+   [
+    4,
+    "coat",
+    "pop"
+   ],
+   [
+    5,
+    "killing",
+    "hit"
+   ],
+   [
+    7,
+    "gets",
+    "swell"
+   ],
+   [
+    8,
+    "time",
+    "tick"
+   ],
+   [
+    10,
+    "soap",
+    "swell"
+   ]
+  ]
+ },
+ "r-logo-reveal": {
+  "css": [
+   "Cormorant Garamond:wght@700"
+  ],
+  "mood": "calm",
+  "speed": 0.93,
+  "gap": 0.75,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Cormorant Garamond",
+   "bg": "spot",
+   "bgc": [
+    "#1d1a16",
+    "#050403"
+   ],
+   "bgk": "#050403",
+   "ink": "#f3e6c8",
+   "ac": [
+    "#e5b769",
+    "#f3e6c8",
+    "#8f6b34"
+   ],
+   "trans": "fade",
+   "td": 1,
+   "lw": 5,
+   "ilw": 1,
+   "fill": "rgba(229,183,105,.1)",
+   "sp": 4,
+   "in": "rise",
+   "fin": [
+    "vig"
+   ],
+   "pan": "rgba(255,255,255,.05)"
+  },
+  "lines": [
+   "Every sign was a promise, first.",
+   "A baker who couldn't read hung up a wheat stalk.",
+   "A boot. A key. A fish. You could shop without one word.",
+   "Then there were two bakers on the street.",
+   "So one of them put a crown on his wheat.",
+   "That's it. That's the whole history of branding.",
+   "Everything after that's been smaller crowns.",
+   "A good mark's easy to draw with a stick, in sand.",
+   "It works very small. It works in one colour.",
+   "But it means nothing, on its own. The bread does that.",
+   "So this one's for a bakery that doesn't exist.",
+   "You can nearly smell it."
+  ],
+  "scenes": [
+   {
+    "k": "logo",
+    "i": "feather",
+    "t": ""
+   },
+   {
+    "k": "logo",
+    "i": "wheat",
+    "t": "Bread"
+   },
+   {
+    "k": "crowd",
+    "i": "key",
+    "n": 3,
+    "m": 3,
+    "c": 3
+   },
+   {
+    "k": "vs",
+    "a": [
+     "wheat",
+     "baker"
+    ],
+    "b": [
+     "wheat",
+     "baker"
+    ],
+    "nv": 1
+   },
+   {
+    "k": "logo",
+    "i": "crown",
+    "t": "Better bread"
+   },
+   {
+    "k": "type",
+    "t": "The end",
+    "hl": "end"
+   },
+   {
+    "k": "crowd",
+    "i": "crown",
+    "n": 36,
+    "m": 36,
+    "c": 12
+   },
+   {
+    "k": "logo",
+    "i": "fish",
+    "t": "",
+    "size": 460
+   },
+   {
+    "k": "size",
+    "d": [
+     [
+      "sign",
+      100,
+      "anchor"
+     ],
+     [
+      "bag",
+      40,
+      "anchor"
+     ],
+     [
+      "button",
+      10,
+      "anchor"
+     ]
+    ],
+    "suf": "%"
+   },
+   {
+    "k": "type",
+    "t": "The bread|does that",
+    "hl": "bread"
+   },
+   {
+    "k": "logo",
+    "i": "moon",
+    "t": "Midnight Loaf"
+   },
+   {
+    "k": "logo",
+    "i": "croissant",
+    "t": "Midnight Loaf"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "sign",
+    "riser"
+   ],
+   [
+    1,
+    "read",
+    "riser"
+   ],
+   [
+    2,
+    "fish",
+    "tick"
+   ],
+   [
+    4,
+    "crown",
+    "riser"
+   ],
+   [
+    5,
+    "history",
+    "hit"
+   ],
+   [
+    7,
+    "easy",
+    "riser"
+   ],
+   [
+    8,
+    "very",
+    "land.light"
+   ],
+   [
+    10,
+    "bakery",
+    "riser"
+   ],
+   [
+    11,
+    "smell",
+    "riser"
+   ]
+  ]
+ },
+ "r-ui-launch": {
+  "css": [
+   "Geist:wght@700"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Geist",
+   "bg": "grad",
+   "bgc": [
+    "#fff3c9",
+    "#ffd0c2"
+   ],
+   "bgk": "#ffe3c6",
+   "ink": "#2b1b17",
+   "ac": [
+    "#ff5533",
+    "#0f9d7a",
+    "#ffb400"
+   ],
+   "pan": "#fff",
+   "pshadow": "rgba(120,40,10,.25)",
+   "r": 26,
+   "trans": "zoom",
+   "td": 0.45,
+   "lw": 7
+  },
+  "lines": [
+   "One button. We'll build the rest while you watch.",
+   "Press it, and it looks in your fridge. You told it on Sunday.",
+   "It doesn't show you a hundred recipes. It shows one.",
+   "Egg fried rice. Eleven minutes. You've got everything.",
+   "Tap. Now it's in big letters, one step at a time, because your hands are wet.",
+   "You don't want rice? Press the other thing.",
+   "It asks why. Too long, too boring, or had it yesterday.",
+   "And next time, it knows.",
+   "At the end of the month, it tells you one number.",
+   "There's no star rating. There's no photo of somebody else's rice.",
+   "It's an idea, not an app. But the carrot's real. Go and look."
+  ],
+  "scenes": [
+   {
+    "k": "button",
+    "t": "Hungry",
+    "w": 900
+   },
+   {
+    "k": "ui",
+    "dev": "phone",
+    "t": "Your fridge",
+    "d": [
+     [
+      "egg",
+      "3 eggs"
+     ],
+     [
+      "carrot",
+      "1 sad carrot"
+     ],
+     [
+      "milk",
+      "Milk, maybe"
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "b": 1,
+    "lab": "recipe"
+   },
+   {
+    "k": "ui",
+    "dev": "phone",
+    "t": "Egg fried rice",
+    "d": [
+     [
+      "clock",
+      "11 minutes"
+     ],
+     [
+      "check",
+      "You have it all"
+     ],
+     [
+      "carrot",
+      "Use the carrot"
+     ]
+    ],
+    "btn": "Cook"
+   },
+   {
+    "k": "ui",
+    "dev": "phone",
+    "t": "Step 1",
+    "d": [
+     [
+      "flame",
+      "Pan. Hot."
+     ]
+    ],
+    "btn": "Next"
+   },
+   {
+    "k": "button",
+    "t": "No",
+    "w": 700,
+    "c": 1
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "clock",
+      "too long"
+     ],
+     [
+      "meh",
+      "too boring"
+     ],
+     [
+      "repeat",
+      "had it yesterday"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "brain",
+    "lab": "it knows"
+   },
+   {
+    "k": "num",
+    "b": 2.4,
+    "dec": 1,
+    "suf": " kg",
+    "lab": "of food you didn't throw away (example)"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "star",
+      "stars",
+      0
+     ],
+     [
+      "camera",
+      "their rice",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "carrot",
+    "lab": "save me"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "build",
+    "click"
+   ],
+   [
+    1,
+    "looks",
+    "click"
+   ],
+   [
+    2,
+    "hundred",
+    "coin"
+   ],
+   [
+    4,
+    "step",
+    "click"
+   ],
+   [
+    5,
+    "rice",
+    "click"
+   ],
+   [
+    7,
+    "time",
+    "pop"
+   ],
+   [
+    8,
+    "tells",
+    "coin"
+   ],
+   [
+    10,
+    "real",
+    "pop"
+   ]
+  ]
+ }
+}

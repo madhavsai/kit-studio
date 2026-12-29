@@ -1,0 +1,232 @@
+{
+ "css": [
+  "Manrope:wght@800"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Manrope",
+  "w": 800,
+  "bgk": "#14161c",
+  "ink": "#f2f4f8",
+  "ac": [
+   "#6ea8ff",
+   "#a78bfa",
+   "#5eead4"
+  ],
+  "pan": "#1f232d",
+  "ps": "#39404f",
+  "r": 36,
+  "trans": "fade",
+  "td": 0.5,
+  "lw": 6,
+  "dim": "#3a4252"
+ },
+ "lines": [
+  "Why do you check your phone, when nothing's there?",
+  "There's a loop. It has four steps.",
+  "First, a trigger. A sound, or just a boring minute in a queue.",
+  "Then, an action, so small that you don't decide it. One thumb moves.",
+  "Then, maybe, a reward. A message. A like. Or nothing.",
+  "That maybe is the engine. If there were always something, you'd get bored.",
+  "If there were never anything, you'd stop.",
+  "Sometimes is the strongest one. Slot machines have known this for a long time.",
+  "To break the loop, don't fight the wanting. Move one step.",
+  "Put the phone in another room. Now the action isn't small.",
+  "Twenty seconds is enough for most people to forget why they stood up.",
+  "You didn't get stronger. You only moved a rectangle."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "smartphone",
+   "lab": "(nothing)"
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "bell",
+     "a trigger"
+    ],
+    [
+     "hand",
+     "an action"
+    ],
+    [
+     "gift",
+     "a reward"
+    ],
+    [
+     "repeat",
+     "again"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "bell",
+     "a sound"
+    ],
+    [
+     "clock",
+     "a boring minute"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "thumbs-up",
+   "lab": "one thumb"
+  },
+  {
+   "k": "flow",
+   "still": 1,
+   "n": [
+    [
+     "message-circle",
+     "message"
+    ],
+    [
+     "heart",
+     "like"
+    ],
+    [
+     "circle-dashed",
+     "nothing"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "maybe",
+   "hl": "maybe",
+   "size": 420
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "How hard it is to stop",
+   "d": [
+    [
+     "always",
+     3
+    ],
+    [
+     "never",
+     1
+    ],
+    [
+     "sometimes",
+     10
+    ]
+   ],
+   "hl": 2
+  },
+  {
+   "k": "icon",
+   "i": "dices",
+   "lab": "sometimes"
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "bell-off",
+     "no sound"
+    ],
+    [
+     "hand",
+     "an action"
+    ],
+    [
+     "gift",
+     "a reward"
+    ],
+    [
+     "repeat",
+     "again"
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "hand",
+    "in your hand",
+    "1 second"
+   ],
+   "b": [
+    "door-closed",
+    "next room",
+    "20 seconds"
+   ],
+   "lab": "→"
+  },
+  {
+   "k": "clock",
+   "a": 20,
+   "b": 0,
+   "lab": "seconds"
+  },
+  {
+   "k": "type",
+   "t": "You moved|a rectangle",
+   "hl": "rectangle"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "your",
+   "pop"
+  ],
+  [
+   1,
+   "four",
+   "pop"
+  ],
+  [
+   2,
+   "trigger",
+   "pop"
+  ],
+  [
+   4,
+   "maybe",
+   "pop"
+  ],
+  [
+   5,
+   "maybe",
+   "hit"
+  ],
+  [
+   7,
+   "strongest",
+   "pop"
+  ],
+  [
+   8,
+   "loop",
+   "pop"
+  ],
+  [
+   10,
+   "seconds",
+   "tick"
+  ],
+  [
+   11,
+   "only",
+   "hit"
+  ]
+ ]
+}

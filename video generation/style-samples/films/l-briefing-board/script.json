@@ -1,0 +1,252 @@
+{
+ "css": [
+  "Gloria Hallelujah"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Gloria Hallelujah",
+  "w": 400,
+  "sty": "hand",
+  "boil": 0,
+  "j": 3,
+  "bgk": "#f7f8f6",
+  "ink": "#1f2937",
+  "ac": [
+   "#d9372c",
+   "#1f6fd6",
+   "#22935b",
+   "#8b5cf6"
+  ],
+  "pan": "#fff3a8",
+  "ph": "rgba(0,0,0,.14)",
+  "r": 2,
+  "trans": "erase",
+  "td": 0.7,
+  "lw": 7,
+  "skin": "#f7f8f6",
+  "dr": [
+   "tape"
+  ]
+ },
+ "lines": [
+  "Right. We need to get a hundred lunches up to the sixth floor, and the lift's broken.",
+  "What have we got? Four ideas. Let's put them all up.",
+  "One. Carry them. Ten each, ten trips.",
+  "That's sixty floors of stairs. For Ramesh.",
+  "Two. A rope, and a basket, out of the window. I like it. The police might not.",
+  "Three. A chain. One person on every landing. Nobody climbs more than one floor.",
+  "Four. Everyone comes down. No lunches move at all.",
+  "So, score them. Time, risk, and will people hate us?",
+  "Three and four are both fine. Which one's easy to undo, if it goes wrong?",
+  "Four. We can still do three, if it rains.",
+  "That took five minutes. Without the board, it'd be an hour, and a fight.",
+  "And nobody would've drawn the basket."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "100 lunches|floor 6",
+   "hl": "100"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "footprints",
+     "carry them"
+    ],
+    [
+     "cable",
+     "a rope and a basket"
+    ],
+    [
+     "users",
+     "a chain of people"
+    ],
+    [
+     "pizza",
+     "eat downstairs"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "d": [
+    [
+     "trips",
+     10
+    ],
+    [
+     "floors",
+     60
+    ]
+   ],
+   "h": "1: carry"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "sad",
+     "No."
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "shopping-basket",
+   "lab": "2: brave"
+  },
+  {
+   "k": "stick",
+   "z": 0.85,
+   "p": [
+    [
+     0.14,
+     "hold"
+    ],
+    [
+     0.3,
+     "hold"
+    ],
+    [
+     0.46,
+     "hold"
+    ],
+    [
+     0.62,
+     "hold"
+    ],
+    [
+     0.78,
+     "hold"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "users",
+     "people"
+    ],
+    [
+     "arrow-down",
+     "stairs"
+    ],
+    [
+     "utensils",
+     "lunch"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "footprints",
+     "1: slow, safe, sad",
+     0
+    ],
+    [
+     "cable",
+     "2: fast, risky",
+     0
+    ],
+    [
+     "users",
+     "3: fast, safe",
+     1
+    ],
+    [
+     "pizza",
+     "4: free, crowded",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Easy to|undo?",
+   "hl": "undo"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "pizza",
+    "plan A",
+    "4"
+   ],
+   "b": [
+    "users",
+    "plan B",
+    "3"
+   ],
+   "lab": ">"
+  },
+  {
+   "k": "clock",
+   "a": 5,
+   "b": 0,
+   "lab": "minutes"
+  },
+  {
+   "k": "icon",
+   "i": "shopping-basket",
+   "lab": "miss you"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "need",
+   "hit"
+  ],
+  [
+   1,
+   "have",
+   "pop"
+  ],
+  [
+   2,
+   "them",
+   "tick"
+  ],
+  [
+   4,
+   "basket",
+   "pop"
+  ],
+  [
+   5,
+   "chain",
+   "pop"
+  ],
+  [
+   7,
+   "them",
+   "pop"
+  ],
+  [
+   8,
+   "four",
+   "hit"
+  ],
+  [
+   10,
+   "took",
+   "tick"
+  ],
+  [
+   11,
+   "drawn",
+   "pop"
+  ]
+ ]
+}

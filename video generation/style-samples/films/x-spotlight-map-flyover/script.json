@@ -1,0 +1,490 @@
+{
+ "css": [
+  "Montserrat:wght@700"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Montserrat",
+  "bg": "spot",
+  "bgc": [
+   "#16233a",
+   "#05080f"
+  ],
+  "bgk": "#05080f",
+  "ink": "#fff",
+  "ac": [
+   "#ffb52e",
+   "#35d0ff",
+   "#ff5470"
+  ],
+  "land": "#22324d",
+  "coast": "#3f5a85",
+  "cw": 2,
+  "lift": 16,
+  "liftc": "#0a1120",
+  "on": "#fff",
+  "tag": "rgba(5,8,15,.8)",
+  "tagc": "#fff",
+  "trans": "zoom",
+  "td": 0.6,
+  "fin": [
+   "bloom",
+   "vig"
+  ],
+  "sty": "glow",
+  "glow": 14,
+  "lw": 6
+ },
+ "lines": [
+  "Your parcel crossed half the world last night, while you slept.",
+  "And it almost certainly didn't take the direct way.",
+  "Cargo airlines don't fly from everywhere to everywhere.",
+  "Six cities would need fifteen routes. Sixty cities would need more than seventeen hundred.",
+  "So they pick one airport in the middle. A hub.",
+  "Every evening, planes arrive from everywhere, within a few hours.",
+  "In the middle of the night, a building sorts it all.",
+  "Then the same planes go back out, before dawn.",
+  "Sixty cities now need only fifty-nine routes.",
+  "The parcel flies further. But the plane is full, and full is cheap.",
+  "So yes, it went to the wrong country first.",
+  "That's exactly why it's here by breakfast."
+ ],
+ "scenes": [
+  {
+   "k": "map",
+   "c": [
+    60,
+    30,
+    8
+   ],
+   "c2": [
+    75,
+    25,
+    10
+   ],
+   "p": [
+    [
+     114,
+     22,
+     "Hong Kong"
+    ],
+    [
+     78.5,
+     17.4,
+     "Hyderabad"
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1
+    ]
+   ],
+   "v": "plane"
+  },
+  {
+   "k": "map",
+   "c": [
+    90,
+    22,
+    16
+   ],
+   "p": [
+    [
+     114,
+     22,
+     "Hong Kong"
+    ],
+    [
+     78.5,
+     17.4,
+     "Hyderabad"
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1,
+     0.02
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "c": [
+    70,
+    28,
+    8
+   ],
+   "p": [
+    [
+     114,
+     22,
+     ""
+    ],
+    [
+     78.5,
+     17.4,
+     ""
+    ],
+    [
+     55.3,
+     25.2,
+     ""
+    ],
+    [
+     8.6,
+     50,
+     ""
+    ],
+    [
+     103.9,
+     1.3,
+     ""
+    ],
+    [
+     127,
+     37.5,
+     ""
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     1,
+     5
+    ],
+    [
+     0,
+     3
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "Direct routes needed",
+   "d": [
+    [
+     "6 cities",
+     15
+    ],
+    [
+     "60 cities",
+     1770
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "map",
+   "c": [
+    70,
+    26,
+    8
+   ],
+   "p": [
+    [
+     55.3,
+     25.2,
+     "Hub",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "c": [
+    65,
+    28,
+    8.4
+   ],
+   "p": [
+    [
+     55.3,
+     25.2,
+     "Hub",
+     1
+    ],
+    [
+     78.5,
+     17.4,
+     ""
+    ],
+    [
+     114,
+     22,
+     ""
+    ],
+    [
+     8.6,
+     50,
+     ""
+    ],
+    [
+     103.9,
+     1.3,
+     ""
+    ],
+    [
+     36.8,
+     -1.3,
+     ""
+    ]
+   ],
+   "r": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ],
+   "v": "plane"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "plane-landing",
+     "land"
+    ],
+    [
+     "scan-barcode",
+     "scan"
+    ],
+    [
+     "split",
+     "sort"
+    ],
+    [
+     "plane-takeoff",
+     "leave"
+    ]
+   ]
+  },
+  {
+   "k": "map",
+   "c": [
+    65,
+    28,
+    8.4
+   ],
+   "p": [
+    [
+     55.3,
+     25.2,
+     "Hub",
+     1
+    ],
+    [
+     78.5,
+     17.4,
+     ""
+    ],
+    [
+     114,
+     22,
+     ""
+    ],
+    [
+     8.6,
+     50,
+     ""
+    ],
+    [
+     103.9,
+     1.3,
+     ""
+    ],
+    [
+     36.8,
+     -1.3,
+     ""
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "v": "plane"
+  },
+  {
+   "k": "bars",
+   "h": "With one hub",
+   "d": [
+    [
+     "direct",
+     1770
+    ],
+    [
+     "hub",
+     59
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "vs",
+   "a": [
+    "route",
+    "distance",
+    "longer"
+   ],
+   "b": [
+    "package",
+    "cost",
+    "lower"
+   ],
+   "lab": "→"
+  },
+  {
+   "k": "map",
+   "c": [
+    80,
+    24,
+    14
+   ],
+   "p": [
+    [
+     114,
+     22,
+     "Hong Kong"
+    ],
+    [
+     55.3,
+     25.2,
+     "Hub",
+     1
+    ],
+    [
+     78.5,
+     17.4,
+     "You",
+     2
+    ]
+   ],
+   "r": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "v": "package"
+  },
+  {
+   "k": "icon",
+   "i": "package-check",
+   "lab": "07:40"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "parcel",
+   "swell"
+  ],
+  [
+   1,
+   "certainly",
+   "swell"
+  ],
+  [
+   2,
+   "airlines",
+   "swell"
+  ],
+  [
+   4,
+   "pick",
+   "swell"
+  ],
+  [
+   5,
+   "evening",
+   "swell"
+  ],
+  [
+   7,
+   "same",
+   "swell"
+  ],
+  [
+   8,
+   "cities",
+   "tick"
+  ],
+  [
+   10,
+   "wrong",
+   "swell"
+  ],
+  [
+   11,
+   "here",
+   "pop"
+  ]
+ ]
+}

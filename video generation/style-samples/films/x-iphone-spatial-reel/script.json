@@ -1,0 +1,196 @@
+{
+ "css": [
+  "Urbanist:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Urbanist",
+  "w": 800,
+  "bg": "grad",
+  "bgc": [
+   "#ffd9c7",
+   "#f7b3c8",
+   "#c9b8ff"
+  ],
+  "bgk": "#f7b3c8",
+  "ink": "#2b1836",
+  "ac": [
+   "#ff5c8a",
+   "#6b5bff",
+   "#ff9d42"
+  ],
+  "pan": "rgba(255,255,255,.65)",
+  "r": 36,
+  "trans": "spin",
+  "td": 0.6,
+  "lw": 7,
+  "pshadow": "rgba(90,30,90,.18)"
+ },
+ "lines": [
+  "You've got four hundred photos of your plant.",
+  "And it still died.",
+  "Meet Sprig. Point your phone at a leaf.",
+  "It tells you what it is, and what it wants. In one word.",
+  "Or, more often,",
+  "It checks your window, too. Which way does it face?",
+  "Then, once a week, it taps you. Not every day. Once a week.",
+  "If you go away, it'll tell your neighbour. If you've got a nice neighbour.",
+  "Three plants are free. That's enough for most of us.",
+  "Sprig's an idea. I made it up for this film.",
+  "But the advice is real. It's nearly always less water."
+ ],
+ "scenes": [
+  {
+   "k": "crowd",
+   "i": "flower-2",
+   "n": 80,
+   "m": 80,
+   "lab": "× 5"
+  },
+  {
+   "k": "icon",
+   "i": "leaf",
+   "lab": "oh no"
+  },
+  {
+   "k": "ui",
+   "dev": "phone",
+   "t": "Sprig",
+   "d": [
+    [
+     "camera",
+     "Point at a leaf"
+    ],
+    [
+     "leaf",
+     "Money plant"
+    ],
+    [
+     "droplet",
+     "Thirsty"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Water.",
+   "hl": "water",
+   "size": 400
+  },
+  {
+   "k": "type",
+   "t": "Less|water!",
+   "hl": "less",
+   "size": 360
+  },
+  {
+   "k": "ui",
+   "dev": "phone",
+   "t": "Your window",
+   "d": [
+    [
+     "compass",
+     "Faces east"
+    ],
+    [
+     "sun",
+     "4 hours of sun"
+    ],
+    [
+     "thumbs-up",
+     "Good spot"
+    ]
+   ]
+  },
+  {
+   "k": "ui",
+   "dev": "phone",
+   "t": "Sunday",
+   "d": [
+    [
+     "droplet",
+     "Water the fern"
+    ],
+    [
+     "circle-check",
+     "That's all"
+    ]
+   ],
+   "btn": "Done"
+  },
+  {
+   "k": "chat",
+   "d": [
+    [
+     "it",
+     "Fern's thirsty!"
+    ],
+    [
+     "me",
+     "On my way."
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 3,
+   "lab": "plants, free"
+  },
+  {
+   "k": "type",
+   "t": "(made up)",
+   "size": 180
+  },
+  {
+   "k": "icon",
+   "i": "droplet-off",
+   "lab": "less"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "hundred",
+   "tick"
+  ],
+  [
+   1,
+   "died",
+   "pop"
+  ],
+  [
+   2,
+   "sprig",
+   "click"
+  ],
+  [
+   4,
+   "often",
+   "hit"
+  ],
+  [
+   5,
+   "your",
+   "click"
+  ],
+  [
+   7,
+   "tell",
+   "pop"
+  ],
+  [
+   8,
+   "plants",
+   "coin"
+  ],
+  [
+   10,
+   "real",
+   "pop"
+  ]
+ ]
+}

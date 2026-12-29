@@ -1,41 +1,192 @@
 {
  "css": [
-  "Arimo:ital,wght@0,700;1,700"
+  "Tinos:wght@700"
  ],
- "mood": "focus",
- "speed": 0.94,
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Tinos",
+  "bgk": "#000000",
+  "ink": "#ffffff",
+  "ac": [
+   "#ffca22",
+   "#ff1018",
+   "#173dff",
+   "#28e04a"
+  ],
+  "pan": "#101010",
+  "ps": "#444",
+  "r": 6,
+  "trans": "fade",
+  "td": 0.8,
+  "cam": 2,
+  "lw": 8,
+  "fin": [
+   "bloom"
+  ],
+  "side": "rgba(0,0,0,.4)",
+  "on": "#000"
+ },
  "lines": [
-  "The electrons in this wire are moving slower than a snail.",
-  "So why does the lamp light up at once?",
-  "Because the wire is already full of electrons.",
-  "Push one in at this end, and one comes out at the other end.",
-  "The push is very fast. The electrons are not."
+  "This spinning top should fall over. Everything else does.",
+  "When it isn't spinning, it falls at once. The Earth pulls, and over it goes.",
+  "Now spin it. The Earth's still pulling, just as hard. But look.",
+  "Think of one small piece of the rim. It's going very fast, sideways.",
+  "The Earth pushes that piece down. But by the time it's moved down, it isn't there any more. It's round the side.",
+  "So the push comes out in the wrong place. A quarter of a turn late.",
+  "The top doesn't fall down. It falls around.",
+  "A bicycle wheel does it. Hold one by the axle, spin it, and try to tilt it. It argues.",
+  "The Earth does it, too. We're a top. One slow wobble takes twenty-six thousand years.",
+  "As the top slows, the wobble grows. And then it's only a thing, on a table.",
+  "It never stopped falling. It was just busy."
+ ],
+ "scenes": [
+  {
+   "k": "solid",
+   "m": "top",
+   "c": 0,
+   "sp": 6
+  },
+  {
+   "k": "domino",
+   "n": 6,
+   "r": 1.75
+  },
+  {
+   "k": "solid",
+   "m": "top",
+   "c": 1,
+   "sp": 9,
+   "tilt": 0.55
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "circle",
+     0.5,
+     0.5,
+     300,
+     2
+    ],
+    [
+     "circle",
+     0.72,
+     0.5,
+     36,
+     0
+    ]
+   ],
+   "spin": 0
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "arrow-down",
+     "a push"
+    ],
+    [
+     "rotate-cw",
+     "it turns"
+    ],
+    [
+     "arrow-right",
+     "moves later"
+    ]
+   ]
+  },
+  {
+   "k": "ring",
+   "p": 0.25,
+   "lab": "a quarter turn"
+  },
+  {
+   "k": "solid",
+   "m": "top",
+   "lab": "falling around",
+   "c": 3,
+   "sp": 7,
+   "tilt": 0.7
+  },
+  {
+   "k": "gears",
+   "d": [
+    [
+     "wheel",
+     200
+    ]
+   ]
+  },
+  {
+   "k": "solid",
+   "m": "ball",
+   "lab": "26,000 years",
+   "c": 2,
+   "sp": 0.6
+  },
+  {
+   "k": "line",
+   "d": [
+    1,
+    1.2,
+    1.6,
+    2.4,
+    4.2,
+    9
+   ],
+   "h": "wobble",
+   "nonum": 1
+  },
+  {
+   "k": "type",
+   "t": "Falling,|but busy",
+   "hl": "busy"
+  }
  ],
  "fx": [
   [
+   0,
+   "spinning",
+   "swell"
+  ],
+  [
    1,
-   "light",
-   "coin"
+   "spinning",
+   "tick"
   ],
   [
    2,
-   "full",
-   "pop"
-  ],
-  [
-   3,
-   "push",
-   "whoosh.short"
-  ],
-  [
-   3,
-   "out",
-   "pop"
+   "still",
+   "swell"
   ],
   [
    4,
-   "fast",
-   "whoosh.long"
+   "pushes",
+   "pop"
+  ],
+  [
+   5,
+   "comes",
+   "riser"
+  ],
+  [
+   7,
+   "wheel",
+   "tock"
+  ],
+  [
+   8,
+   "does",
+   "swell"
+  ],
+  [
+   10,
+   "stopped",
+   "hit"
   ]
  ]
 }

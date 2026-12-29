@@ -1,0 +1,112 @@
+{
+ "css": [
+  "Pixelify Sans:wght@600",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "floating isometric pixel art island diorama, tiny Indian railway platform before sunrise, limited palette, crisp pixels, dark blue background, no text, no letters, no watermark",
+ "look": {
+  "font": "Pixelify Sans",
+  "w": 600,
+  "col": "#ffe6a8",
+  "out": "#101a38",
+  "size": 84,
+  "title": "Platform 2, 5 a.m.",
+  "ts": 124,
+  "trans": "fade",
+  "td": 0.6,
+  "fps": 12,
+  "fx": [],
+  "words": [
+   [
+    0,
+    "five",
+    "05:00",
+    "tl"
+   ],
+   [
+    6,
+    "nineteen",
+    "05:19",
+    "tl"
+   ],
+   [
+    8,
+    "train",
+    "05:26",
+    "tl"
+   ],
+   [
+    11,
+    "empty",
+    "05:31",
+    "tl"
+   ]
+  ]
+ },
+ "lines": [
+  "Five in the morning. The platform has one light on.",
+  "A dog is asleep on the weighing machine. He weighs eleven kilos.",
+  "The tea man arrives with fire in a bucket.",
+  "A family is sitting on their bags, so that the bags don't leave without them.",
+  "Someone's reading yesterday's newspaper, as if it might have changed.",
+  "The signal is red. It's the brightest thing here.",
+  "Nineteen minutes past. The voice says the train is late. Nobody's surprised.",
+  "Then the rails begin to hum. The dog hears it first.",
+  "The train comes in, all windows, like a street that moves.",
+  "For four minutes, everybody's shouting. Bags go in through the windows.",
+  "A whistle. A hand, waving. A shoe is left behind.",
+  "And then it's empty again, and the sun comes up on platform two."
+ ],
+ "pics": [
+  "an isometric pixel island with a small railway platform and one lamp at night",
+  "an isometric pixel dog sleeping on an old weighing machine on a platform",
+  "an isometric pixel tea seller with a small stove and kettle on a platform",
+  "an isometric pixel family sitting on big suitcases on a platform",
+  "an isometric pixel man reading a newspaper on a bench under a lamp",
+  "an isometric pixel railway signal glowing red beside tracks",
+  "an isometric pixel platform with a loudspeaker and people waiting",
+  "an isometric pixel dog standing alert beside railway tracks",
+  "an isometric pixel blue train with yellow windows arriving at a platform",
+  "an isometric pixel crowd pushing bags into a train",
+  "an isometric pixel train leaving, one shoe on the platform",
+  "an isometric pixel island with an empty railway platform at sunrise, a dog asleep"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "tea",
+   "pop"
+  ],
+  [
+   5,
+   "red",
+   "tick"
+  ],
+  [
+   7,
+   "hum",
+   "riser"
+  ],
+  [
+   8,
+   "train",
+   "whoosh.long"
+  ],
+  [
+   10,
+   "whistle",
+   "bell"
+  ],
+  [
+   11,
+   "sun",
+   "swell"
+  ]
+ ]
+}

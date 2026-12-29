@@ -1,0 +1,194 @@
+{
+ "css": [
+  "Barlow Semi Condensed:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Barlow Semi Condensed",
+  "up": 1,
+  "bg": "dots",
+  "gl": "rgba(0,0,0,.12)",
+  "bgk": "#c9c8c4",
+  "ink": "#1c1d20",
+  "ac": [
+   "#ff4d00",
+   "#5d6066",
+   "#1c1d20"
+  ],
+  "pan": "#dddcd8",
+  "ps": "#1c1d20",
+  "r": 0,
+  "trans": "cut",
+  "lw": 6,
+  "on": "#fff",
+  "ilw": 1.1
+ },
+ "lines": [
+  "Kettle. Model K one.",
+  "Capacity, four cups. Three, if one of them's yours.",
+  "Parts, seven. Decoration, none.",
+  "Figure one. The body. It's steel, because steel forgets the taste of yesterday.",
+  "Figure two. The switch. It's orange, because it's the only thing that you're allowed to touch.",
+  "Figure three. The handle stays cold. Your grandmother's didn't.",
+  "Boiling takes three minutes. The last one is the longest.",
+  "How to pour without a drip. Tilt fast. Stop fast. Slow hands make puddles.",
+  "In hard water, a white crust will form. Boil some vinegar. Open a window.",
+  "If it stops working, there are four screws. They're normal screws.",
+  "Expected life, twenty years. Please write to us in the nineteenth."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Kettle|K-1",
+   "hl": "k-1"
+  },
+  {
+   "k": "num",
+   "b": 4,
+   "lab": "cups"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "check",
+     "7 parts",
+     1
+    ],
+    [
+     "x",
+     "decoration",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "solid",
+   "m": "pot",
+   "c": 1,
+   "lab": "fig. 1  body"
+  },
+  {
+   "k": "button",
+   "t": "",
+   "c": 0,
+   "w": 700,
+   "hh": 260,
+   "on": "touch",
+   "lab": "fig. 2  switch"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "fig. 3  after boiling (°C)",
+   "d": [
+    [
+     "body",
+     96
+    ],
+    [
+     "handle",
+     31
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    22,
+    38,
+    55,
+    71,
+    86,
+    97,
+    100
+   ],
+   "h": "fig. 4  temperature",
+   "x": [
+    "0",
+    "3 min"
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "coffee",
+     "tilt fast"
+    ],
+    [
+     "hand",
+     "stop fast"
+    ],
+    [
+     "circle-check",
+     "dry table"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "droplets",
+   "lab": "fig. 5  vinegar"
+  },
+  {
+   "k": "crowd",
+   "i": "circle-x",
+   "n": 4,
+   "m": 4,
+   "c": 4,
+   "lab": "4 normal screws"
+  },
+  {
+   "k": "num",
+   "b": 20,
+   "lab": "years"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "model",
+   "hit"
+  ],
+  [
+   1,
+   "four",
+   "coin"
+  ],
+  [
+   2,
+   "seven",
+   "pop"
+  ],
+  [
+   4,
+   "switch",
+   "click"
+  ],
+  [
+   5,
+   "three",
+   "tick"
+  ],
+  [
+   7,
+   "without",
+   "pop"
+  ],
+  [
+   8,
+   "water",
+   "pop"
+  ],
+  [
+   10,
+   "life",
+   "coin"
+  ]
+ ]
+}

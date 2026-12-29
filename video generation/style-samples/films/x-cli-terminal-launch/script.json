@@ -1,0 +1,223 @@
+{
+ "css": [
+  "Martian Mono:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Martian Mono",
+  "bg": "aurora",
+  "bgc": [
+   "#e9e4f5",
+   "#b9c8ff",
+   "#ffd1e3",
+   "#c9f2e4"
+  ],
+  "bgk": "#e9e4f5",
+  "ink": "#2a2540",
+  "ac": [
+   "#6a4dff",
+   "#ff6d8d",
+   "#1fa97c"
+  ],
+  "tbg": "rgba(30,24,54,.88)",
+  "tc": "#ffffff",
+  "tc2": "#a79fd0",
+  "tc3": "#b7f7d8",
+  "pan": "rgba(255,255,255,.6)",
+  "ps": "rgba(255,255,255,.9)",
+  "r": 34,
+  "pshadow": "rgba(60,40,120,.3)",
+  "trans": "zoom",
+  "td": 0.6,
+  "lw": 7,
+  "sp": -2
+ },
+ "lines": [
+  "This is a very small computer. It does one thing.",
+  "You type one word, and press enter.",
+  "It looks in your downloads folder. Oh dear.",
+  "Four hundred of them are the same boarding pass.",
+  "It doesn't delete anything. That's rule one. It only makes a plan.",
+  "Here's the plan. Bills go here. Photos go there. Copies wait outside.",
+  "You read it. You say yes.",
+  "Three seconds later, there are four folders.",
+  "Changed your mind? Type undo, and it all goes back.",
+  "No account. No window. No small dog that waves at you.",
+  "It's a pretend tool. But the folder's real, isn't it?",
+  "Type one word. Go outside."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "pc-case",
+   "lab": "it does one thing"
+  },
+  {
+   "k": "term",
+   "f": "tidy",
+   "size": 64,
+   "d": [
+    "$ tidy"
+   ]
+  },
+  {
+   "k": "term",
+   "f": "tidy",
+   "size": 54,
+   "d": [
+    "$ tidy",
+    "> looking...",
+    "> 1,914 files",
+    "> oh dear"
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "ticket",
+   "n": 60,
+   "m": 60,
+   "lab": "the same one"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "shield-check",
+     "deletes nothing",
+     1
+    ],
+    [
+     "list-checks",
+     "shows a plan",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "term",
+   "f": "tidy --plan",
+   "size": 54,
+   "d": [
+    "+ bills/    212",
+    "+ photos/   640",
+    "+ copies/   511",
+    "# say yes?"
+   ]
+  },
+  {
+   "k": "type",
+   "t": "yes",
+   "hl": "yes",
+   "size": 420
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "files",
+     "1,914 files"
+    ],
+    [
+     "terminal",
+     "tidy"
+    ],
+    [
+     "folder",
+     "4 folders"
+    ]
+   ]
+  },
+  {
+   "k": "term",
+   "f": "tidy",
+   "size": 64,
+   "d": [
+    "$ tidy undo",
+    "> done. no hard feelings."
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "user-round",
+     "account",
+     0
+    ],
+    [
+     "app-window",
+     "window",
+     0
+    ],
+    [
+     "dog",
+     "waving dog",
+     0
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 1914,
+   "lab": "yours is probably worse"
+  },
+  {
+   "k": "type",
+   "t": "$ tidy",
+   "hl": "tidy",
+   "size": 330,
+   "in": "type"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "very",
+   "pop"
+  ],
+  [
+   1,
+   "word",
+   "key"
+  ],
+  [
+   2,
+   "your",
+   "key"
+  ],
+  [
+   4,
+   "anything",
+   "pop"
+  ],
+  [
+   5,
+   "bills",
+   "key"
+  ],
+  [
+   7,
+   "seconds",
+   "pop"
+  ],
+  [
+   8,
+   "your",
+   "key"
+  ],
+  [
+   10,
+   "tool",
+   "coin"
+  ],
+  [
+   11,
+   "word",
+   "hit"
+  ]
+ ]
+}

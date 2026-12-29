@@ -1,0 +1,273 @@
+{
+ "css": [
+  "Lilita One",
+  "Nunito:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Lilita One",
+  "w": 400,
+  "f2": "Nunito",
+  "w2": 800,
+  "bg": "grid",
+  "bgk": "#fff7e0",
+  "gl": "rgba(30,30,30,.06)",
+  "ink": "#1d1d2b",
+  "ac": [
+   "#ff5a3c",
+   "#23b26d",
+   "#ffc72e",
+   "#3a7bff"
+  ],
+  "pan": "#fff",
+  "ps": "#1d1d2b",
+  "ph": "#1d1d2b",
+  "r": 22,
+  "lw": 9,
+  "trans": "wipe",
+  "td": 0.8,
+  "fill": "#ffe9a8"
+ },
+ "lines": [
+  "Two people get paid on the same day. Same money.",
+  "Watch where it goes.",
+  "Kiran's money comes in, and walks straight out. Rent, phone, a new sofa.",
+  "The sofa's on monthly payments. So it eats next month, too.",
+  "At the end, there's zero. It's a pipe with no tank.",
+  "Dev's money comes in, and one small slice turns left, before anything else.",
+  "It isn't a big slice. It's ten percent.",
+  "The slice buys something small, that pays a little back.",
+  "Then that little bit joins the pipe. Next month's pipe is wider.",
+  "Kiran isn't silly. Life's expensive, and a sofa's nice.",
+  "The difference isn't what they earn. It's who gets paid first.",
+  "Shop, bank, sofa. Or you."
+ ],
+ "scenes": [
+  {
+   "k": "vs",
+   "a": [
+    "circle-dollar-sign",
+    "Kiran",
+    "50k"
+   ],
+   "b": [
+    "circle-dollar-sign",
+    "Dev",
+    "50k"
+   ],
+   "lab": "="
+  },
+  {
+   "k": "type",
+   "t": "Follow|the money",
+   "hl": "money"
+  },
+  {
+   "k": "flow",
+   "h": "Kiran",
+   "n": [
+    [
+     "banknote",
+     "pay"
+    ],
+    [
+     "house",
+     "rent"
+    ],
+    [
+     "smartphone",
+     "phone"
+    ],
+    [
+     "sofa",
+     "sofa"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "sofa",
+   "lab": "hungry sofa",
+   "x": [
+    [
+     "banknote",
+     -420,
+     40
+    ],
+    [
+     "banknote",
+     420,
+     -60
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "a": 50000,
+   "b": 0,
+   "lab": "left at the end of the month"
+  },
+  {
+   "k": "flow",
+   "h": "Dev",
+   "n": [
+    [
+     "banknote",
+     "pay"
+    ],
+    [
+     "arrow-left",
+     "slice first"
+    ],
+    [
+     "piggy-bank",
+     "tank"
+    ]
+   ]
+  },
+  {
+   "k": "ring",
+   "p": 0.1,
+   "lab": "goes to the tank"
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "piggy-bank",
+     "slice"
+    ],
+    [
+     "sprout",
+     "small asset"
+    ],
+    [
+     "coins",
+     "pays back"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "Jan",
+     50
+    ],
+    [
+     "Jun",
+     52
+    ],
+    [
+     "Dec",
+     55
+    ],
+    [
+     "Year 3",
+     63
+    ]
+   ],
+   "suf": "k"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "sit",
+     "It IS nice."
+    ]
+   ],
+   "x": [
+    [
+     "sofa",
+     0.62,
+     0.68,
+     320
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Who gets|paid first?",
+   "hl": "first"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "store",
+     "the shop",
+     0
+    ],
+    [
+     "landmark",
+     "the bank",
+     0
+    ],
+    [
+     "sofa",
+     "the sofa",
+     0
+    ],
+    [
+     "user-round",
+     "you",
+     1
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "paid",
+   "hit"
+  ],
+  [
+   1,
+   "where",
+   "hit"
+  ],
+  [
+   2,
+   "comes",
+   "pop"
+  ],
+  [
+   4,
+   "pipe",
+   "coin"
+  ],
+  [
+   5,
+   "comes",
+   "pop"
+  ],
+  [
+   7,
+   "buys",
+   "pop"
+  ],
+  [
+   8,
+   "that",
+   "tick"
+  ],
+  [
+   10,
+   "what",
+   "hit"
+  ],
+  [
+   11,
+   "bank",
+   "pop"
+  ]
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "css": [
+  "Rammetto One",
+  "Noto Color Emoji"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.4,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Rammetto One",
+  "w": 400,
+  "bg": "rays",
+  "ray": "rgba(255,120,220,.2)",
+  "bgk": "#5a14a0",
+  "ink": "#fff",
+  "ac": [
+   "#ffe03b",
+   "#ff4fa3",
+   "#31e0ff",
+   "#7cf06a"
+  ],
+  "sh": "rgba(20,0,50,.6)",
+  "sx": 7,
+  "pan": "#7d2ed0",
+  "ps": "#ffe03b",
+  "r": 30,
+  "trans": "iris",
+  "td": 0.5,
+  "lw": 10,
+  "dr": [
+   "beat"
+  ],
+  "hit": 1,
+  "bpm": 2.2,
+  "skin": "#ffe9c9"
+ },
+ "lines": [
+  "It's time for, is it a fruit? Clap on the beat!",
+  "Tomato! Fruit or vegetable? Clap, clap.",
+  "Fruit! It's got seeds inside.",
+  "Banana! Easy one.",
+  "Fruit. But it's also a berry. Yes, really.",
+  "Then, a strawberry! It must be a berry.",
+  "Wrong! It isn't. Look at its name. It lied to you.",
+  "Cucumber? Fruit. Pumpkin? Fruit! Aubergine?",
+  "Fruit! Everything's a fruit! Is anything not?",
+  "Carrot. It's a root. Thank you, carrot.",
+  "Final round. Would you put tomato in a fruit salad?",
+  "No! And that's the difference between knowing, and cooking. Good night!"
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Is it|a fruit?",
+   "hl": "fruit"
+  },
+  {
+   "k": "icon",
+   "i": "🍅",
+   "lab": "tomato?"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.25,
+     "jump",
+     null,
+     null,
+     0
+    ],
+    [
+     0.5,
+     "cheer",
+     "FRUIT!",
+     null,
+     2
+    ],
+    [
+     0.75,
+     "jump",
+     null,
+     null,
+     3
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "🍌",
+   "lab": "banana?"
+  },
+  {
+   "k": "type",
+   "t": "a berry!",
+   "hl": "berry"
+  },
+  {
+   "k": "icon",
+   "i": "🍓",
+   "lab": "strawberry?"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.3,
+     "sad",
+     "What?",
+     null,
+     1
+    ],
+    [
+     0.68,
+     "shrug",
+     "Sorry!",
+     null,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "check",
+     "cucumber",
+     1
+    ],
+    [
+     "check",
+     "pumpkin",
+     1
+    ],
+    [
+     "check",
+     "aubergine",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "All fruit?!",
+   "hl": "all"
+  },
+  {
+   "k": "icon",
+   "i": "🥕",
+   "lab": "a root!"
+  },
+  {
+   "k": "clock",
+   "a": 3,
+   "b": 0,
+   "step": 1,
+   "lab": "well?"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.2,
+     "wave",
+     null,
+     null,
+     2
+    ],
+    [
+     0.5,
+     "jump",
+     "Good night!",
+     "crown",
+     0
+    ],
+    [
+     0.8,
+     "wave",
+     null,
+     null,
+     3
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "fruit",
+   "hit"
+  ],
+  [
+   1,
+   "fruit",
+   "pop"
+  ],
+  [
+   2,
+   "seeds",
+   "pop"
+  ],
+  [
+   4,
+   "also",
+   "hit"
+  ],
+  [
+   5,
+   "strawberry",
+   "pop"
+  ],
+  [
+   7,
+   "fruit",
+   "pop"
+  ],
+  [
+   8,
+   "fruit",
+   "hit"
+  ],
+  [
+   10,
+   "round",
+   "tick"
+  ],
+  [
+   11,
+   "between",
+   "pop"
+  ]
+ ]
+}

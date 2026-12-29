@@ -1,0 +1,106 @@
+{
+ "css": [
+  "Titan One",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 1.03,
+ "gap": 0.35,
+ "tail": 2.4,
+ "target": 55,
+ "art": "original 3D render of soft rounded blocky toy avatars with simple dot faces, smooth plastic, neon trim, bright pizza shop, no text, no letters, no watermark",
+ "look": {
+  "font": "Titan One",
+  "w": 400,
+  "col": "#fff",
+  "out": "#d1301f",
+  "title": "MY PIZZA SHOP",
+  "ts": 160,
+  "trans": "push",
+  "td": 0.35,
+  "cut": 1,
+  "fx": [],
+  "words": [
+   [
+    1,
+    "hundred",
+    "₹100",
+    "tr"
+   ],
+   [
+    4,
+    "forty",
+    "₹40",
+    "tr"
+   ],
+   [
+    7,
+    "ten",
+    "₹10",
+    "tr"
+   ],
+   [
+    11,
+    "hired",
+    "FIRED. THEN HIRED.",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "I opened a pizza shop with my best friend. Big mistake.",
+  "Day one. We sold ten pizzas, and made a hundred rupees of profit.",
+  "I counted it twice. I put it in the box.",
+  "Day two. We sold ten pizzas again. Easy.",
+  "But the box said forty.",
+  "I asked my friend. He said, business is hard. He had cheese on his face.",
+  "So I put in a camera.",
+  "Day three. Profit, ten rupees. Now I had the video.",
+  "Four in the afternoon. One slice. Five past four. Another slice.",
+  "He was eating the profit. With extra olives.",
+  "I made a rule. Every slice you eat, you write down, and you pay for.",
+  "He quit. Then he came back as a customer. Then I hired him. We're rich now."
+ ],
+ "pics": [
+  "two blocky toy avatars proudly standing in front of a new pizza shop",
+  "a blocky toy avatar behind a pizza counter with happy blocky customers",
+  "a blocky toy avatar putting coins in a small box",
+  "a blocky toy avatar taking pizzas out of a big oven",
+  "a blocky toy avatar looking shocked into a nearly empty money box",
+  "a blocky toy avatar with cheese on its face looking innocent",
+  "a small security camera on the ceiling of a pizza shop",
+  "a blocky toy avatar watching a small monitor in a dark room",
+  "a blocky toy avatar secretly eating a slice of pizza behind a counter",
+  "a blocky toy avatar sitting among many empty pizza boxes, happy and full",
+  "a blocky toy avatar pointing at a blank notice board",
+  "two blocky toy avatars dancing in a busy pizza shop with neon lights"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "profit",
+   "coin"
+  ],
+  [
+   4,
+   "forty",
+   "hit"
+  ],
+  [
+   6,
+   "camera",
+   "snap"
+  ],
+  [
+   8,
+   "slice",
+   "pop"
+  ],
+  [
+   11,
+   "rich",
+   "coin"
+  ]
+ ]
+}

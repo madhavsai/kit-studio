@@ -1,0 +1,224 @@
+{
+ "css": [
+  "Jost:wght@300"
+ ],
+ "mood": "calm",
+ "speed": 0.9,
+ "gap": 0.8,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Jost",
+  "w": 300,
+  "bg": "stars",
+  "bgk": "#000000",
+  "ink": "#ffffff",
+  "ac": [
+   "#8fc1ff",
+   "#ffd9a0",
+   "#22c55e"
+  ],
+  "trans": "fade",
+  "td": 1.4,
+  "lw": 3,
+  "ilw": 0.7,
+  "sp": 2,
+  "pan": "rgba(255,255,255,.05)",
+  "ps": "rgba(255,255,255,.25)",
+  "r": 2,
+  "fill": "rgba(0,0,0,0)",
+  "in": "rise",
+  "fin": [
+   "bloom"
+  ],
+  "on": "#000",
+  "size": 200
+ },
+ "lines": [
+  "Somebody looked up, and asked why.",
+  "We don't know who. There wasn't any writing yet.",
+  "But the question got out. It went from one fire to the next.",
+  "Someone cut marks into a bone, to count the moon.",
+  "Someone noticed that a few of the stars were walking.",
+  "Someone ground two pieces of glass, and saw that Jupiter had company.",
+  "Someone did the sums, and said, the apple and the moon are the same thing.",
+  "We sent a machine to look. It's still going. It left in nineteen seventy-seven.",
+  "It's so far away now, that its voice takes most of a day to reach us.",
+  "The ships, the maps, the phone in your hand. They're all the same answer, still arriving.",
+  "And somewhere, tonight, someone small is looking up."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Why",
+   "hl": "why",
+   "size": 300
+  },
+  {
+   "k": "type",
+   "t": "no name|no date",
+   "hl": "",
+   "size": 170
+  },
+  {
+   "k": "net",
+   "i": "flame",
+   "o": [
+    [
+     "flame",
+     ""
+    ],
+    [
+     "flame",
+     ""
+    ],
+    [
+     "flame",
+     ""
+    ],
+    [
+     "flame",
+     ""
+    ],
+    [
+     "flame",
+     ""
+    ],
+    [
+     "flame",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "moon",
+   "lab": "one mark a night"
+  },
+  {
+   "k": "crowd",
+   "i": "star",
+   "n": 40,
+   "m": 5,
+   "c": 10,
+   "lab": "five of them move"
+  },
+  {
+   "k": "net",
+   "i": "circle",
+   "o": [
+    [
+     "circle",
+     "Io"
+    ],
+    [
+     "circle",
+     "Europa"
+    ],
+    [
+     "circle",
+     "Ganymede"
+    ],
+    [
+     "circle",
+     "Callisto"
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "apple",
+    "apple"
+   ],
+   "b": [
+    "moon",
+    "moon"
+   ],
+   "lab": "="
+  },
+  {
+   "k": "icon",
+   "i": "satellite",
+   "lab": "1977"
+  },
+  {
+   "k": "line",
+   "d": [
+    0,
+    4,
+    9,
+    14,
+    19,
+    23
+   ],
+   "h": "hours, one way",
+   "nonum": 1
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "ship",
+     "ships"
+    ],
+    [
+     "map",
+     "maps"
+    ],
+    [
+     "smartphone",
+     "phones"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Why",
+   "hl": "why",
+   "size": 300
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "looked",
+   "hit"
+  ],
+  [
+   1,
+   "there",
+   "hit"
+  ],
+  [
+   2,
+   "went",
+   "pop"
+  ],
+  [
+   4,
+   "noticed",
+   "tick"
+  ],
+  [
+   5,
+   "ground",
+   "pop"
+  ],
+  [
+   7,
+   "machine",
+   "pop"
+  ],
+  [
+   8,
+   "that",
+   "riser"
+  ],
+  [
+   10,
+   "tonight",
+   "hit"
+  ]
+ ]
+}

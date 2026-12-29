@@ -1,0 +1,421 @@
+{
+ "css": [
+  "Source Sans 3:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Source Sans 3",
+  "bg": "grad",
+  "bgc": [
+   "#203044",
+   "#121b27"
+  ],
+  "bgk": "#121b27",
+  "ink": "#eef4fb",
+  "ac": [
+   "#ff7a45",
+   "#37b6ff",
+   "#ffd166"
+  ],
+  "pan": "rgba(255,255,255,.08)",
+  "ps": "rgba(255,255,255,.25)",
+  "trans": "push",
+  "td": 0.5,
+  "sty": "glow",
+  "glow": 10,
+  "lw": 9,
+  "wall": "#8fa3b8",
+  "isoS": "rgba(255,255,255,.2)"
+ },
+ "lines": [
+  "Stand on an empty can, and it holds you. Touch its side, and it's flat. Why?",
+  "Your weight pushes down, and it spreads evenly, all around the wall.",
+  "Every part of that thin metal is being squeezed, straight down.",
+  "And metal's very good at being squeezed. As long as it's straight.",
+  "Now, tap the side. You've made a tiny bend.",
+  "The force can't go straight any more. It has to go round the corner.",
+  "So it pushes the bend further in. A bigger bend is even weaker.",
+  "This runs away in a few hundredths of a second.",
+  "Engineers call it buckling. It isn't the material that fails. It's the shape.",
+  "That's why a tall, thin column's risky, and a short, fat one isn't.",
+  "And why silos and rockets have ribs. They keep the wall straight.",
+  "So the can isn't weak. It just can't forgive you."
+ ],
+ "scenes": [
+  {
+   "k": "icon",
+   "i": "cylinder",
+   "lab": "holds 80 kg"
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.38,
+      0.35
+     ],
+     [
+      0.38,
+      0.8
+     ]
+    ],
+    [
+     [
+      0.62,
+      0.35
+     ],
+     [
+      0.62,
+      0.8
+     ]
+    ],
+    [
+     [
+      0.38,
+      0.35
+     ],
+     [
+      0.62,
+      0.35
+     ]
+    ],
+    [
+     [
+      0.38,
+      0.8
+     ],
+     [
+      0.62,
+      0.8
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.42,
+     0.12,
+     0.42,
+     0.32,
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.12,
+     0.5,
+     0.32,
+     0,
+     0
+    ],
+    [
+     0.58,
+     0.12,
+     0.58,
+     0.32,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.38,
+      0.35
+     ],
+     [
+      0.38,
+      0.8
+     ]
+    ],
+    [
+     [
+      0.62,
+      0.35
+     ],
+     [
+      0.62,
+      0.8
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.38,
+     0.4,
+     0.38,
+     0.56,
+     0,
+     1
+    ],
+    [
+     0.62,
+     0.4,
+     0.62,
+     0.56,
+     0,
+     1
+    ],
+    [
+     0.38,
+     0.78,
+     0.38,
+     0.62,
+     0,
+     1
+    ],
+    [
+     0.62,
+     0.78,
+     0.62,
+     0.62,
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "How much it can take (rough)",
+   "d": [
+    [
+     "straight",
+     100
+    ],
+    [
+     "with a dent",
+     30
+    ]
+   ],
+   "suf": "%",
+   "hl": 1
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.38,
+      0.3
+     ],
+     [
+      0.38,
+      0.5
+     ],
+     [
+      0.41,
+      0.56
+     ],
+     [
+      0.38,
+      0.62
+     ],
+     [
+      0.38,
+      0.82
+     ]
+    ],
+    [
+     [
+      0.62,
+      0.3
+     ],
+     [
+      0.62,
+      0.82
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.2,
+     0.56,
+     0.36,
+     0.56,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "u": [],
+   "l": [
+    [
+     [
+      0.44,
+      0.2
+     ],
+     [
+      0.44,
+      0.42
+     ],
+     [
+      0.56,
+      0.52
+     ],
+     [
+      0.44,
+      0.62
+     ],
+     [
+      0.44,
+      0.84
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.4,
+     0.22,
+     0.4,
+     0.4,
+     0,
+     1
+    ],
+    [
+     0.6,
+     0.44,
+     0.72,
+     0.52,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "loop": 1,
+   "n": [
+    [
+     "circle-dot",
+     "a small dent"
+    ],
+    [
+     "arrow-down",
+     "force pushes it"
+    ],
+    [
+     "circle",
+     "a bigger dent"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "h": "Dent",
+   "d": [
+    0,
+    0.1,
+    0.2,
+    0.4,
+    0.9,
+    2,
+    5,
+    12,
+    30
+   ],
+   "nonum": 1
+  },
+  {
+   "k": "type",
+   "t": "Buckling",
+   "hl": "buckling"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "thin",
+     10,
+     "box",
+     0.05
+    ],
+    [
+     "fat",
+     4,
+     "box",
+     0.9
+    ]
+   ],
+   "suf": " m"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "rocket",
+    "rocket",
+    "ribs"
+   ],
+   "b": [
+    "cylinder",
+    "silo",
+    "ribs"
+   ],
+   "lab": "&"
+  },
+  {
+   "k": "type",
+   "t": "It can't|forgive",
+   "hl": "forgive"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "empty",
+   "pop"
+  ],
+  [
+   1,
+   "weight",
+   "whoosh.short"
+  ],
+  [
+   2,
+   "part",
+   "whoosh.short"
+  ],
+  [
+   4,
+   "made",
+   "whoosh.short"
+  ],
+  [
+   5,
+   "straight",
+   "whoosh.short"
+  ],
+  [
+   7,
+   "runs",
+   "riser"
+  ],
+  [
+   8,
+   "call",
+   "hit"
+  ],
+  [
+   10,
+   "rockets",
+   "hit"
+  ],
+  [
+   11,
+   "just",
+   "hit"
+  ]
+ ]
+}

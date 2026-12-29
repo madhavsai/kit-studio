@@ -1,0 +1,145 @@
+{
+ "css": [
+  "Signika:wght@700"
+ ],
+ "mood": "driving",
+ "speed": 1.02,
+ "gap": 0.35,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Signika",
+  "bgk": "#1b2a44",
+  "ink": "#fff",
+  "ac": [
+   "#ffd23f",
+   "#ff5d5d",
+   "#4cc9f0"
+  ],
+  "sub": "word",
+  "subs": 92,
+  "subo": "#000",
+  "subh": "#ffd23f",
+  "trans": "cut",
+  "td": 0.25,
+  "lw": 9,
+  "tag": "#111",
+  "r": 14,
+  "lc": "#ffd23f"
+ },
+ "lines": [
+  "What would happen, if you swallowed your chewing gum?",
+  "You've been told that it stays inside you for seven years. It doesn't.",
+  "First, a muscle squeezes it down your throat, like toothpaste.",
+  "Then it falls into your stomach. A bath of acid.",
+  "The sugar melts. The mint melts. But the chewy part just floats there.",
+  "It's a kind of rubber. You can't break it down.",
+  "But you don't need to. Your gut just pushes it along.",
+  "Through seven metres of tube.",
+  "And in two or three days, it says goodbye.",
+  "Now, if a child swallows a lot of it, every day, it can make a plug. That's rare. It's real.",
+  "So one piece? You're fine. Just don't make it a hobby."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "p": 10
+  },
+  {
+   "k": "pic",
+   "p": 11
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "would",
+   "swell"
+  ],
+  [
+   1,
+   "told",
+   "swell"
+  ],
+  [
+   2,
+   "muscle",
+   "swell"
+  ],
+  [
+   4,
+   "melts",
+   "swell"
+  ],
+  [
+   5,
+   "rubber",
+   "swell"
+  ],
+  [
+   7,
+   "seven",
+   "swell"
+  ],
+  [
+   8,
+   "days",
+   "swell"
+  ],
+  [
+   10,
+   "fine",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "glossy 3D cartoon man with wide eyes swallowing pink chewing gum, side view",
+  "glossy 3D cartoon cross-section of a man's body with a pink gum ball in the stomach",
+  "glossy 3D cartoon cross-section of a throat with a pink ball moving down a tube",
+  "glossy 3D cartoon pink gum ball splashing into green stomach acid",
+  "glossy 3D cartoon pink gum ball with sunglasses floating in green liquid",
+  "glossy 3D cartoon scissors bending against a pink rubber gum ball",
+  "glossy 3D cartoon pink ball travelling through a long winding pink intestine tunnel",
+  "glossy 3D cartoon intestine laid out straight along a street next to a bus, funny",
+  "glossy 3D cartoon white toilet in a bright clean bathroom, sparkle",
+  "glossy 3D cartoon worried doctor looking at an x-ray with a big pink lump",
+  "glossy 3D cartoon happy man relaxing on a sofa blowing a big pink bubble"
+ ],
+ "art": "glossy stylised 3D cartoon render, soft studio light, simple colourful background, clean and friendly, no text, no letters, no watermark"
+}

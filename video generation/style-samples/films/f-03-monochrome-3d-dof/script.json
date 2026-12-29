@@ -1,0 +1,209 @@
+{
+ "css": [
+  "Figtree:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Figtree",
+  "bg": "grad",
+  "bgc": [
+   "#f7f7f7",
+   "#cfcfcf"
+  ],
+  "bgk": "#e6e6e6",
+  "ink": "#161616",
+  "ac": [
+   "#161616",
+   "#8a8a8a",
+   "#161616"
+  ],
+  "pan": "#ffffff",
+  "pshadow": "rgba(0,0,0,.25)",
+  "r": 18,
+  "trans": "zoom",
+  "td": 0.8,
+  "tl": 1.5,
+  "cam": 2.4,
+  "lw": 6,
+  "fin": [
+   [
+    "tilt",
+    1
+   ]
+  ],
+  "uib": "#fff",
+  "btc": "#fff",
+  "on": "#fff"
+ },
+ "lines": [
+  "There are forty things on your list. You can do one.",
+  "So everything else goes out of focus. It's still there. It just stops shouting.",
+  "Write to Meena.",
+  "Not all of it. The first line.",
+  "You've been putting it off for three weeks. It took ninety seconds.",
+  "Done. It goes grey. The next one comes to the front.",
+  "You can't see how many are left. That's on purpose.",
+  "A long list doesn't make you faster. It makes you look at the list.",
+  "At the end of the day, it shows you what you did. Only that.",
+  "Three. That's a good day.",
+  "Thirty-seven are still out there, in the blur. They'll wait."
+ ],
+ "scenes": [
+  {
+   "k": "crowd",
+   "i": "square",
+   "n": 40,
+   "m": 1,
+   "c": 10
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "square",
+     "call the bank"
+    ],
+    [
+     "square",
+     "write to Meena"
+    ],
+    [
+     "square",
+     "fix the tap"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Write to|Meena",
+   "hl": "meena"
+  },
+  {
+   "k": "ui",
+   "t": "Meena",
+   "d": [
+    [
+     "pencil",
+     "I've been meaning to"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Minutes",
+   "d": [
+    [
+     "worrying",
+     60
+    ],
+    [
+     "writing",
+     1.5
+    ]
+   ],
+   "dec": 1
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "square-check",
+     "write to Meena",
+     1
+    ],
+    [
+     "square",
+     "fix the tap"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "eye-closed",
+   "lab": "on purpose"
+  },
+  {
+   "k": "type",
+   "t": "Look at|one",
+   "hl": "one"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "check",
+     "Meena",
+     1
+    ],
+    [
+     "check",
+     "the tap",
+     1
+    ],
+    [
+     "check",
+     "a walk",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 3
+  },
+  {
+   "k": "crowd",
+   "i": "square",
+   "n": 37,
+   "m": 0,
+   "c": 13
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "forty",
+   "tick"
+  ],
+  [
+   1,
+   "else",
+   "pop"
+  ],
+  [
+   2,
+   "meena",
+   "hit"
+  ],
+  [
+   4,
+   "putting",
+   "tick"
+  ],
+  [
+   5,
+   "goes",
+   "pop"
+  ],
+  [
+   7,
+   "list",
+   "hit"
+  ],
+  [
+   8,
+   "what",
+   "pop"
+  ],
+  [
+   10,
+   "there",
+   "tick"
+  ]
+ ]
+}

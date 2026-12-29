@@ -1,0 +1,194 @@
+{
+ "css": [
+  "Cabin Sketch:wght@700"
+ ],
+ "mood": "warm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Cabin Sketch",
+  "sty": "chalk",
+  "boil": 0,
+  "bg": "chalk",
+  "bgk": "#274b3c",
+  "ink": "#f4f3ea",
+  "ac": [
+   "#ffd98a",
+   "#ff9f9f",
+   "#9fd8ff"
+  ],
+  "on": "#274b3c",
+  "pan": null,
+  "ps": "#f4f3ea",
+  "fill": "rgba(0,0,0,0)",
+  "trans": "erase",
+  "td": 0.8,
+  "lw": 7,
+  "skin": "#274b3c",
+  "eye": "#f4f3ea",
+  "bub": "#274b3c",
+  "bubc": "#f4f3ea",
+  "wall": "#f4f3ea",
+  "tbg": "#1f3f31",
+  "tc": "#f4f3ea"
+ },
+ "lines": [
+  "Good morning. Today, a trick, for multiplying by eleven.",
+  "Take twenty-three.",
+  "Pull the two and the three apart, and leave a gap.",
+  "Now add them. Two and three is five. Put it in the gap.",
+  "Two hundred and fifty-three. That's the answer. You can check.",
+  "Try it. Forty-two. I'll wait.",
+  "Four, six, two. Yes, at the back. Well done.",
+  "But why? Eleven is ten and one.",
+  "So you write the number twice, with one of them pushed along.",
+  "In the middle, the two and the three meet. That's all it was.",
+  "What if the sum's more than nine? Carry the one, like always.",
+  "It isn't magic. But you may tell your brother that it is."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "× 11",
+   "hl": "11",
+   "size": 420
+  },
+  {
+   "k": "type",
+   "t": "23",
+   "size": 440
+  },
+  {
+   "k": "type",
+   "t": "2 _ 3",
+   "size": 400
+  },
+  {
+   "k": "type",
+   "t": "2 5 3",
+   "hl": "5",
+   "size": 400
+  },
+  {
+   "k": "type",
+   "t": "23 × 11|= 253",
+   "hl": "253"
+  },
+  {
+   "k": "clock",
+   "a": 3,
+   "b": 0,
+   "step": 1,
+   "lab": "42 × 11"
+  },
+  {
+   "k": "type",
+   "t": "4 6 2",
+   "hl": "6",
+   "size": 400
+  },
+  {
+   "k": "type",
+   "t": "11 = 10 + 1",
+   "hl": "1"
+  },
+  {
+   "k": "term",
+   "nobar": 1,
+   "size": 110,
+   "d": [
+    "$   2 3 0",
+    "$ +   2 3",
+    "$ -------",
+    "$   2 5 3"
+   ]
+  },
+  {
+   "k": "flow",
+   "still": 1,
+   "n": [
+    [
+     "dice-2",
+     "2"
+    ],
+    [
+     "plus",
+     "meet"
+    ],
+    [
+     "dice-3",
+     "3"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "78 × 11|= 858",
+   "hl": "858"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.35,
+     "cheer",
+     "MAGIC!"
+    ],
+    [
+     0.65,
+     "shrug",
+     "…"
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "morning",
+   "hit"
+  ],
+  [
+   1,
+   "take",
+   "hit"
+  ],
+  [
+   2,
+   "three",
+   "hit"
+  ],
+  [
+   4,
+   "answer",
+   "hit"
+  ],
+  [
+   5,
+   "wait",
+   "tick"
+  ],
+  [
+   7,
+   "eleven",
+   "hit"
+  ],
+  [
+   8,
+   "number",
+   "key"
+  ],
+  [
+   10,
+   "more",
+   "hit"
+  ],
+  [
+   11,
+   "tell",
+   "pop"
+  ]
+ ]
+}

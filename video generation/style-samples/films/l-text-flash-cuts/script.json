@@ -1,0 +1,162 @@
+{
+ "css": [
+  "Rubik:wght@900"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.45,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Rubik",
+  "w": 900,
+  "up": 1,
+  "bgk": "#0a0a0a",
+  "ink": "#fff",
+  "ac": [
+   "#ff1e1e",
+   "#ffffff"
+  ],
+  "trans": "cut",
+  "hit": 1,
+  "in": "slam",
+  "lw": 12,
+  "sp": -6,
+  "cam": 2,
+  "lead": 0.98,
+  "pan": "#1b1b1b",
+  "r": 0
+ },
+ "lines": [
+  "You have nineteen tabs open.",
+  "One's a flight you didn't book.",
+  "One's playing music. Which one?",
+  "Six are the same article.",
+  "You're going to read it later.",
+  "There's no later.",
+  "Every tab's a small promise. And they're heavy.",
+  "Close one. Did it hurt?",
+  "Close five. You can't even remember what they were.",
+  "Keep one. The one that you're using.",
+  "Listen. The fan stopped.",
+  "So did something else.",
+  "Bookmark this. No. Don't."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "19|tabs",
+   "hl": "19"
+  },
+  {
+   "k": "type",
+   "t": "Not booked",
+   "hl": "not"
+  },
+  {
+   "k": "type",
+   "t": "Which|one",
+   "hl": "which"
+  },
+  {
+   "k": "crowd",
+   "i": "newspaper",
+   "n": 6,
+   "m": 6,
+   "c": 6
+  },
+  {
+   "k": "type",
+   "t": "Later",
+   "hl": "later"
+  },
+  {
+   "k": "type",
+   "t": "No|later",
+   "hl": "no"
+  },
+  {
+   "k": "type",
+   "t": "19|promises",
+   "hl": "19"
+  },
+  {
+   "k": "type",
+   "t": "Close it",
+   "hl": "close"
+  },
+  {
+   "k": "num",
+   "a": 19,
+   "b": 13,
+   "lab": "tabs"
+  },
+  {
+   "k": "type",
+   "t": "Keep 1",
+   "hl": "1"
+  },
+  {
+   "k": "icon",
+   "i": "fan"
+  },
+  {
+   "k": "type",
+   "t": "Quiet",
+   "hl": "quiet",
+   "size": 300
+  },
+  {
+   "k": "type",
+   "t": "Don't",
+   "hl": "don't"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "nineteen",
+   "hit"
+  ],
+  [
+   1,
+   "book",
+   "hit"
+  ],
+  [
+   2,
+   "music",
+   "hit"
+  ],
+  [
+   4,
+   "read",
+   "hit"
+  ],
+  [
+   5,
+   "later",
+   "hit"
+  ],
+  [
+   7,
+   "hurt",
+   "hit"
+  ],
+  [
+   8,
+   "five",
+   "coin"
+  ],
+  [
+   10,
+   "stopped",
+   "pop"
+  ],
+  [
+   11,
+   "else",
+   "hit"
+  ]
+ ]
+}

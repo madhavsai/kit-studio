@@ -1,0 +1,122 @@
+{
+ "css": [
+  "Gaegu:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "flat child's drawing in thick wax crayon on rough white paper, waxy scribbled strokes, visible paper grain, wobbly outlines, naive, deep one-point perspective, not 3D, not clay, no render, no text, no letters, no watermark",
+ "look": {
+  "font": "Gaegu",
+  "col": "#fff8e0",
+  "out": "#3a4a7a",
+  "title": "Grandfather's scooter",
+  "ts": 130,
+  "trans": "brush",
+  "td": 0.8,
+  "fps": 10,
+  "mv": {
+   "0": [
+    1.02,
+    0.5,
+    0.5,
+    1.4,
+    0.5,
+    0.5
+   ],
+   "3": [
+    1.02,
+    0.5,
+    0.5,
+    1.4,
+    0.5,
+    0.5
+   ],
+   "6": [
+    1.02,
+    0.5,
+    0.5,
+    1.4,
+    0.5,
+    0.5
+   ]
+  },
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.05,
+  "words": [],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   11,
+   6,
+   7,
+   8,
+   12,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "We draw the road as we go.",
+  "First the scooter. Blue. No, lighter. That's it.",
+  "Then Grandfather, with his glasses, and the shirt he likes.",
+  "Past the school. Everybody's at the windows.",
+  "Past the shop where he always says, I'll pay you tomorrow.",
+  "Past the river. Draw some fish. He'd want fish.",
+  "Someone has to hold the shopping. So we draw Grandmother, too.",
+  "Up the hill. The scooter doesn't like the hill.",
+  "Down the hill. The scooter loves the hill.",
+  "He's waving at everybody. Everybody's waving back.",
+  "He says, hold on tight. He says it even when we're standing still.",
+  "There isn't any more paper. So the road goes into the sky.",
+  "Keep going, Grandfather. I'll sharpen the blue."
+ ],
+ "pics": [
+  "an empty winding crayon road going far away through green hills",
+  "a pale blue scooter parked on a crayon road",
+  "an old Indian grandfather with white hair and glasses riding a pale blue scooter, front view, smiling",
+  "an old Indian grandfather with white hair and glasses riding a pale blue scooter passing a school with children waving from the windows",
+  "an old Indian grandfather with white hair and glasses riding a pale blue scooter passing a small village shop, the shopkeeper waving",
+  "an old Indian grandfather with white hair and glasses riding a pale blue scooter crossing a small bridge over a blue river with big fish",
+  "an old Indian grandfather with white hair and glasses riding a pale blue scooter going slowly up a very steep green hill, puffs of smoke",
+  "an old Indian grandfather with white hair and glasses riding a pale blue scooter racing down a green hill, scarf flying",
+  "an old Indian grandfather with white hair and glasses riding a pale blue scooter waving, many villagers and a dog waving beside the road",
+  "an old Indian grandfather with white hair and glasses riding a pale blue scooter riding on a crayon road that rises into the clouds",
+  "a child's hand holding a blue crayon over a drawing of a scooter in the sky",
+  "an old Indian grandfather with white hair and glasses riding a pale blue scooter with a smiling grandmother in a red sari sitting behind him holding shopping bags",
+  "a small grandchild hugging grandfather from behind on a pale blue scooter"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "scooter",
+   "pop"
+  ],
+  [
+   7,
+   "up",
+   "drop"
+  ],
+  [
+   8,
+   "down",
+   "whoosh.short"
+  ],
+  [
+   11,
+   "sky",
+   "swell"
+  ]
+ ]
+}

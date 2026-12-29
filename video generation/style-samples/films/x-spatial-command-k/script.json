@@ -1,0 +1,229 @@
+{
+ "css": [
+  "Space Mono:wght@700"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Space Mono",
+  "bg": "spot",
+  "bgc": [
+   "#30343f",
+   "#0e1015"
+  ],
+  "bgk": "#0e1015",
+  "ink": "#f5f5f5",
+  "ac": [
+   "#ffd400",
+   "#ff5c5c",
+   "#5cc8ff"
+  ],
+  "pan": "#e9e9ea",
+  "ico": "#15171c",
+  "ph": "#7a7d85",
+  "r": 30,
+  "trans": "drop",
+  "td": 0.4,
+  "hit": 1,
+  "lw": 6,
+  "tbg": "#07090d",
+  "uib": "#1a1d25",
+  "uic": "#fff"
+ },
+ "lines": [
+  "Your hand leaves the keyboard about a thousand times a day.",
+  "Each trip's two seconds. There, and back.",
+  "So, two keys.",
+  "Now, everything's a word. Type inv.",
+  "Press enter. There's your invoice.",
+  "You don't need to know where it lives. Only what it's called.",
+  "It forgives your spelling.",
+  "And it learns. The thing that you do every Monday is on top, on Monday.",
+  "Menus are for finding out what's possible.",
+  "This is for when you already know.",
+  "Try it now. It's probably in the app that you're using.",
+  "Two keys. Hands down. Eyes up."
+ ],
+ "scenes": [
+  {
+   "k": "num",
+   "b": 1000,
+   "lab": "trips to the mouse"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "keyboard",
+    "there"
+   ],
+   "b": [
+    "mouse",
+    "back"
+   ],
+   "lab": "⇄"
+  },
+  {
+   "k": "flow",
+   "still": 1,
+   "n": [
+    [
+     "command",
+     "command"
+    ],
+    [
+     "plus",
+     "and"
+    ],
+    [
+     "case-upper",
+     "K"
+    ]
+   ]
+  },
+  {
+   "k": "ui",
+   "t": "> inv",
+   "d": [
+    [
+     "receipt-text",
+     "New invoice",
+     "↵"
+    ],
+    [
+     "user-plus",
+     "Invite someone",
+     ""
+    ],
+    [
+     "package",
+     "Inventory",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "receipt-text",
+   "lab": "0.6 seconds"
+  },
+  {
+   "k": "type",
+   "t": "Not where.|What.",
+   "hl": "what"
+  },
+  {
+   "k": "term",
+   "f": "search",
+   "d": [
+    "> custmr",
+    "# customer",
+    "> setings",
+    "# settings"
+   ]
+  },
+  {
+   "k": "ui",
+   "t": "> ",
+   "d": [
+    [
+     "chart-line",
+     "Weekly report",
+     "Monday"
+    ],
+    [
+     "mail",
+     "Send to team",
+     ""
+    ],
+    [
+     "calendar",
+     "Plan week",
+     ""
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "menu",
+   "lab": "first week"
+  },
+  {
+   "k": "icon",
+   "i": "zap",
+   "lab": "every week after"
+  },
+  {
+   "k": "flow",
+   "still": 1,
+   "n": [
+    [
+     "command",
+     "ctrl or cmd"
+    ],
+    [
+     "plus",
+     "and"
+    ],
+    [
+     "case-upper",
+     "K"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Hands down.|Eyes up.",
+   "hl": "up"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "hand",
+   "coin"
+  ],
+  [
+   1,
+   "seconds",
+   "hit"
+  ],
+  [
+   2,
+   "keys",
+   "pop"
+  ],
+  [
+   4,
+   "enter",
+   "pop"
+  ],
+  [
+   5,
+   "know",
+   "hit"
+  ],
+  [
+   7,
+   "thing",
+   "click"
+  ],
+  [
+   8,
+   "finding",
+   "pop"
+  ],
+  [
+   10,
+   "that",
+   "pop"
+  ],
+  [
+   11,
+   "hands",
+   "hit"
+  ]
+ ]
+}

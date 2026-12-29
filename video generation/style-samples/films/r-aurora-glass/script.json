@@ -1,0 +1,191 @@
+{
+ "css": [
+  "Albert Sans:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.93,
+ "gap": 0.8,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Albert Sans",
+  "bg": "aurora",
+  "bgc": [
+   "#0a1330",
+   "#1fd1a5",
+   "#5b5bff",
+   "#e65bd0"
+  ],
+  "bgk": "#0a1330",
+  "ink": "#fff",
+  "ac": [
+   "#aef7de",
+   "#ffffff",
+   "#ffd1f4"
+  ],
+  "pan": "rgba(255,255,255,.16)",
+  "ps": "rgba(255,255,255,.45)",
+  "r": 44,
+  "trans": "fade",
+  "td": 1,
+  "lw": 5,
+  "on": "#0a1330",
+  "vsc": "#0a1330",
+  "in": "rise"
+ },
+ "lines": [
+  "Good evening. It's minus nineteen, and the sky's about to move.",
+  "Two days ago, the Sun coughed.",
+  "It threw out a cloud of tiny, electric pieces, at two million kilometres an hour.",
+  "Most of it misses us. The Earth's a magnet, and it bends them away.",
+  "But at the top, and at the bottom, the magnet has a door.",
+  "They fall in, and hit the air. The air's surprised. It glows.",
+  "Green's oxygen, about a hundred kilometres up.",
+  "Red's oxygen too, but higher, where there's nobody to bump into.",
+  "Nobody can promise it. You stand in the snow, and you look up.",
+  "The cameras see more colour than you do. That's all right.",
+  "They don't gasp."
+ ],
+ "scenes": [
+  {
+   "k": "num",
+   "b": -19,
+   "suf": "°",
+   "lab": "Tromsø, tonight"
+  },
+  {
+   "k": "icon",
+   "i": "sun",
+   "lab": "two days ago"
+  },
+  {
+   "k": "num",
+   "b": 2,
+   "suf": " million km/h",
+   "size": 220,
+   "lab": "more or less"
+  },
+  {
+   "k": "icon",
+   "i": "magnet",
+   "lab": "mostly, they miss"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "sun",
+     "Sun"
+    ],
+    [
+     "earth",
+     "pole"
+    ],
+    [
+     "sparkles",
+     "sky"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "sparkles",
+   "lab": "surprise"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "How high",
+   "d": [
+    [
+     "planes",
+     11
+    ],
+    [
+     "green",
+     110
+    ],
+    [
+     "red",
+     250
+    ]
+   ],
+   "suf": " km",
+   "hl": 1
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "circle",
+     "green: oxygen, low"
+    ],
+    [
+     "circle",
+     "red: oxygen, high"
+    ],
+    [
+     "circle",
+     "purple: nitrogen"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Look up",
+   "hl": "up"
+  },
+  {
+   "k": "icon",
+   "i": "camera",
+   "lab": "it isn't cold"
+  },
+  {
+   "k": "type",
+   "t": "They don't|gasp",
+   "hl": "gasp"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "evening",
+   "coin"
+  ],
+  [
+   1,
+   "coughed",
+   "pop"
+  ],
+  [
+   2,
+   "cloud",
+   "coin"
+  ],
+  [
+   4,
+   "magnet",
+   "pop"
+  ],
+  [
+   5,
+   "fall",
+   "pop"
+  ],
+  [
+   7,
+   "higher",
+   "pop"
+  ],
+  [
+   8,
+   "promise",
+   "hit"
+  ],
+  [
+   10,
+   "gasp",
+   "hit"
+  ]
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "css": [
+  "Monoton",
+  "Inter:wght@500"
+ ],
+ "mood": "driving",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.4,
+ "target": 55,
+ "art": "synthwave 1980s scene, striped sun, neon grid floor, purple and pink glow, arcade video game parlour, silhouettes, VHS look, no text, no letters, no watermark",
+ "look": {
+  "font": "Monoton",
+  "w": 400,
+  "col": "#ff9ae0",
+  "sh": "#7a1fff",
+  "sb": 40,
+  "size": 96,
+  "title": "THE LAST PARLOUR",
+  "ts": 120,
+  "trans": "flash",
+  "flash": "#ff2fa0",
+  "td": 0.3,
+  "cut": 1,
+  "fx": [
+   "neon",
+   "scan",
+   "grain"
+  ],
+  "gr": 0.12,
+  "words": [
+   [
+    2,
+    "coin",
+    "ONE COIN",
+    "b"
+   ],
+   [
+    6,
+    "score",
+    "HIGH SCORE",
+    "b"
+   ],
+   [
+    11,
+    "insert",
+    "INSERT COIN",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "There was one video parlour left in our town.",
+  "It smelled of dust and hot plastic. It was the best smell in the world.",
+  "One coin. Three lives. Nobody could call you in there.",
+  "The older boys stood behind you, and breathed.",
+  "Then everybody got a phone. The parlour got quiet.",
+  "On the last night, the owner left every machine on.",
+  "On machine nine, there was still my high score. Three letters.",
+  "I had nineteen minutes, and one coin.",
+  "My hands remembered. Left, left, jump. My knees didn't.",
+  "I lost, of course. Somebody behind me said, my turn.",
+  "It was my daughter. She'd found a coin on the floor.",
+  "We stayed until the sun came up in stripes. Insert coin."
+ ],
+ "pics": [
+  "a small neon-lit arcade building at night, striped sun behind",
+  "rows of glowing arcade machines in a dark purple room",
+  "a hand putting a coin into a glowing arcade machine",
+  "silhouettes of teenagers standing behind a player at an arcade machine",
+  "an empty dark arcade with only one glowing machine",
+  "a dark arcade with all machines glowing brightly, nobody there",
+  "close-up of a glowing arcade screen with abstract neon shapes",
+  "a man in a suit standing in a neon arcade, silhouette",
+  "close-up of hands on an arcade joystick and glowing buttons",
+  "a small child silhouette looking up at a man beside an arcade machine",
+  "a small girl silhouette holding up a glowing coin in a neon arcade",
+  "silhouettes of a man and a small girl walking on a neon grid road toward a striped sun"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "coin",
+   "coin"
+  ],
+  [
+   5,
+   "on",
+   "riser"
+  ],
+  [
+   8,
+   "jump",
+   "pop"
+  ],
+  [
+   9,
+   "lost",
+   "drop"
+  ],
+  [
+   11,
+   "insert",
+   "coin"
+  ]
+ ]
+}

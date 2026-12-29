@@ -1,0 +1,311 @@
+{
+ "css": [
+  "Sora:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Sora",
+  "bgk": "#000",
+  "ink": "#fff",
+  "ac": [
+   "#ffd60a",
+   "#5ac8fa",
+   "#ffffff"
+  ],
+  "tag": "rgba(20,20,22,.92)",
+  "r": 8,
+  "lc": "#ffd60a",
+  "trans": "fade",
+  "td": 0.7,
+  "lw": 6,
+  "ls": 44,
+  "pan": "rgba(255,255,255,.08)",
+  "ps": "rgba(255,255,255,.2)",
+  "ico": "#fff"
+ },
+ "lines": [
+  "This is a smoke alarm. It's been on your ceiling for nine years, saying nothing.",
+  "Lift off the lid. There's a battery, a horn, and one dark little room.",
+  "The room's black inside, and it's shaped so that light can't get in.",
+  "There's a tiny lamp in there. And an eye. They can't see each other.",
+  "Clean air? The light goes straight past. The eye sees nothing.",
+  "Now, smoke drifts in. The light hits it, and goes everywhere.",
+  "Some of it lands in the eye. And the eye screams.",
+  "It can't tell smoke from toast. That's you, waving the towel.",
+  "Steam does it too. So don't put one next to the shower.",
+  "The eye gets dusty. After ten years, it can't see. Look for the date on the back.",
+  "Press the button. Go on. It takes one second.",
+  "It's the only gadget you own that you hope is a waste of money."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.25,
+     0.72,
+     0.14,
+     "lid"
+    ],
+    [
+     0.5,
+     0.75,
+     0.72,
+     0.86,
+     "base"
+    ]
+   ],
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.72,
+     0.25,
+     "the dark room"
+    ]
+   ],
+   "p": 3
+  },
+  {
+   "k": "tac",
+   "u": [
+    [
+     1,
+     0.72,
+     0.66,
+     0.72,
+     0.66,
+     "",
+     "eye"
+    ]
+   ],
+   "l": [
+    [
+     [
+      0.3,
+      0.7
+     ],
+     [
+      0.5,
+      0.5
+     ]
+    ]
+   ],
+   "a": [
+    [
+     0.3,
+     0.7,
+     0.76,
+     0.24,
+     0,
+     0
+    ]
+   ],
+   "t": [
+    [
+     0.27,
+     0.8,
+     "lamp"
+    ],
+    [
+     0.74,
+     0.75,
+     "eye"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "eye-closed",
+   "lab": "all is well"
+  },
+  {
+   "k": "tac",
+   "u": [
+    [
+     2,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     "",
+     "cloud"
+    ],
+    [
+     1,
+     0.74,
+     0.7,
+     0.74,
+     0.7,
+     "",
+     "eye"
+    ]
+   ],
+   "l": [],
+   "a": [
+    [
+     0.24,
+     0.7,
+     0.5,
+     0.5,
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.5,
+     0.72,
+     0.66,
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.5,
+     0.6,
+     0.2,
+     0,
+     0
+    ],
+    [
+     0.5,
+     0.5,
+     0.4,
+     0.24,
+     0,
+     0
+    ]
+   ],
+   "t": []
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.72,
+     0.25,
+     "85 decibels"
+    ]
+   ],
+   "p": 4
+  },
+  {
+   "k": "icon",
+   "i": "sandwich",
+   "lab": "not a fire"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "shower-head",
+     "by the shower",
+     0
+    ],
+    [
+     "cooking-pot",
+     "over the cooker",
+     0
+    ],
+    [
+     "bed-double",
+     "outside bedrooms",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.72,
+     0.25,
+     "10 years"
+    ]
+   ],
+   "p": 5
+  },
+  {
+   "k": "button",
+   "t": "TEST",
+   "w": 760
+  },
+  {
+   "k": "pic",
+   "p": 6
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "smoke",
+   "swell"
+  ],
+  [
+   1,
+   "battery",
+   "swell"
+  ],
+  [
+   2,
+   "inside",
+   "swell"
+  ],
+  [
+   4,
+   "light",
+   "pop"
+  ],
+  [
+   5,
+   "drifts",
+   "whoosh.short"
+  ],
+  [
+   7,
+   "smoke",
+   "pop"
+  ],
+  [
+   8,
+   "does",
+   "pop"
+  ],
+  [
+   10,
+   "button",
+   "click"
+  ],
+  [
+   11,
+   "gadget",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "white round smoke detector floating on pure black background, studio light",
+  "exploded view of a round smoke detector: cover, circuit board, battery, horn, base, floating apart on pure black",
+  "macro of a round black plastic optical chamber with angled vanes on a circuit board, black background",
+  "macro of a round metal piezo horn on a green circuit board glowing slightly, black background",
+  "back side of a white round smoke detector with an empty white label, on pure black background",
+  "white round smoke detector on a dark ceiling with one tiny green light, black background"
+ ],
+ "art": "product photograph, pure black background, crisp studio light, no logos, no text, no letters, no watermark"
+}

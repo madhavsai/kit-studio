@@ -1,0 +1,106 @@
+{
+ "css": [
+  "Mulish:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "clean medical 3D illustration, translucent human chest with a red heart, soft blue background, smooth blood vessels, educational, not gory, no text, no letters, no watermark",
+ "look": {
+  "font": "Mulish",
+  "w": 700,
+  "col": "#fff",
+  "sh": "rgba(10,30,70,.85)",
+  "title": "One heartbeat, slowly",
+  "ts": 120,
+  "trans": "fade",
+  "td": 0.8,
+  "fx": [],
+  "words": [
+   [
+    2,
+    "right",
+    "right side: to the lungs",
+    "b"
+   ],
+   [
+    5,
+    "left",
+    "left side: to the body",
+    "b"
+   ],
+   [
+    7,
+    "lub",
+    "LUB",
+    "l"
+   ],
+   [
+    7,
+    "dub",
+    "DUB",
+    "r"
+   ],
+   [
+    10,
+    "hundred",
+    "about 100,000 a day",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Put your hand on your chest. We're going to slow down one beat.",
+  "Your heart is a muscle, about as big as your fist. It's two pumps, side by side.",
+  "Tired blood comes into the right side. It has given its oxygen away.",
+  "The top room squeezes, and the bottom room fills.",
+  "Then it's pushed to the lungs, where it drops one gas, and picks up another.",
+  "It comes back bright, to the left side. This is the strong side.",
+  "One squeeze, and it goes out to everywhere. Fingers. Eyes. Feet.",
+  "Now the sound. Lub. Dub. That's not the muscle.",
+  "It's doors, closing. Four small valves, so blood can't go backwards.",
+  "Then, for a moment, it rests. It's the only holiday it gets.",
+  "And it does this about a hundred thousand times a day.",
+  "You didn't have to remember, not even once."
+ ],
+ "pics": [
+  "a translucent human figure with a hand on the chest, glowing red heart",
+  "a clean 3D human heart, front view, blue and red vessels",
+  "blue blood flowing into the right side of a 3D heart, cutaway",
+  "cutaway of a heart showing upper and lower chambers",
+  "translucent lungs with fine blue and red vessels",
+  "bright red blood entering the left side of a 3D heart, cutaway",
+  "a translucent human body with bright red blood vessels everywhere",
+  "close-up of a heart valve with three thin leaves closing",
+  "four heart valves seen from above, clean 3D",
+  "a calm 3D heart in soft light, resting",
+  "many small glowing hearts in a long row",
+  "a sleeping person with a softly glowing heart"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   3,
+   "squeezes",
+   "land"
+  ],
+  [
+   7,
+   "lub",
+   "land"
+  ],
+  [
+   7,
+   "dub",
+   "land.light"
+  ],
+  [
+   9,
+   "rests",
+   "swell"
+  ]
+ ]
+}

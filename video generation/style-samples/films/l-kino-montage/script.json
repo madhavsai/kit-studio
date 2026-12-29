@@ -1,0 +1,139 @@
+{
+ "css": [
+  "Oswald:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "driving",
+ "speed": 0.95,
+ "gap": 0.45,
+ "tail": 2.4,
+ "target": 55,
+ "art": "1920s constructivist photomontage poster, black, red and cream, diagonal composition, cut-out photographs of workers and steel, bold geometry, no text, no letters, no watermark",
+ "look": {
+  "font": "Oswald",
+  "col": "#f2e8d5",
+  "box": "#c4201c",
+  "size": 120,
+  "title": "THE BRIDGE",
+  "ts": 190,
+  "trans": "slice",
+  "td": 0.4,
+  "cut": 1,
+  "fx": [
+   "scratch",
+   "grain"
+  ],
+  "gr": 0.14,
+  "words": [
+   [
+    1,
+    "hands",
+    "HANDS",
+    "l"
+   ],
+   [
+    2,
+    "rope",
+    "ROPE",
+    "r"
+   ],
+   [
+    3,
+    "steel",
+    "STEEL",
+    "l"
+   ],
+   [
+    7,
+    "four",
+    "FOUR YEARS",
+    "r"
+   ],
+   [
+    12,
+    "across",
+    "ACROSS",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   11,
+   4,
+   5,
+   6,
+   7,
+   12,
+   8,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "There's a river, and there's no bridge.",
+  "Hands.",
+  "Rope.",
+  "Steel.",
+  "The drawings came from a city, by train, in a box, and they were wrong.",
+  "One woman carries water for ninety men, and nobody writes down her name.",
+  "In the rains, the river takes the first tower. They start again.",
+  "Four years. More rope. More hands.",
+  "A cook. A welder. A boy who counts the bolts.",
+  "In the evening they sing. The song has a hundred and six verses.",
+  "From two sides, two arms of steel, reaching.",
+  "The last bolt goes in. Nobody shouts. They just look.",
+  "Then the first bus comes, with its horn on, all the way across."
+ ],
+ "pics": [
+  "a wide river between two cliffs, a tiny ferry, red diagonal shapes",
+  "many raised working hands in a diagonal line, red background",
+  "thick ropes pulled by a line of workers, strong diagonal",
+  "giant steel beams crossing, black and red",
+  "a woman carrying two water buckets in front of a giant steel bridge tower",
+  "a steel tower falling into a raging river, workers watching",
+  "rows of workers climbing a half-built steel bridge",
+  "portraits of a cook, a welder with a mask and a boy, cut-out photomontage",
+  "two halves of a steel bridge almost meeting over a river",
+  "a worker tightening the last large bolt on a steel bridge, sun behind",
+  "an old bus crossing a completed steel bridge, crowds cheering",
+  "engineers around a table with large bridge drawings, one pointing angrily",
+  "workers singing around a fire beneath a half-built steel bridge at night"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "hands",
+   "hit"
+  ],
+  [
+   2,
+   "rope",
+   "hit"
+  ],
+  [
+   3,
+   "steel",
+   "hit"
+  ],
+  [
+   6,
+   "river",
+   "drop"
+  ],
+  [
+   10,
+   "steel",
+   "swell"
+  ],
+  [
+   12,
+   "across",
+   "title"
+  ]
+ ]
+}

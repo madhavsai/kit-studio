@@ -1,0 +1,2301 @@
+{
+ "x-rise-fall-map-essay": {
+  "css": [
+   "Alfa Slab One",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 1.0,
+  "gap": 0.45,
+  "tail": 2.4,
+  "target": 55,
+  "art": "bold flat vector history illustration, simple characters with no outlines, deep green and orange palette, medieval Venice, clean shapes, no text, no letters, no watermark",
+  "look": {
+   "font": "Alfa Slab One",
+   "w": 400,
+   "col": "#fff4dc",
+   "out": "#143d33",
+   "title": "Why Venice got so rich",
+   "ts": 120,
+   "trans": "push",
+   "td": 0.45,
+   "fx": [],
+   "words": [
+    [
+     1,
+     "mud",
+     "mud",
+     "b"
+    ],
+    [
+     3,
+     "salt",
+     "SALT",
+     "b"
+    ],
+    [
+     5,
+     "pepper",
+     "PEPPER",
+     "b"
+    ],
+    [
+     8,
+     "one",
+     "one ship a day",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "A thousand years ago, some of the richest people in Europe lived on mud.",
+   "There was no farmland here. No forest. No gold. Only mud, and water.",
+   "So what do you do, if you've nothing to sell?",
+   "First, you sell salt. The sea gives it to you, and everyone needs it.",
+   "Then you buy a boat, and you carry other people's things.",
+   "Pepper, silk and glass came from the East. Venice stood exactly in the middle.",
+   "Kings took their money from land. Venice took a little from every passing ship.",
+   "If one voyage was too risky for one man, ten men shared it.",
+   "Their shipyard was so quick that, people said, it could finish one ship in a day.",
+   "Then other countries found a sea road around Africa.",
+   "The middle wasn't the middle any more.",
+   "They still sell something nobody else has, though. The view."
+  ],
+  "pics": [
+   "flat illustration of a medieval city built on small islands in a lagoon",
+   "flat illustration of muddy islands with wooden poles and a few huts",
+   "flat illustration of a puzzled medieval fisherman on a small island",
+   "flat illustration of salt pans with workers raking white salt",
+   "flat illustration of a merchant sailing ship with orange sails",
+   "flat illustration of a busy harbour with sacks of pepper and rolls of silk",
+   "flat illustration of a king on a hill of farmland facing a merchant beside ships",
+   "flat illustration of ten medieval merchants around a table putting coins together",
+   "flat illustration of a huge medieval shipyard with many galleys in a row",
+   "flat illustration of a big sailing ship passing the tip of Africa",
+   "flat illustration of an empty quiet harbour with one small boat",
+   "flat illustration of tourists on a gondola in Venice at sunset"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    3,
+    "salt",
+    "pop"
+   ],
+   [
+    5,
+    "pepper",
+    "coin"
+   ],
+   [
+    8,
+    "finish",
+    "hit"
+   ],
+   [
+    9,
+    "africa",
+    "whoosh.long"
+   ],
+   [
+    11,
+    "view",
+    "snap"
+   ]
+  ]
+ },
+ "x-blackhole-glsl": {
+  "css": [
+   "Space Grotesk:wght@500",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "realistic scientific visualisation of a black hole, thin glowing orange accretion disc, light ring, gravitational lensing, deep black space, no text, no letters, no watermark",
+  "look": {
+   "font": "Space Grotesk",
+   "w": 500,
+   "col": "#ffe3bd",
+   "sb": 20,
+   "size": 72,
+   "title": "The ring above a black hole",
+   "ts": 100,
+   "trans": "fade",
+   "td": 1,
+   "fx": [
+    "dust",
+    "vig"
+   ],
+   "words": [
+    [
+     2,
+     "disc",
+     "the disc",
+     "b"
+    ],
+    [
+     6,
+     "behind",
+     "the back of the disc",
+     "t"
+    ],
+    [
+     10,
+     "2019",
+     "2019, the first picture",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "This is the shape everyone knows. A black ball, wearing a hat of light.",
+   "But there's no hat. There's nothing above it at all.",
+   "What's really there is a flat disc of hot gas, like the rings of Saturn.",
+   "Look at Saturn from the side, and the planet hides the back of its rings.",
+   "A black hole can't hide anything behind it. It bends light too much.",
+   "Light leaves the back of the disc, going up, away from you.",
+   "Gravity pulls it over the top, and sends it into your eye. You see what's behind.",
+   "Some of it comes underneath, too. So you get a second, thinner line.",
+   "One side is brighter. That gas is racing towards you.",
+   "And the black in the middle isn't a thing. It's where no light came back from.",
+   "In 2019, we saw a real picture. It was blurry, and orange, and people cried.",
+   "It looked a lot like the sums said it would."
+  ],
+  "pics": [
+   "a black hole with a glowing orange disc and a ring of light above and below",
+   "a completely black sphere in space in front of stars",
+   "a flat thin glowing orange disc of gas seen from above around a black sphere",
+   "Saturn seen from the side with its rings",
+   "light rays bending around a black sphere, thin glowing lines",
+   "glowing orange gas behind a black sphere, light rising up",
+   "a black hole with the far side of its disc bent up over the top",
+   "close-up of the thin lower light ring of a black hole",
+   "a black hole disc with the left side much brighter than the right",
+   "a very close view of the black shadow of a black hole with a thin ring",
+   "a blurry orange glowing ring on black",
+   "an old desk with papers, a pencil and a small glowing ring of light above it"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "disc",
+    "tick"
+   ],
+   [
+    4,
+    "bends",
+    "swell"
+   ],
+   [
+    6,
+    "over",
+    "whoosh.long"
+   ],
+   [
+    10,
+    "picture",
+    "snap"
+   ]
+  ]
+ },
+ "x-hoog-3d-monolith": {
+  "css": [
+   "Archivo:wght@800",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "stylised 3D render of monumental ancient Indian stepwell architecture, toy-like clean geometry, thousands of triangular steps, dramatic low sun, long shadows, tiny people, no text, no letters, no watermark",
+  "look": {
+   "font": "Archivo",
+   "w": 800,
+   "col": "#fff",
+   "sh": "rgba(60,25,5,.85)",
+   "title": "The staircase that goes down",
+   "ts": 112,
+   "trans": "fade",
+   "td": 0.9,
+   "fx": [
+    "dust"
+   ],
+   "words": [
+    [
+     2,
+     "thirteen",
+     "13 floors down",
+     "b"
+    ],
+    [
+     3,
+     "steps",
+     "about 3,500 steps",
+     "b"
+    ],
+    [
+     7,
+     "cooler",
+     "cooler",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Most towers go up. This one goes down.",
+   "It's in Rajasthan, in a village called Abhaneri. It's more than a thousand years old.",
+   "Thirteen floors, dug into the earth.",
+   "About three and a half thousand steps, on three sides, folded like paper.",
+   "At the bottom, water.",
+   "Here, the rain comes for a few weeks, and then it's gone for months.",
+   "So they made a shape that works at every level. Full or nearly empty, there's always a step at the edge.",
+   "As you walk down, the air gets cooler. In summer, that's half the reason to come.",
+   "People met here, and rested here, and argued here.",
+   "The steps are steep, and all the same. It's easy to forget which way you came.",
+   "They weren't trying to make it beautiful. Or maybe they were.",
+   "Either way, somebody carried every stone. Down."
+  ],
+  "pics": [
+   "aerial view of a huge square stepwell in the ground, tiny people at the edge",
+   "a wide dry Rajasthan landscape with a square stepwell opening, village houses",
+   "cross-section of a very deep stepwell with thirteen levels",
+   "geometric pattern of thousands of triangular stone steps, strong shadows",
+   "a small square of green water at the bottom of a giant stepwell",
+   "a dry cracked land with one dark rain cloud far away",
+   "a stepwell half full of water with people standing at the water's edge",
+   "people sitting in the shade deep inside a stepwell",
+   "small groups of people in colourful clothes on the steps of a stepwell",
+   "one tiny person lost among thousands of identical triangular steps",
+   "sunlight moving over a pattern of stone steps, very graphic",
+   "a line of tiny workers carrying stones down into a deep pit"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "down",
+    "drop"
+   ],
+   [
+    3,
+    "steps",
+    "tick"
+   ],
+   [
+    4,
+    "water",
+    "drop"
+   ],
+   [
+    11,
+    "down",
+    "land"
+   ]
+  ]
+ },
+ "x-industrial-flow-cutaway": {
+  "css": [
+   "Barlow Condensed:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "driving",
+  "speed": 1.02,
+  "gap": 0.4,
+  "tail": 2.4,
+  "target": 55,
+  "art": "clean industrial 3D cutaway illustration of a sugar factory, transparent machines with flowing golden liquid, steel tanks, pipes, technical, no text, no letters, no watermark",
+  "look": {
+   "font": "Barlow Condensed",
+   "w": 700,
+   "col": "#fff",
+   "box": "#0f5c8a",
+   "size": 84,
+   "title": "From sugarcane to sugar",
+   "ts": 112,
+   "trans": "push",
+   "td": 0.5,
+   "cut": 1,
+   "fx": [],
+   "words": [
+    [
+     1,
+     "sugarcane",
+     "1  CANE",
+     "l"
+    ],
+    [
+     2,
+     "crushed",
+     "2  CRUSH",
+     "l"
+    ],
+    [
+     4,
+     "lime",
+     "3  CLEAN",
+     "l"
+    ],
+    [
+     5,
+     "boils",
+     "4  BOIL",
+     "l"
+    ],
+    [
+     7,
+     "crystals",
+     "5  CRYSTALS",
+     "l"
+    ],
+    [
+     8,
+     "spins",
+     "6  SPIN",
+     "l"
+    ]
+   ]
+  },
+  "lines": [
+   "There's a spoon of sugar in your tea. A few weeks ago, it was grass.",
+   "Sugarcane is a giant grass. Once it's cut, it starts to lose sugar, so the lorries hurry.",
+   "The cane is chopped, and crushed between heavy rollers.",
+   "Out comes a grey-green juice. It doesn't look like anything you'd want.",
+   "They warm it, and add a little lime, the mineral, not the fruit. The dirt sinks.",
+   "Then the juice boils, in one tank after another, until it's a thick syrup.",
+   "The dry cane that's left is burned, to make the steam for the boiling. The plant cooks itself.",
+   "In the last pan, tiny crystals begin to grow, like frost.",
+   "A drum spins them, very fast, and the dark syrup flies off.",
+   "That syrup is molasses. Somebody else is waiting for it.",
+   "What stays behind is washed, dried, and poured into sacks.",
+   "One stalk, crushed, boiled and spun. Two spoons, please."
+  ],
+  "pics": [
+   "a spoon of white sugar above a cup of tea, sugarcane leaves behind",
+   "a lorry loaded very high with sugarcane arriving at a factory",
+   "huge steel rollers crushing sugarcane, green juice pouring out, cutaway",
+   "a tank of cloudy green juice with foam, cutaway",
+   "a tall settling tank with clear golden juice above and dark mud below, cutaway",
+   "a row of tall steel evaporator tanks with golden syrup and steam, cutaway",
+   "a big furnace burning dry sugarcane fibre, orange fire, pipes of steam",
+   "close-up of golden sugar crystals growing in dark syrup",
+   "a fast spinning steel drum separating brown syrup from pale crystals, cutaway",
+   "thick dark molasses pouring into a barrel",
+   "white sugar pouring from a pipe into big sacks on a conveyor",
+   "one tall sugarcane stalk beside a small bowl of white sugar"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "crushed",
+    "hit"
+   ],
+   [
+    4,
+    "sinks",
+    "drop"
+   ],
+   [
+    5,
+    "boils",
+    "riser"
+   ],
+   [
+    8,
+    "spins",
+    "whoosh.long"
+   ],
+   [
+    11,
+    "two",
+    "coin"
+   ]
+  ]
+ },
+ "x-organ-physiology-anim": {
+  "css": [
+   "Mulish:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "clean medical 3D illustration, translucent human chest with a red heart, soft blue background, smooth blood vessels, educational, not gory, no text, no letters, no watermark",
+  "look": {
+   "font": "Mulish",
+   "w": 700,
+   "col": "#fff",
+   "sh": "rgba(10,30,70,.85)",
+   "title": "One heartbeat, slowly",
+   "ts": 120,
+   "trans": "fade",
+   "td": 0.8,
+   "fx": [],
+   "words": [
+    [
+     2,
+     "right",
+     "right side: to the lungs",
+     "b"
+    ],
+    [
+     5,
+     "left",
+     "left side: to the body",
+     "b"
+    ],
+    [
+     7,
+     "lub",
+     "LUB",
+     "l"
+    ],
+    [
+     7,
+     "dub",
+     "DUB",
+     "r"
+    ],
+    [
+     10,
+     "hundred",
+     "about 100,000 a day",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Put your hand on your chest. We're going to slow down one beat.",
+   "Your heart is a muscle, about as big as your fist. It's two pumps, side by side.",
+   "Tired blood comes into the right side. It has given its oxygen away.",
+   "The top room squeezes, and the bottom room fills.",
+   "Then it's pushed to the lungs, where it drops one gas, and picks up another.",
+   "It comes back bright, to the left side. This is the strong side.",
+   "One squeeze, and it goes out to everywhere. Fingers. Eyes. Feet.",
+   "Now the sound. Lub. Dub. That's not the muscle.",
+   "It's doors, closing. Four small valves, so blood can't go backwards.",
+   "Then, for a moment, it rests. It's the only holiday it gets.",
+   "And it does this about a hundred thousand times a day.",
+   "You didn't have to remember, not even once."
+  ],
+  "pics": [
+   "a translucent human figure with a hand on the chest, glowing red heart",
+   "a clean 3D human heart, front view, blue and red vessels",
+   "blue blood flowing into the right side of a 3D heart, cutaway",
+   "cutaway of a heart showing upper and lower chambers",
+   "translucent lungs with fine blue and red vessels",
+   "bright red blood entering the left side of a 3D heart, cutaway",
+   "a translucent human body with bright red blood vessels everywhere",
+   "close-up of a heart valve with three thin leaves closing",
+   "four heart valves seen from above, clean 3D",
+   "a calm 3D heart in soft light, resting",
+   "many small glowing hearts in a long row",
+   "a sleeping person with a softly glowing heart"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    3,
+    "squeezes",
+    "land"
+   ],
+   [
+    7,
+    "lub",
+    "land"
+   ],
+   [
+    7,
+    "dub",
+    "land.light"
+   ],
+   [
+    9,
+    "rests",
+    "swell"
+   ]
+  ]
+ },
+ "x-nasa-cosmos-sim": {
+  "css": [
+   "Exo 2:wght@500",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.8,
+  "tail": 2.4,
+  "target": 55,
+  "art": "scientific space simulation image, two galaxies merging, millions of gold and white points, black background, supercomputer visualisation, no text, no letters, no watermark",
+  "look": {
+   "font": "Exo 2",
+   "w": 500,
+   "col": "#ffe9bf",
+   "size": 72,
+   "title": "How a galaxy eats another",
+   "ts": 108,
+   "trans": "fade",
+   "td": 1.3,
+   "fx": [
+    "dust"
+   ],
+   "words": [
+    [
+     0,
+     "slow",
+     "very, very slowly",
+     "b"
+    ],
+    [
+     5,
+     "tail",
+     "tidal tails",
+     "b"
+    ],
+    [
+     9,
+     "billion",
+     "billions of years",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "It's a slow meal. It takes longer than there have been people.",
+   "The small one comes in from the side. It doesn't know yet.",
+   "Gravity pulls harder on its near side than on its far side.",
+   "So it stretches, like dough.",
+   "On the first pass, it goes right through, and out again.",
+   "Behind it, there's a long tail of stars, and gas, and lost planets.",
+   "You'd think that stars would crash. They almost never do.",
+   "There's so much space between them. Two clouds of bees, a country apart.",
+   "But gas does hit gas. And there, new stars switch on, all at once.",
+   "It falls back. It goes through again. After a few billion years, there's only one.",
+   "Ours has done this, more than once. It's still finishing one.",
+   "Some of the stars you see tonight were born somewhere else."
+  ],
+  "pics": [
+   "a large golden spiral galaxy and a small galaxy far away on black",
+   "a small round galaxy approaching a huge spiral galaxy",
+   "a small galaxy being stretched toward a large galaxy",
+   "a stretched galaxy forming a long bridge of stars",
+   "two galaxies passing through each other, glowing cores",
+   "long curved tails of stars from interacting galaxies",
+   "a dense field of stars with huge empty dark spaces",
+   "two sparse clouds of glowing points passing through each other",
+   "bright blue clusters of new stars in red gas clouds",
+   "one big smooth golden galaxy with faint shells of stars",
+   "the Milky Way with a faint stream of stars around it",
+   "a person looking up at a starry sky from a dark hill"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "small",
+    "tick"
+   ],
+   [
+    4,
+    "through",
+    "whoosh.long"
+   ],
+   [
+    8,
+    "hit",
+    "riser"
+   ],
+   [
+    11,
+    "tonight",
+    "swell"
+   ]
+  ]
+ },
+ "r-pixel-diorama": {
+  "css": [
+   "Pixelify Sans:wght@600",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "floating isometric pixel art island diorama, tiny Indian railway platform before sunrise, limited palette, crisp pixels, dark blue background, no text, no letters, no watermark",
+  "look": {
+   "font": "Pixelify Sans",
+   "w": 600,
+   "col": "#ffe6a8",
+   "out": "#101a38",
+   "size": 84,
+   "title": "Platform 2, 5 a.m.",
+   "ts": 124,
+   "trans": "fade",
+   "td": 0.6,
+   "fps": 12,
+   "fx": [],
+   "words": [
+    [
+     0,
+     "five",
+     "05:00",
+     "tl"
+    ],
+    [
+     6,
+     "nineteen",
+     "05:19",
+     "tl"
+    ],
+    [
+     8,
+     "train",
+     "05:26",
+     "tl"
+    ],
+    [
+     11,
+     "empty",
+     "05:31",
+     "tl"
+    ]
+   ]
+  },
+  "lines": [
+   "Five in the morning. The platform has one light on.",
+   "A dog is asleep on the weighing machine. He weighs eleven kilos.",
+   "The tea man arrives with fire in a bucket.",
+   "A family is sitting on their bags, so that the bags don't leave without them.",
+   "Someone's reading yesterday's newspaper, as if it might have changed.",
+   "The signal is red. It's the brightest thing here.",
+   "Nineteen minutes past. The voice says the train is late. Nobody's surprised.",
+   "Then the rails begin to hum. The dog hears it first.",
+   "The train comes in, all windows, like a street that moves.",
+   "For four minutes, everybody's shouting. Bags go in through the windows.",
+   "A whistle. A hand, waving. A shoe is left behind.",
+   "And then it's empty again, and the sun comes up on platform two."
+  ],
+  "pics": [
+   "an isometric pixel island with a small railway platform and one lamp at night",
+   "an isometric pixel dog sleeping on an old weighing machine on a platform",
+   "an isometric pixel tea seller with a small stove and kettle on a platform",
+   "an isometric pixel family sitting on big suitcases on a platform",
+   "an isometric pixel man reading a newspaper on a bench under a lamp",
+   "an isometric pixel railway signal glowing red beside tracks",
+   "an isometric pixel platform with a loudspeaker and people waiting",
+   "an isometric pixel dog standing alert beside railway tracks",
+   "an isometric pixel blue train with yellow windows arriving at a platform",
+   "an isometric pixel crowd pushing bags into a train",
+   "an isometric pixel train leaving, one shoe on the platform",
+   "an isometric pixel island with an empty railway platform at sunrise, a dog asleep"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "tea",
+    "pop"
+   ],
+   [
+    5,
+    "red",
+    "tick"
+   ],
+   [
+    7,
+    "hum",
+    "riser"
+   ],
+   [
+    8,
+    "train",
+    "whoosh.long"
+   ],
+   [
+    10,
+    "whistle",
+    "bell"
+   ],
+   [
+    11,
+    "sun",
+    "swell"
+   ]
+  ]
+ },
+ "r-ps2-y2k": {
+  "css": [
+   "Orbitron:wght@800",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 1.02,
+  "gap": 0.4,
+  "tail": 2.4,
+  "target": 55,
+  "art": "Y2K year 2000 aesthetic, liquid chrome, acid green and silver, sparkles, early mobile phones with buttons, glossy 3D render, lens flare, no text, no letters, no watermark",
+  "look": {
+   "font": "Orbitron",
+   "w": 800,
+   "col": "#d8ff3a",
+   "out": "#0b1a24",
+   "size": 88,
+   "title": "WHEN PHONES HAD BUTTONS",
+   "ts": 104,
+   "trans": "flash",
+   "flash": "#d8ff3a",
+   "td": 0.25,
+   "cut": 1,
+   "fx": [
+    "scan"
+   ],
+   "words": [
+    [
+     2,
+     "snake",
+     "SNAKE",
+     "tr"
+    ],
+    [
+     4,
+     "battery",
+     "BATTERY: 6 DAYS",
+     "b"
+    ],
+    [
+     6,
+     "hello",
+     "44 33 555 555 666",
+     "b"
+    ],
+    [
+     11,
+     "click",
+     "CLICK.",
+     "c",
+     220
+    ]
+   ]
+  },
+  "lines": [
+   "Before the glass, there were buttons.",
+   "Real ones. You could type under the table, without looking.",
+   "There was one game. A line that ate dots. We called it Snake.",
+   "Nobody finished it. Somebody's cousin finished it.",
+   "The battery lasted for six days. You lost the charger, and it didn't matter.",
+   "A message had 160 letters. You learned to say I love you in eleven.",
+   "Hello was forty-four, thirty-three, five five five, five five five, six six six.",
+   "If you dropped it, it broke into three parts. Then you put it back together.",
+   "Your ringtone was your whole personality.",
+   "The camera took a picture of something. Possibly a dog.",
+   "And when you were angry, you could end a call properly.",
+   "Click."
+  ],
+  "pics": [
+   "a silver flip phone with big round buttons on a chrome background",
+   "close-up of glossy phone number keys with green light",
+   "an old small phone with a green screen and simple blocks",
+   "a chrome trophy with green sparkles",
+   "a chunky silver phone standing on a chrome cube, sparkles",
+   "a glossy chrome heart with acid green sparkles",
+   "glossy phone keypad floating in the air, chrome, green",
+   "a chunky phone in three pieces, back cover, battery and body floating in the air",
+   "a chrome musical note with green sparkles above a phone",
+   "a very blurry blocky picture of a dog on a small phone screen",
+   "a hand snapping a silver flip phone closed, motion",
+   "a closed silver flip phone on chrome, one bright sparkle"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "buttons",
+    "key"
+   ],
+   [
+    2,
+    "snake",
+    "coin"
+   ],
+   [
+    6,
+    "hello",
+    "key"
+   ],
+   [
+    7,
+    "broke",
+    "hit"
+   ],
+   [
+    11,
+    "click",
+    "snap"
+   ]
+  ]
+ },
+ "r-retro-collage": {
+  "css": [
+   "Rubik Mono One",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 1.0,
+  "gap": 0.4,
+  "tail": 2.4,
+  "target": 55,
+  "art": "retro paper collage, torn newsprint, halftone photo cut-outs, tape, stamped red circles, 19th century factory workers with oversized heads, cream background, no text, no letters, no watermark",
+  "look": {
+   "font": "Rubik Mono One",
+   "w": 400,
+   "col": "#fff",
+   "box": "#d8291f",
+   "size": 78,
+   "title": "Who invented the weekend?",
+   "ts": 80,
+   "trans": "tear",
+   "td": 0.55,
+   "cut": 1,
+   "fps": 12,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.07,
+   "words": [
+    [
+     2,
+     "monday",
+     "SAINT MONDAY",
+     "b"
+    ],
+    [
+     6,
+     "half",
+     "HALF OF SATURDAY",
+     "b"
+    ],
+    [
+     9,
+     "1926",
+     "1926",
+     "b"
+    ],
+    [
+     11,
+     "two",
+     "2 DAYS",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "There used to be no weekend. There was Sunday. That was all.",
+   "In the old workshops of England, people worked six days, and drank on the seventh.",
+   "So on Monday, many didn't come. They called it Saint Monday, as if it were holy.",
+   "The factory owners hated it. A machine doesn't understand a headache.",
+   "Then came an idea. What if we give them a bit of Saturday?",
+   "They could rest, and wash, and be sober by Monday.",
+   "So in the eighteen hundreds, half of Saturday became free.",
+   "At two o'clock, the gates opened. And what do you do with an afternoon?",
+   "Football, for one thing. Many matches still start on Saturday afternoon.",
+   "In America, Henry Ford closed his factories for two days a week, in 1926.",
+   "People with free time, he saw, buy things. For example, cars.",
+   "So your two days came from headaches, football, unions, and cars. Enjoy them."
+  ],
+  "pics": [
+   "a paper collage of a tired factory worker with a big head and one calendar page",
+   "collage of 19th century workers in a pub with mugs",
+   "collage of a sleeping worker in bed with a paper halo",
+   "collage of an angry factory owner with a big moustache and a steam engine",
+   "collage of a pocket watch cut in half with red circle",
+   "collage of a worker in a bath tub with soap bubbles",
+   "collage of happy workers running out of factory gates",
+   "collage of a large factory clock and open gates",
+   "collage of 19th century football players with halftone heads",
+   "collage of an old black car and a factory with closed doors",
+   "collage of a family in an old open car with picnic baskets",
+   "collage of a person asleep in a hammock between two factory chimneys"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "monday",
+    "bell"
+   ],
+   [
+    4,
+    "idea",
+    "pop"
+   ],
+   [
+    7,
+    "gates",
+    "hit"
+   ],
+   [
+    8,
+    "football",
+    "pop"
+   ],
+   [
+    11,
+    "enjoy",
+    "coin"
+   ]
+  ]
+ },
+ "l-city-symphony": {
+  "css": [
+   "Josefin Sans:wght@600",
+   "Inter:wght@500"
+  ],
+  "mood": "driving",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "black and white 1920s city symphony documentary photograph, Indian city, strong geometry, motion, high contrast, film grain, no text, no letters, no watermark",
+  "look": {
+   "font": "Josefin Sans",
+   "w": 600,
+   "col": "#fff",
+   "size": 70,
+   "sp": 8,
+   "title": "ONE DAY",
+   "ts": 150,
+   "trans": "flash",
+   "flash": "#000",
+   "td": 0.2,
+   "cut": 1,
+   "fx": [
+    "scratch",
+    "grain"
+   ],
+   "gr": 0.16,
+   "words": [
+    [
+     0,
+     "five",
+     "5:00",
+     "tl"
+    ],
+    [
+     4,
+     "nine",
+     "9:00",
+     "tl"
+    ],
+    [
+     7,
+     "one",
+     "13:00",
+     "tl"
+    ],
+    [
+     10,
+     "seven",
+     "19:00",
+     "tl"
+    ],
+    [
+     13,
+     "midnight",
+     "00:00",
+     "tl"
+    ]
+   ]
+  },
+  "lines": [
+   "Five. The first shutter goes up.",
+   "Milk. Newspapers. Steam.",
+   "A tap runs. A bell rings. A bus coughs, and starts.",
+   "The birds leave the wires, all together.",
+   "Nine. Everyone's walking the same way.",
+   "Doors. Stairs. Keys. Stamps.",
+   "Horns, for no reason.",
+   "One. The whole city eats.",
+   "A man sleeps in his rickshaw, with one foot out in the sun.",
+   "Children, let out of a gate, like water.",
+   "Seven. Everyone's walking the other way.",
+   "Lamps. Frying. A radio. Somebody laughs on a roof.",
+   "The last bus has one passenger, and all of its lights on.",
+   "Midnight. The shutter comes down.",
+   "Five hours, until it all begins again."
+  ],
+  "pics": [
+   "a shop shutter being pulled up in an empty street at dawn, black and white",
+   "bicycles with milk cans and newspapers on a misty street, black and white",
+   "an old bus with smoke in early light, black and white",
+   "hundreds of birds flying from electric wires over rooftops, black and white",
+   "a huge crowd walking in one direction on a bridge, from above, black and white",
+   "hands typing on old typewriters in long rows, black and white",
+   "a traffic jam of old cars and rickshaws from above, black and white",
+   "steaming pots and many hands with plates at a street food stall, black and white",
+   "a man asleep in a parked rickshaw, black and white",
+   "school children running out of a big gate, black and white",
+   "silhouettes of a crowd walking home at sunset on a bridge, black and white",
+   "night street with food stalls and lamps, smoke, black and white",
+   "one lit empty bus on a dark street, black and white",
+   "a shop shutter closing at night, one lamp, black and white",
+   "an empty wide city street at night with one dog, black and white"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "shutter",
+    "whoosh.short"
+   ],
+   [
+    2,
+    "bell",
+    "bell"
+   ],
+   [
+    3,
+    "birds",
+    "swell"
+   ],
+   [
+    4,
+    "nine",
+    "hit"
+   ],
+   [
+    6,
+    "horns",
+    "hit"
+   ],
+   [
+    7,
+    "one",
+    "hit"
+   ],
+   [
+    10,
+    "seven",
+    "hit"
+   ],
+   [
+    13,
+    "midnight",
+    "hit"
+   ]
+  ]
+ },
+ "l-data-physical": {
+  "css": [
+   "Andika:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.4,
+  "target": 55,
+  "art": "overhead photograph of data made from real objects on a wooden table, glass jars filled with dried beans, wooden blocks, string, soft window light, neat, no text, no letters, no watermark",
+  "look": {
+   "font": "Andika",
+   "w": 700,
+   "col": "#fff",
+   "sh": "rgba(50,25,5,.9)",
+   "title": "Our year, in jars",
+   "ts": 140,
+   "trans": "push",
+   "td": 0.5,
+   "cut": 1,
+   "fx": [
+    "dust"
+   ],
+   "words": [
+    [
+     1,
+     "bean",
+     "1 jar = 1 month, 1 bean = 1 customer",
+     "b",
+     56
+    ],
+    [
+     4,
+     "april",
+     "April",
+     "b"
+    ],
+    [
+     7,
+     "july",
+     "July",
+     "b"
+    ],
+    [
+     9,
+     "december",
+     "December",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "We wanted to understand our year. So we bought some beans.",
+   "Each jar is a month. Each bean is one customer.",
+   "It took all evening, and we lost some under the fridge.",
+   "January's nearly empty. We'd just opened. Four of these beans are my mother.",
+   "April's better. That's when we fixed the sign.",
+   "May, June. You can see it climbing.",
+   "On a screen, this would be a line. Here, you can pick it up.",
+   "And this is July. We don't talk about July. It rained.",
+   "The red beans are people who came back. Look how many there are by autumn.",
+   "December doesn't fit. It's on the table, and on the floor.",
+   "We never liked numbers much. But I know how heavy that jar was.",
+   "Next year, we're going to need a bigger table. And then we'll make soup."
+  ],
+  "pics": [
+   "a wooden table with twelve empty glass jars in a row and a bag of dried beans",
+   "a hand dropping one dried bean into a glass jar",
+   "dried beans scattered on a wooden floor and table",
+   "a glass jar with only a few dried beans at the bottom",
+   "a glass jar one third full of dried beans on a wooden table",
+   "three glass jars in a row with rising levels of beans",
+   "two hands lifting a heavy glass jar full of beans",
+   "a nearly empty glass jar with a few beans, rainy window behind",
+   "a glass jar with mixed white and dark red beans",
+   "an overflowing glass jar with beans spilling over a table",
+   "twelve glass jars with different amounts of beans in a row, evening light",
+   "a big pot of bean soup on a wooden table beside empty jars"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "bean",
+    "tick"
+   ],
+   [
+    2,
+    "lost",
+    "pop"
+   ],
+   [
+    7,
+    "july",
+    "drop"
+   ],
+   [
+    9,
+    "december",
+    "coin"
+   ],
+   [
+    11,
+    "soup",
+    "pop"
+   ]
+  ]
+ },
+ "l-glass-product": {
+  "css": [
+   "Italiana",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.9,
+  "gap": 1.0,
+  "tail": 2.4,
+  "target": 55,
+  "art": "luxury perfume bottle product render, clear thick glass, black space, soft reflections, water drops, one beam of light, glossy, no label, no text, no letters, no watermark",
+  "look": {
+   "font": "Italiana",
+   "w": 400,
+   "col": "#f4ede0",
+   "sb": 18,
+   "size": 100,
+   "title": "Rain",
+   "ts": 240,
+   "trans": "light",
+   "td": 1,
+   "fx": [
+    "dust"
+   ],
+   "words": [
+    [
+     6,
+     "ground",
+     "first rain, on warm ground",
+     "b"
+    ],
+    [
+     11,
+     "rain",
+     "Rain",
+     "c",
+     240
+    ]
+   ]
+  },
+  "lines": [
+   "Listen.",
+   "One drop, on glass.",
+   "It holds the light for a moment. Then it lets go.",
+   "You know this smell. You knew it before you knew its name.",
+   "It's the end of a long, dry month. The sky has gone the colour of slate.",
+   "Everybody has come to the door, and nobody's speaking.",
+   "First rain, on warm ground.",
+   "There's a word for it. Petrichor. But your grandmother just called it, at last.",
+   "We couldn't put the whole evening in a bottle.",
+   "So we kept a little earth, a little leaf, and the cold just before.",
+   "Wear it when it's hot, and you're far from home.",
+   "Rain."
+  ],
+  "pics": [
+   "one water drop hanging in black space, glowing edge light",
+   "a water drop landing on thick clear glass, black background",
+   "macro of a round water drop on glass with light inside",
+   "mist and soft light over dark wet stone",
+   "a dark storm sky above dry land, one beam of light",
+   "an open doorway seen from inside, rain light outside, dark room",
+   "rain drops hitting dry warm red earth, macro",
+   "wet red earth with tiny splashes, soft golden light",
+   "a clear square perfume bottle standing in black space, no label",
+   "a clear perfume bottle with a green wet leaf and dark wet stone",
+   "a hand holding a clear perfume bottle, black background",
+   "a clear perfume bottle covered with water drops, one beam of light, black background"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "drop",
+    "drop"
+   ],
+   [
+    2,
+    "light",
+    "swell"
+   ],
+   [
+    6,
+    "rain",
+    "swell"
+   ],
+   [
+    11,
+    "rain",
+    "title"
+   ]
+  ]
+ },
+ "l-halftone-dossier": {
+  "css": [
+   "Special Elite",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 1.02,
+  "gap": 0.45,
+  "tail": 2.4,
+  "target": 55,
+  "art": "funny police case file, black and white halftone dot photographs on a manila folder, paper clips, red pencil circles, grainy photocopy, no text, no letters, no watermark",
+  "look": {
+   "font": "Special Elite",
+   "w": 400,
+   "col": "#fff",
+   "box": "#8c1d18",
+   "size": 78,
+   "title": "CASE 0412: THE CAKE",
+   "ts": 108,
+   "trans": "push",
+   "td": 0.35,
+   "cut": 1,
+   "fps": 12,
+   "fx": [
+    "dots",
+    "grain"
+   ],
+   "gr": 0.1,
+   "words": [
+    [
+     2,
+     "dog",
+     "SUSPECT 1: THE DOG",
+     "b"
+    ],
+    [
+     4,
+     "father",
+     "SUSPECT 2: FATHER",
+     "b"
+    ],
+    [
+     6,
+     "sister",
+     "SUSPECT 3: MY SISTER",
+     "b"
+    ],
+    [
+     8,
+     "evidence",
+     "EVIDENCE A: CREAM",
+     "b"
+    ],
+    [
+     11,
+     "grandmother",
+     "CASE CLOSED",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "At nine in the evening, there was a birthday cake in the fridge.",
+   "At seven in the morning, there was a plate.",
+   "Suspect one. The dog. He has a history.",
+   "But the fridge was closed again afterwards. The dog has never closed anything.",
+   "Suspect two. Father. He says that he was, quote, just checking.",
+   "Checking what? He asked for a lawyer. He is a lawyer.",
+   "Suspect three. My sister. She's on a diet. She told us eleven times.",
+   "A spoon was found in her room. She said it was for medicine.",
+   "Then, new evidence. Cream. On a moustache.",
+   "Father broke. He'd had one slice, he said. When he got there, it was half gone.",
+   "So who had the other half?",
+   "In the corner, very quietly, Grandmother asked if there was any more."
+  ],
+  "pics": [
+   "halftone photo of a birthday cake with candles, clipped to a folder",
+   "halftone photo of an empty plate with crumbs, red pencil circle",
+   "halftone mugshot photo of a guilty brown dog",
+   "halftone photo of a closed fridge door, red pencil arrow",
+   "halftone mugshot photo of a nervous Indian father with a moustache",
+   "halftone photo of a nervous Indian father at a table under a lamp",
+   "halftone mugshot photo of a young Indian woman looking innocent",
+   "halftone photo of a single spoon in a plastic evidence bag",
+   "halftone close-up photo of a moustache with white cream on it, red circle",
+   "halftone photo of a crying Indian father with his head in his hands",
+   "halftone photo of an old armchair in the dark with a shape in it",
+   "halftone photo of a smiling Indian grandmother with cream on her chin"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "plate",
+    "hit"
+   ],
+   [
+    2,
+    "suspect",
+    "stamp"
+   ],
+   [
+    4,
+    "suspect",
+    "stamp"
+   ],
+   [
+    6,
+    "suspect",
+    "stamp"
+   ],
+   [
+    8,
+    "cream",
+    "hit"
+   ],
+   [
+    11,
+    "grandmother",
+    "title"
+   ]
+  ]
+ },
+ "l-pop-art": {
+  "css": [
+   "Bangers",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 1.06,
+  "gap": 0.35,
+  "tail": 2.4,
+  "target": 55,
+  "art": "1960s pop art print, thick black outlines, halftone dots, repeated panels in bright red, yellow, cyan and pink, bold comic look, no speech bubbles, no text, no letters, no watermark",
+  "look": {
+   "font": "Bangers",
+   "w": 400,
+   "col": "#ffe600",
+   "out": "#101010",
+   "size": 170,
+   "title": "THE SAFETY PIN!",
+   "ts": 190,
+   "trans": "slice",
+   "td": 0.35,
+   "cut": 1,
+   "fx": [
+    "dots"
+   ],
+   "words": [
+    [
+     1,
+     "1849",
+     "1849!",
+     "b"
+    ],
+    [
+     2,
+     "fifteen",
+     "$15!",
+     "b"
+    ],
+    [
+     4,
+     "spring",
+     "SPROING!",
+     "b"
+    ],
+    [
+     7,
+     "four",
+     "$400!",
+     "b"
+    ],
+    [
+     10,
+     "never",
+     "NO UPDATES!",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Look at it! It holds! It bends! It doesn't stab you!",
+   "New York, 1849! A man called Walter Hunt has a problem!",
+   "He owes a friend fifteen dollars!",
+   "So he sits down, with one piece of wire, and twists it!",
+   "He makes a coil at the end! It's a spring! It wants to open!",
+   "And a little cap at the top! It says, no, you stay here!",
+   "It takes him a few hours! He's invented the safety pin!",
+   "He sells the idea for four hundred dollars! He pays his friend!",
+   "Other people make a fortune! He makes other things!",
+   "Babies! Brides! Punks! Everybody needs one!",
+   "It's never needed an update! It has no password!",
+   "There's one in your house right now! You can't find it!"
+  ],
+  "pics": [
+   "one giant safety pin in pop art style, bright yellow background",
+   "a worried 19th century man with a beard in pop art style",
+   "a hand with coins and dollar notes in pop art style",
+   "two hands twisting a piece of wire in pop art style",
+   "a coiled metal spring in pop art style, four coloured panels",
+   "close-up of the cap of a safety pin in pop art style",
+   "a triumphant 19th century man holding up a safety pin in pop art style",
+   "two men shaking hands with money in pop art style",
+   "a rich man with a cigar on a pile of safety pins in pop art style",
+   "a baby, a bride and a punk with a mohawk in three pop art panels",
+   "nine safety pins in a grid of bright colours, pop art",
+   "a woman looking desperately inside a drawer in pop art style"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "holds",
+    "pop"
+   ],
+   [
+    1,
+    "1849",
+    "hit"
+   ],
+   [
+    4,
+    "spring",
+    "pop"
+   ],
+   [
+    6,
+    "invented",
+    "title"
+   ],
+   [
+    7,
+    "four",
+    "coin"
+   ],
+   [
+    11,
+    "find",
+    "hit"
+   ]
+  ]
+ },
+ "l-printed-long-take": {
+  "css": [
+   "Cormorant SC:wght@600",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.7,
+  "tail": 2.4,
+  "target": 55,
+  "art": "scratchboard engraving, fine white scratched lines on solid black, small Indian hill town at night, a leopard, dramatic, wide panorama, no text, no letters, no watermark",
+  "look": {
+   "font": "Cormorant SC",
+   "w": 600,
+   "col": "#fff",
+   "sb": 16,
+   "size": 80,
+   "title": "The night the leopard crossed town",
+   "ts": 92,
+   "trans": "push",
+   "td": 1.6,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.07,
+   "words": [
+    [
+     0,
+     "two",
+     "2:00 a.m.",
+     "tl"
+    ],
+    [
+     11,
+     "nobody",
+     "nobody",
+     "b"
+    ]
+   ],
+   "mv": {
+    "0": [
+     1.16,
+     0.2,
+     0.5,
+     1.16,
+     0.8,
+     0.5
+    ],
+    "1": [
+     1.16,
+     0.2,
+     0.5,
+     1.16,
+     0.8,
+     0.5
+    ],
+    "2": [
+     1.16,
+     0.2,
+     0.5,
+     1.16,
+     0.8,
+     0.5
+    ],
+    "3": [
+     1.16,
+     0.2,
+     0.5,
+     1.16,
+     0.8,
+     0.5
+    ],
+    "4": [
+     1.16,
+     0.2,
+     0.5,
+     1.16,
+     0.8,
+     0.5
+    ],
+    "5": [
+     1.16,
+     0.2,
+     0.5,
+     1.16,
+     0.8,
+     0.5
+    ],
+    "6": [
+     1.16,
+     0.2,
+     0.5,
+     1.16,
+     0.8,
+     0.5
+    ],
+    "7": [
+     1.16,
+     0.2,
+     0.5,
+     1.16,
+     0.8,
+     0.5
+    ],
+    "8": [
+     1.16,
+     0.2,
+     0.5,
+     1.16,
+     0.8,
+     0.5
+    ],
+    "9": [
+     1.16,
+     0.2,
+     0.5,
+     1.16,
+     0.8,
+     0.5
+    ],
+    "10": [
+     1.16,
+     0.2,
+     0.5,
+     1.16,
+     0.8,
+     0.5
+    ],
+    "11": [
+     1.16,
+     0.2,
+     0.5,
+     1.16,
+     0.8,
+     0.5
+    ]
+   }
+  },
+  "lines": [
+   "She came down the hill at two.",
+   "Past the last tree, and over the first wall.",
+   "Past the temple. The bell didn't move.",
+   "Past the milk van, with its one good headlight.",
+   "A dog saw her. He decided that he hadn't.",
+   "Down the street of the tailors, under all the shirts.",
+   "She stopped at a window. There was a child, asleep, with one arm out.",
+   "She looked for as long as you'd look at the moon.",
+   "Then on. Past the school, across the painted lines of a game.",
+   "At the river, she drank.",
+   "There used to be forest on this side. Her mother had shown her the way.",
+   "In the morning, there was one footprint in the wet cement. And nobody believed the dog."
+  ],
+  "pics": [
+   "a leopard walking down a dark rocky hill above a small town, white lines on black",
+   "a leopard leaping over a stone wall, white lines on black",
+   "a leopard walking past a small Indian temple with a bell, white lines on black",
+   "a leopard walking past a parked old van, white lines on black",
+   "a dog hiding under a cart with wide eyes, white lines on black",
+   "a leopard walking under hanging shirts in a narrow street, white lines on black",
+   "a leopard looking through a window at a sleeping child, white lines on black",
+   "close-up of a leopard's face in moonlight, white lines on black",
+   "a leopard crossing a school playground at night, white lines on black",
+   "a leopard drinking from a river under the moon, white lines on black",
+   "a dark forest with two leopards, one small, white lines on black",
+   "one large paw print in cement and a small dog barking, white lines on black"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "wall",
+    "whoosh.short"
+   ],
+   [
+    4,
+    "dog",
+    "tick"
+   ],
+   [
+    7,
+    "looked",
+    "swell"
+   ],
+   [
+    9,
+    "drank",
+    "drop"
+   ],
+   [
+    11,
+    "footprint",
+    "land"
+   ]
+  ]
+ },
+ "l-scratch-film": {
+  "css": [
+   "Reenie Beanie",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 1.0,
+  "tail": 2.4,
+  "target": 55,
+  "art": "abstract scratched film art, glowing coloured scratches on black film emulsion, cave paintings of animals, fire light, raw, handmade, no text, no letters, no watermark",
+  "look": {
+   "font": "Reenie Beanie",
+   "w": 400,
+   "col": "#ffcf6e",
+   "sb": 20,
+   "size": 130,
+   "title": "The match",
+   "ts": 220,
+   "trans": "burn",
+   "td": 0.6,
+   "fps": 10,
+   "fx": [
+    "scratch",
+    "embers",
+    "grain"
+   ],
+   "gr": 0.18,
+   "words": [
+    [
+     3,
+     "four",
+     "four seconds",
+     "b"
+    ],
+    [
+     11,
+     "dark",
+     "dark",
+     "c",
+     200
+    ]
+   ]
+  },
+  "lines": [
+   "Dark. Wet stone. Breathing.",
+   "A hand looks for a box, in a pocket.",
+   "Scratch.",
+   "A flame. You've got about four seconds.",
+   "One. There's a horse. It's running.",
+   "Two. There's another, behind it. And a bull, bigger than you are.",
+   "Three. There are hands. Small ones. All over the wall.",
+   "Somebody stood here, with a light like yours, twenty thousand years ago.",
+   "They held a hand to the rock, and blew colour around it.",
+   "Four. It burns your fingers.",
+   "But you saw it. The horse saw you.",
+   "Dark again. You've got two matches left."
+  ],
+  "pics": [
+   "almost black rough cave wall with a few glowing scratches",
+   "a hand drawn in rough glowing orange scratches on black",
+   "one bright glowing scratch across black film with sparks",
+   "a small match flame drawn in raw glowing scratches on black",
+   "a running horse cave painting drawn in glowing scratches, fire light",
+   "a huge bull cave painting in glowing red and orange scratches",
+   "many small hand prints on a cave wall, glowing outlines",
+   "a human silhouette holding a torch in a cave drawn in glowing scratches",
+   "one hand print with sprayed red colour around it on a cave wall",
+   "a burning match close to fingers, glowing scratches on black",
+   "close-up of a painted horse's eye on a cave wall, glowing scratches",
+   "almost black cave with one tiny red ember"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "scratch",
+    "marker"
+   ],
+   [
+    3,
+    "flame",
+    "swell"
+   ],
+   [
+    6,
+    "hands",
+    "tick"
+   ],
+   [
+    9,
+    "burns",
+    "hit"
+   ],
+   [
+    11,
+    "dark",
+    "drop"
+   ]
+  ]
+ },
+ "l-security-xray": {
+  "css": [
+   "Share Tech Mono",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 1.0,
+  "gap": 0.45,
+  "tail": 2.4,
+  "target": 55,
+  "art": "airport security x-ray scan image of a suitcase, orange organic materials, blue metal, green mixed materials, white background, translucent overlapping objects, no text, no letters, no watermark",
+  "look": {
+   "font": "Share Tech Mono",
+   "w": 400,
+   "col": "#fff",
+   "box": "#0c2a4a",
+   "size": 66,
+   "title": "NEXT BAG",
+   "ts": 130,
+   "trans": "push",
+   "td": 0.5,
+   "cut": 1,
+   "fx": [
+    "scan"
+   ],
+   "words": [
+    [
+     1,
+     "orange",
+     "orange = food, cloth, paper",
+     "b"
+    ],
+    [
+     2,
+     "blue",
+     "blue = metal",
+     "b"
+    ],
+    [
+     4,
+     "cards",
+     "52 cards",
+     "tl"
+    ],
+    [
+     6,
+     "rabbit",
+     "RABBIT?",
+     "tl"
+    ],
+    [
+     10,
+     "hat",
+     "HAT",
+     "tl"
+    ]
+   ]
+  },
+  "lines": [
+   "Next bag, please.",
+   "Orange things are soft. Food, cloth, paper.",
+   "Blue things are metal. Green is somewhere in between.",
+   "This bag belongs to a man in a very shiny jacket.",
+   "Cards. A lot of cards. All of them are the same card.",
+   "Rope. In three pieces. Now it's one piece. It hasn't moved.",
+   "Stop. Go back. Is that a rabbit?",
+   "Sir, is there a rabbit in this bag? He says, there wasn't, this morning.",
+   "Run it again. No rabbit. Two doves.",
+   "Run it again. No doves. That's my watch. That's my actual watch.",
+   "There's nothing in it now but a hat.",
+   "Have a good flight, sir. Next bag. Why does this one have ears?"
+  ],
+  "pics": [
+   "x-ray scan of a closed suitcase on a conveyor belt",
+   "x-ray scan of clothes and an apple in orange colours",
+   "x-ray scan of keys, scissors and coins in blue colours",
+   "x-ray scan of a jacket with many metal buttons, orange and blue",
+   "x-ray scan of a stack of playing cards, orange, translucent",
+   "x-ray scan of a coiled rope in orange",
+   "x-ray scan of a suitcase with a rabbit shape in orange",
+   "x-ray scan of a rabbit skeleton toy shape inside a top hat, playful",
+   "x-ray scan of a suitcase with two bird shapes in orange",
+   "x-ray scan of a wristwatch in blue, gears visible",
+   "x-ray scan of an empty suitcase with one top hat",
+   "x-ray scan of a small backpack with two long rabbit ears sticking out"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "next",
+    "whoosh.short"
+   ],
+   [
+    4,
+    "cards",
+    "tick"
+   ],
+   [
+    6,
+    "stop",
+    "hit"
+   ],
+   [
+    8,
+    "doves",
+    "pop"
+   ],
+   [
+    9,
+    "watch",
+    "tock"
+   ],
+   [
+    11,
+    "ears",
+    "coin"
+   ]
+  ]
+ },
+ "l-silhouette-rhythm": {
+  "css": [
+   "Anton",
+   "Inter:wght@500"
+  ],
+  "mood": "driving",
+  "speed": 1.04,
+  "gap": 0.35,
+  "tail": 2.4,
+  "target": 55,
+  "art": "pure black silhouettes of runners against huge flat sunset colours, bold graphic poster, orange, magenta and violet sky, low angle, dynamic, no text, no letters, no watermark",
+  "look": {
+   "font": "Anton",
+   "w": 400,
+   "col": "#fff",
+   "sb": 16,
+   "size": 150,
+   "title": "FOUR RUNNERS",
+   "ts": 200,
+   "trans": "push",
+   "td": 0.3,
+   "cut": 1,
+   "fx": [],
+   "words": [
+    [
+     1,
+     "one",
+     "ONE",
+     "tl"
+    ],
+    [
+     3,
+     "two",
+     "TWO",
+     "tr"
+    ],
+    [
+     5,
+     "three",
+     "THREE",
+     "tl"
+    ],
+    [
+     8,
+     "four",
+     "FOUR",
+     "tr"
+    ],
+    [
+     11,
+     "line",
+     "LINE.",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Four runners. One stick. Nobody wins alone.",
+   "One. She goes on the gun. She doesn't hear it. She feels it.",
+   "Feet. Breath. Feet.",
+   "Two is already moving, with his hand open, behind him, trusting.",
+   "Touch. Gone. The sky turns pink.",
+   "Three has the bend. The bend wants to throw you out.",
+   "They're fourth. They're third.",
+   "The hand's late. The stick slips. It's in the air.",
+   "Four catches it, by one finger, and doesn't look back.",
+   "Now there's nothing left to think. Just the colour, and the noise.",
+   "Somebody's beside him. Shoulder. Shoulder. Chest.",
+   "Line. And three people, far down the track, are already jumping."
+  ],
+  "pics": [
+   "black silhouettes of four runners in a row against an orange sky",
+   "black silhouette of a woman exploding from starting blocks, red sky",
+   "black silhouettes of running legs, close-up, orange sky",
+   "black silhouette of a runner reaching a hand back, magenta sky",
+   "black silhouettes of two hands passing a baton, pink sky",
+   "black silhouette of a runner leaning into a curve, violet sky",
+   "black silhouettes of a group of runners shoulder to shoulder, violet sky",
+   "black silhouette of a baton falling between two hands, deep red sky",
+   "black silhouette of a runner sprinting with a baton, yellow sky",
+   "black silhouette of a runner alone against a giant sun",
+   "black silhouettes of two runners side by side at full speed, orange sky",
+   "black silhouettes of runners jumping and hugging against a huge sunset"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "gun",
+    "hit"
+   ],
+   [
+    4,
+    "touch",
+    "tick"
+   ],
+   [
+    7,
+    "slips",
+    "drop"
+   ],
+   [
+    8,
+    "catches",
+    "hit"
+   ],
+   [
+    10,
+    "chest",
+    "riser"
+   ],
+   [
+    11,
+    "line",
+    "title"
+   ]
+  ]
+ },
+ "l-spy-titles": {
+  "css": [
+   "Limelight",
+   "Inter:wght@500"
+  ],
+  "mood": "driving",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.4,
+  "target": 55,
+  "art": "1960s spy film title sequence graphic, flat red and black, silhouettes, spirals, gun-barrel circles, elegant women and men in suits, minimal poster shapes, no text, no letters, no watermark",
+  "look": {
+   "font": "Limelight",
+   "w": 400,
+   "col": "#fff",
+   "sb": 0,
+   "sh": "rgba(0,0,0,.6)",
+   "size": 110,
+   "box": "#0a0a0a", "title": "THE ACCOUNTANT",
+   "ts": 150,
+   "trans": "iris",
+   "td": 0.6,
+   "fx": [],
+   "words": [
+    [
+     3,
+     "calculator",
+     "A CALCULATOR",
+     "b"
+    ],
+    [
+     5,
+     "receipts",
+     "HE HAD THE RECEIPTS",
+     "b",
+     96
+    ],
+    [
+     8,
+     "lunch",
+     "“LUNCH”",
+     "b"
+    ],
+    [
+     11,
+     "april",
+     "IN APRIL",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "They sent soldiers. They sent spies. Nobody came back.",
+   "So they sent an accountant.",
+   "He has no car. He came by bus. He kept the ticket.",
+   "He isn't armed. That's a calculator.",
+   "The villain has an island, a white cat, and forty-one companies.",
+   "Our man has a pencil. And he has the receipts.",
+   "She was sent to distract him. She asked him to dance.",
+   "He said, is this for business, or personal?",
+   "Page nine. Fourteen million, for lunch.",
+   "The villain put down the cat.",
+   "Explosions followed. He stood behind a door, and finished adding.",
+   "The Accountant. In April, everybody pays."
+  ],
+  "pics": [
+   "black silhouettes of men in suits falling through red spirals",
+   "black silhouette of a thin man in a suit with a briefcase in a white circle on red",
+   "black silhouette of a man standing at a bus stop on red background",
+   "black silhouette of a hand holding a small calculator like a gun on red",
+   "black silhouette of a man in a big chair holding a white cat on red",
+   "a long white strip of paper curling through black and red shapes",
+   "black silhouettes of a woman in a long dress and a thin man dancing on red",
+   "black silhouette of a thin man adjusting his glasses on red background",
+   "black silhouette of a magnifying glass over white squares on red",
+   "black silhouette of a white cat jumping from a chair on red",
+   "black silhouette of a man writing calmly while flames rise on red",
+   "black silhouette of a thin man walking away with a briefcase, long shadow on red"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "accountant",
+    "title"
+   ],
+   [
+    3,
+    "calculator",
+    "hit"
+   ],
+   [
+    5,
+    "receipts",
+    "riser"
+   ],
+   [
+    9,
+    "cat",
+    "drop"
+   ],
+   [
+    10,
+    "explosions",
+    "hit"
+   ],
+   [
+    11,
+    "pays",
+    "coin"
+   ]
+  ]
+ },
+ "l-thermal-camera": {
+  "css": [
+   "Chakra Petch:wght@600",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 1.0,
+  "gap": 0.45,
+  "tail": 2.4,
+  "target": 55,
+  "art": "thermal infrared camera image, purple and dark blue cold areas, orange, yellow and white hot areas, inside an Indian apartment, no text, no text, no letters, no watermark",
+  "look": {
+   "font": "Chakra Petch",
+   "w": 600,
+   "col": "#fff",
+   "sb": 14,
+   "size": 72,
+   "title": "Where your cold air goes",
+   "ts": 104,
+   "trans": "flash",
+   "flash": "#ff7a00",
+   "td": 0.3,
+   "cut": 1,
+   "fx": [
+    "scan"
+   ],
+   "words": [
+    [
+     2,
+     "wall",
+     "wall: cool",
+     "b"
+    ],
+    [
+     4,
+     "window",
+     "window edge: warm",
+     "b"
+    ],
+    [
+     6,
+     "door",
+     "under the door: hot",
+     "b"
+    ],
+    [
+     9,
+     "tape",
+     "1 roll of tape",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "It's forty-one degrees outside. The AC is on. Why's the room still warm?",
+   "Turn off the lights. Look with a camera that sees heat.",
+   "Purple is cool. That wall's fine.",
+   "That bright shape is you. You're a small heater, by the way.",
+   "Now look at the window. See the orange line around the edge?",
+   "That's a gap. Hot air is coming in, all day.",
+   "And there, under the front door, it's glowing like a grill.",
+   "The cat's lying in the coldest place in the house. The cat has always known.",
+   "The roof is worse. It's been collecting sun since six.",
+   "So. One roll of tape for the window. One strip for the door. A curtain, closed by ten.",
+   "Look again. The lines are gone.",
+   "Same machine, same heat outside. The cat's moved to the sofa."
+  ],
+  "pics": [
+   "thermal image of an apartment living room with an air conditioner glowing dark blue",
+   "thermal image of a person holding a camera, body orange and yellow",
+   "thermal image of a plain wall in dark purple",
+   "thermal image of a person sitting on a sofa, bright yellow and orange",
+   "thermal image of a window with bright orange lines around the frame",
+   "close-up thermal image of a gap in a window frame, white hot",
+   "thermal image of a door with a bright white glowing gap at the bottom",
+   "thermal image of a cat lying on a dark blue floor, orange cat",
+   "thermal image of a ceiling glowing orange and yellow",
+   "thermal image of hands putting tape on a window frame",
+   "thermal image of a window with even dark purple edges",
+   "thermal image of a cool dark blue living room with a cat on a sofa"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "camera",
+    "snap"
+   ],
+   [
+    4,
+    "orange",
+    "tick"
+   ],
+   [
+    6,
+    "glowing",
+    "riser"
+   ],
+   [
+    7,
+    "cat",
+    "pop"
+   ],
+   [
+    9,
+    "tape",
+    "marker"
+   ],
+   [
+    10,
+    "gone",
+    "swell"
+   ]
+  ]
+ }
+}

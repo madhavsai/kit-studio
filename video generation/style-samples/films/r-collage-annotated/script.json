@@ -1,0 +1,247 @@
+{
+ "css": [
+  "Abril Fatface",
+  "JetBrains Mono:wght@700"
+ ],
+ "mood": "warm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Abril Fatface",
+  "w": 400,
+  "f2": "JetBrains Mono",
+  "w2": 700,
+  "bg": "paper",
+  "bgk": "#e8d9b8",
+  "ink": "#2a1d12",
+  "ac": [
+   "#d1342f",
+   "#1f6f78",
+   "#e0a030"
+  ],
+  "lc": "#d1342f",
+  "tag": "#2a1d12",
+  "tagc": "#f7ecd2",
+  "r": 0,
+  "trans": "flip",
+  "td": 0.6,
+  "lw": 6,
+  "ls": 40,
+  "pan": "#f7ecd2",
+  "ph": "rgba(0,0,0,.25)"
+ },
+ "lines": [
+  "Here's a postcard of a city that was never built.",
+  "It's got a train that runs through a teapot.",
+  "The mayor's a heron. He was elected on a promise of more fish.",
+  "Buildings lean toward the sun, like plants.",
+  "Every house has a door on the second floor, for balloons.",
+  "The clock's the only honest man in town. He's wrong, but he's sorry.",
+  "On Mondays, it rains letters.",
+  "People catch the ones that aren't for them. Those are better.",
+  "There's one tree. It's used for meetings.",
+  "We found the plans in a box, with a note. Too expensive, it says.",
+  "So we built it here. It cost some paper, and a Tuesday."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.35,
+     0.72,
+     0.18,
+     "tower  h=40 cm"
+    ],
+    [
+     0.3,
+     0.6,
+     0.12,
+     0.8,
+     "bridge  sway=2"
+    ]
+   ],
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.45,
+     0.45,
+     0.72,
+     0.2,
+     "teapot  steam=on"
+    ]
+   ],
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.3,
+     0.72,
+     0.2,
+     "mayor  blink=4s"
+    ]
+   ],
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.74,
+     0.75,
+     "lean  +12 deg"
+    ]
+   ],
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.55,
+     0.3,
+     0.76,
+     0.14,
+     "balloon  y=sin(t)"
+    ]
+   ],
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.4,
+     0.72,
+     0.2,
+     "clock  late=9min"
+    ]
+   ],
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.4,
+     0.3,
+     0.12,
+     0.14,
+     "rain  n=300"
+    ]
+   ],
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.55,
+     0.35,
+     0.76,
+     0.18,
+     "net  r=0.4"
+    ]
+   ],
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.4,
+     0.74,
+     0.22,
+     "tree  grow=0"
+    ]
+   ],
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "p": 10
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.5,
+     0.74,
+     0.25,
+     "cost  1 Tuesday"
+    ]
+   ],
+   "p": 11
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "city",
+   "swell"
+  ],
+  [
+   1,
+   "that",
+   "swell"
+  ],
+  [
+   2,
+   "elected",
+   "swell"
+  ],
+  [
+   4,
+   "house",
+   "swell"
+  ],
+  [
+   5,
+   "honest",
+   "swell"
+  ],
+  [
+   7,
+   "catch",
+   "swell"
+  ],
+  [
+   8,
+   "used",
+   "swell"
+  ],
+  [
+   10,
+   "here",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "vintage paper collage of a fantastical city with towers, balloons and bridges, cut-out engravings on cream paper",
+  "vintage collage: old steam train emerging from the spout of a giant porcelain teapot, cream paper",
+  "vintage collage: a heron in a black victorian suit standing at a balcony, engraved style, cream paper",
+  "vintage collage: leaning old townhouses with flower stems for foundations under a large paper sun",
+  "vintage collage: hot air balloons docking at upper doors of an old city street, cut paper",
+  "vintage collage: a big clock face with human legs in trousers and shoes walking along a street, engraved",
+  "vintage collage: envelopes falling like rain on an old city square with people under umbrellas",
+  "vintage collage: a woman in an old dress catching an envelope with a butterfly net, cut paper",
+  "vintage collage: one enormous tree with office chairs and people sitting in its branches, engraved, cream paper",
+  "vintage flat lay: an old wooden box with blank folded blueprints and dried flowers, cream paper background",
+  "vintage collage workspace: scissors, glue and paper cut-out buildings on a table, top view"
+ ],
+ "art": "vintage paper cut-out collage, visible paper edges and small shadows, muted colours, no text, no letters, no watermark"
+}

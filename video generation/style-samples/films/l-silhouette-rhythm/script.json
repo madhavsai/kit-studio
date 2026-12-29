@@ -1,0 +1,118 @@
+{
+ "css": [
+  "Anton",
+  "Inter:wght@500"
+ ],
+ "mood": "driving",
+ "speed": 1.04,
+ "gap": 0.35,
+ "tail": 2.4,
+ "target": 55,
+ "art": "pure black silhouettes of runners against huge flat sunset colours, bold graphic poster, orange, magenta and violet sky, low angle, dynamic, no text, no letters, no watermark",
+ "look": {
+  "font": "Anton",
+  "w": 400,
+  "col": "#fff",
+  "sb": 16,
+  "size": 150,
+  "title": "FOUR RUNNERS",
+  "ts": 200,
+  "trans": "push",
+  "td": 0.3,
+  "cut": 1,
+  "fx": [],
+  "words": [
+   [
+    1,
+    "one",
+    "ONE",
+    "tl"
+   ],
+   [
+    3,
+    "two",
+    "TWO",
+    "tr"
+   ],
+   [
+    5,
+    "three",
+    "THREE",
+    "tl"
+   ],
+   [
+    8,
+    "four",
+    "FOUR",
+    "tr"
+   ],
+   [
+    11,
+    "line",
+    "LINE.",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Four runners. One stick. Nobody wins alone.",
+  "One. She goes on the gun. She doesn't hear it. She feels it.",
+  "Feet. Breath. Feet.",
+  "Two is already moving, with his hand open, behind him, trusting.",
+  "Touch. Gone. The sky turns pink.",
+  "Three has the bend. The bend wants to throw you out.",
+  "They're fourth. They're third.",
+  "The hand's late. The stick slips. It's in the air.",
+  "Four catches it, by one finger, and doesn't look back.",
+  "Now there's nothing left to think. Just the colour, and the noise.",
+  "Somebody's beside him. Shoulder. Shoulder. Chest.",
+  "Line. And three people, far down the track, are already jumping."
+ ],
+ "pics": [
+  "black silhouettes of four runners in a row against an orange sky",
+  "black silhouette of a woman exploding from starting blocks, red sky",
+  "black silhouettes of running legs, close-up, orange sky",
+  "black silhouette of a runner reaching a hand back, magenta sky",
+  "black silhouettes of two hands passing a baton, pink sky",
+  "black silhouette of a runner leaning into a curve, violet sky",
+  "black silhouettes of a group of runners shoulder to shoulder, violet sky",
+  "black silhouette of a baton falling between two hands, deep red sky",
+  "black silhouette of a runner sprinting with a baton, yellow sky",
+  "black silhouette of a runner alone against a giant sun",
+  "black silhouettes of two runners side by side at full speed, orange sky",
+  "black silhouettes of runners jumping and hugging against a huge sunset"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "gun",
+   "hit"
+  ],
+  [
+   4,
+   "touch",
+   "tick"
+  ],
+  [
+   7,
+   "slips",
+   "drop"
+  ],
+  [
+   8,
+   "catches",
+   "hit"
+  ],
+  [
+   10,
+   "chest",
+   "riser"
+  ],
+  [
+   11,
+   "line",
+   "title"
+  ]
+ ]
+}

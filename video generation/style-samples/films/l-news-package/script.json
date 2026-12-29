@@ -1,0 +1,222 @@
+{
+ "css": [
+  "Barlow Condensed:wght@800"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Barlow Condensed",
+  "w": 800,
+  "up": 1,
+  "bg": "rays",
+  "ray": "rgba(0,0,0,.05)",
+  "bgk": "#ffd500",
+  "ink": "#111",
+  "ac": [
+   "#111111",
+   "#d7261e",
+   "#ffffff"
+  ],
+  "newsc": "#fff",
+  "pan": "#fff",
+  "r": 0,
+  "trans": "bars",
+  "blk": "#111",
+  "td": 0.4,
+  "lw": 9,
+  "dr": [
+   "news"
+  ],
+  "tick": "BRIDGE REPAIR: 14 MONTHS SO FAR   •   FERRY FULL AGAIN   •   ",
+  "box": {
+   "y1": 880
+  },
+  "on": "#ffd500",
+  "hbar": "#111",
+  "hcol": "#ffd500",
+  "hit": 1
+ },
+ "lines": [
+  "Good evening. Tonight, one bridge, two villages, and fourteen months of waiting.",
+  "This bridge was closed for a week. That was last October.",
+  "Without it, the school's twenty-six kilometres away. With it, two.",
+  "So a farmer started a ferry. It's a boat, with a sofa on it.",
+  "He takes forty children a day. He's never charged them.",
+  "We asked the office what's gone wrong.",
+  "They said, the plan's ready, the money's ready, and the steel's ready.",
+  "So what isn't? One signature.",
+  "The person who signs has moved to a new job. Nobody has the old one.",
+  "After we called, somebody found a pen.",
+  "It's an invented story. You've read a real one just like it.",
+  "The sofa stays, says the farmer. Good night."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "14 months",
+   "hl": "14"
+  },
+  {
+   "k": "time",
+   "d": [
+    [
+     "Oct",
+     "closed “for a week”"
+    ],
+    [
+     "Jan",
+     "closed"
+    ],
+    [
+     "Jun",
+     "closed"
+    ],
+    [
+     "Dec",
+     "closed"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "To school",
+   "d": [
+    [
+     "bridge",
+     2
+    ],
+    [
+     "road",
+     26
+    ]
+   ],
+   "suf": " km",
+   "hl": 1
+  },
+  {
+   "k": "icon",
+   "i": "sailboat",
+   "lab": "the ferry"
+  },
+  {
+   "k": "crowd",
+   "i": "backpack",
+   "n": 40,
+   "m": 40,
+   "lab": "every morning"
+  },
+  {
+   "k": "icon",
+   "i": "building-2",
+   "lab": "the office"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "file-check",
+     "the plan",
+     1
+    ],
+    [
+     "indian-rupee",
+     "the money",
+     1
+    ],
+    [
+     "package-check",
+     "the steel",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "One|signature",
+   "hl": "one"
+  },
+  {
+   "k": "icon",
+   "i": "user-x",
+   "lab": "no name on the door"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "phone-call",
+     "one call"
+    ],
+    [
+     "pen-line",
+     "a pen"
+    ],
+    [
+     "construction",
+     "work starts"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Invented.|Sort of.",
+   "hl": "invented"
+  },
+  {
+   "k": "icon",
+   "i": "sofa",
+   "lab": "good night"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "evening",
+   "hit"
+  ],
+  [
+   1,
+   "bridge",
+   "tick"
+  ],
+  [
+   2,
+   "kilometres",
+   "tick"
+  ],
+  [
+   4,
+   "forty",
+   "tick"
+  ],
+  [
+   5,
+   "office",
+   "pop"
+  ],
+  [
+   7,
+   "signature",
+   "hit"
+  ],
+  [
+   8,
+   "signs",
+   "pop"
+  ],
+  [
+   10,
+   "story",
+   "hit"
+  ],
+  [
+   11,
+   "stays",
+   "pop"
+  ]
+ ]
+}

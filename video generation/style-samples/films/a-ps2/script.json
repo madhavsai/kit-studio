@@ -1,0 +1,113 @@
+{
+ "css": [
+  "Audiowide",
+  "Inter:wght@500"
+ ],
+ "mood": "driving",
+ "speed": 1.03,
+ "gap": 0.4,
+ "tail": 2.4,
+ "target": 55,
+ "art": "early 2000s console video game graphics, low polygon 3D, wet neon night city street, blurry textures, yellow taxi, rain, third person view, no interface, no text, no letters, no watermark",
+ "look": {
+  "font": "Audiowide",
+  "w": 400,
+  "col": "#ffe95a",
+  "out": "#10142a",
+  "size": 84,
+  "title": "ONE LAST FARE",
+  "ts": 130,
+  "trans": "flash",
+  "flash": "#000",
+  "td": 0.25,
+  "cut": 1,
+  "fps": 20,
+  "fx": [
+   "rain",
+   "scan"
+  ],
+  "words": [
+   [
+    0,
+    "mission",
+    "MISSION: LAST FARE",
+    "b"
+   ],
+   [
+    4,
+    "speed",
+    "SPEED 41",
+    "tr"
+   ],
+   [
+    7,
+    "left",
+    "TIME 02:00",
+    "tr"
+   ],
+   [
+    11,
+    "passed",
+    "MISSION PASSED",
+    "c",
+    150
+   ]
+  ]
+ },
+ "lines": [
+  "Mission. Take one last fare. Then you can go home.",
+  "An old man gets in. He's holding a cake, on his knees.",
+  "Airport, he says. Fast. But don't drop the cake.",
+  "It's raining. It's always raining in this city.",
+  "Speed, forty-one. The cake moves a little to the left.",
+  "You take the shortcut, through the fish market. Boxes. Sorry. More boxes.",
+  "The cake's fine. The old man isn't.",
+  "Two minutes left. The bridge is going up.",
+  "You don't slow down. This is that kind of game.",
+  "Airport. Doors. An old lady is standing there, with one bag.",
+  "I thought you'd forgotten, she says. He opens the box. It's upside down.",
+  "They eat it with their hands. Mission passed."
+ ],
+ "pics": [
+  "a yellow taxi parked under a neon sign in the rain, low polygon city, street with plain coloured lights and no signs",
+  "an old man with a big cake box in the back seat of a taxi, low polygon",
+  "a taxi driver looking in the mirror at an old man with a cake",
+  "a wet low polygon city street with neon reflections and rain",
+  "a yellow taxi driving fast on a wet neon street, behind view",
+  "a yellow taxi crashing through cardboard boxes in a night market",
+  "an old man screaming in a taxi holding a cake box high",
+  "a drawbridge opening at night in front of a yellow taxi, city lights",
+  "a yellow taxi flying through the air over an open bridge at night",
+  "an old woman with a suitcase at an airport entrance at night, low polygon",
+  "an old man opening a box with a squashed cake, an old woman laughing",
+  "an old couple and a taxi driver eating cake beside a yellow taxi in the rain"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "mission",
+   "title"
+  ],
+  [
+   5,
+   "boxes",
+   "hit"
+  ],
+  [
+   7,
+   "bridge",
+   "riser"
+  ],
+  [
+   8,
+   "slow",
+   "whoosh.long"
+  ],
+  [
+   11,
+   "passed",
+   "title"
+  ]
+ ]
+}

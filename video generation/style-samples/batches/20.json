@@ -1,0 +1,3136 @@
+{
+ "f-21-industrial-spec-manual": {
+  "css": [
+   "Barlow Semi Condensed:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Barlow Semi Condensed",
+   "up": 1,
+   "bg": "dots",
+   "gl": "rgba(0,0,0,.12)",
+   "bgk": "#c9c8c4",
+   "ink": "#1c1d20",
+   "ac": [
+    "#ff4d00",
+    "#5d6066",
+    "#1c1d20"
+   ],
+   "pan": "#dddcd8",
+   "ps": "#1c1d20",
+   "r": 0,
+   "trans": "cut",
+   "lw": 6,
+   "on": "#fff",
+   "ilw": 1.1
+  },
+  "lines": [
+   "Kettle. Model K one.",
+   "Capacity, four cups. Three, if one of them's yours.",
+   "Parts, seven. Decoration, none.",
+   "Figure one. The body. It's steel, because steel forgets the taste of yesterday.",
+   "Figure two. The switch. It's orange, because it's the only thing that you're allowed to touch.",
+   "Figure three. The handle stays cold. Your grandmother's didn't.",
+   "Boiling takes three minutes. The last one is the longest.",
+   "How to pour without a drip. Tilt fast. Stop fast. Slow hands make puddles.",
+   "In hard water, a white crust will form. Boil some vinegar. Open a window.",
+   "If it stops working, there are four screws. They're normal screws.",
+   "Expected life, twenty years. Please write to us in the nineteenth."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "Kettle|K-1",
+    "hl": "k-1"
+   },
+   {
+    "k": "num",
+    "b": 4,
+    "lab": "cups"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "check",
+      "7 parts",
+      1
+     ],
+     [
+      "x",
+      "decoration",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "solid",
+    "m": "pot",
+    "c": 1,
+    "lab": "fig. 1  body"
+   },
+   {
+    "k": "button",
+    "t": "",
+    "c": 0,
+    "w": 700,
+    "hh": 260,
+    "on": "touch",
+    "lab": "fig. 2  switch"
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "fig. 3  after boiling (°C)",
+    "d": [
+     [
+      "body",
+      96
+     ],
+     [
+      "handle",
+      31
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "d": [
+     22,
+     38,
+     55,
+     71,
+     86,
+     97,
+     100
+    ],
+    "h": "fig. 4  temperature",
+    "x": [
+     "0",
+     "3 min"
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "coffee",
+      "tilt fast"
+     ],
+     [
+      "hand",
+      "stop fast"
+     ],
+     [
+      "circle-check",
+      "dry table"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "droplets",
+    "lab": "fig. 5  vinegar"
+   },
+   {
+    "k": "crowd",
+    "i": "circle-x",
+    "n": 4,
+    "m": 4,
+    "c": 4,
+    "lab": "4 normal screws"
+   },
+   {
+    "k": "num",
+    "b": 20,
+    "lab": "years"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "model",
+    "hit"
+   ],
+   [
+    1,
+    "four",
+    "coin"
+   ],
+   [
+    2,
+    "seven",
+    "pop"
+   ],
+   [
+    4,
+    "switch",
+    "click"
+   ],
+   [
+    5,
+    "three",
+    "tick"
+   ],
+   [
+    7,
+    "without",
+    "pop"
+   ],
+   [
+    8,
+    "water",
+    "pop"
+   ],
+   [
+    10,
+    "life",
+    "coin"
+   ]
+  ]
+ },
+ "f-23-luminous-mesh-fintech": {
+  "css": [
+   "Sora:wght@700"
+  ],
+  "mood": "warm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Sora",
+   "bg": "mesh",
+   "bgk": "#f6f9fc",
+   "ink": "#0a2540",
+   "ac": [
+    "#635bff",
+    "#a960ee",
+    "#ff705c"
+   ],
+   "pan": "rgba(255,255,255,.88)",
+   "pshadow": "rgba(40,30,120,.22)",
+   "r": 22,
+   "trans": "fade",
+   "td": 0.7,
+   "lw": 6,
+   "uib": "#fff",
+   "on": "#fff"
+  },
+  "lines": [
+   "Friday. Five in the afternoon. You've finished the job.",
+   "Now comes the second job. Asking for the money.",
+   "Just checking in. Just following up. Just wondering. You've become very polite.",
+   "On paper, they pay in thirty days. In life, it's fifty-one.",
+   "So let's put the card in the same place as the bill.",
+   "They open it. They see one number, and one button.",
+   "They don't need to find a form, or a stamp, or a man called Suresh.",
+   "Tap. It goes from their bank, to a checker, to yours.",
+   "Five oh four. Four minutes. You haven't even put your shoes on.",
+   "Paid.",
+   "Saturday belongs to you. Go and send nobody anything."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "Friday|17:00",
+    "hl": "17:00"
+   },
+   {
+    "k": "ui",
+    "t": "New message",
+    "d": [
+     [
+      "pencil",
+      "Hi! Just checking in..."
+     ]
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "mail",
+      "just checking in"
+     ],
+     [
+      "mail",
+      "just following up"
+     ],
+     [
+      "mail",
+      "just wondering"
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Days (made up, but ask around)",
+    "d": [
+     [
+      "on paper",
+      30
+     ],
+     [
+      "in life",
+      51
+     ]
+    ]
+   },
+   {
+    "k": "card",
+    "t": "Paid on Friday",
+    "i": "wifi"
+   },
+   {
+    "k": "ui",
+    "t": "Invoice 118",
+    "d": [
+     [
+      "palette",
+      "Poster design",
+      "₹24,000"
+     ]
+    ],
+    "btn": "Pay now"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "file-text",
+      "a form",
+      0
+     ],
+     [
+      "stamp",
+      "a stamp",
+      0
+     ],
+     [
+      "user-round",
+      "Suresh",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "landmark",
+      "their bank"
+     ],
+     [
+      "shield-check",
+      "checked"
+     ],
+     [
+      "landmark",
+      "your bank"
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "b": 4,
+    "lab": "minutes"
+   },
+   {
+    "k": "type",
+    "t": "Paid.",
+    "hl": "paid",
+    "size": 420
+   },
+   {
+    "k": "icon",
+    "i": "sun",
+    "lab": "Saturday"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "five",
+    "hit"
+   ],
+   [
+    1,
+    "second",
+    "click"
+   ],
+   [
+    2,
+    "checking",
+    "pop"
+   ],
+   [
+    4,
+    "same",
+    "whoosh.short"
+   ],
+   [
+    5,
+    "open",
+    "click"
+   ],
+   [
+    7,
+    "from",
+    "pop"
+   ],
+   [
+    8,
+    "four",
+    "coin"
+   ],
+   [
+    10,
+    "belongs",
+    "pop"
+   ]
+  ]
+ },
+ "f-24-splitflap-fintech-board": {
+  "css": [
+   "Oswald:wght@600"
+  ],
+  "mood": "focus",
+  "speed": 0.97,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Oswald",
+   "up": 1,
+   "bgk": "#f4f2f0",
+   "ink": "#141413",
+   "ac": [
+    "#e4f222",
+    "#1a1919",
+    "#8a857c"
+   ],
+   "pan": "#1a1919",
+   "fc": "#f6f2e4",
+   "r": 6,
+   "trans": "cut",
+   "lw": 7,
+   "on": "#141413"
+  },
+  "lines": [
+   "Every day at six, the board by the kitchen tells everyone where the money went.",
+   "Rent. Nobody looks up.",
+   "Lunch. A small cheer.",
+   "Travel. Two people went to Pune, to look at a chair.",
+   "Software. Eleven things that we pay for. We use four.",
+   "And then the board slows down. And it says, unknown.",
+   "Now everybody's looking.",
+   "Twelve thousand. It isn't much. But it's got no name.",
+   "A hand goes up at the back. It was the cake. For Priya. It was supposed to be a surprise.",
+   "It was a very large cake.",
+   "That's all the board does. It doesn't say no. It just says it out loud."
+  ],
+  "scenes": [
+   {
+    "k": "flap",
+    "d": [
+     "MONEY OUT",
+     "TODAY"
+    ],
+    "hl": 1
+   },
+   {
+    "k": "flap",
+    "d": [
+     "RENT     8,000",
+     "OFFICE"
+    ]
+   },
+   {
+    "k": "flap",
+    "d": [
+     "LUNCH    3,150",
+     "18 PEOPLE"
+    ],
+    "hl": 0
+   },
+   {
+    "k": "flap",
+    "d": [
+     "TRAVEL   9,400",
+     "PUNE",
+     "ONE CHAIR"
+    ]
+   },
+   {
+    "k": "flap",
+    "d": [
+     "SOFTWARE 6,720",
+     "PAID FOR  11",
+     "USED       4"
+    ],
+    "hl": 2
+   },
+   {
+    "k": "flap",
+    "d": [
+     "UNKNOWN 12,000",
+     "?"
+    ],
+    "hl": 0
+   },
+   {
+    "k": "type",
+    "t": "Unknown?",
+    "hl": ""
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Today, in rupees",
+    "d": [
+     [
+      "unknown",
+      12000
+     ],
+     [
+      "travel",
+      9400
+     ],
+     [
+      "rent",
+      8000
+     ],
+     [
+      "software",
+      6720
+     ],
+     [
+      "lunch",
+      3150
+     ]
+    ],
+    "hl": 0
+   },
+   {
+    "k": "flap",
+    "d": [
+     "CAKE    12,000",
+     "SORRY PRIYA"
+    ],
+    "hl": 0
+   },
+   {
+    "k": "icon",
+    "i": "cake",
+    "lab": "very large"
+   },
+   {
+    "k": "flap",
+    "d": [
+     "SEE YOU",
+     "TOMORROW",
+     "18:00"
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "board",
+    "tick"
+   ],
+   [
+    1,
+    "nobody",
+    "tick"
+   ],
+   [
+    2,
+    "small",
+    "tick"
+   ],
+   [
+    4,
+    "eleven",
+    "tick"
+   ],
+   [
+    5,
+    "board",
+    "tick"
+   ],
+   [
+    7,
+    "thousand",
+    "tick"
+   ],
+   [
+    8,
+    "goes",
+    "tick"
+   ],
+   [
+    10,
+    "does",
+    "tick"
+   ]
+  ]
+ },
+ "f-25-amber-quant-terminal": {
+  "css": [
+   "Chakra Petch:wght@600"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Chakra Petch",
+   "up": 1,
+   "bg": "grid",
+   "gl": "rgba(255,152,0,.07)",
+   "bgk": "#040507",
+   "ink": "#ffb74d",
+   "ac": [
+    "#ff9800",
+    "#00e676",
+    "#ff5252"
+   ],
+   "pan": "#0d121a",
+   "ps": "#3a2a10",
+   "tbg": "#0a0d12",
+   "r": 2,
+   "trans": "cut",
+   "lw": 5,
+   "sty": "glow",
+   "glow": 10,
+   "fin": [
+    "scan"
+   ],
+   "on": "#040507"
+  },
+  "lines": [
+   "Nine fifteen. The market opens. Gold is quiet.",
+   "This is a pretend day. The numbers are made up. The people aren't.",
+   "Eleven oh two. Somebody says that somebody's selling.",
+   "Eleven oh three. Everybody's selling.",
+   "Nobody's checked. There isn't time to check. That's what everybody says to everybody.",
+   "One desk does nothing. She's having a sandwich.",
+   "Eleven forty. It was a typing mistake. One zero too many.",
+   "Now everybody's buying it back, a little higher than they sold it.",
+   "Half past three. It closes almost where it began.",
+   "On the chart, one small cut. In a hundred pockets, a real one.",
+   "Not advice. Just lunch."
+  ],
+  "scenes": [
+   {
+    "k": "line",
+    "d": [
+     50,
+     51,
+     50,
+     50,
+     51,
+     50
+    ],
+    "h": "GOLD  09:15",
+    "nonum": 1
+   },
+   {
+    "k": "type",
+    "t": "Pretend day",
+    "hl": "pretend"
+   },
+   {
+    "k": "term",
+    "f": "messages",
+    "size": 56,
+    "d": [
+     "$ 11:02:07",
+     "> is someone selling?",
+     "> who told you",
+     "> someone"
+    ]
+   },
+   {
+    "k": "line",
+    "d": [
+     50,
+     51,
+     50,
+     49,
+     42,
+     31,
+     24
+    ],
+    "h": "GOLD  11:03",
+    "nonum": 1
+   },
+   {
+    "k": "net",
+    "i": "megaphone",
+    "o": [
+     [
+      "user-round",
+      "sell"
+     ],
+     [
+      "user-round",
+      "sell"
+     ],
+     [
+      "user-round",
+      "sell"
+     ],
+     [
+      "user-round",
+      "sell"
+     ],
+     [
+      "user-round",
+      "why?"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "sandwich",
+    "lab": "desk 14"
+   },
+   {
+    "k": "term",
+    "f": "order 5521",
+    "size": 64,
+    "d": [
+     "- sell 1,000",
+     "+ sell 100"
+    ]
+   },
+   {
+    "k": "line",
+    "d": [
+     24,
+     29,
+     37,
+     41,
+     46,
+     49
+    ],
+    "h": "GOLD  13:10",
+    "nonum": 1
+   },
+   {
+    "k": "line",
+    "d": [
+     50,
+     51,
+     50,
+     31,
+     24,
+     37,
+     46,
+     49
+    ],
+    "h": "GOLD  one day",
+    "x": [
+     "09:15",
+     "15:30"
+    ],
+    "nonum": 1
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Points lost",
+    "d": [
+     [
+      "gold",
+      1
+     ],
+     [
+      "the people",
+      26
+     ],
+     [
+      "the sandwich",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Not advice.|Lunch.",
+    "hl": "lunch"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "fifteen",
+    "riser"
+   ],
+   [
+    1,
+    "pretend",
+    "hit"
+   ],
+   [
+    2,
+    "somebody",
+    "key"
+   ],
+   [
+    4,
+    "there",
+    "pop"
+   ],
+   [
+    5,
+    "does",
+    "pop"
+   ],
+   [
+    7,
+    "back",
+    "riser"
+   ],
+   [
+    8,
+    "past",
+    "riser"
+   ],
+   [
+    10,
+    "just",
+    "hit"
+   ]
+  ]
+ },
+ "f-26-tactical-contour-sandtable": {
+  "css": [
+   "B612 Mono:wght@700"
+  ],
+  "mood": "calm",
+  "speed": 0.94,
+  "gap": 0.65,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "B612 Mono",
+   "up": 1,
+   "bgk": "#06090e",
+   "ink": "#dce6f0",
+   "ac": [
+    "#5c8aad",
+    "#ffebc7",
+    "#ff7a45"
+   ],
+   "tag": "rgba(6,9,14,.9)",
+   "tagc": "#dce6f0",
+   "r": 0,
+   "trans": "fade",
+   "td": 0.8,
+   "lw": 6,
+   "pan": "#0f161f",
+   "ps": "#2e3842",
+   "fin": [
+    "vig"
+   ],
+   "sty": "glow",
+   "glow": 12,
+   "on": "#06090e"
+  },
+  "lines": [
+   "Two climbers went up this morning. At four o'clock, they stopped answering.",
+   "Base is here, in the valley. Eleven people, one kettle.",
+   "The weather's coming from the west. It'll be here in three hours.",
+   "There are two ways up. The ridge is short. But it's bare, and the wind's got it.",
+   "The other one goes round the back, through the trees. An hour longer.",
+   "An hour's a lot. But a rescue team that needs rescuing is no use to anyone.",
+   "So the ridge goes dark.",
+   "Four go now. Two wait, with dry clothes. One stays on the radio, all night.",
+   "Twenty forty. A light, below the top. It's moving. It's waving, actually.",
+   "Two people, one sprained ankle, one dead phone.",
+   "Base says, put the kettle on. Base is told, it's been on since four."
+  ],
+  "scenes": [
+   {
+    "k": "terrain",
+    "line": 1,
+    "sp": 0.012,
+    "a": 0.35,
+    "size": 235,
+    "p": [
+     [
+      0.6,
+      -0.4,
+      "last call 16:00",
+      2
+     ]
+    ],
+    "seed": 2
+   },
+   {
+    "k": "terrain",
+    "line": 1,
+    "sp": 0.012,
+    "a": 0.35,
+    "size": 235,
+    "p": [
+     [
+      -1.6,
+      1.5,
+      "base",
+      1
+     ],
+     [
+      0.6,
+      -0.4,
+      "climbers",
+      2
+     ]
+    ],
+    "seed": 2
+   },
+   {
+    "k": "ring",
+    "p": 0.75,
+    "lab": "3 hours"
+   },
+   {
+    "k": "terrain",
+    "line": 1,
+    "sp": 0.012,
+    "a": 0.35,
+    "size": 235,
+    "p": [
+     [
+      -1.6,
+      1.5,
+      "base",
+      1
+     ]
+    ],
+    "seed": 2,
+    "path": [
+     [
+      -1.6,
+      1.5
+     ],
+     [
+      -0.6,
+      0.7
+     ],
+     [
+      0.1,
+      0.1
+     ],
+     [
+      0.6,
+      -0.4
+     ]
+    ]
+   },
+   {
+    "k": "terrain",
+    "line": 1,
+    "sp": 0.012,
+    "a": 0.35,
+    "size": 235,
+    "p": [
+     [
+      -1.6,
+      1.5,
+      "base",
+      1
+     ]
+    ],
+    "seed": 2,
+    "path": [
+     [
+      -1.6,
+      1.5
+     ],
+     [
+      -1.9,
+      0.2
+     ],
+     [
+      -1.1,
+      -1.1
+     ],
+     [
+      -0.1,
+      -1.2
+     ],
+     [
+      0.6,
+      -0.4
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Hours up",
+    "d": [
+     [
+      "ridge",
+      2
+     ],
+     [
+      "trees",
+      3
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Ridge: closed",
+    "hl": "closed"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "footprints",
+      "4 go"
+     ],
+     [
+      "shirt",
+      "2 wait"
+     ],
+     [
+      "radio",
+      "1 listens"
+     ]
+    ]
+   },
+   {
+    "k": "terrain",
+    "line": 1,
+    "sp": 0.012,
+    "a": 0.35,
+    "size": 235,
+    "p": [
+     [
+      0.9,
+      -0.1,
+      "a light",
+      1
+     ]
+    ],
+    "seed": 2
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "users",
+      "two people",
+      1
+     ],
+     [
+      "bandage",
+      "an ankle",
+      0
+     ],
+     [
+      "battery",
+      "a phone",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "coffee",
+    "lab": "since 16:00"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "went",
+    "swell"
+   ],
+   [
+    1,
+    "here",
+    "swell"
+   ],
+   [
+    2,
+    "from",
+    "riser"
+   ],
+   [
+    4,
+    "goes",
+    "swell"
+   ],
+   [
+    5,
+    "team",
+    "tick"
+   ],
+   [
+    7,
+    "wait",
+    "pop"
+   ],
+   [
+    8,
+    "forty",
+    "swell"
+   ],
+   [
+    10,
+    "says",
+    "pop"
+   ]
+  ]
+ },
+ "f-27-gamified-candy-3d": {
+  "css": [
+   "Fredoka:wght@700"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Fredoka",
+   "bg": "shapes",
+   "bgk": "#eaf9d8",
+   "ink": "#2f4a14",
+   "ac": [
+    "#58cc02",
+    "#1cb0f6",
+    "#ffc800",
+    "#ff6b6b"
+   ],
+   "pan": "#fff",
+   "ps": "#cfe8b0",
+   "r": 40,
+   "trans": "drop",
+   "td": 0.5,
+   "lw": 10,
+   "dr": [
+    "mascot"
+   ],
+   "mc": "#ffc800",
+   "box": {
+    "x1": 1660
+   },
+   "depth": 52,
+   "on": "#fff"
+  },
+  "lines": [
+   "This is Dot. Dot's thirsty. So are you. You've just got one of you in charge.",
+   "Drink a glass of water. Then press this.",
+   "Plop! One drop. It's worth nothing. You want another one already.",
+   "Seven days in a row, and Dot gets a hat.",
+   "It's a small hat. People have changed their lives for less.",
+   "Miss a day, and Dot doesn't get angry. Dot just looks at the tap.",
+   "That's the trick, by the way. You won't do it for your kidneys. You'll do it for a yellow blob.",
+   "So we did one thing differently. After thirty days, it stops counting.",
+   "No streak to lose. No red number. You know how to drink water now.",
+   "Dot moves in with somebody else. It's sad, for a minute.",
+   "Then you get up, and fill a glass. And nobody claps. And you drink it."
+  ],
+  "scenes": [
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.45,
+      "wave",
+      "Hi!"
+     ]
+    ]
+   },
+   {
+    "k": "button",
+    "t": "I drank!",
+    "i": "glass-water",
+    "c": 1,
+    "w": 1000,
+    "on": "press"
+   },
+   {
+    "k": "crowd",
+    "i": "droplet",
+    "n": 8,
+    "m": 1,
+    "c": 8,
+    "lab": "1 of 8"
+   },
+   {
+    "k": "ring",
+    "p": 1,
+    "lab": "7 days"
+   },
+   {
+    "k": "icon",
+    "i": "hat-glasses",
+    "lab": "very small"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.42,
+      "sad",
+      "It's fine."
+     ]
+    ],
+    "x": [
+     [
+      "droplet",
+      0.62,
+      0.5,
+      150
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Reasons to drink",
+    "d": [
+     [
+      "your health",
+      12
+     ],
+     [
+      "the blob",
+      88
+     ]
+    ],
+    "suf": "%"
+   },
+   {
+    "k": "num",
+    "b": 30,
+    "lab": "days, then it stops"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "check",
+      "a habit",
+      1
+     ],
+     [
+      "x",
+      "a streak",
+      0
+     ],
+     [
+      "x",
+      "a red dot",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.4,
+      "wave",
+      "Bye!"
+     ]
+    ]
+   },
+   {
+    "k": "button",
+    "t": "Done",
+    "c": 0,
+    "w": 800,
+    "on": "drink"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "thirsty",
+    "pop"
+   ],
+   [
+    1,
+    "glass",
+    "click"
+   ],
+   [
+    2,
+    "drop",
+    "tick"
+   ],
+   [
+    4,
+    "people",
+    "pop"
+   ],
+   [
+    5,
+    "angry",
+    "pop"
+   ],
+   [
+    7,
+    "differently",
+    "coin"
+   ],
+   [
+    8,
+    "lose",
+    "pop"
+   ],
+   [
+    10,
+    "fill",
+    "click"
+   ]
+  ]
+ },
+ "f-28-dopamine-wrapped-data": {
+  "css": [
+   "Unbounded:wght@900"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Unbounded",
+   "w": 900,
+   "bg": "rays",
+   "bgk": "#6b00e8",
+   "gl": "rgba(255,62,181,.25)",
+   "ink": "#ffffff",
+   "ac": [
+    "#d4ff00",
+    "#ff5b00",
+    "#1ed760",
+    "#ff3eb5"
+   ],
+   "pan": "rgba(0,0,0,.25)",
+   "r": 0,
+   "trans": "blocks",
+   "td": 0.5,
+   "lw": 12,
+   "sp": -3,
+   "on": "#1a0040"
+  },
+  "lines": [
+   "It's been a year. The cafe on the corner's been counting.",
+   "You drank two hundred and twelve coffees.",
+   "That's about fifty litres. That's a bath. You drank a bath.",
+   "Your top day was Tuesday. Not Monday. On Monday, you were brave.",
+   "Your top order was a flat white. Your second was a flat white, but large.",
+   "You said, just one more, forty-four times.",
+   "You're in the top one percent for extra foam.",
+   "You sat by the window whenever you could. You left the good chair for the old man.",
+   "He had two hundred and ninety. He's the champion. He's never looked at his phone.",
+   "In April, you didn't come for nine days. We'd put your cup aside.",
+   "See you tomorrow. It's a Tuesday."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "Your|year",
+    "hl": "year"
+   },
+   {
+    "k": "num",
+    "b": 212,
+    "lab": "coffees"
+   },
+   {
+    "k": "icon",
+    "i": "bath",
+    "lab": "50 litres"
+   },
+   {
+    "k": "bars",
+    "h": "cups by day",
+    "d": [
+     [
+      "Mon",
+      24
+     ],
+     [
+      "Tue",
+      61
+     ],
+     [
+      "Wed",
+      40
+     ],
+     [
+      "Thu",
+      38
+     ],
+     [
+      "Fri",
+      49
+     ]
+    ],
+    "hl": 1
+   },
+   {
+    "k": "bars",
+    "h": "top orders",
+    "d": [
+     [
+      "flat white",
+      141
+     ],
+     [
+      "large flat white",
+      58
+     ],
+     [
+      "tea, once",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "b": 44,
+    "lab": "“just one more”"
+   },
+   {
+    "k": "type",
+    "t": "Top 1%|foam",
+    "hl": "1%"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "app-window",
+     "you"
+    ],
+    "b": [
+     "armchair",
+     "him"
+    ],
+    "lab": "+"
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "cups this year",
+    "d": [
+     [
+      "him",
+      290
+     ],
+     [
+      "you",
+      212
+     ]
+    ],
+    "hl": 0
+   },
+   {
+    "k": "num",
+    "b": 9,
+    "lab": "days in April"
+   },
+   {
+    "k": "type",
+    "t": "See you|Tuesday",
+    "hl": "tuesday"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "year",
+    "hit"
+   ],
+   [
+    1,
+    "hundred",
+    "coin"
+   ],
+   [
+    2,
+    "fifty",
+    "pop"
+   ],
+   [
+    4,
+    "order",
+    "tick"
+   ],
+   [
+    5,
+    "just",
+    "coin"
+   ],
+   [
+    7,
+    "whenever",
+    "hit"
+   ],
+   [
+    8,
+    "ninety",
+    "tick"
+   ],
+   [
+    10,
+    "tuesday",
+    "hit"
+   ]
+  ]
+ },
+ "f-29-elastic-pastel-browser": {
+  "css": [
+   "Figtree:wght@800"
+  ],
+  "mood": "warm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Figtree",
+   "w": 800,
+   "bg": "aurora",
+   "bgc": [
+    "#c4ceff",
+    "#e8deff",
+    "#ffd3b6",
+    "#ffe7d1"
+   ],
+   "bgk": "#c4ceff",
+   "ink": "#2c2f5b",
+   "ac": [
+    "#5b6bff",
+    "#ea6234",
+    "#9a7bff"
+   ],
+   "pan": "#fff",
+   "pshadow": "rgba(60,60,140,.2)",
+   "r": 34,
+   "trans": "push",
+   "td": 0.6,
+   "lw": 8,
+   "uib": "#fff",
+   "on": "#fff"
+  },
+  "lines": [
+   "You've got thirty-one tabs open. Nine of them are the same hotel.",
+   "Work's in there. So's your cousin's wedding. They're touching.",
+   "What if there were two sides? And you could just pull?",
+   "This one's blue. It knows about spreadsheets.",
+   "Pull. It stretches. It doesn't want to go. And then it goes.",
+   "This one's peach. It knows about soup.",
+   "Nothing's closed. It's behind you, holding its breath.",
+   "On this side, the office can't knock. We've checked. It's tried.",
+   "You'll pull it back about eleven times, the first evening. That's normal.",
+   "By Sunday, it's zero.",
+   "Oh, and book the hotel. It's gone up."
+  ],
+  "scenes": [
+   {
+    "k": "crowd",
+    "i": "app-window",
+    "n": 31,
+    "m": 9,
+    "c": 8,
+    "lab": "9 are the hotel"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "briefcase",
+     "work"
+    ],
+    "b": [
+     "gem",
+     "wedding"
+    ],
+    "lab": "+"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "briefcase",
+      "work"
+     ],
+     [
+      "hand",
+      "pull"
+     ],
+     [
+      "house",
+      "home"
+     ]
+    ]
+   },
+   {
+    "k": "ui",
+    "t": "Work",
+    "d": [
+     [
+      "sheet",
+      "Budget"
+     ],
+     [
+      "mail",
+      "Inbox",
+      "12"
+     ],
+     [
+      "calendar",
+      "Review",
+      "15:00"
+     ]
+    ],
+    "c": 0
+   },
+   {
+    "k": "morph",
+    "s": [
+     "square",
+     "circle",
+     "square"
+    ]
+   },
+   {
+    "k": "ui",
+    "t": "Home",
+    "d": [
+     [
+      "soup",
+      "Lentil soup"
+     ],
+     [
+      "gem",
+      "Wedding list"
+     ],
+     [
+      "hotel",
+      "The hotel",
+      "x9"
+     ]
+    ],
+    "c": 1
+   },
+   {
+    "k": "icon",
+    "i": "panel-left-close",
+    "lab": "still there"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "bell-off",
+      "office",
+      0
+     ],
+     [
+      "bell",
+      "Mum",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "line",
+    "d": [
+     11,
+     9,
+     6,
+     4,
+     2,
+     1,
+     0
+    ],
+    "h": "times you checked work",
+    "x": [
+     "Mon",
+     "Sun"
+    ]
+   },
+   {
+    "k": "num",
+    "b": 0,
+    "lab": "on Sunday"
+   },
+   {
+    "k": "ui",
+    "t": "The hotel",
+    "d": [
+     [
+      "bed-double",
+      "One room",
+      "₹6,200"
+     ]
+    ],
+    "btn": "Book it"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "open",
+    "tick"
+   ],
+   [
+    1,
+    "your",
+    "hit"
+   ],
+   [
+    2,
+    "there",
+    "pop"
+   ],
+   [
+    4,
+    "stretches",
+    "whoosh.short"
+   ],
+   [
+    5,
+    "peach",
+    "click"
+   ],
+   [
+    7,
+    "side",
+    "pop"
+   ],
+   [
+    8,
+    "back",
+    "riser"
+   ],
+   [
+    10,
+    "hotel",
+    "click"
+   ]
+  ]
+ },
+ "f-30-cosmos-starfield-chronicle": {
+  "css": [
+   "Jost:wght@300"
+  ],
+  "mood": "calm",
+  "speed": 0.9,
+  "gap": 0.8,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Jost",
+   "w": 300,
+   "bg": "stars",
+   "bgk": "#000000",
+   "ink": "#ffffff",
+   "ac": [
+    "#8fc1ff",
+    "#ffd9a0",
+    "#22c55e"
+   ],
+   "trans": "fade",
+   "td": 1.4,
+   "lw": 3,
+   "ilw": 0.7,
+   "sp": 2,
+   "pan": "rgba(255,255,255,.05)",
+   "ps": "rgba(255,255,255,.25)",
+   "r": 2,
+   "fill": "rgba(0,0,0,0)",
+   "in": "rise",
+   "fin": [
+    "bloom"
+   ],
+   "on": "#000",
+   "size": 200
+  },
+  "lines": [
+   "Somebody looked up, and asked why.",
+   "We don't know who. There wasn't any writing yet.",
+   "But the question got out. It went from one fire to the next.",
+   "Someone cut marks into a bone, to count the moon.",
+   "Someone noticed that a few of the stars were walking.",
+   "Someone ground two pieces of glass, and saw that Jupiter had company.",
+   "Someone did the sums, and said, the apple and the moon are the same thing.",
+   "We sent a machine to look. It's still going. It left in nineteen seventy-seven.",
+   "It's so far away now, that its voice takes most of a day to reach us.",
+   "The ships, the maps, the phone in your hand. They're all the same answer, still arriving.",
+   "And somewhere, tonight, someone small is looking up."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "Why",
+    "hl": "why",
+    "size": 300
+   },
+   {
+    "k": "type",
+    "t": "no name|no date",
+    "hl": "",
+    "size": 170
+   },
+   {
+    "k": "net",
+    "i": "flame",
+    "o": [
+     [
+      "flame",
+      ""
+     ],
+     [
+      "flame",
+      ""
+     ],
+     [
+      "flame",
+      ""
+     ],
+     [
+      "flame",
+      ""
+     ],
+     [
+      "flame",
+      ""
+     ],
+     [
+      "flame",
+      ""
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "moon",
+    "lab": "one mark a night"
+   },
+   {
+    "k": "crowd",
+    "i": "star",
+    "n": 40,
+    "m": 5,
+    "c": 10,
+    "lab": "five of them move"
+   },
+   {
+    "k": "net",
+    "i": "circle",
+    "o": [
+     [
+      "circle",
+      "Io"
+     ],
+     [
+      "circle",
+      "Europa"
+     ],
+     [
+      "circle",
+      "Ganymede"
+     ],
+     [
+      "circle",
+      "Callisto"
+     ]
+    ]
+   },
+   {
+    "k": "vs",
+    "a": [
+     "apple",
+     "apple"
+    ],
+    "b": [
+     "moon",
+     "moon"
+    ],
+    "lab": "="
+   },
+   {
+    "k": "icon",
+    "i": "satellite",
+    "lab": "1977"
+   },
+   {
+    "k": "line",
+    "d": [
+     0,
+     4,
+     9,
+     14,
+     19,
+     23
+    ],
+    "h": "hours, one way",
+    "nonum": 1
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "ship",
+      "ships"
+     ],
+     [
+      "map",
+      "maps"
+     ],
+     [
+      "smartphone",
+      "phones"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Why",
+    "hl": "why",
+    "size": 300
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "looked",
+    "hit"
+   ],
+   [
+    1,
+    "there",
+    "hit"
+   ],
+   [
+    2,
+    "went",
+    "pop"
+   ],
+   [
+    4,
+    "noticed",
+    "tick"
+   ],
+   [
+    5,
+    "ground",
+    "pop"
+   ],
+   [
+    7,
+    "machine",
+    "pop"
+   ],
+   [
+    8,
+    "that",
+    "riser"
+   ],
+   [
+    10,
+    "tonight",
+    "hit"
+   ]
+  ]
+ },
+ "f-31-phosphor-crt-arcade": {
+  "css": [
+   "Press Start 2P"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Press Start 2P",
+   "w": 400,
+   "up": 1,
+   "bgk": "#100700",
+   "ink": "#ffb000",
+   "ac": [
+    "#ffb000",
+    "#b85e00",
+    "#ffd57a"
+   ],
+   "pan": "#2a1500",
+   "ps": "#ffb000",
+   "tbg": "#100700",
+   "r": 0,
+   "trans": "flash",
+   "td": 0.25,
+   "lw": 8,
+   "sty": "glow",
+   "glow": 22,
+   "fps": 15,
+   "fin": [
+    "scan",
+    "bloom",
+    "crt"
+   ],
+   "on": "#100700",
+   "lead": 1.4
+  },
+  "lines": [
+   "Insert coin.",
+   "There's one machine left, at the back of the laundry. It still works, if you hit it.",
+   "It keeps ten names. Nine of them are kids from this street.",
+   "The top one says, M, U, M.",
+   "Nobody's beaten it since nineteen eighty-nine.",
+   "She says it was luck.",
+   "Her first go lasted eleven seconds. So did her second one.",
+   "She had an hour, twice a week, while the sheets went round.",
+   "She learned the pattern. Left, left, wait. Left, left, wait.",
+   "I asked her to show me. She put her bag down. She put on her glasses.",
+   "Ninety-eight thousand, five hundred. She said it was luck."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "Insert|coin",
+    "hl": "coin"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.4,
+      "point"
+     ]
+    ],
+    "x": [
+     [
+      "gamepad-2",
+      0.62,
+      0.55,
+      220
+     ]
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "user-round",
+    "n": 10,
+    "m": 9,
+    "c": 5
+   },
+   {
+    "k": "list",
+    "h": "high scores",
+    "d": [
+     [
+      "trophy",
+      "MUM  98,400"
+     ],
+     [
+      "medal",
+      "RAJ  61,200"
+     ],
+     [
+      "medal",
+      "KIM  58,900"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Since|1989",
+    "hl": "1989"
+   },
+   {
+    "k": "type",
+    "t": "“Luck”",
+    "hl": "luck"
+   },
+   {
+    "k": "bars",
+    "h": "seconds alive",
+    "d": [
+     [
+      "1",
+      11
+     ],
+     [
+      "2",
+      11
+     ],
+     [
+      "50",
+      95
+     ],
+     [
+      "300",
+      640
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "washing-machine",
+    "lab": "1 hour"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "arrow-left",
+      "left"
+     ],
+     [
+      "arrow-left",
+      "left"
+     ],
+     [
+      "pause",
+      "wait"
+     ]
+    ],
+    "loop": 1
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.35,
+      "stand",
+      "Hm."
+     ],
+     [
+      0.65,
+      "stand",
+      "Go on."
+     ]
+    ],
+    "x": [
+     [
+      "glasses",
+      0.5,
+      0.4,
+      150
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "b": 98500,
+    "lab": "new high score"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "coin",
+    "hit"
+   ],
+   [
+    1,
+    "left",
+    "pop"
+   ],
+   [
+    2,
+    "names",
+    "tick"
+   ],
+   [
+    4,
+    "since",
+    "hit"
+   ],
+   [
+    5,
+    "luck",
+    "hit"
+   ],
+   [
+    7,
+    "twice",
+    "pop"
+   ],
+   [
+    8,
+    "pattern",
+    "pop"
+   ],
+   [
+    10,
+    "five",
+    "coin"
+   ]
+  ]
+ },
+ "f-32-high-contrast-mincho-teaser": {
+  "css": [
+   "Playfair Display:wght@900"
+  ],
+  "mood": "driving",
+  "speed": 0.93,
+  "gap": 0.75,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Playfair Display",
+   "w": 900,
+   "up": 1,
+   "bgk": "#000000",
+   "ink": "#ffffff",
+   "ac": [
+    "#e8001d",
+    "#ff9400",
+    "#ffffff"
+   ],
+   "trans": "cut",
+   "lw": 10,
+   "sp": -4,
+   "in": "slam",
+   "size": 460,
+   "lead": 0.95,
+   "pan": "#111",
+   "r": 0,
+   "sx": 0,
+   "tl": 1
+  },
+  "lines": [
+   "Tomorrow.",
+   "Ten o'clock.",
+   "The results come out.",
+   "You've done nothing wrong. You feel as though you have.",
+   "The papers were marked three weeks ago. A stranger did it, with a cold cup of tea.",
+   "So it's already decided. It was decided on a Thursday.",
+   "You can't change it by staying awake.",
+   "You can't change it by refreshing the page at two in the morning. The page is asleep.",
+   "Your mother says that it doesn't matter. She's cleaned the kitchen twice.",
+   "Whatever it says, there'll be lunch.",
+   "People have failed this one, and built bridges. People have passed it, and lost their keys.",
+   "Ten o'clock. It's one number.",
+   "Sleep."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "Tomorrow",
+    "hl": "",
+    "size": 460
+   },
+   {
+    "k": "type",
+    "t": "10:00",
+    "hl": "10:00",
+    "size": 640
+   },
+   {
+    "k": "type",
+    "t": "The|results",
+    "hl": "results",
+    "size": 440
+   },
+   {
+    "k": "type",
+    "t": "Nothing|wrong",
+    "hl": "wrong",
+    "size": 440
+   },
+   {
+    "k": "type",
+    "t": "Three weeks|ago",
+    "hl": "ago",
+    "size": 360
+   },
+   {
+    "k": "type",
+    "t": "Already|decided",
+    "hl": "decided",
+    "size": 420
+   },
+   {
+    "k": "type",
+    "t": "Awake?",
+    "hl": "awake?",
+    "size": 460
+   },
+   {
+    "k": "type",
+    "t": "The page|is asleep",
+    "hl": "asleep",
+    "size": 400
+   },
+   {
+    "k": "type",
+    "t": "Twice",
+    "hl": "twice",
+    "size": 560
+   },
+   {
+    "k": "type",
+    "t": "Lunch",
+    "hl": "lunch",
+    "size": 600
+   },
+   {
+    "k": "type",
+    "t": "Bridges|keys",
+    "hl": "bridges",
+    "size": 440
+   },
+   {
+    "k": "type",
+    "t": "One|number",
+    "hl": "one",
+    "size": 440
+   },
+   {
+    "k": "type",
+    "t": "Sleep",
+    "hl": "sleep",
+    "size": 640
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "tomorrow",
+    "hit"
+   ],
+   [
+    2,
+    "come",
+    "hit"
+   ],
+   [
+    4,
+    "were",
+    "hit"
+   ],
+   [
+    5,
+    "decided",
+    "hit"
+   ],
+   [
+    7,
+    "refreshing",
+    "hit"
+   ],
+   [
+    8,
+    "mother",
+    "hit"
+   ],
+   [
+    10,
+    "have",
+    "hit"
+   ],
+   [
+    11,
+    "number",
+    "hit"
+   ]
+  ]
+ },
+ "f-34-blueprint-cad-drafting": {
+  "css": [
+   "Saira Condensed:wght@600"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Saira Condensed",
+   "up": 1,
+   "bg": "blue",
+   "bgk": "#0c2340",
+   "gl": "rgba(156,196,228,.10)",
+   "ink": "#f2f7fc",
+   "ac": [
+    "#f06449",
+    "#9cc4e4",
+    "#f5f1e8"
+   ],
+   "fill": "rgba(0,0,0,0)",
+   "pan": "rgba(156,196,228,.06)",
+   "ps": "#9cc4e4",
+   "r": 0,
+   "trans": "wipe",
+   "td": 0.6,
+   "lw": 5,
+   "ilw": 0.9,
+   "wall": "#f2f7fc",
+   "on": "#0c2340",
+   "block": "HAND PUMP  REV. C",
+   "sp": 1
+  },
+  "lines": [
+   "This is a hand pump. A village well. It works. Nobody under ten can use it.",
+   "So we took it apart. There are eleven pieces.",
+   "We measured the push. Twenty-two kilos, on the handle. That's a big suitcase.",
+   "Everyone said, make the handle longer.",
+   "We did. It hit the wall.",
+   "So we looked at every part, and asked what it cost, in kilos.",
+   "It wasn't the water. It was the seal. A ring of rubber, thinner than a finger.",
+   "It was too tight. It'd always been too tight. It was copied from an older drawing.",
+   "We cut a small lip into it, so that it only grips on the way up.",
+   "Nine kilos.",
+   "We changed one part of eleven. This is an invented pump. But check your seals."
+  ],
+  "scenes": [
+   {
+    "k": "solid",
+    "m": "bottle",
+    "wire": 1,
+    "c": 1,
+    "lab": "hand pump"
+   },
+   {
+    "k": "solid",
+    "m": "bottle",
+    "wire": 1,
+    "c": 1,
+    "ex": 1.1,
+    "lab": "11 parts"
+   },
+   {
+    "k": "num",
+    "b": 22,
+    "suf": " kg",
+    "lab": "to push"
+   },
+   {
+    "k": "size",
+    "d": [
+     [
+      "old handle",
+      60
+     ],
+     [
+      "long handle",
+      95
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "construction",
+    "lab": "no"
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Where the push goes (kg)",
+    "d": [
+     [
+      "seal",
+      13
+     ],
+     [
+      "water",
+      7
+     ],
+     [
+      "joints",
+      2
+     ]
+    ],
+    "hl": 0
+   },
+   {
+    "k": "ring",
+    "p": 0.6,
+    "lab": "the seal"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "file-text",
+      "1961"
+     ],
+     [
+      "file-text",
+      "1984"
+     ],
+     [
+      "file-text",
+      "today"
+     ]
+    ]
+   },
+   {
+    "k": "vs",
+    "a": [
+     "circle",
+     "old seal"
+    ],
+    "b": [
+     "circle-dot",
+     "new seal"
+    ],
+    "lab": "→"
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Push (kg)",
+    "d": [
+     [
+      "before",
+      22
+     ],
+     [
+      "after",
+      9
+     ]
+    ],
+    "hl": 1
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.4,
+      "cheer",
+      "Water!"
+     ]
+    ],
+    "x": [
+     [
+      "droplets",
+      0.62,
+      0.5,
+      200
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "hand",
+    "swell"
+   ],
+   [
+    1,
+    "apart",
+    "swell"
+   ],
+   [
+    2,
+    "push",
+    "coin"
+   ],
+   [
+    4,
+    "wall",
+    "pop"
+   ],
+   [
+    5,
+    "every",
+    "tick"
+   ],
+   [
+    7,
+    "always",
+    "pop"
+   ],
+   [
+    8,
+    "into",
+    "hit"
+   ],
+   [
+    10,
+    "part",
+    "pop"
+   ]
+  ]
+ },
+ "f-35-editorial-magazine-collage": {
+  "css": [
+   "Abril Fatface"
+  ],
+  "mood": "warm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Abril Fatface",
+   "w": 400,
+   "bg": "paper",
+   "bgk": "#f5efe2",
+   "ink": "#12243f",
+   "ac": [
+    "#ba2a1e",
+    "#e8b924",
+    "#153225"
+   ],
+   "trans": "push",
+   "td": 0.5,
+   "lw": 8,
+   "pan": "#fff",
+   "r": 2,
+   "tag": "#ba2a1e",
+   "tagc": "#fff",
+   "ls": 70,
+   "hb": "#e8b924",
+   "sub": 0,
+   "on": "#fff"
+  },
+  "lines": [
+   "In one bad spring, the shops closed. And thousands of ovens went on.",
+   "Flour ran out first. Then yeast. Then patience.",
+   "Everybody made the same loaf. It was flat. They photographed it anyway.",
+   "Then a neighbour said, could I buy one?",
+   "That's the sentence. That's where a kitchen turns into a shop.",
+   "She'd worked in insurance. Now she got up at four.",
+   "Twelve loaves on Monday. Thirty by June.",
+   "There wasn't any advertising. There was a smell.",
+   "Then the shops opened again. Half of the ovens went cold.",
+   "The other half had customers. You can't close a shop that's got customers. You live there.",
+   "She sold the desk. She needed the room, for flour."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "lab": "flat",
+    "p": 3
+   },
+   {
+    "k": "type",
+    "t": "Could I|buy one?",
+    "hl": "buy"
+   },
+   {
+    "k": "pic",
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "p": 5
+   },
+   {
+    "k": "bars",
+    "h": "loaves a day",
+    "d": [
+     [
+      "March",
+      2
+     ],
+     [
+      "April",
+      12
+     ],
+     [
+      "May",
+      21
+     ],
+     [
+      "June",
+      30
+     ]
+    ]
+   },
+   {
+    "k": "pic",
+    "lab": "the advertising",
+    "p": 6
+   },
+   {
+    "k": "crowd",
+    "i": "croissant",
+    "n": 20,
+    "m": 10,
+    "c": 10
+   },
+   {
+    "k": "pic",
+    "p": 7
+   },
+   {
+    "k": "pic",
+    "p": 8
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "shops",
+    "swell"
+   ],
+   [
+    1,
+    "first",
+    "swell"
+   ],
+   [
+    2,
+    "made",
+    "swell"
+   ],
+   [
+    4,
+    "where",
+    "swell"
+   ],
+   [
+    5,
+    "insurance",
+    "swell"
+   ],
+   [
+    7,
+    "advertising",
+    "swell"
+   ],
+   [
+    8,
+    "shops",
+    "tick"
+   ],
+   [
+    10,
+    "desk",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "cut-out vintage oven with a big loaf of bread, torn paper shapes in red and mustard",
+   "cut-out paper bags of flour spilling, torn red paper, halftone dots",
+   "cut-out hand holding a phone over a flat round loaf of bread, mustard paper background",
+   "cut-out small kitchen table with bread loaves and a handwritten blank price tag, dark green paper",
+   "cut-out woman in an apron with crossed arms, 1960s magazine photo style, red paper sun behind her",
+   "cut-out open window with a blue curtain and bread cooling on the sill, torn paper swirls",
+   "cut-out narrow town house with a loaf of bread as its roof, mustard and navy paper",
+   "cut-out office desk with stacks of flour bags on top of it, torn paper background in red"
+  ],
+  "art": "mid-century magazine paper collage, scissors-cut edges, halftone print texture, cream background, strong red mustard and navy, no text, no letters, no watermark"
+ },
+ "f-36-investigative-red-thread": {
+  "css": [
+   "Kalam:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Kalam",
+   "bg": "cork",
+   "bgk": "#b98d5a",
+   "ink": "#151311",
+   "ac": [
+    "#a81818",
+    "#e64942",
+    "#151311"
+   ],
+   "dr": [
+    "thread"
+   ],
+   "pan": "#f2efe6",
+   "pshadow": "rgba(40,20,0,.45)",
+   "r": 2,
+   "trans": "push",
+   "td": 0.5,
+   "lw": 6,
+   "tag": "#f2efe6",
+   "tagc": "#151311",
+   "fin": [
+    "vig"
+   ],
+   "on": "#fff"
+  },
+  "lines": [
+   "Somebody keeps moving the office plant.",
+   "On Monday, it was by the window. It was happy there.",
+   "On Tuesday, it was next to the printer. Nobody's happy there.",
+   "Let's look at what we know.",
+   "The cleaner? She waters it. She called it Gerald. She'd never.",
+   "The new boy? He's allergic. He sneezed when we asked.",
+   "Look at the days. Monday, Wednesday, Friday. Who's in late on those?",
+   "Follow the thread. The crumbs. The late nights. The missing chair.",
+   "It goes to accounts.",
+   "Mr Rao, from accounts, eats biscuits at eight o'clock, in the last patch of evening sun.",
+   "He takes the plant with him. He says that nobody should have to eat alone."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "lab": "the victim",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "p": 3
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "calendar",
+      "only at night"
+     ],
+     [
+      "footprints",
+      "wet footprints"
+     ],
+     [
+      "cookie",
+      "crumbs"
+     ]
+    ]
+   },
+   {
+    "k": "pic",
+    "lab": "waters it",
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "lab": "allergic",
+    "p": 5
+   },
+   {
+    "k": "time",
+    "d": [
+     [
+      "Mon",
+      "moved"
+     ],
+     [
+      "Wed",
+      "moved"
+     ],
+     [
+      "Fri",
+      "moved"
+     ]
+    ]
+   },
+   {
+    "k": "net",
+    "i": "circle-question-mark",
+    "o": [
+     [
+      "cookie",
+      "crumbs"
+     ],
+     [
+      "moon",
+      "late"
+     ],
+     [
+      "armchair",
+      "chair"
+     ],
+     [
+      "calculator",
+      "accounts"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Accounts",
+    "hl": "accounts"
+   },
+   {
+    "k": "pic",
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "lab": "case closed",
+    "p": 7
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "keeps",
+    "swell"
+   ],
+   [
+    1,
+    "window",
+    "swell"
+   ],
+   [
+    2,
+    "next",
+    "swell"
+   ],
+   [
+    4,
+    "waters",
+    "swell"
+   ],
+   [
+    5,
+    "sneezed",
+    "swell"
+   ],
+   [
+    7,
+    "thread",
+    "pop"
+   ],
+   [
+    8,
+    "accounts",
+    "hit"
+   ],
+   [
+    10,
+    "plant",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "polaroid photo of a large potted rubber plant alone in an empty office corridor, pinned on a corkboard",
+   "photo of a rubber plant beside a sunny office window",
+   "photo of a rubber plant squeezed beside a grey office printer, dim light",
+   "photo of a friendly cleaner in a blue uniform holding a small watering can in an office",
+   "photo of a young office worker sneezing into a tissue at his desk",
+   "photo of an older accountant with glasses sitting in an armchair beside a rubber plant in warm evening light, eating a biscuit, seen from the side",
+   "polaroid photo of an empty armchair and a rubber plant side by side in golden light"
+  ],
+  "art": "realistic photograph, office at evening, documentary look, invented people, no text, no letters, no watermark"
+ },
+ "f-38-continuity-ui-explainer": {
+  "css": [
+   "Instrument Sans:wght@700"
+  ],
+  "mood": "warm",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Instrument Sans",
+   "bg": "grad",
+   "bgc": [
+    "#f3f1ec",
+    "#dcd8cf"
+   ],
+   "bgk": "#eae7e0",
+   "ink": "#22252b",
+   "ac": [
+    "#e2703a",
+    "#3f7d6e",
+    "#4a6fd0"
+   ],
+   "pan": "#fff",
+   "pshadow": "rgba(50,40,30,.22)",
+   "r": 30,
+   "trans": "zoom",
+   "td": 0.8,
+   "cam": 2.4,
+   "lw": 7,
+   "uib": "#fff",
+   "tag": "rgba(255,255,255,.92)",
+   "tagc": "#22252b",
+   "on": "#fff",
+   "ls": 60
+  },
+  "lines": [
+   "You're looking at a room, on a phone.",
+   "Tap it. And don't stop. Go in.",
+   "You're standing in it. The picture didn't change. You just got closer.",
+   "That lamp's a real one. Touch it, and it tells you what it is.",
+   "The card grows out of the lamp. So you never ask, where did this come from?",
+   "Turn it on, on the card. It turns on, in the room.",
+   "Look out of the window. It's a street. It's also a map.",
+   "The bakery's four minutes away. It opens at seven.",
+   "Most apps cut. They show you a page, and then another page. Your eyes start again each time.",
+   "If one thing stays on the screen, you never get lost.",
+   "Now step back. The room gets small. And it's a phone, in your hand, on a bus."
+  ],
+  "scenes": [
+   {
+    "k": "ui",
+    "t": "Room 4",
+    "d": [
+     [
+      "bed-double",
+      "One bed"
+     ],
+     [
+      "sun",
+      "Faces east"
+     ]
+    ],
+    "btn": "Go in",
+    "dev": "phone"
+   },
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "lab": "paper lamp",
+    "p": 3
+   },
+   {
+    "k": "ui",
+    "t": "Paper lamp",
+    "d": [
+     [
+      "lamp",
+      "Warm light"
+     ],
+     [
+      "indian-rupee",
+      "1,250"
+     ]
+    ],
+    "btn": "Turn on"
+   },
+   {
+    "k": "button",
+    "t": "",
+    "slide": 1,
+    "c": 0,
+    "on": "room",
+    "w": 900,
+    "hh": 360
+   },
+   {
+    "k": "pic",
+    "p": 4
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "bed-double",
+      "room 4"
+     ],
+     [
+      "footprints",
+      "4 min"
+     ],
+     [
+      "croissant",
+      "bakery"
+     ]
+    ]
+   },
+   {
+    "k": "vs",
+    "a": [
+     "scissors",
+     "cut"
+    ],
+    "b": [
+     "move-right",
+     "carry on"
+    ],
+    "lab": "or"
+   },
+   {
+    "k": "type",
+    "t": "One thing|stays",
+    "hl": "stays"
+   },
+   {
+    "k": "pic",
+    "p": 5
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "room",
+    "click"
+   ],
+   [
+    1,
+    "stop",
+    "swell"
+   ],
+   [
+    2,
+    "picture",
+    "swell"
+   ],
+   [
+    4,
+    "grows",
+    "click"
+   ],
+   [
+    5,
+    "card",
+    "click"
+   ],
+   [
+    7,
+    "minutes",
+    "pop"
+   ],
+   [
+    8,
+    "apps",
+    "hit"
+   ],
+   [
+    10,
+    "back",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "photo of a hand holding a phone, behind it the open door of a bright bedroom, warm morning light",
+   "photo of a bright simple bedroom with a wooden bed and a tall window, view from the doorway",
+   "close photo of a paper lamp on a wooden bedside table, warm light",
+   "photo looking out of a tall window onto a quiet tree-lined street from the second floor, morning",
+   "photo of a hand holding a phone on a city bus, blurred window and seats behind, soft morning light"
+  ],
+  "art": "realistic photograph, natural light, clean interior, 35mm, no text, no letters, no watermark"
+ }
+}

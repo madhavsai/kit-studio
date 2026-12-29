@@ -1,0 +1,450 @@
+{
+ "css": [
+  "Varela Round"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Varela Round",
+  "w": 400,
+  "bgk": "#eef6f2",
+  "bg": "dots",
+  "gl": "rgba(40,90,80,.12)",
+  "ink": "#23403a",
+  "ac": [
+   "#4aa3ff",
+   "#ff8a5c",
+   "#ffd257",
+   "#7bd389"
+  ],
+  "on": "#fff",
+  "pan": "#fff",
+  "r": 40,
+  "trans": "out",
+  "td": 0.6,
+  "lw": 8,
+  "tree": "rgba(123,211,137,.8)",
+  "river": "rgba(0,0,0,0)",
+  "dim": "rgba(0,0,0,0)"
+ },
+ "lines": [
+  "Here are some blobs. Every morning, they go out to look for fruit.",
+  "One fruit, and a blob lives. Two, and it has a child.",
+  "Sometimes, two blobs arrive at the same fruit.",
+  "These blue ones share. Half each. Everybody's fine.",
+  "Now one child is born orange. Orange blobs don't share. They take.",
+  "Against a blue blob, that's wonderful. It gets nearly everything.",
+  "So the next day, there are two. Then five. Then thirty.",
+  "But look. When two orange ones meet, they fight all morning, and both go hungry.",
+  "So the more of them there are, the worse it is to be one.",
+  "The line stops in the middle. Neither side wins.",
+  "Nobody planned that balance. No blob even knows about it.",
+  "Change the size of the fruit, and it moves. That's the whole game."
+ ],
+ "scenes": [
+  {
+   "k": "tac",
+   "size": 1.2,
+   "u": [
+    [
+     0,
+     0.08,
+     0.9,
+     0.2,
+     0.4,
+     "",
+     "dot"
+    ],
+    [
+     0,
+     0.29,
+     0.9,
+     0.36,
+     0.52,
+     "",
+     "dot"
+    ],
+    [
+     0,
+     0.5,
+     0.9,
+     0.52,
+     0.4,
+     "",
+     "dot"
+    ],
+    [
+     0,
+     0.71,
+     0.9,
+     0.6799999999999999,
+     0.52,
+     "",
+     "dot"
+    ],
+    [
+     0,
+     0.9199999999999999,
+     0.9,
+     0.8400000000000001,
+     0.4,
+     "",
+     "dot"
+    ],
+    [
+     2,
+     0.15,
+     0.24,
+     null,
+     null,
+     "",
+     "ball"
+    ],
+    [
+     2,
+     0.29000000000000004,
+     0.24,
+     null,
+     null,
+     "",
+     "ball"
+    ],
+    [
+     2,
+     0.43000000000000005,
+     0.24,
+     null,
+     null,
+     "",
+     "ball"
+    ],
+    [
+     2,
+     0.5700000000000001,
+     0.24,
+     null,
+     null,
+     "",
+     "ball"
+    ],
+    [
+     2,
+     0.7100000000000001,
+     0.24,
+     null,
+     null,
+     "",
+     "ball"
+    ],
+    [
+     2,
+     0.8500000000000001,
+     0.24,
+     null,
+     null,
+     "",
+     "ball"
+    ],
+    [
+     2,
+     0.15,
+     0.44,
+     null,
+     null,
+     "",
+     "ball"
+    ],
+    [
+     2,
+     0.29000000000000004,
+     0.44,
+     null,
+     null,
+     "",
+     "ball"
+    ],
+    [
+     2,
+     0.43000000000000005,
+     0.44,
+     null,
+     null,
+     "",
+     "ball"
+    ],
+    [
+     2,
+     0.5700000000000001,
+     0.44,
+     null,
+     null,
+     "",
+     "ball"
+    ],
+    [
+     2,
+     0.7100000000000001,
+     0.44,
+     null,
+     null,
+     "",
+     "ball"
+    ],
+    [
+     2,
+     0.8500000000000001,
+     0.44,
+     null,
+     null,
+     "",
+     "ball"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "apple",
+     "1 fruit: it lives"
+    ],
+    [
+     "cherry",
+     "2 fruits: it has a child"
+    ],
+    [
+     "moon",
+     "0 fruits: goodnight"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "size": 2,
+   "u": [
+    [
+     0,
+     0.2,
+     0.5,
+     0.4,
+     0.5,
+     "",
+     "dot"
+    ],
+    [
+     0,
+     0.8,
+     0.5,
+     0.6,
+     0.5,
+     "",
+     "dot"
+    ],
+    [
+     2,
+     0.5,
+     0.5,
+     null,
+     null,
+     "",
+     "ball"
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "apple",
+    "sharer",
+    "half"
+   ],
+   "b": [
+    "apple",
+    "sharer",
+    "half"
+   ],
+   "lab": "&"
+  },
+  {
+   "k": "shapes",
+   "s": [
+    [
+     "circle",
+     0.5,
+     0.46,
+     230,
+     1
+    ]
+   ],
+   "t": "a taker",
+   "ty": 0.84,
+   "size": 100
+  },
+  {
+   "k": "bars",
+   "h": "Sharer meets taker",
+   "d": [
+    [
+     "sharer",
+     1
+    ],
+    [
+     "taker",
+     3
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "h": "Blobs",
+   "d": [
+    1,
+    2,
+    5,
+    12,
+    30,
+    44,
+    50
+   ],
+   "d2": [
+    60,
+    60,
+    58,
+    50,
+    36,
+    28,
+    26
+   ],
+   "n": [
+    "takers",
+    "sharers"
+   ],
+   "nonum": 1
+  },
+  {
+   "k": "bars",
+   "h": "Taker meets taker",
+   "d": [
+    [
+     "taker",
+     0.2
+    ],
+    [
+     "taker 2",
+     0.2
+    ]
+   ],
+   "max": 3,
+   "dec": 1
+  },
+  {
+   "k": "line",
+   "h": "Fruit per taker",
+   "d": [
+    3,
+    2.8,
+    2.3,
+    1.7,
+    1.2,
+    1,
+    1
+   ],
+   "dec": 1,
+   "x": [
+    "few takers",
+    "many takers"
+   ]
+  },
+  {
+   "k": "line",
+   "h": "Blobs",
+   "d": [
+    1,
+    5,
+    30,
+    50,
+    46,
+    49,
+    48,
+    49
+   ],
+   "d2": [
+    60,
+    58,
+    36,
+    26,
+    30,
+    27,
+    29,
+    28
+   ],
+   "n": [
+    "takers",
+    "sharers"
+   ],
+   "nonum": 1
+  },
+  {
+   "k": "crowd",
+   "i": "smile",
+   "n": 66,
+   "m": 42,
+   "lab": "about two in three"
+  },
+  {
+   "k": "type",
+   "t": "Change|the fruit",
+   "hl": "fruit"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "some",
+   "whoosh.short"
+  ],
+  [
+   1,
+   "blob",
+   "pop"
+  ],
+  [
+   2,
+   "blobs",
+   "whoosh.short"
+  ],
+  [
+   4,
+   "born",
+   "pop"
+  ],
+  [
+   5,
+   "blue",
+   "tick"
+  ],
+  [
+   7,
+   "when",
+   "tick"
+  ],
+  [
+   8,
+   "them",
+   "riser"
+  ],
+  [
+   10,
+   "planned",
+   "tick"
+  ],
+  [
+   11,
+   "size",
+   "hit"
+  ]
+ ]
+}

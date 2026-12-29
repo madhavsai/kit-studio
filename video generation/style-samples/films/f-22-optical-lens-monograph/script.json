@@ -1,0 +1,93 @@
+{
+ "css": [
+  "EB Garamond:ital,wght@0,500;1,500",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.4,
+ "target": 55,
+ "art": "black and white close-up craft photograph, optical glass lens workshop, old hands, fine dust, soft window light, shallow focus, fine grain, no text, no letters, no watermark",
+ "look": {
+  "font": "EB Garamond",
+  "w": 500,
+  "st": "italic",
+  "col": "#fff",
+  "size": 80,
+  "title": "The man who grinds lenses",
+  "ts": 108,
+  "trans": "fade",
+  "td": 1.1,
+  "fx": [
+   "dust",
+   "grain"
+  ],
+  "gr": 0.1,
+  "words": [
+   [
+    3,
+    "sand",
+    "sand, then finer sand",
+    "b"
+   ],
+   [
+    7,
+    "wavelength",
+    "less than a wavelength of light",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "He begins with a piece of glass as thick as a book.",
+  "It isn't clear yet. It looks like ice on a bad road.",
+  "He presses it on a metal bowl, and turns it. Round, and round.",
+  "Between them, there's wet sand. Then finer sand. Then something finer than flour.",
+  "He doesn't look at it much. He listens.",
+  "When the sound changes, it's time to stop.",
+  "Then he polishes, for hours, with a soft black cloth of pitch.",
+  "The last mistakes are smaller than a wavelength of light. He takes those out by hand.",
+  "He holds it up. For the first time, there's nothing there.",
+  "And through it, everything.",
+  "Somewhere, someone will take a picture of their child with this.",
+  "They'll never think about the glass. He says that's how he knows it's good."
+ ],
+ "pics": [
+  "a thick round block of raw optical glass on a workshop table",
+  "a cloudy rough round glass disc held in two hands",
+  "old hands turning a glass disc on a metal grinding bowl",
+  "wet grey grinding powder around a glass lens, close-up",
+  "side profile of an old craftsman with closed eyes, workshop",
+  "close-up of an old craftsman's ear and grey hair, soft light",
+  "hands polishing a round lens on a dark polishing tool",
+  "a perfect clear lens with thin curved rainbow-like rings, black and white",
+  "an old hand holding up a perfectly clear lens against a window",
+  "a landscape upside down inside a round glass lens",
+  "an old camera on a table by a window, soft light",
+  "an old craftsman smiling slightly in a dark workshop by the window"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "round",
+   "whoosh.long"
+  ],
+  [
+   5,
+   "stop",
+   "tock"
+  ],
+  [
+   8,
+   "nothing",
+   "swell"
+  ],
+  [
+   10,
+   "picture",
+   "snap"
+  ]
+ ]
+}

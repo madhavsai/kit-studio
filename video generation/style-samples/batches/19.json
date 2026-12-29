@@ -1,0 +1,3942 @@
+{
+ "f-01-kinetic-rsvp-launch": {
+  "css": [
+   "Host Grotesk:wght@800"
+  ],
+  "mood": "driving",
+  "speed": 1.0,
+  "gap": 0.6,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Host Grotesk",
+   "w": 800,
+   "bgk": "#ffffff",
+   "ink": "#0b0b0b",
+   "ac": [
+    "#ff4d00"
+   ],
+   "trans": "cut",
+   "lw": 10,
+   "sp": -5
+  },
+  "lines": [
+   "This is one word at a time.",
+   "You can't skip ahead. There's no ahead.",
+   "Normally, your eyes jump. Four jumps for every line. And they go back, a lot, without telling you.",
+   "Here, the word comes to you. So your eyes can sit down.",
+   "People read about two hundred and forty words a minute. This is nearly two hundred. It feels like more.",
+   "Try it with a list. Bread. Milk. Eggs. That blue thing for the sink.",
+   "Try it with bad news.",
+   "I sold your guitar.",
+   "See? You couldn't look away.",
+   "It's good for a few lines. It's terrible for a novel. You need to go back, in a novel.",
+   "So use it for one thing, that somebody has to hear.",
+   "I didn't sell your guitar."
+  ],
+  "scenes": [
+   {
+    "k": "rsvp",
+    "hl": "one"
+   },
+   {
+    "k": "rsvp",
+    "hl": "no"
+   },
+   {
+    "k": "rsvp",
+    "hl": "jump,back"
+   },
+   {
+    "k": "rsvp",
+    "hl": "sit"
+   },
+   {
+    "k": "rsvp",
+    "hl": "more"
+   },
+   {
+    "k": "rsvp",
+    "hl": "bread,milk,eggs,blue"
+   },
+   {
+    "k": "rsvp",
+    "hl": "bad"
+   },
+   {
+    "k": "rsvp",
+    "hl": "sold,guitar"
+   },
+   {
+    "k": "rsvp",
+    "hl": "away"
+   },
+   {
+    "k": "rsvp",
+    "hl": "terrible,back"
+   },
+   {
+    "k": "rsvp",
+    "hl": "one"
+   },
+   {
+    "k": "rsvp",
+    "hl": "didn't"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "word",
+    "tick"
+   ],
+   [
+    1,
+    "ahead",
+    "tick"
+   ],
+   [
+    2,
+    "your",
+    "tick"
+   ],
+   [
+    4,
+    "read",
+    "tick"
+   ],
+   [
+    5,
+    "list",
+    "tick"
+   ],
+   [
+    7,
+    "your",
+    "tick"
+   ],
+   [
+    8,
+    "away",
+    "tick"
+   ],
+   [
+    10,
+    "that",
+    "tick"
+   ],
+   [
+    11,
+    "your",
+    "tick"
+   ]
+  ]
+ },
+ "f-02-macro-ui-shader": {
+  "css": [
+   "Outfit:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Outfit",
+   "bg": "spot",
+   "bgc": [
+    "#16161c",
+    "#000000"
+   ],
+   "bgk": "#000",
+   "ink": "#fff",
+   "ac": [
+    "#ff5a1f",
+    "#3ddc84",
+    "#5b8cff"
+   ],
+   "track": "#24242b",
+   "depth": 60,
+   "trans": "fade",
+   "td": 0.5,
+   "lw": 6,
+   "sty": "glow",
+   "glow": 30,
+   "fin": [
+    "bloom"
+   ],
+   "pan": "#1b1b22",
+   "r": 20
+  },
+  "lines": [
+   "A button has one job. It has to make you sure.",
+   "Look at how thick it is. That tells your thumb that it goes down.",
+   "It goes down by two millimetres. If it didn't, you'd press it again.",
+   "That's what's wrong with the lift. It gives you nothing. So you press it nine times.",
+   "Now, a switch. It's better than a button, because it stays.",
+   "You can look at it later, and see what you decided.",
+   "The knob should be a little late. Not slow. Just heavy.",
+   "A hundred milliseconds feels like now. Three hundred feels like work.",
+   "And a dangerous one should be far away, and a bit ugly.",
+   "The best button's the one that you don't remember pressing.",
+   "You pressed about four hundred of them today. How many can you name?"
+  ],
+  "scenes": [
+   {
+    "k": "button",
+    "t": "",
+    "w": 1300,
+    "hh": 560
+   },
+   {
+    "k": "button",
+    "t": "",
+    "w": 1500,
+    "hh": 600,
+    "on": "thumb"
+   },
+   {
+    "k": "button",
+    "t": "",
+    "w": 1300,
+    "hh": 520,
+    "on": "down"
+   },
+   {
+    "k": "crowd",
+    "i": "arrow-up",
+    "n": 9,
+    "m": 9,
+    "c": 9,
+    "lab": "it heard you the first time"
+   },
+   {
+    "k": "button",
+    "t": "",
+    "slide": 1,
+    "w": 1300,
+    "hh": 560,
+    "on": "stays",
+    "c": 1
+   },
+   {
+    "k": "icon",
+    "i": "eye"
+   },
+   {
+    "k": "button",
+    "t": "",
+    "slide": 1,
+    "w": 1300,
+    "hh": 560,
+    "on": "heavy",
+    "c": 2
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Feels like (ms)",
+    "d": [
+     [
+      "now",
+      100
+     ],
+     [
+      "work",
+      300
+     ],
+     [
+      "broken",
+      1000
+     ]
+    ]
+   },
+   {
+    "k": "button",
+    "t": "Delete",
+    "w": 1100,
+    "c": 0,
+    "on": "ugly"
+   },
+   {
+    "k": "button",
+    "t": "OK",
+    "w": 700,
+    "c": 1,
+    "on": "pressing"
+   },
+   {
+    "k": "type",
+    "t": "400",
+    "hl": "400",
+    "size": 420
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "make",
+    "click"
+   ],
+   [
+    1,
+    "thick",
+    "click"
+   ],
+   [
+    2,
+    "down",
+    "click"
+   ],
+   [
+    4,
+    "better",
+    "click"
+   ],
+   [
+    5,
+    "later",
+    "pop"
+   ],
+   [
+    7,
+    "milliseconds",
+    "tick"
+   ],
+   [
+    8,
+    "should",
+    "click"
+   ],
+   [
+    10,
+    "about",
+    "hit"
+   ]
+  ]
+ },
+ "f-03-monochrome-3d-dof": {
+  "css": [
+   "Figtree:wght@700"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Figtree",
+   "bg": "grad",
+   "bgc": [
+    "#f7f7f7",
+    "#cfcfcf"
+   ],
+   "bgk": "#e6e6e6",
+   "ink": "#161616",
+   "ac": [
+    "#161616",
+    "#8a8a8a",
+    "#161616"
+   ],
+   "pan": "#ffffff",
+   "pshadow": "rgba(0,0,0,.25)",
+   "r": 18,
+   "trans": "zoom",
+   "td": 0.8,
+   "tl": 1.5,
+   "cam": 2.4,
+   "lw": 6,
+   "fin": [
+    [
+     "tilt",
+     1
+    ]
+   ],
+   "uib": "#fff",
+   "btc": "#fff",
+   "on": "#fff"
+  },
+  "lines": [
+   "There are forty things on your list. You can do one.",
+   "So everything else goes out of focus. It's still there. It just stops shouting.",
+   "Write to Meena.",
+   "Not all of it. The first line.",
+   "You've been putting it off for three weeks. It took ninety seconds.",
+   "Done. It goes grey. The next one comes to the front.",
+   "You can't see how many are left. That's on purpose.",
+   "A long list doesn't make you faster. It makes you look at the list.",
+   "At the end of the day, it shows you what you did. Only that.",
+   "Three. That's a good day.",
+   "Thirty-seven are still out there, in the blur. They'll wait."
+  ],
+  "scenes": [
+   {
+    "k": "crowd",
+    "i": "square",
+    "n": 40,
+    "m": 1,
+    "c": 10
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "square",
+      "call the bank"
+     ],
+     [
+      "square",
+      "write to Meena"
+     ],
+     [
+      "square",
+      "fix the tap"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Write to|Meena",
+    "hl": "meena"
+   },
+   {
+    "k": "ui",
+    "t": "Meena",
+    "d": [
+     [
+      "pencil",
+      "I've been meaning to"
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Minutes",
+    "d": [
+     [
+      "worrying",
+      60
+     ],
+     [
+      "writing",
+      1.5
+     ]
+    ],
+    "dec": 1
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "square-check",
+      "write to Meena",
+      1
+     ],
+     [
+      "square",
+      "fix the tap"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "eye-closed",
+    "lab": "on purpose"
+   },
+   {
+    "k": "type",
+    "t": "Look at|one",
+    "hl": "one"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "check",
+      "Meena",
+      1
+     ],
+     [
+      "check",
+      "the tap",
+      1
+     ],
+     [
+      "check",
+      "a walk",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "num",
+    "b": 3
+   },
+   {
+    "k": "crowd",
+    "i": "square",
+    "n": 37,
+    "m": 0,
+    "c": 13
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "forty",
+    "tick"
+   ],
+   [
+    1,
+    "else",
+    "pop"
+   ],
+   [
+    2,
+    "meena",
+    "hit"
+   ],
+   [
+    4,
+    "putting",
+    "tick"
+   ],
+   [
+    5,
+    "goes",
+    "pop"
+   ],
+   [
+    7,
+    "list",
+    "hit"
+   ],
+   [
+    8,
+    "what",
+    "pop"
+   ],
+   [
+    10,
+    "there",
+    "tick"
+   ]
+  ]
+ },
+ "f-04-3d-command-palette": {
+  "css": [
+   "Hubot Sans:wght@800"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Hubot Sans",
+   "w": 800,
+   "bg": [
+    "spot",
+    "stars"
+   ],
+   "bgc": [
+    "#2a1a5e",
+    "#07040f"
+   ],
+   "bgk": "#07040f",
+   "ink": "#fff",
+   "ac": [
+    "#b28dff",
+    "#5ef1ff",
+    "#ff8ad8",
+    "#ffe066"
+   ],
+   "pan": "rgba(255,255,255,.1)",
+   "ps": "rgba(255,255,255,.35)",
+   "r": 26,
+   "trans": "zoom",
+   "td": 0.45,
+   "cam": 3,
+   "tl": 1.4,
+   "lw": 7,
+   "uib": "#1b1235",
+   "uic": "#fff",
+   "uip": "rgba(255,255,255,.1)"
+  },
+  "lines": [
+   "Imagine a kitchen where nothing's in a cupboard. It's all in the air.",
+   "You say the first two letters, and it comes to you.",
+   "S, P. Spoon.",
+   "You don't need to know where it lives. You only need its name.",
+   "Half a name's enough. Wrong spelling's fine. It knows you.",
+   "The things you use most come first. Tea. Always tea.",
+   "The fish kettle's at the back. It's very far away.",
+   "It can do things, too, not only find them. Type, boil.",
+   "Two seconds, and your hands never went looking.",
+   "After a week, you forget that there were ever cupboards.",
+   "After a month, you can't find a spoon in anybody else's house."
+  ],
+  "scenes": [
+   {
+    "k": "net",
+    "i": "search",
+    "o": [
+     [
+      "utensils",
+      "spoons"
+     ],
+     [
+      "soup",
+      "pots"
+     ],
+     [
+      "wheat",
+      "flour"
+     ],
+     [
+      "milk",
+      "milk"
+     ],
+     [
+      "egg",
+      "eggs"
+     ],
+     [
+      "cookie",
+      "biscuits"
+     ]
+    ]
+   },
+   {
+    "k": "ui",
+    "t": "sp",
+    "d": [
+     [
+      "utensils",
+      "spoon"
+     ],
+     [
+      "leaf",
+      "spinach"
+     ],
+     [
+      "sparkles",
+      "special jar"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "sp|spoon",
+    "hl": "spoon"
+   },
+   {
+    "k": "icon",
+    "i": "search",
+    "lab": "only its name"
+   },
+   {
+    "k": "ui",
+    "t": "tomatoe sorce",
+    "d": [
+     [
+      "soup",
+      "tomato sauce"
+     ],
+     [
+      "shopping-basket",
+      "buy tomatoes"
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "How often",
+    "d": [
+     [
+      "tea",
+      61
+     ],
+     [
+      "salt",
+      44
+     ],
+     [
+      "fish kettle",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "fish",
+    "lab": "hello?",
+    "size": 180
+   },
+   {
+    "k": "ui",
+    "t": "boil",
+    "d": [
+     [
+      "flame",
+      "Boil water",
+      "now"
+     ],
+     [
+      "egg",
+      "Boil an egg",
+      "6 min"
+     ]
+    ],
+    "btn": "Go"
+   },
+   {
+    "k": "num",
+    "b": 2,
+    "suf": " s"
+   },
+   {
+    "k": "type",
+    "t": "What|cupboards?",
+    "hl": "cupboards"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.5,
+      "shrug",
+      "Sp?"
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "kitchen",
+    "pop"
+   ],
+   [
+    1,
+    "letters",
+    "click"
+   ],
+   [
+    2,
+    "spoon",
+    "hit"
+   ],
+   [
+    4,
+    "enough",
+    "click"
+   ],
+   [
+    5,
+    "most",
+    "tick"
+   ],
+   [
+    7,
+    "only",
+    "click"
+   ],
+   [
+    8,
+    "your",
+    "coin"
+   ],
+   [
+    10,
+    "month",
+    "pop"
+   ]
+  ]
+ },
+ "f-05-prism-edge-network": {
+  "css": [
+   "Exo:wght@800"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Exo",
+   "w": 800,
+   "bg": "spot",
+   "bgc": [
+    "#10131f",
+    "#000"
+   ],
+   "bgk": "#000",
+   "ink": "#fff",
+   "ac": [
+    "#ffffff",
+    "#4ab8ff",
+    "#ffe14d"
+   ],
+   "trans": "fade",
+   "td": 0.7,
+   "lw": 5,
+   "fin": [
+    "bloom"
+   ],
+   "pan": "rgba(255,255,255,.08)",
+   "ps": "rgba(255,255,255,.3)",
+   "r": 12,
+   "sty": "glow",
+   "glow": 14
+  },
+  "lines": [
+   "White light goes in. It looks simple. It isn't.",
+   "In sixteen sixty-six, a young man was stuck at home, because of the plague.",
+   "He'd bought a small glass triangle, at a fair.",
+   "Everybody thought that the glass put the colours in.",
+   "So he did a clever thing. He took only the red, and sent it through another one.",
+   "It came out red. Just red. The glass added nothing.",
+   "The colours were already in there. All of them, walking together.",
+   "Glass slows them down. But not equally. Violet's slowest, so it bends the most.",
+   "Each one leaves by its own door.",
+   "A raindrop does it for free, and doesn't write a book about it.",
+   "He did. His name was Newton. The plague passed."
+  ],
+  "scenes": [
+   {
+    "k": "prism"
+   },
+   {
+    "k": "icon",
+    "i": "house",
+    "lab": "1666"
+   },
+   {
+    "k": "prism",
+    "n": 1
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "sun",
+      "white"
+     ],
+     [
+      "triangle",
+      "glass adds?"
+     ],
+     [
+      "rainbow",
+      "colours"
+     ]
+    ]
+   },
+   {
+    "k": "prism",
+    "n": 2
+   },
+   {
+    "k": "type",
+    "t": "Still red",
+    "hl": "red"
+   },
+   {
+    "k": "prism",
+    "d": [
+     "red",
+     "orange",
+     "yellow",
+     "green",
+     "blue",
+     "violet"
+    ]
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "How much it bends (sketch)",
+    "d": [
+     [
+      "red",
+      42
+     ],
+     [
+      "green",
+      47
+     ],
+     [
+      "violet",
+      55
+     ]
+    ]
+   },
+   {
+    "k": "prism"
+   },
+   {
+    "k": "icon",
+    "i": "cloud-rain-wind",
+    "lab": "free"
+   },
+   {
+    "k": "type",
+    "t": "Newton",
+    "hl": "newton"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "light",
+    "swell"
+   ],
+   [
+    1,
+    "young",
+    "pop"
+   ],
+   [
+    2,
+    "small",
+    "swell"
+   ],
+   [
+    4,
+    "thing",
+    "swell"
+   ],
+   [
+    5,
+    "just",
+    "hit"
+   ],
+   [
+    7,
+    "slows",
+    "tick"
+   ],
+   [
+    8,
+    "leaves",
+    "swell"
+   ],
+   [
+    10,
+    "newton",
+    "hit"
+   ]
+  ]
+ },
+ "f-06-codeflow-diff-ide": {
+  "css": [
+   "Source Code Pro:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Source Code Pro",
+   "bgk": "#1b1d23",
+   "ink": "#e6e8ee",
+   "ac": [
+    "#3fb950",
+    "#ff7b72",
+    "#79c0ff"
+   ],
+   "tbg": "#0d1117",
+   "trans": "push",
+   "td": 0.35,
+   "lw": 7,
+   "pan": "#262a33",
+   "r": 10,
+   "cam": 0.6
+  },
+  "lines": [
+   "Somebody named this thing badly, eight years ago.",
+   "Do stuff two. There's no do stuff one.",
+   "It's a tax. It's always been a tax. Let's say so.",
+   "But it's used in forty-one files.",
+   "Change them all by hand, and you'll miss one. The one that sends invoices.",
+   "So let the machine do it. It doesn't get bored.",
+   "Then run the tests. Red. One of them was multiplying it twice.",
+   "That bug's older than the intern.",
+   "A bad name was hiding it. Nobody looks twice at stuff.",
+   "Two lines fixed. Two hundred and thirteen green.",
+   "Commit. Say what you did, and why. Somebody will thank you. Probably you."
+  ],
+  "scenes": [
+   {
+    "k": "term",
+    "f": "bill.py",
+    "size": 56,
+    "d": [
+     "$ def do_stuff2(x):",
+     "$     return x * 0.18"
+    ]
+   },
+   {
+    "k": "type",
+    "t": "do_stuff2",
+    "hl": "do_stuff2"
+   },
+   {
+    "k": "term",
+    "f": "bill.py",
+    "size": 56,
+    "d": [
+     "- def do_stuff2(x):",
+     "-     return x * 0.18",
+     "+ def sales_tax(price):",
+     "+     return price * TAX_RATE"
+    ]
+   },
+   {
+    "k": "crowd",
+    "i": "file-code",
+    "n": 41,
+    "m": 41,
+    "c": 14,
+    "lab": "41 files"
+   },
+   {
+    "k": "icon",
+    "i": "file-warning",
+    "lab": "that one"
+   },
+   {
+    "k": "term",
+    "f": "41 files",
+    "size": 46,
+    "d": [
+     "- total = p + do_stuff2(p)",
+     "+ total = p + sales_tax(p)",
+     "- t2 = do_stuff2(cart)",
+     "+ tax = sales_tax(cart)",
+     "# and 39 more"
+    ]
+   },
+   {
+    "k": "term",
+    "f": "tests",
+    "size": 52,
+    "d": [
+     "+ 212 passed",
+     "- 1 failed: refund.py",
+     "# taxed the tax"
+    ]
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Years",
+    "d": [
+     [
+      "the bug",
+      8
+     ],
+     [
+      "intern here",
+      0.3
+     ]
+    ],
+    "dec": 1,
+    "hl": 0
+   },
+   {
+    "k": "type",
+    "t": "Bad names|hide bugs",
+    "hl": "hide"
+   },
+   {
+    "k": "term",
+    "f": "tests",
+    "size": 64,
+    "d": [
+     "+ 213 passed"
+    ]
+   },
+   {
+    "k": "term",
+    "f": "git",
+    "size": 46,
+    "d": [
+     "$ git commit -m",
+     "> Name the tax a tax.",
+     "> Refunds were taxed twice."
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "named",
+    "key"
+   ],
+   [
+    1,
+    "stuff",
+    "hit"
+   ],
+   [
+    2,
+    "been",
+    "key"
+   ],
+   [
+    4,
+    "them",
+    "pop"
+   ],
+   [
+    5,
+    "bored",
+    "key"
+   ],
+   [
+    7,
+    "older",
+    "tick"
+   ],
+   [
+    8,
+    "hiding",
+    "hit"
+   ],
+   [
+    10,
+    "what",
+    "key"
+   ]
+  ]
+ },
+ "f-07-elastic-zoom-demo": {
+  "css": [
+   "Hanken Grotesk:wght@800"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Hanken Grotesk",
+   "w": 800,
+   "bg": "aurora",
+   "bgc": [
+    "#ffe9d6",
+    "#ffb199",
+    "#b3a1ff",
+    "#ffd36e"
+   ],
+   "bgk": "#ffe9d6",
+   "ink": "#2a1c33",
+   "ac": [
+    "#7048e8",
+    "#f76707",
+    "#0ca678"
+   ],
+   "pan": "#fff",
+   "pshadow": "rgba(80,30,60,.25)",
+   "r": 24,
+   "trans": "zoom",
+   "td": 0.4,
+   "cam": 2.6,
+   "lw": 7
+  },
+  "lines": [
+   "Let me show you how to split a bill, without losing a friend.",
+   "Click here. Take a photo of the bill.",
+   "Zoom in. It's read every line. It even found the bread that nobody ordered.",
+   "Now, drag each dish to a face.",
+   "Ben didn't drink. So he doesn't pay for the wine. This is where friendships end, normally.",
+   "Shared things split themselves. Bread, by four.",
+   "Click. Everybody gets one number, and no story.",
+   "Not, can you send me about a thousand. Nine hundred and twenty.",
+   "Chi paid already. She always does.",
+   "Anu's thinking about it.",
+   "It's a made-up app. But try it with a pencil. It works."
+  ],
+  "scenes": [
+   {
+    "k": "ui",
+    "t": "Dinner",
+    "d": [
+     [
+      "soup",
+      "Soup",
+      "₹320"
+     ],
+     [
+      "fish",
+      "Fish",
+      "₹890"
+     ],
+     [
+      "wine",
+      "Wine",
+      "₹1,400"
+     ]
+    ]
+   },
+   {
+    "k": "ui",
+    "t": "New split",
+    "d": [
+     [
+      "camera",
+      "Photo"
+     ],
+     [
+      "keyboard",
+      "Type it"
+     ]
+    ],
+    "btn": "Photo"
+   },
+   {
+    "k": "ui",
+    "t": "We found",
+    "d": [
+     [
+      "check",
+      "Soup"
+     ],
+     [
+      "check",
+      "Fish"
+     ],
+     [
+      "circle-question-mark",
+      "Bread?"
+     ]
+    ]
+   },
+   {
+    "k": "net",
+    "i": "receipt",
+    "o": [
+     [
+      "user-round",
+      "Anu"
+     ],
+     [
+      "user-round",
+      "Ben"
+     ],
+     [
+      "user-round",
+      "Chi"
+     ],
+     [
+      "user-round",
+      "you"
+     ]
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "wine",
+      "Anu, Chi, you",
+      1
+     ],
+     [
+      "wine",
+      "Ben",
+      0
+     ]
+    ]
+   },
+   {
+    "k": "ring",
+    "d": [
+     [
+      "Anu",
+      0.25
+     ],
+     [
+      "Ben",
+      0.25
+     ],
+     [
+      "Chi",
+      0.25
+     ],
+     [
+      "you",
+      0.25
+     ]
+    ]
+   },
+   {
+    "k": "ui",
+    "dev": "phone",
+    "t": "Ben",
+    "d": [
+     [
+      "fish",
+      "Fish",
+      "890"
+     ],
+     [
+      "croissant",
+      "Bread",
+      "30"
+     ]
+    ],
+    "btn": "₹920"
+   },
+   {
+    "k": "num",
+    "b": 920,
+    "pre": "₹",
+    "lab": "exactly"
+   },
+   {
+    "k": "icon",
+    "i": "circle-check",
+    "lab": "Chi"
+   },
+   {
+    "k": "icon",
+    "i": "ellipsis",
+    "lab": "Anu"
+   },
+   {
+    "k": "icon",
+    "i": "pencil",
+    "lab": "version 0"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "split",
+    "click"
+   ],
+   [
+    1,
+    "here",
+    "click"
+   ],
+   [
+    2,
+    "read",
+    "click"
+   ],
+   [
+    4,
+    "wine",
+    "pop"
+   ],
+   [
+    5,
+    "things",
+    "riser"
+   ],
+   [
+    7,
+    "about",
+    "coin"
+   ],
+   [
+    8,
+    "already",
+    "pop"
+   ],
+   [
+    10,
+    "pencil",
+    "pop"
+   ]
+  ]
+ },
+ "f-08-editorial-teal-search": {
+  "css": [
+   "Gupter:wght@700"
+  ],
+  "mood": "warm",
+  "speed": 0.97,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Gupter",
+   "bgk": "#0d3b3e",
+   "ink": "#f3efe4",
+   "ac": [
+    "#f2b36d",
+    "#9fd6c8",
+    "#f3efe4"
+   ],
+   "pan": "rgba(255,255,255,.08)",
+   "ps": "rgba(243,239,228,.25)",
+   "r": 6,
+   "trans": "up",
+   "td": 0.7,
+   "lw": 6,
+   "in": "rise",
+   "hb": null,
+   "on": "#0d3b3e"
+  },
+  "lines": [
+   "Why do cats knock things off tables?",
+   "Good question. Let's not guess. Let's ask four people who've looked.",
+   "The vet says, a paw's a hand. It's testing. Is it alive? Does it run?",
+   "The zoologist says, hunting's a skill. A pen's a slow mouse.",
+   "The old book says, boredom. One line. No pictures.",
+   "Two of them agree on one more thing. You.",
+   "It falls. You shout. You get up. You come here. That's a very good result.",
+   "So here's a short answer, with its sources under it.",
+   "How sure are we? Fairly. Nobody's asked enough cats.",
+   "What to do? Don't shout. Play at six. Move the glass.",
+   "The cat was asked for a comment. It knocked over the microphone."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "Why do cats|knock things off?",
+    "hl": "knock"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "stethoscope",
+      "a vet"
+     ],
+     [
+      "microscope",
+      "a zoologist"
+     ],
+     [
+      "library",
+      "a book from 1962"
+     ],
+     [
+      "cat",
+      "a cat"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "“Is it alive?”",
+    "hl": "alive",
+    "no": "1  the vet"
+   },
+   {
+    "k": "vs",
+    "a": [
+     "pen",
+     "pen"
+    ],
+    "b": [
+     "rat",
+     "slow mouse"
+    ],
+    "lab": "="
+   },
+   {
+    "k": "type",
+    "t": "“Boredom.”",
+    "hl": "boredom",
+    "no": "3  the book"
+   },
+   {
+    "k": "type",
+    "t": "You",
+    "hl": "you",
+    "size": 420
+   },
+   {
+    "k": "flow",
+    "loop": 1,
+    "n": [
+     [
+      "cup-soda",
+      "falls"
+     ],
+     [
+      "megaphone",
+      "you shout"
+     ],
+     [
+      "footprints",
+      "you come"
+     ],
+     [
+      "cat",
+      "pleased"
+     ]
+    ]
+   },
+   {
+    "k": "ui",
+    "t": "Practice, and you",
+    "d": [
+     [
+      "stethoscope",
+      "The vet",
+      "1"
+     ],
+     [
+      "microscope",
+      "The zoologist",
+      "2"
+     ]
+    ]
+   },
+   {
+    "k": "ring",
+    "p": 0.7,
+    "lab": "fairly sure"
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "volume-x",
+      "don't shout",
+      1
+     ],
+     [
+      "toy-brick",
+      "play at six",
+      1
+     ],
+     [
+      "glass-water",
+      "move the glass",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "mic-off",
+    "lab": "no comment"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "knock",
+    "hit"
+   ],
+   [
+    1,
+    "question",
+    "pop"
+   ],
+   [
+    2,
+    "hand",
+    "hit"
+   ],
+   [
+    4,
+    "says",
+    "hit"
+   ],
+   [
+    5,
+    "agree",
+    "hit"
+   ],
+   [
+    7,
+    "answer",
+    "click"
+   ],
+   [
+    8,
+    "fairly",
+    "riser"
+   ],
+   [
+    10,
+    "comment",
+    "pop"
+   ]
+  ]
+ },
+ "f-09-repo-showcase-grid": {
+  "css": [
+   "Azeret Mono:wght@700"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Azeret Mono",
+   "bgk": "#0b0d12",
+   "ink": "#eef1f6",
+   "ac": [
+    "#7cffb2",
+    "#ff8f6b",
+    "#7ab8ff",
+    "#ffe27a"
+   ],
+   "pan": "#151922",
+   "ps": "#2a3140",
+   "r": 26,
+   "trans": "fade",
+   "td": 0.4,
+   "lw": 11,
+   "bright": true,
+   "vsc": "#0b0d12"
+  },
+  "lines": [
+   "Six small things that somebody made on a Sunday.",
+   "One. A lamp that turns blue when it's going to rain.",
+   "He got wet once. He took it personally.",
+   "Two. It plays your typing back to you, as a piano.",
+   "Three. It counts how many days since the office printer worked.",
+   "Four. A cat detector. It's never been wrong. There's only one cat.",
+   "Five draws your week as a wave.",
+   "And six does nothing at all. It's just a circle. People love it.",
+   "None of them will make any money. Nobody asked for them.",
+   "But look at them together. That's not six toys. That's a person.",
+   "What's on your grid?"
+  ],
+  "scenes": [
+   {
+    "k": "grid",
+    "s": [
+     {
+      "k": "icon",
+      "i": "cloud-rain"
+     },
+     {
+      "k": "icon",
+      "i": "music"
+     },
+     {
+      "k": "num",
+      "b": 42
+     },
+     {
+      "k": "icon",
+      "i": "cat"
+     },
+     {
+      "k": "wave",
+      "w": [
+       [
+        1,
+        2,
+        1
+       ]
+      ]
+     },
+     {
+      "k": "ring",
+      "p": 0.7
+     }
+    ]
+   },
+   {
+    "k": "vs",
+    "a": [
+     "lamp",
+     "dry"
+    ],
+    "b": [
+     "lamp",
+     "rain"
+    ],
+    "lab": "→"
+   },
+   {
+    "k": "icon",
+    "i": "umbrella",
+    "lab": "once"
+   },
+   {
+    "k": "wave",
+    "w": [
+     [
+      1,
+      3,
+      1.5
+     ],
+     [
+      0.5,
+      8,
+      2
+     ]
+    ],
+    "lab": "an angry email in C minor"
+   },
+   {
+    "k": "num",
+    "b": 0,
+    "lab": "days"
+   },
+   {
+    "k": "ring",
+    "p": 1,
+    "lab": "accuracy, one cat"
+   },
+   {
+    "k": "line",
+    "d": [
+     2,
+     5,
+     3,
+     7,
+     4,
+     8,
+     3
+    ],
+    "nonum": 1,
+    "x": [
+     "Mon",
+     "Thu",
+     "Sun"
+    ]
+   },
+   {
+    "k": "morph",
+    "s": [
+     "circle"
+    ]
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "indian-rupee",
+      "money",
+      0
+     ],
+     [
+      "users",
+      "users",
+      0
+     ],
+     [
+      "smile",
+      "a good Sunday",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "grid",
+    "s": [
+     {
+      "k": "icon",
+      "i": "cloud-rain"
+     },
+     {
+      "k": "icon",
+      "i": "piano"
+     },
+     {
+      "k": "icon",
+      "i": "printer"
+     },
+     {
+      "k": "icon",
+      "i": "cat"
+     },
+     {
+      "k": "line",
+      "d": [
+       2,
+       5,
+       3,
+       7
+      ],
+      "nonum": 1
+     },
+     {
+      "k": "morph",
+      "s": [
+       "circle",
+       "circle"
+      ]
+     }
+    ]
+   },
+   {
+    "k": "grid",
+    "s": [
+     {
+      "k": "type",
+      "t": "?",
+      "hl": "?"
+     },
+     {
+      "k": "shapes",
+      "s": []
+     },
+     {
+      "k": "shapes",
+      "s": []
+     },
+     {
+      "k": "shapes",
+      "s": []
+     },
+     {
+      "k": "shapes",
+      "s": []
+     },
+     {
+      "k": "shapes",
+      "s": []
+     }
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "things",
+    "pop"
+   ],
+   [
+    1,
+    "that",
+    "hit"
+   ],
+   [
+    2,
+    "took",
+    "pop"
+   ],
+   [
+    4,
+    "counts",
+    "coin"
+   ],
+   [
+    5,
+    "detector",
+    "riser"
+   ],
+   [
+    7,
+    "nothing",
+    "whoosh.short"
+   ],
+   [
+    8,
+    "them",
+    "pop"
+   ],
+   [
+    10,
+    "grid",
+    "pop"
+   ]
+  ]
+ },
+ "f-10-parchment-serif-editorial": {
+  "css": [
+   "EB Garamond:wght@700"
+  ],
+  "mood": "calm",
+  "speed": 0.92,
+  "gap": 0.75,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "EB Garamond",
+   "bg": "paper",
+   "bgk": "#f4ecdb",
+   "ink": "#33291c",
+   "ac": [
+    "#a4552e",
+    "#33291c",
+    "#6f7d5c"
+   ],
+   "trans": "fade",
+   "td": 1.1,
+   "in": "rise",
+   "lw": 5,
+   "ilw": 0.9,
+   "fill": "rgba(0,0,0,0)",
+   "pan": "rgba(255,255,255,.4)",
+   "r": 4
+  },
+  "lines": [
+   "Dear whoever lives here next,",
+   "The third stair makes a noise. It isn't broken. It's how we knew that the children were home.",
+   "The kitchen window sticks. Push at the bottom, and say something nice to it.",
+   "There's a lemon tree at the back. It'll look dead every January. Leave it alone.",
+   "If you hear walking in the roof, it's a pigeon called Edward.",
+   "The man next door will come over with soup. You have to take it.",
+   "There are pencil marks on the pantry door. We couldn't paint over them. You can.",
+   "We were very happy in the small room, and quite sad in the big one. It's a good house for both.",
+   "The key to the shed's on a nail, behind the thing.",
+   "We've left the light on.",
+   "Yours, the people before you."
+  ],
+  "scenes": [
+   {
+    "k": "type",
+    "t": "Dear whoever|lives here next,",
+    "hl": "next",
+    "size": 200
+   },
+   {
+    "k": "icon",
+    "i": "house",
+    "lab": "the third stair"
+   },
+   {
+    "k": "icon",
+    "i": "app-window",
+    "lab": "at the bottom"
+   },
+   {
+    "k": "icon",
+    "i": "tree-deciduous",
+    "lab": "not dead"
+   },
+   {
+    "k": "type",
+    "t": "Edward",
+    "hl": "edward"
+   },
+   {
+    "k": "icon",
+    "i": "soup",
+    "lab": "take it"
+   },
+   {
+    "k": "bars",
+    "h": "on the pantry door",
+    "d": [
+     [
+      "1994",
+      88
+     ],
+     [
+      "1998",
+      112
+     ],
+     [
+      "2003",
+      141
+     ],
+     [
+      "2009",
+      170
+     ]
+    ],
+    "suf": " cm"
+   },
+   {
+    "k": "type",
+    "t": "Good|for both",
+    "hl": "both"
+   },
+   {
+    "k": "icon",
+    "i": "key-round",
+    "lab": "you'll see it"
+   },
+   {
+    "k": "icon",
+    "i": "lamp",
+    "lab": "for you"
+   },
+   {
+    "k": "type",
+    "t": "Yours,|the people before",
+    "hl": "before",
+    "size": 200
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "whoever",
+    "hit"
+   ],
+   [
+    1,
+    "stair",
+    "pop"
+   ],
+   [
+    2,
+    "window",
+    "pop"
+   ],
+   [
+    4,
+    "walking",
+    "hit"
+   ],
+   [
+    5,
+    "door",
+    "pop"
+   ],
+   [
+    7,
+    "very",
+    "hit"
+   ],
+   [
+    8,
+    "behind",
+    "pop"
+   ],
+   [
+    10,
+    "people",
+    "hit"
+   ]
+  ]
+ },
+ "f-11-emotive-watercolor-point": {
+  "css": [
+   "Sorts Mill Goudy"
+  ],
+  "mood": "calm",
+  "speed": 0.9,
+  "gap": 0.9,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Sorts Mill Goudy",
+   "w": 400,
+   "bgk": "#fffdf8",
+   "ink": "#3b3a45",
+   "ac": [
+    "#5f8fbf",
+    "#e08a7a",
+    "#e6b85c"
+   ],
+   "fin": [
+    [
+     "led",
+     200
+    ]
+   ],
+   "ledb": "#fffdf8",
+   "tag": "rgba(255,253,248,.0)",
+   "trans": "fade",
+   "td": 1.4,
+   "sub": 1,
+   "subs": 50,
+   "subc": "#3b3a45",
+   "box": {
+    "y1": 860
+   },
+   "cam": 1.4,
+   "lab": "#3b3a45"
+  },
+  "lines": [
+   "When she forgot his name, he told her again.",
+   "I'm Joseph, he said. I live here too.",
+   "That's nice, she said. It's a nice house.",
+   "Some days, she thought that he was the gardener. So he gardened.",
+   "Some days, he was somebody she'd just met, on a train. So he told her where he was going.",
+   "She still knew all of the songs.",
+   "She still knew that she took no sugar.",
+   "One evening, she looked at him for a long time.",
+   "I don't know who you are, she said. But I'm always glad when it's you.",
+   "He's kept that. It's better than his name.",
+   "Good evening, he says. I'm Joseph."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "p": 2
+   },
+   {
+    "k": "pic",
+    "p": 3
+   },
+   {
+    "k": "pic",
+    "p": 4
+   },
+   {
+    "k": "pic",
+    "p": 5
+   },
+   {
+    "k": "pic",
+    "p": 6
+   },
+   {
+    "k": "pic",
+    "p": 7
+   },
+   {
+    "k": "pic",
+    "p": 8
+   },
+   {
+    "k": "pic",
+    "p": 9
+   },
+   {
+    "k": "pic",
+    "p": 10
+   },
+   {
+    "k": "pic",
+    "p": 11
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "forgot",
+    "swell"
+   ],
+   [
+    1,
+    "said",
+    "swell"
+   ],
+   [
+    2,
+    "said",
+    "swell"
+   ],
+   [
+    4,
+    "days",
+    "swell"
+   ],
+   [
+    5,
+    "knew",
+    "swell"
+   ],
+   [
+    7,
+    "looked",
+    "swell"
+   ],
+   [
+    8,
+    "said",
+    "swell"
+   ],
+   [
+    10,
+    "evening",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "watercolour of an elderly couple sitting on a bench under a pale blue tree",
+   "watercolour portrait of a kind old man with white hair, warm orange light",
+   "watercolour of a small house with a garden full of coloured flowers",
+   "watercolour of an old man planting red flowers in a garden",
+   "watercolour of an old couple facing each other in a train by a window with green hills",
+   "watercolour of an old woman singing at a window, yellow morning light",
+   "watercolour of a blue teacup on a table with steam and a small spoon",
+   "watercolour close portrait of an old woman with gentle blue eyes looking closely",
+   "watercolour of two old hands holding each other, warm colours",
+   "watercolour of an old man smiling by a window at sunset, orange and violet",
+   "watercolour of an elderly couple walking together down a path under orange trees"
+  ],
+  "art": "loose bright watercolour painting on white paper, soft edges, saturated colours, no text, no letters, no watermark"
+ },
+ "f-12-monochrome-ink-blocks": {
+  "css": [
+   "Short Stack"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Short Stack",
+   "w": 400,
+   "sty": "hand",
+   "j": 2,
+   "boil": 4,
+   "bgk": "#faf7f0",
+   "ink": "#141414",
+   "ac": [
+    "#141414",
+    "#d9d4c7",
+    "#8d887c",
+    "#f2c14e"
+   ],
+   "hf": 0,
+   "skin": "#faf7f0",
+   "lw": 9,
+   "pan": "#fff",
+   "ps": "#141414",
+   "r": 4,
+   "trans": "push",
+   "td": 0.5,
+   "isoS": "#141414"
+  },
+  "lines": [
+   "They'd been given a hundred blocks, and no instructions.",
+   "He wanted a wall. She wanted a bridge.",
+   "So he built half of a wall, and she built half of a bridge.",
+   "It looked like nothing. They didn't talk at lunch.",
+   "In the afternoon, it rained.",
+   "His wall was a good wall. But there wasn't a roof on it.",
+   "Her bridge was a good roof. But there was nothing under it.",
+   "They looked at each other. They both picked up the same block.",
+   "It took four minutes.",
+   "They sat inside. There was even a window, by mistake.",
+   "They had three blocks left. He gave them to her. She built a chair."
+  ],
+  "scenes": [
+   {
+    "k": "crowd",
+    "i": "square",
+    "n": 100,
+    "m": 100,
+    "c": 20
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.3,
+      "point",
+      "Wall."
+     ],
+     [
+      0.7,
+      "point",
+      "Bridge."
+     ]
+    ],
+    "x": [
+     [
+      "brick-wall",
+      0.44,
+      0.68,
+      170
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "size": 96,
+    "b": [
+     [
+      -3.0,
+      -1,
+      0.0,
+      0.86,
+      0.86,
+      0.66,
+      0
+     ],
+     [
+      -3.0,
+      -1,
+      0.7,
+      0.86,
+      0.86,
+      0.66,
+      0
+     ],
+     [
+      -3.0,
+      -1,
+      1.4,
+      0.86,
+      0.86,
+      0.66,
+      0
+     ],
+     [
+      -2.1,
+      -1,
+      0.0,
+      0.86,
+      0.86,
+      0.66,
+      1
+     ],
+     [
+      -2.1,
+      -1,
+      0.7,
+      0.86,
+      0.86,
+      0.66,
+      1
+     ],
+     [
+      -2.1,
+      -1,
+      1.4,
+      0.86,
+      0.86,
+      0.66,
+      1
+     ],
+     [
+      -1.2,
+      -1,
+      0.0,
+      0.86,
+      0.86,
+      0.66,
+      0
+     ],
+     [
+      -1.2,
+      -1,
+      0.7,
+      0.86,
+      0.86,
+      0.66,
+      0
+     ],
+     [
+      -1.2,
+      -1,
+      1.4,
+      0.86,
+      0.86,
+      0.66,
+      0
+     ],
+     [
+      1.2,
+      0,
+      0,
+      0.86,
+      0.86,
+      2.1,
+      2
+     ],
+     [
+      2.1,
+      0,
+      1.5,
+      1.6,
+      0.86,
+      0.5,
+      1
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.3,
+      "sit"
+     ],
+     [
+      0.7,
+      "sit"
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "cloud-rain"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.4,
+      "sad"
+     ]
+    ],
+    "x": [
+     [
+      "brick-wall",
+      0.6,
+      0.62,
+      260
+     ],
+     [
+      "cloud-rain",
+      0.42,
+      0.12,
+      170
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.56,
+      "think"
+     ]
+    ],
+    "x": [
+     [
+      "cloud-rain",
+      0.56,
+      0.12,
+      170
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.36,
+      "hold",
+      "Oh."
+     ],
+     [
+      0.62,
+      "stand",
+      "Oh."
+     ]
+    ],
+    "x": [
+     [
+      "box",
+      0.47,
+      0.58,
+      130
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "size": 100,
+    "b": [
+     [
+      -1.8,
+      -1.4,
+      0,
+      0.7,
+      2.8,
+      1.8,
+      0
+     ],
+     [
+      1.1,
+      -1.4,
+      0,
+      0.7,
+      2.8,
+      1.8,
+      0
+     ],
+     [
+      -2,
+      -1.6,
+      1.8,
+      4,
+      3.2,
+      0.45,
+      1
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.42,
+      "sit"
+     ],
+     [
+      0.58,
+      "sit",
+      "Dry."
+     ]
+    ],
+    "x": [
+     [
+      "app-window",
+      0.76,
+      0.45,
+      180
+     ]
+    ]
+   },
+   {
+    "k": "iso",
+    "size": 170,
+    "b": [
+     [
+      -0.6,
+      -0.6,
+      0,
+      1.2,
+      1.2,
+      0.7,
+      1
+     ],
+     [
+      -0.6,
+      -0.6,
+      0.7,
+      1.2,
+      0.3,
+      1.1,
+      3
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "given",
+    "tick"
+   ],
+   [
+    1,
+    "wall",
+    "pop"
+   ],
+   [
+    2,
+    "half",
+    "land.light"
+   ],
+   [
+    4,
+    "rained",
+    "pop"
+   ],
+   [
+    5,
+    "good",
+    "pop"
+   ],
+   [
+    7,
+    "looked",
+    "pop"
+   ],
+   [
+    8,
+    "four",
+    "land.light"
+   ],
+   [
+    10,
+    "three",
+    "land.light"
+   ]
+  ]
+ },
+ "f-13-multiplayer-vector-canvas": {
+  "css": [
+   "Rubik:wght@800"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Rubik",
+   "w": 800,
+   "bg": "dots",
+   "bgk": "#f4f4f7",
+   "gl": "rgba(60,60,100,.2)",
+   "ink": "#1e1e2a",
+   "ac": [
+    "#7b61ff",
+    "#ff7262",
+    "#1abc9c",
+    "#ffb703"
+   ],
+   "dr": [
+    "cursors"
+   ],
+   "pan": "#fff",
+   "ps": "#7b61ff",
+   "r": 10,
+   "trans": "fade",
+   "td": 0.35,
+   "lw": 7
+  },
+  "lines": [
+   "Three people are designing one birthday card. At the same time.",
+   "Asha puts a cake in the middle. It's a good cake.",
+   "Ravi makes it bigger. Asha makes it smaller. Ravi makes it bigger.",
+   "Mei is moving a full stop.",
+   "She's been moving it for eleven minutes.",
+   "Somebody's added a dog. Nobody says who.",
+   "There's a comment on the dog. It says, why? There are nine replies.",
+   "Undo. Undo. Undo. That was somebody else's undo.",
+   "Then, for ten seconds, everybody moves at once. And it's good.",
+   "Stop! Don't touch it. Hands off. All three.",
+   "They print it. He opens it. He looks at it for a while. I like the dog, he says."
+  ],
+  "scenes": [
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.5,
+      0.48,
+      290,
+      3
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "cake",
+    "size": 420
+   },
+   {
+    "k": "size",
+    "d": [
+     [
+      "Asha",
+      3,
+      "cake"
+     ],
+     [
+      "Ravi",
+      9,
+      "cake"
+     ],
+     [
+      "Asha",
+      3,
+      "cake"
+     ],
+     [
+      "Ravi",
+      10,
+      "cake"
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Happy birthday.",
+    "hl": "",
+    "size": 190
+   },
+   {
+    "k": "clock",
+    "a": 11,
+    "b": 0,
+    "step": 1,
+    "lab": "minutes, one dot"
+   },
+   {
+    "k": "icon",
+    "i": "dog",
+    "lab": "?"
+   },
+   {
+    "k": "chat",
+    "d": [
+     [
+      "it",
+      "Why?"
+     ],
+     [
+      "me",
+      "Why not?"
+     ],
+     [
+      "it",
+      "He's allergic."
+     ],
+     [
+      "me",
+      "It's a drawing."
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "undo-2",
+    "lab": "whose?"
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.3,
+      0.4,
+      120,
+      0
+     ],
+     [
+      "star",
+      0.7,
+      0.36,
+      130,
+      3
+     ],
+     [
+      "heart",
+      0.5,
+      0.6,
+      170,
+      1
+     ],
+     [
+      "tri",
+      0.25,
+      0.72,
+      90,
+      2
+     ],
+     [
+      "flower",
+      0.76,
+      0.7,
+      110,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Stop!",
+    "hl": "stop"
+   },
+   {
+    "k": "stick",
+    "p": [
+     [
+      0.45,
+      "hold",
+      "I like the dog."
+     ]
+    ],
+    "x": [
+     [
+      "dog",
+      0.6,
+      0.68,
+      190
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "people",
+    "pop"
+   ],
+   [
+    1,
+    "puts",
+    "pop"
+   ],
+   [
+    2,
+    "makes",
+    "land.light"
+   ],
+   [
+    4,
+    "moving",
+    "tick"
+   ],
+   [
+    5,
+    "nobody",
+    "pop"
+   ],
+   [
+    7,
+    "undo",
+    "pop"
+   ],
+   [
+    8,
+    "seconds",
+    "pop"
+   ],
+   [
+    10,
+    "print",
+    "pop"
+   ]
+  ]
+ },
+ "f-14-swiss-bauhaus-poster": {
+  "css": [
+   "Sofia Sans:wght@900"
+  ],
+  "mood": "driving",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Sofia Sans",
+   "w": 900,
+   "bgk": "#f7f3ea",
+   "ink": "#111",
+   "ac": [
+    "#e4002b",
+    "#0047bb",
+    "#ffcd00",
+    "#111111"
+   ],
+   "al": "left",
+   "trans": "wipe",
+   "td": 0.5,
+   "bpm": 2,
+   "dr": [
+    "beat"
+   ],
+   "hit": 1,
+   "sp": -5,
+   "lw": 8,
+   "r": 0,
+   "in": "rise",
+   "lead": 0.96,
+   "pan": "#fff"
+  },
+  "lines": [
+   "Ten past nine. The train to the sea.",
+   "The poster has to sell you a smell.",
+   "You can't draw salt. So draw blue. A lot of it.",
+   "Then a circle. It's the Sun. Or a ball. Or an ice cream, from above.",
+   "Three lines are a deckchair.",
+   "Four are a crowd.",
+   "Put the time where a thumb will hide it, and nobody comes.",
+   "Put it at the top. Make it red. They'll run.",
+   "The price goes last. It should feel small. Even if it isn't.",
+   "Now step back, across the street. Squint.",
+   "Still the sea? Print it."
+  ],
+  "scenes": [
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "circle",
+      0.72,
+      0.44,
+      320,
+      0
+     ]
+    ],
+    "t": "9:10",
+    "tx": 0.09,
+    "al": "left",
+    "size": 260
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "half",
+      0.7,
+      0.5,
+      330,
+      1
+     ]
+    ],
+    "t": "Salt",
+    "tx": 0.09,
+    "al": "left",
+    "size": 240
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.72,
+      0.5,
+      420,
+      1
+     ]
+    ],
+    "t": "Blue",
+    "tx": 0.09,
+    "al": "left",
+    "size": 240
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.72,
+      0.7,
+      420,
+      1
+     ],
+     [
+      "circle",
+      0.72,
+      0.34,
+      170,
+      2
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "bar",
+      0.42,
+      0.55,
+      260,
+      0,
+      0.8
+     ],
+     [
+      "bar",
+      0.55,
+      0.55,
+      260,
+      3,
+      -0.8
+     ],
+     [
+      "bar",
+      0.5,
+      0.4,
+      200,
+      2,
+      0.4
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "bar",
+      0.2,
+      0.5,
+      210,
+      0,
+      1.57
+     ],
+     [
+      "bar",
+      0.4,
+      0.5,
+      210,
+      1,
+      1.57
+     ],
+     [
+      "bar",
+      0.6000000000000001,
+      0.5,
+      210,
+      2,
+      1.57
+     ],
+     [
+      "bar",
+      0.8,
+      0.5,
+      210,
+      3,
+      1.57
+     ]
+    ]
+   },
+   {
+    "k": "type",
+    "t": "Nobody|comes",
+    "hl": "nobody"
+   },
+   {
+    "k": "type",
+    "t": "9:10",
+    "hl": "9:10",
+    "size": 430
+   },
+   {
+    "k": "num",
+    "b": 90,
+    "pre": "₹",
+    "size": 170
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.5,
+      0.62,
+      110,
+      1
+     ],
+     [
+      "circle",
+      0.5,
+      0.36,
+      60,
+      2
+     ],
+     [
+      "bar",
+      0.5,
+      0.78,
+      80,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.72,
+      0.7,
+      420,
+      1
+     ],
+     [
+      "circle",
+      0.72,
+      0.32,
+      170,
+      2
+     ],
+     [
+      "bar",
+      0.72,
+      0.78,
+      250,
+      0,
+      -0.2
+     ]
+    ],
+    "t": "The sea",
+    "tx": 0.09,
+    "al": "left",
+    "size": 170,
+    "tw": 800
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "nine",
+    "pop"
+   ],
+   [
+    1,
+    "sell",
+    "pop"
+   ],
+   [
+    2,
+    "salt",
+    "pop"
+   ],
+   [
+    4,
+    "lines",
+    "pop"
+   ],
+   [
+    5,
+    "crowd",
+    "pop"
+   ],
+   [
+    7,
+    "make",
+    "hit"
+   ],
+   [
+    8,
+    "goes",
+    "coin"
+   ],
+   [
+    10,
+    "print",
+    "pop"
+   ]
+  ]
+ },
+ "f-16-editorial-data-explainer": {
+  "css": [
+   "Domine:wght@700"
+  ],
+  "mood": "focus",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Domine",
+   "bg": "paper",
+   "bgk": "#efe9dc",
+   "ink": "#1f1c17",
+   "ac": [
+    "#d7382d",
+    "#2b5c8a",
+    "#e2a72e"
+   ],
+   "tag": "#1f1c17",
+   "tagc": "#efe9dc",
+   "r": 0,
+   "lc": "#d7382d",
+   "trans": "flip",
+   "td": 0.6,
+   "lw": 8,
+   "ls": 46,
+   "pan": "#fff",
+   "ph": "rgba(0,0,0,.18)"
+  },
+  "lines": [
+   "In the nineteen fifties, an ordinary banana tasted different.",
+   "It was called the Gros Michel. Fatter, sweeter, and harder to bruise.",
+   "Every plant was a copy of the same plant. That's how you grow them.",
+   "So when a fungus learned to kill one, it could kill all of them.",
+   "It lives in the soil. You can't wash it out. By about nineteen sixty, it was over.",
+   "The companies had one other banana. Nobody liked it as much.",
+   "It bruised. It was blander. But it didn't get ill.",
+   "That's the Cavendish. That's yours. It's almost half of all the bananas grown.",
+   "It's also a copy of a copy of a copy.",
+   "And there's a new kind of that fungus. It reached South America in twenty nineteen.",
+   "In India, there are dozens of others. Red ones. Tiny ones. Go and buy a strange one."
+  ],
+  "scenes": [
+   {
+    "k": "pic",
+    "p": 1
+   },
+   {
+    "k": "pic",
+    "l": [
+     [
+      0.5,
+      0.5,
+      0.72,
+      0.25,
+      "Gros Michel"
+     ]
+    ],
+    "p": 2
+   },
+   {
+    "k": "crowd",
+    "i": "banana",
+    "n": 60,
+    "m": 60,
+    "c": 15,
+    "lab": "one plant, sixty times"
+   },
+   {
+    "k": "pic",
+    "p": 3
+   },
+   {
+    "k": "line",
+    "h": "Gros Michel exports (a sketch)",
+    "d": [
+     95,
+     92,
+     80,
+     55,
+     28,
+     6
+    ],
+    "nonum": 1,
+    "x": [
+     "1930",
+     "1945",
+     "1960"
+    ]
+   },
+   {
+    "k": "pic",
+    "p": 4
+   },
+   {
+    "k": "list",
+    "d": [
+     [
+      "badge-alert",
+      "bruises",
+      0
+     ],
+     [
+      "meh",
+      "bland",
+      0
+     ],
+     [
+      "shield-check",
+      "survives",
+      1
+     ]
+    ]
+   },
+   {
+    "k": "ring",
+    "p": 0.47,
+    "lab": "Cavendish, about"
+   },
+   {
+    "k": "crowd",
+    "i": "banana",
+    "n": 60,
+    "m": 60,
+    "c": 15,
+    "lab": "again"
+   },
+   {
+    "k": "map",
+    "c": [
+     -20,
+     5,
+     8
+    ],
+    "p": [
+     [
+      121,
+      24,
+      "",
+      1
+     ],
+     [
+      -73,
+      11,
+      "Colombia, 2019",
+      0
+     ]
+    ],
+    "r": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   {
+    "k": "pic",
+    "p": 5
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "fifties",
+    "swell"
+   ],
+   [
+    1,
+    "gros",
+    "swell"
+   ],
+   [
+    2,
+    "plant",
+    "tick"
+   ],
+   [
+    4,
+    "soil",
+    "riser"
+   ],
+   [
+    5,
+    "other",
+    "swell"
+   ],
+   [
+    7,
+    "yours",
+    "riser"
+   ],
+   [
+    8,
+    "copy",
+    "tick"
+   ],
+   [
+    10,
+    "there",
+    "swell"
+   ]
+  ],
+  "pics": [
+   "halftone newspaper cut-out photo of a big bunch of bananas on torn cream paper with a red paper strip",
+   "halftone newspaper cut-out of one large banana on torn cream paper, blue paper block",
+   "halftone newspaper cut-out of a withered banana plantation, torn paper edges, red strip",
+   "halftone newspaper cut-out of a man in a 1950s suit looking doubtfully at a banana, torn cream paper",
+   "halftone newspaper cut-out of a colourful market stall with red, green and tiny bananas, torn paper"
+  ],
+  "art": "editorial mixed-media collage, halftone photograph cut-outs on cream paper, no writing, no text, no letters, no watermark"
+ },
+ "f-18-liquid-glass-optics": {
+  "css": [
+   "Plus Jakarta Sans:wght@700"
+  ],
+  "mood": "calm",
+  "speed": 0.94,
+  "gap": 0.75,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Plus Jakarta Sans",
+   "bg": "grad",
+   "bgc": [
+    "#dff1ff",
+    "#f9e3ff"
+   ],
+   "bgk": "#ecebff",
+   "ink": "#1f2547",
+   "ac": [
+    "#8fc7ff",
+    "#ff9ed2",
+    "#b4a5ff"
+   ],
+   "trans": "fade",
+   "td": 0.9,
+   "lw": 6,
+   "pan": "rgba(255,255,255,.55)",
+   "ps": "#fff",
+   "r": 60
+  },
+  "lines": [
+   "Glass isn't there to be looked at. It's there to be looked through.",
+   "But put some water in it, and it can't help itself.",
+   "It bends the room. The window's upside down in there.",
+   "Light's fast in air. In glass, it goes a third slower.",
+   "When one side slows down first, it turns. Like a car with one wheel in the mud.",
+   "That's all that a lens is. Mud, in a very exact shape.",
+   "A curve pulls light together. And suddenly, you can read again.",
+   "Two of them, in a tube, and there are moons around Jupiter.",
+   "And turned round, there are animals in the pond water.",
+   "It's made of sand. We melted a beach, and we saw everything.",
+   "Wash it now and then. It'll never complain."
+  ],
+  "scenes": [
+   {
+    "k": "solid",
+    "m": "vase",
+    "glass": 1
+   },
+   {
+    "k": "solid",
+    "m": "cup",
+    "glass": 1,
+    "c": 0
+   },
+   {
+    "k": "solid",
+    "m": "ball",
+    "glass": 1,
+    "c": 1
+   },
+   {
+    "k": "bars",
+    "v": "h",
+    "h": "Speed of light (thousand km/s)",
+    "d": [
+     [
+      "air",
+      300
+     ],
+     [
+      "water",
+      225
+     ],
+     [
+      "glass",
+      200
+     ]
+    ]
+   },
+   {
+    "k": "tac",
+    "u": [
+     [
+      0,
+      0.15,
+      0.25,
+      0.75,
+      0.68,
+      "",
+      "car"
+     ]
+    ],
+    "l": [
+     [
+      [
+       0.1,
+       0.5
+      ],
+      [
+       0.9,
+       0.5
+      ]
+     ]
+    ],
+    "t": [
+     [
+      0.85,
+      0.45,
+      "road"
+     ],
+     [
+      0.86,
+      0.6,
+      "mud"
+     ]
+    ]
+   },
+   {
+    "k": "solid",
+    "m": "gem",
+    "glass": 1,
+    "c": 2
+   },
+   {
+    "k": "icon",
+    "i": "glasses",
+    "lab": "hello again"
+   },
+   {
+    "k": "icon",
+    "i": "telescope",
+    "lab": "1610"
+   },
+   {
+    "k": "icon",
+    "i": "microscope",
+    "lab": "tiny!"
+   },
+   {
+    "k": "flow",
+    "n": [
+     [
+      "waves",
+      "sand"
+     ],
+     [
+      "flame",
+      "1,700°"
+     ],
+     [
+      "eye",
+      "everything"
+     ]
+    ]
+   },
+   {
+    "k": "solid",
+    "m": "vase",
+    "glass": 1,
+    "c": 2
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "there",
+    "swell"
+   ],
+   [
+    1,
+    "water",
+    "swell"
+   ],
+   [
+    2,
+    "room",
+    "swell"
+   ],
+   [
+    4,
+    "side",
+    "whoosh.short"
+   ],
+   [
+    5,
+    "lens",
+    "swell"
+   ],
+   [
+    7,
+    "tube",
+    "pop"
+   ],
+   [
+    8,
+    "round",
+    "pop"
+   ],
+   [
+    10,
+    "then",
+    "swell"
+   ]
+  ]
+ },
+ "f-19-crank-1bit-handheld": {
+  "css": [
+   "Tiny5"
+  ],
+  "mood": "upbeat",
+  "speed": 0.98,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "suby": 84,
+   "font": "Tiny5",
+   "w": 400,
+   "bgk": "#b1ada4",
+   "ink": "#1c1b19",
+   "ac": [
+    "#1c1b19",
+    "#1c1b19",
+    "#1c1b19"
+   ],
+   "fin": [
+    [
+     "dither",
+     400
+    ]
+   ],
+   "d0": [
+    40,
+    38,
+    36
+   ],
+   "d1": [
+    196,
+    192,
+    180
+   ],
+   "lw": 14,
+   "ilw": 2.2,
+   "trans": "blocks",
+   "blk": "#1c1b19",
+   "td": 0.4,
+   "skin": "#fff",
+   "pan": "#fff",
+   "ps": "#1c1b19",
+   "r": 0,
+   "dr": [
+    "frame"
+   ],
+   "fw": 26,
+   "sub": 1,
+   "subs": 52,
+   "subc": "#1c1b19",
+   "box": {
+    "y1": 850
+   },
+   "fill": "rgba(255,255,255,.7)",
+   "cam": 0.5
+  },
+  "lines": [
+   "It's a yellow box, as big as a sandwich. It has a crank on the side.",
+   "Turn it, and the fishing line comes in.",
+   "Turn it faster. No! Too fast. It's broken the line.",
+   "There's no light in the screen. So sit by the window, like people used to.",
+   "Two colours. Black, and not black.",
+   "You'd think that's not enough for a storm.",
+   "But your head puts in the wind. For free.",
+   "The fish is called Barry. He's been in this lake longer than you.",
+   "Turn slowly. Slowly. He's looking at it.",
+   "Got him! He weighs more than the box.",
+   "Now turn it the other way. Let him go. He's got a family.",
+   "Your tea's cold. You've been outside, sort of."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "gamepad",
+    "lab": "turn me"
+   },
+   {
+    "k": "stick",
+    "z": 1,
+    "gy": 800,
+    "p": [
+     [
+      0.3,
+      "hold"
+     ]
+    ],
+    "x": [
+     [
+      "fish",
+      0.62,
+      0.7,
+      170
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "unlink",
+    "lab": "snap"
+   },
+   {
+    "k": "icon",
+    "i": "sun",
+    "lab": "this side"
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.3,
+      0.44,
+      200,
+      0
+     ],
+     [
+      "circle",
+      0.7,
+      0.44,
+      200,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "wave",
+    "w": [
+     [
+      1,
+      3,
+      1.6
+     ],
+     [
+      0.5,
+      7,
+      2.2
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "wind"
+   },
+   {
+    "k": "icon",
+    "i": "fish",
+    "lab": "Barry",
+    "size": 460
+   },
+   {
+    "k": "icon",
+    "i": "eye",
+    "size": 460
+   },
+   {
+    "k": "stick",
+    "z": 1,
+    "gy": 800,
+    "p": [
+     [
+      0.4,
+      "cheer",
+      "BARRY!"
+     ]
+    ],
+    "x": [
+     [
+      "fish",
+      0.64,
+      0.6,
+      240
+     ]
+    ]
+   },
+   {
+    "k": "stick",
+    "z": 1,
+    "gy": 800,
+    "p": [
+     [
+      0.3,
+      "wave",
+      "Bye."
+     ]
+    ],
+    "x": [
+     [
+      "waves",
+      0.68,
+      0.72,
+      260
+     ]
+    ]
+   },
+   {
+    "k": "icon",
+    "i": "coffee"
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "sandwich",
+    "pop"
+   ],
+   [
+    1,
+    "fishing",
+    "pop"
+   ],
+   [
+    2,
+    "faster",
+    "pop"
+   ],
+   [
+    4,
+    "black",
+    "pop"
+   ],
+   [
+    5,
+    "enough",
+    "swell"
+   ],
+   [
+    7,
+    "called",
+    "pop"
+   ],
+   [
+    8,
+    "slowly",
+    "pop"
+   ],
+   [
+    10,
+    "other",
+    "pop"
+   ],
+   [
+    11,
+    "cold",
+    "pop"
+   ]
+  ]
+ },
+ "f-20-glyph-dot-matrix": {
+  "css": [
+   "Doto:wght@900"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.2,
+  "target": 55,
+  "look": {
+   "font": "Doto",
+   "w": 900,
+   "bgk": "#000",
+   "ink": "#fff",
+   "ac": [
+    "#ffffff",
+    "#ffffff",
+    "#ff3b30"
+   ],
+   "fin": [
+    [
+     "led",
+     128
+    ]
+   ],
+   "led1": "255,255,255",
+   "lw": 26,
+   "ilw": 2.4,
+   "trans": "cut",
+   "sub": 1,
+   "subs": 48,
+   "subc": "#d8d8d8",
+   "box": {
+    "y1": 860
+   },
+   "cam": 0,
+   "pan": "rgba(255,255,255,.25)",
+   "r": 0,
+   "fill": null
+  },
+  "lines": [
+   "It's face down on the table. It isn't asleep.",
+   "There's a small light, on the back. That's all it's allowed to say.",
+   "Two short ones. That's a message. It can wait.",
+   "A long one. That's your mother. It can't.",
+   "A line that gets shorter. The rice is nearly ready.",
+   "An arrow. The taxi's here. It's on the left.",
+   "It doesn't show you a face, or a headline, or a sale.",
+   "So you look. You know. You go back to the person in front of you.",
+   "It's very hard to fall into a dot.",
+   "She's telling you about her week. It's a good story.",
+   "Two short ones. It can wait."
+  ],
+  "scenes": [
+   {
+    "k": "icon",
+    "i": "smartphone",
+    "size": 560
+   },
+   {
+    "k": "icon",
+    "i": "dot",
+    "size": 700
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.38,
+      0.44,
+      90,
+      0
+     ],
+     [
+      "square",
+      0.62,
+      0.44,
+      90,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "bar",
+      0.5,
+      0.44,
+      460,
+      0
+     ]
+    ]
+   },
+   {
+    "k": "clock",
+    "a": 60,
+    "b": 0
+   },
+   {
+    "k": "icon",
+    "i": "arrow-left",
+    "size": 640
+   },
+   {
+    "k": "icon",
+    "i": "x",
+    "size": 600
+   },
+   {
+    "k": "icon",
+    "i": "eye",
+    "size": 600
+   },
+   {
+    "k": "icon",
+    "i": "circle",
+    "size": 520
+   },
+   {
+    "k": "icon",
+    "i": "messages-square",
+    "size": 600
+   },
+   {
+    "k": "shapes",
+    "s": [
+     [
+      "square",
+      0.38,
+      0.44,
+      90,
+      0
+     ],
+     [
+      "square",
+      0.62,
+      0.44,
+      90,
+      0
+     ]
+    ]
+   }
+  ],
+  "fx": [
+   [
+    0,
+    "down",
+    "pop"
+   ],
+   [
+    1,
+    "light",
+    "pop"
+   ],
+   [
+    2,
+    "ones",
+    "pop"
+   ],
+   [
+    4,
+    "that",
+    "tick"
+   ],
+   [
+    5,
+    "here",
+    "pop"
+   ],
+   [
+    7,
+    "know",
+    "pop"
+   ],
+   [
+    8,
+    "hard",
+    "pop"
+   ],
+   [
+    10,
+    "ones",
+    "pop"
+   ]
+  ]
+ }
+}

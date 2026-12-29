@@ -1,0 +1,222 @@
+{
+ "css": [
+  "Sofia Sans Extra Condensed:wght@900"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.35,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Sofia Sans Extra Condensed",
+  "w": 900,
+  "up": 1,
+  "bg": "half",
+  "bgc": [
+   "#c8102e",
+   "#0b2a6b"
+  ],
+  "bgk": "#0b2a6b",
+  "ink": "#fff",
+  "ac": [
+   "#ffd400",
+   "#ffffff",
+   "#7fd1ff"
+  ],
+  "pan": "rgba(255,255,255,.16)",
+  "r": 6,
+  "trans": "push",
+  "td": 0.35,
+  "lw": 9,
+  "dr": [
+   "news"
+  ],
+  "tick": "THE EGG IS IN THE WATER    •    TOAST STANDING BY    •    ",
+  "box": {
+   "y1": 880
+  },
+  "hit": 1
+ },
+ "lines": [
+  "We're live from the kitchen. The egg's in the water. Six minutes on the clock.",
+  "On the left, the white. It sets first, at about sixty-two degrees.",
+  "On the right, the yolk. It needs a bit more heat. So this is a race.",
+  "Four minutes left. Let's go to the toast.",
+  "The toast isn't ready. I repeat, the toast isn't ready.",
+  "Heat's coming in from the outside. The middle still has no idea.",
+  "Two minutes. If you take it out now, it's a drink.",
+  "One minute. The bread's down! It's golden! What a comeback.",
+  "Five. Four. Three. Two. One.",
+  "Out! Cold water. Now, or it keeps on cooking.",
+  "And, it's perfect. The yolk's moving. The crowd's on its feet.",
+  "Coming up after the break. Tea."
+ ],
+ "scenes": [
+  {
+   "k": "clock",
+   "a": 360,
+   "b": 330,
+   "f": "hm",
+   "lab": "to a soft egg"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "egg",
+    "the white",
+    "62°"
+   ],
+   "b": [
+    "sun",
+    "the yolk",
+    "68°"
+   ]
+  },
+  {
+   "k": "race",
+   "h": "Set so far (example)",
+   "yrs": [
+    1,
+    4
+   ],
+   "suf": "%",
+   "d": [
+    [
+     "white",
+     5,
+     35,
+     70,
+     92
+    ],
+    [
+     "yolk",
+     0,
+     3,
+     14,
+     32
+    ]
+   ]
+  },
+  {
+   "k": "clock",
+   "a": 240,
+   "b": 225,
+   "f": "hm",
+   "lab": "toast: standing by"
+  },
+  {
+   "k": "icon",
+   "i": "sandwich",
+   "lab": "no toast"
+  },
+  {
+   "k": "ring",
+   "p": 0.45,
+   "lab": "set, from the outside in"
+  },
+  {
+   "k": "icon",
+   "i": "cup-soda",
+   "lab": "too soon"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Toast colour",
+   "d": [
+    [
+     "then",
+     10
+    ],
+    [
+     "now",
+     85
+    ]
+   ],
+   "suf": "%"
+  },
+  {
+   "k": "clock",
+   "a": 5,
+   "b": 0,
+   "step": 1,
+   "lab": "hands ready"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "cooking-pot",
+     "out"
+    ],
+    [
+     "droplets",
+     "cold water"
+    ],
+    [
+     "egg-fried",
+     "stop"
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "person-standing",
+   "n": 54,
+   "m": 54,
+   "lab": "standing"
+  },
+  {
+   "k": "type",
+   "t": "Next: tea",
+   "hl": "tea"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "from",
+   "tick"
+  ],
+  [
+   1,
+   "white",
+   "hit"
+  ],
+  [
+   2,
+   "yolk",
+   "riser"
+  ],
+  [
+   4,
+   "ready",
+   "pop"
+  ],
+  [
+   5,
+   "from",
+   "riser"
+  ],
+  [
+   7,
+   "down",
+   "tick"
+  ],
+  [
+   8,
+   "four",
+   "tick"
+  ],
+  [
+   10,
+   "moving",
+   "tick"
+  ],
+  [
+   11,
+   "after",
+   "hit"
+  ]
+ ]
+}

@@ -61,7 +61,7 @@ Open **Styles**. Every style has a number, a picture, a short description and a 
 
 **Two different things, so you know what to expect:**
 - **Inside Kit Studio** there are 25 looks (whiteboard, chalkboard, blueprint, magazine, metro map and more). These change colours, type and background with one click.
-- **The numbered styles** are a guide to pick from. A film in one of those styles, with its own drawings and movement, is written in code by an AI coding tool such as Claude Code. "Watch our film" appears on a style once we have made one; the rest have only a picture, a description and a script so far.
+- **The numbered styles** are a guide to pick from. A film in one of those styles, with its own drawings and movement, is written in code by an AI coding tool such as Claude Code. Every one of the 341 styles has our own finished film of about a minute, each with its own script: open a style and press "Watch our film".
 
 ## What you can change on every video
 Length, tone, depth, audience, voice (8 English voices), speed, pauses, look, colours, captions, music (5 moods, or your own song), sound effects, size (720p, 1080p, 4K), 30 or 60 frames a second, closing message, your name and logo. Save your choices as a preset.
@@ -94,7 +94,7 @@ npm install
 python sound.py x-kento-bento-blueprint
 node render.mjs x-kento-bento-blueprint
 ```
-Each film is one file, `films/<style>/film.js` (older ones: `index.html`). Change the words in `script.json`, or give the folder to Claude Code and ask for your own topic. The two films built from real footage and AI video need source clips that are too large to include here.
+Each film has its own folder, `films/<style>/`. Most are made by one of two shared drawing engines (`paint.js` moves pictures, `draw.js` draws scenes from a list in the script); `style-samples/README.md` explains both. Change the words in `script.json`, or give the folder to Claude Code and ask for your own topic. The two films built from real footage and AI video need source clips that are too large to include here.
 
 ## What is in this folder
 

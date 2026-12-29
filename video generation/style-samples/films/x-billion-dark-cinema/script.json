@@ -1,0 +1,89 @@
+{
+ "css": [
+  "Cinzel:wght@600",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.8,
+ "tail": 2.4,
+ "target": 55,
+ "art": "dark cinematic photograph, black and deep gold, low key light, slow luxury mood, minimal, an elderly Indian businessman seen from behind or in shadow, no text, no letters, no watermark",
+ "look": {
+  "font": "Cinzel",
+  "w": 600,
+  "col": "#e9c77b",
+  "sb": 20,
+  "size": 84,
+  "title": "THE QUIET OWNER",
+  "ts": 120,
+  "trans": "light",
+  "td": 1,
+  "fx": [
+   "dust",
+   "grain",
+   "vig"
+  ],
+  "gr": 0.08,
+  "words": [
+   [
+    4,
+    "rent",
+    "He owns the building.",
+    "b"
+   ],
+   [
+    11,
+    "quiet",
+    "Quiet.",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "There's a man who sits at the back of the cafe.",
+  "Same table. Same coffee. A shirt with a repaired collar.",
+  "Young men come in and talk loudly about money.",
+  "They park badly. They leave their keys where you can see them.",
+  "He says nothing. They pay him rent.",
+  "He bought the first room in this street with four years of not buying other things.",
+  "When it earned, he didn't celebrate. He bought the room next door.",
+  "Once, somebody asked him for the secret. He seemed embarrassed.",
+  "I waited, he said. It was very boring.",
+  "People want a better story than that. So they went to ask someone louder.",
+  "He finishes his coffee. He takes the cup back to the counter himself.",
+  "Some things grow best where it's quiet."
+ ],
+ "pics": [
+  "an old man sitting alone in the back of a dark cafe, one warm lamp",
+  "close-up of a white coffee cup on a dark wooden table, gold light",
+  "young men in expensive suits laughing in a dark golden cafe",
+  "shiny car keys on a dark table, gold light",
+  "a tall old building at night with golden windows, seen from below",
+  "a narrow old street at dusk, one lit window",
+  "two lit windows side by side in a dark old building",
+  "an old man's hands folded on a table, dark, gold light",
+  "an old clock on a dark wall, golden light",
+  "an empty chair at a dark cafe table",
+  "an old man walking to a cafe counter with a cup, silhouette",
+  "an old man walking away down a dark street with golden street lamps"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   4,
+   "rent",
+   "hit"
+  ],
+  [
+   8,
+   "boring",
+   "tock"
+  ],
+  [
+   11,
+   "quiet",
+   "swell"
+  ]
+ ]
+}

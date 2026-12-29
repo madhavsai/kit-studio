@@ -1,0 +1,196 @@
+{
+ "css": [
+  "Hind:wght@700"
+ ],
+ "mood": "calm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Hind",
+  "bgk": "#20252c",
+  "bg": "spot",
+  "bgc": [
+   "#3a4450",
+   "#171b20"
+  ],
+  "ink": "#f5f2ec",
+  "ac": [
+   "#e07a5f",
+   "#81b29a",
+   "#f2cc8f"
+  ],
+  "trans": "fade",
+  "td": 0.8,
+  "tag": "rgba(23,27,32,.85)",
+  "r": 6,
+  "pan": "rgba(255,255,255,.08)",
+  "lw": 6
+ },
+ "lines": [
+  "Let's look at the hand. Hold yours up, and follow along.",
+  "There are twenty-seven bones in here. More than a quarter of all your bones are in your two hands.",
+  "Eight little ones make the wrist. They look like pebbles, and they slide.",
+  "Five long ones make the palm.",
+  "And fourteen in the fingers. Three each. But the thumb only has two.",
+  "Now bend your fingers. Where's the muscle?",
+  "It isn't in the finger. There's none in there.",
+  "Put your other hand on your forearm, and do it again. Feel that?",
+  "The muscles are up here. Long cords run down, through the wrist, to each finger tip.",
+  "It's a puppet. You've been pulling strings, your whole life.",
+  "One set does have its own small motor. The thumb.",
+  "Touch your thumb to your little finger. Almost nothing else alive can do that."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "lab": "27 bones",
+   "p": 1
+  },
+  {
+   "k": "ring",
+   "p": 0.26,
+   "lab": "of your bones are in two hands"
+  },
+  {
+   "k": "pic",
+   "lab": "8 in the wrist",
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "lab": "5 in the palm",
+   "p": 3
+  },
+  {
+   "k": "bars",
+   "h": "Bones in each finger",
+   "d": [
+    [
+     "thumb",
+     2
+    ],
+    [
+     "index",
+     3
+    ],
+    [
+     "middle",
+     3
+    ],
+    [
+     "ring",
+     3
+    ],
+    [
+     "little",
+     3
+    ]
+   ],
+   "hl": 0
+  },
+  {
+   "k": "type",
+   "t": "Where's the|muscle?",
+   "hl": "muscle"
+  },
+  {
+   "k": "icon",
+   "i": "pointer",
+   "lab": "no muscle here"
+  },
+  {
+   "k": "pic",
+   "lab": "it's up here",
+   "p": 4
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "biceps-flexed",
+     "forearm"
+    ],
+    [
+     "cable",
+     "tendon"
+    ],
+    [
+     "hand",
+     "finger tip"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "drama",
+   "lab": "a very good puppet"
+  },
+  {
+   "k": "pic",
+   "lab": "the thumb has its own",
+   "p": 5
+  },
+  {
+   "k": "icon",
+   "i": "hand",
+   "lab": "well done"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "hand",
+   "swell"
+  ],
+  [
+   1,
+   "bones",
+   "riser"
+  ],
+  [
+   2,
+   "little",
+   "swell"
+  ],
+  [
+   4,
+   "fingers",
+   "tick"
+  ],
+  [
+   5,
+   "your",
+   "hit"
+  ],
+  [
+   7,
+   "other",
+   "swell"
+  ],
+  [
+   8,
+   "here",
+   "pop"
+  ],
+  [
+   10,
+   "have",
+   "swell"
+  ],
+  [
+   11,
+   "your",
+   "pop"
+  ]
+ ],
+ "pics": [
+  "a realistic 3D model of a human hand skeleton, palm view, on dark grey",
+  "close-up of the eight small wrist bones of a 3D hand skeleton, dark grey background",
+  "3D hand skeleton with the five long palm bones highlighted in warm colour",
+  "realistic 3D forearm muscles with long tendons running into the hand, dark grey background",
+  "3D hand muscles with the muscle at the base of the thumb highlighted, dark grey background"
+ ],
+ "art": "realistic educational anatomy 3D render, soft studio light, no gore, no text, no letters, no watermark"
+}

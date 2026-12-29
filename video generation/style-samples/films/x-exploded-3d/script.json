@@ -1,0 +1,213 @@
+{
+ "css": [
+  "Rajdhani:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Rajdhani",
+  "bgk": "#0b0e13",
+  "bg": "spot",
+  "bgc": [
+   "#1c2430",
+   "#07090d"
+  ],
+  "ink": "#eaf1f8",
+  "ac": [
+   "#4fd1ff",
+   "#ff9d3c",
+   "#b8c4d2"
+  ],
+  "pan": "rgba(255,255,255,.07)",
+  "ps": "rgba(255,255,255,.2)",
+  "r": 6,
+  "trans": "zoom",
+  "td": 0.5,
+  "tag": "rgba(8,12,18,.85)",
+  "lw": 6
+ },
+ "lines": [
+  "This is a mechanical watch. It has no battery, and it's been running since Tuesday.",
+  "When you wind it, you're bending a spring. That's the whole fuel tank.",
+  "The spring wants to uncoil, all at once. If it did, the watch would last for a second.",
+  "So between the spring and the hands, there's a line of gears.",
+  "Each one turns faster than the last, and pushes less.",
+  "At the end, there's a gate. It's shaped like an anchor.",
+  "It lets one tooth past, and stops the next. That's the tick.",
+  "What tells the gate when to open? A small wheel, swinging back and forth on a hair.",
+  "It swings about eight times a second. Always the same, like a pendulum that you can wear.",
+  "Tiny rubies hold the axles, because rubies hardly wear out.",
+  "Put it all back, close the case, and it's about as thick as four coins.",
+  "A hundred and thirty parts, to do what your phone does by accident."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "lab": "a mechanical watch",
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "lab": "mainspring: the fuel",
+   "p": 2
+  },
+  {
+   "k": "line",
+   "h": "Without control",
+   "d": [
+    100,
+    60,
+    20,
+    5,
+    1,
+    0,
+    0
+   ],
+   "nonum": 1
+  },
+  {
+   "k": "gears",
+   "d": [
+    [
+     "barrel",
+     190
+    ],
+    [
+     "centre",
+     150
+    ],
+    [
+     "third",
+     120
+    ],
+    [
+     "escape",
+     90
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "Turns, compared",
+   "d": [
+    [
+     "barrel",
+     1
+    ],
+    [
+     "centre",
+     8
+    ],
+    [
+     "third",
+     60
+    ],
+    [
+     "escape",
+     600
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "lab": "the gate: pallet fork",
+   "p": 3
+  },
+  {
+   "k": "type",
+   "t": "tick",
+   "hl": "tick",
+   "size": 460
+  },
+  {
+   "k": "pic",
+   "lab": "balance wheel and hairspring",
+   "p": 4
+  },
+  {
+   "k": "wave",
+   "w": [
+    [
+     1,
+     8,
+     1.6
+    ]
+   ],
+   "lab": "8 half-swings a second"
+  },
+  {
+   "k": "pic",
+   "lab": "ruby bearings",
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "lab": "about 1 cm",
+   "p": 6
+  },
+  {
+   "k": "num",
+   "b": 130,
+   "lab": "parts, in a simple one"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "mechanical",
+   "swell"
+  ],
+  [
+   1,
+   "wind",
+   "swell"
+  ],
+  [
+   2,
+   "wants",
+   "riser"
+  ],
+  [
+   4,
+   "turns",
+   "tick"
+  ],
+  [
+   5,
+   "shaped",
+   "swell"
+  ],
+  [
+   7,
+   "tells",
+   "swell"
+  ],
+  [
+   8,
+   "about",
+   "swell"
+  ],
+  [
+   10,
+   "close",
+   "swell"
+  ],
+  [
+   11,
+   "thirty",
+   "coin"
+  ]
+ ],
+ "pics": [
+  "an exploded view of a mechanical wristwatch floating in the air, all parts separated vertically",
+  "close-up of a coiled flat mainspring inside an open brass barrel",
+  "macro of a watch pallet fork with two red ruby stones touching a toothed steel wheel",
+  "macro of a golden balance wheel with a fine spiral hairspring in a watch",
+  "macro of small red synthetic ruby bearings set in polished metal of a watch movement",
+  "a finished slim mechanical wristwatch standing upright, plain dial without numbers"
+ ],
+ "art": "photorealistic 3D product render, dark studio background, crisp rim light, no text, no letters, no watermark"
+}

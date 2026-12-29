@@ -1,0 +1,184 @@
+{
+ "css": [
+  "Source Code Pro:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Source Code Pro",
+  "bgk": "#1b1d23",
+  "ink": "#e6e8ee",
+  "ac": [
+   "#3fb950",
+   "#ff7b72",
+   "#79c0ff"
+  ],
+  "tbg": "#0d1117",
+  "trans": "push",
+  "td": 0.35,
+  "lw": 7,
+  "pan": "#262a33",
+  "r": 10,
+  "cam": 0.6
+ },
+ "lines": [
+  "Somebody named this thing badly, eight years ago.",
+  "Do stuff two. There's no do stuff one.",
+  "It's a tax. It's always been a tax. Let's say so.",
+  "But it's used in forty-one files.",
+  "Change them all by hand, and you'll miss one. The one that sends invoices.",
+  "So let the machine do it. It doesn't get bored.",
+  "Then run the tests. Red. One of them was multiplying it twice.",
+  "That bug's older than the intern.",
+  "A bad name was hiding it. Nobody looks twice at stuff.",
+  "Two lines fixed. Two hundred and thirteen green.",
+  "Commit. Say what you did, and why. Somebody will thank you. Probably you."
+ ],
+ "scenes": [
+  {
+   "k": "term",
+   "f": "bill.py",
+   "size": 56,
+   "d": [
+    "$ def do_stuff2(x):",
+    "$     return x * 0.18"
+   ]
+  },
+  {
+   "k": "type",
+   "t": "do_stuff2",
+   "hl": "do_stuff2"
+  },
+  {
+   "k": "term",
+   "f": "bill.py",
+   "size": 56,
+   "d": [
+    "- def do_stuff2(x):",
+    "-     return x * 0.18",
+    "+ def sales_tax(price):",
+    "+     return price * TAX_RATE"
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "file-code",
+   "n": 41,
+   "m": 41,
+   "c": 14,
+   "lab": "41 files"
+  },
+  {
+   "k": "icon",
+   "i": "file-warning",
+   "lab": "that one"
+  },
+  {
+   "k": "term",
+   "f": "41 files",
+   "size": 46,
+   "d": [
+    "- total = p + do_stuff2(p)",
+    "+ total = p + sales_tax(p)",
+    "- t2 = do_stuff2(cart)",
+    "+ tax = sales_tax(cart)",
+    "# and 39 more"
+   ]
+  },
+  {
+   "k": "term",
+   "f": "tests",
+   "size": 52,
+   "d": [
+    "+ 212 passed",
+    "- 1 failed: refund.py",
+    "# taxed the tax"
+   ]
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Years",
+   "d": [
+    [
+     "the bug",
+     8
+    ],
+    [
+     "intern here",
+     0.3
+    ]
+   ],
+   "dec": 1,
+   "hl": 0
+  },
+  {
+   "k": "type",
+   "t": "Bad names|hide bugs",
+   "hl": "hide"
+  },
+  {
+   "k": "term",
+   "f": "tests",
+   "size": 64,
+   "d": [
+    "+ 213 passed"
+   ]
+  },
+  {
+   "k": "term",
+   "f": "git",
+   "size": 46,
+   "d": [
+    "$ git commit -m",
+    "> Name the tax a tax.",
+    "> Refunds were taxed twice."
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "named",
+   "key"
+  ],
+  [
+   1,
+   "stuff",
+   "hit"
+  ],
+  [
+   2,
+   "been",
+   "key"
+  ],
+  [
+   4,
+   "them",
+   "pop"
+  ],
+  [
+   5,
+   "bored",
+   "key"
+  ],
+  [
+   7,
+   "older",
+   "tick"
+  ],
+  [
+   8,
+   "hiding",
+   "hit"
+  ],
+  [
+   10,
+   "what",
+   "key"
+  ]
+ ]
+}

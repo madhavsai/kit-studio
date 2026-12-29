@@ -1,0 +1,105 @@
+{
+ "css": [
+  "Special Elite",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 1.0,
+ "gap": 0.45,
+ "tail": 2.4,
+ "target": 55,
+ "art": "photo collage documentary, cut-out vintage photographs with white edges, old maps, torn paper, tape, Mumbai, warm sepia and red, no text, no letters, no watermark",
+ "look": {
+  "font": "Special Elite",
+  "w": 400,
+  "col": "#fff8e6",
+  "box": "#a8281e",
+  "size": 78,
+  "title": "The men who carry lunch",
+  "ts": 108,
+  "trans": "tear",
+  "td": 0.6,
+  "cut": 1,
+  "fps": 12,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.07,
+  "words": [
+   [
+    1,
+    "1890",
+    "since about 1890",
+    "b"
+   ],
+   [
+    5,
+    "marks",
+    "colours, letters, numbers",
+    "b"
+   ],
+   [
+    7,
+    "stations",
+    "change here",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "It's ten in the morning, and Mumbai is hungry in advance.",
+  "Since about 1890, these men have carried lunch from kitchens to offices.",
+  "Home food. Your own kitchen, but at your desk.",
+  "A man collects thirty boxes, by bicycle.",
+  "At the station, they're sorted on the ground, very fast.",
+  "There's no app. There are marks on the lid, a few colours, letters and numbers.",
+  "Many of the men left school early. The code was made for that.",
+  "The boxes change hands several times, between trains and stations.",
+  "The train stops for less than a minute. So do they.",
+  "By about one o'clock, the right box is on the right desk.",
+  "Mistakes happen. They're so rare that people have come to study them.",
+  "And in the afternoon, all of it goes home again. Empty."
+ ],
+ "pics": [
+  "a busy Mumbai street collage with old photographs and a map",
+  "a Mumbai lunch delivery man in a white cap and white shirt carrying many steel lunch boxes on a long wooden tray on his head",
+  "hands packing rice and curry into a round steel lunch box, collage",
+  "a Mumbai lunch delivery man in a white cap and white shirt on a bicycle covered with hanging lunch boxes",
+  "many steel lunch boxes sorted on a railway platform by men in white caps",
+  "close-up of round steel lids with small painted coloured marks",
+  "portrait collage of three men in white caps smiling",
+  "a crowded Mumbai local train with men carrying trays of lunch boxes, collage",
+  "men in white caps running on a platform beside a train, collage",
+  "a steel lunch box on an office desk, old photograph collage",
+  "business students with notebooks watching a man in a white cap, collage",
+  "empty steel lunch boxes on a bicycle at sunset, collage"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "carried",
+   "whoosh.short"
+  ],
+  [
+   4,
+   "sorted",
+   "tick"
+  ],
+  [
+   8,
+   "train",
+   "hit"
+  ],
+  [
+   9,
+   "right",
+   "coin"
+  ],
+  [
+   11,
+   "empty",
+   "pop"
+  ]
+ ]
+}

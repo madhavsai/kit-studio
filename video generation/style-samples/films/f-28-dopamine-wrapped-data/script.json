@@ -1,0 +1,196 @@
+{
+ "css": [
+  "Unbounded:wght@900"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Unbounded",
+  "w": 900,
+  "bg": "rays",
+  "bgk": "#6b00e8",
+  "gl": "rgba(255,62,181,.25)",
+  "ink": "#ffffff",
+  "ac": [
+   "#d4ff00",
+   "#ff5b00",
+   "#1ed760",
+   "#ff3eb5"
+  ],
+  "pan": "rgba(0,0,0,.25)",
+  "r": 0,
+  "trans": "blocks",
+  "td": 0.5,
+  "lw": 12,
+  "sp": -3,
+  "on": "#1a0040"
+ },
+ "lines": [
+  "It's been a year. The cafe on the corner's been counting.",
+  "You drank two hundred and twelve coffees.",
+  "That's about fifty litres. That's a bath. You drank a bath.",
+  "Your top day was Tuesday. Not Monday. On Monday, you were brave.",
+  "Your top order was a flat white. Your second was a flat white, but large.",
+  "You said, just one more, forty-four times.",
+  "You're in the top one percent for extra foam.",
+  "You sat by the window whenever you could. You left the good chair for the old man.",
+  "He had two hundred and ninety. He's the champion. He's never looked at his phone.",
+  "In April, you didn't come for nine days. We'd put your cup aside.",
+  "See you tomorrow. It's a Tuesday."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "Your|year",
+   "hl": "year"
+  },
+  {
+   "k": "num",
+   "b": 212,
+   "lab": "coffees"
+  },
+  {
+   "k": "icon",
+   "i": "bath",
+   "lab": "50 litres"
+  },
+  {
+   "k": "bars",
+   "h": "cups by day",
+   "d": [
+    [
+     "Mon",
+     24
+    ],
+    [
+     "Tue",
+     61
+    ],
+    [
+     "Wed",
+     40
+    ],
+    [
+     "Thu",
+     38
+    ],
+    [
+     "Fri",
+     49
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "bars",
+   "h": "top orders",
+   "d": [
+    [
+     "flat white",
+     141
+    ],
+    [
+     "large flat white",
+     58
+    ],
+    [
+     "tea, once",
+     1
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 44,
+   "lab": "“just one more”"
+  },
+  {
+   "k": "type",
+   "t": "Top 1%|foam",
+   "hl": "1%"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "app-window",
+    "you"
+   ],
+   "b": [
+    "armchair",
+    "him"
+   ],
+   "lab": "+"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "cups this year",
+   "d": [
+    [
+     "him",
+     290
+    ],
+    [
+     "you",
+     212
+    ]
+   ],
+   "hl": 0
+  },
+  {
+   "k": "num",
+   "b": 9,
+   "lab": "days in April"
+  },
+  {
+   "k": "type",
+   "t": "See you|Tuesday",
+   "hl": "tuesday"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "year",
+   "hit"
+  ],
+  [
+   1,
+   "hundred",
+   "coin"
+  ],
+  [
+   2,
+   "fifty",
+   "pop"
+  ],
+  [
+   4,
+   "order",
+   "tick"
+  ],
+  [
+   5,
+   "just",
+   "coin"
+  ],
+  [
+   7,
+   "whenever",
+   "hit"
+  ],
+  [
+   8,
+   "ninety",
+   "tick"
+  ],
+  [
+   10,
+   "tuesday",
+   "hit"
+  ]
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "css": [
+  "Share Tech Mono"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Share Tech Mono",
+  "w": 400,
+  "up": 1,
+  "bg": "grid",
+  "bgk": "#03150f",
+  "gl": "rgba(60,255,160,.08)",
+  "ink": "#8dffca",
+  "ac": [
+   "#ff5a4d",
+   "#43ffa6",
+   "#ffd24d"
+  ],
+  "on": "#03150f",
+  "dim": "rgba(90,255,170,.22)",
+  "sty": "glow",
+  "glow": 12,
+  "lw": 4,
+  "dr": [
+   "hud"
+  ],
+  "hud": "TRACK",
+  "hudc": "#43ffa6",
+  "trans": "flash",
+  "flash": "#0c3a28",
+  "td": 0.35,
+  "fin": [
+   "scan",
+   "vig"
+  ],
+  "dash": [
+   18,
+   12
+  ]
+ },
+ "lines": [
+  "Fourteenth of April, nineteen twelve. A clear night, and a flat black sea.",
+  "The ship is doing about twenty-two knots.",
+  "All day, other ships have been sending warnings. Ice, ahead.",
+  "One message says, we're stopped, and surrounded. It comes from here, only a few miles away.",
+  "At eleven forty, a lookout sees something darker than the dark.",
+  "From that moment, there are maybe thirty-seven seconds.",
+  "The bow swings left. It's almost enough.",
+  "The ice slides along the right side, under the water.",
+  "The rockets go up. The Californian sees white lights, and wonders.",
+  "Her radio operator went to bed at half past eleven.",
+  "The ship that does hear is the Carpathia. She's fifty-eight miles away.",
+  "She arrives at four. After that night, no ship is allowed to switch its radio off."
+ ],
+ "scenes": [
+  {
+   "k": "tac",
+   "f": "sea",
+   "u": [
+    [
+     1,
+     0.1,
+     0.75,
+     0.24,
+     0.66,
+     "Titanic",
+     "ship"
+    ]
+   ],
+   "t": [
+    [
+     0.75,
+     0.2,
+     "North Atlantic"
+    ]
+   ]
+  },
+  {
+   "k": "num",
+   "b": 22,
+   "suf": " kn",
+   "lab": "speed"
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "radio",
+     "ice, 42 north"
+    ],
+    [
+     "radio",
+     "ice, heavy pack"
+    ],
+    [
+     "radio",
+     "ice, very near"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "f": "sea",
+   "u": [
+    [
+     1,
+     0.24,
+     0.66,
+     0.36,
+     0.58,
+     "Titanic",
+     "ship"
+    ],
+    [
+     2,
+     0.52,
+     0.2,
+     null,
+     null,
+     "Californian",
+     "ship"
+    ]
+   ],
+   "z": [
+    [
+     0.7,
+     0.5,
+     240,
+     0
+    ],
+    [
+     0.8,
+     0.35,
+     180,
+     0
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "23:40",
+   "hl": "23:40"
+  },
+  {
+   "k": "clock",
+   "a": 37,
+   "b": 0,
+   "lab": "seconds"
+  },
+  {
+   "k": "tac",
+   "f": "sea",
+   "wait": 0.3,
+   "size": 1.6,
+   "u": [
+    [
+     1,
+     0.3,
+     0.62,
+     0.56,
+     0.44,
+     "Titanic",
+     "ship"
+    ],
+    [
+     0,
+     0.62,
+     0.58,
+     null,
+     null,
+     "iceberg",
+     "triangle"
+    ]
+   ],
+   "a": [
+    [
+     0.32,
+     0.62,
+     0.62,
+     0.36,
+     -0.2,
+     1
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "h": "Hull",
+   "d": [
+    [
+     "ship",
+     "compartments damaged: 6"
+    ],
+    [
+     "check",
+     "she can float with: 4"
+    ]
+   ]
+  },
+  {
+   "k": "tac",
+   "f": "sea",
+   "u": [
+    [
+     1,
+     0.56,
+     0.44,
+     null,
+     null,
+     "Titanic",
+     "ship"
+    ],
+    [
+     2,
+     0.52,
+     0.2,
+     null,
+     null,
+     "Californian",
+     "ship"
+    ]
+   ],
+   "a": [
+    [
+     0.56,
+     0.42,
+     0.58,
+     0.16,
+     0,
+     0
+    ]
+   ],
+   "z": [
+    [
+     0.58,
+     0.16,
+     90,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "headphone-off",
+   "lab": "radio: off"
+  },
+  {
+   "k": "tac",
+   "f": "sea",
+   "u": [
+    [
+     1,
+     0.3,
+     0.35,
+     null,
+     null,
+     "Titanic",
+     "ship"
+    ],
+    [
+     2,
+     0.88,
+     0.85,
+     0.62,
+     0.62,
+     "Carpathia",
+     "ship"
+    ]
+   ],
+   "a": [
+    [
+     0.86,
+     0.83,
+     0.34,
+     0.4,
+     0,
+     2
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Radio watch:|24 hours",
+   "hl": "24"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "april",
+   "whoosh.short"
+  ],
+  [
+   1,
+   "doing",
+   "coin"
+  ],
+  [
+   2,
+   "ships",
+   "pop"
+  ],
+  [
+   4,
+   "forty",
+   "hit"
+  ],
+  [
+   5,
+   "that",
+   "tick"
+  ],
+  [
+   7,
+   "along",
+   "pop"
+  ],
+  [
+   8,
+   "californian",
+   "whoosh.short"
+  ],
+  [
+   10,
+   "that",
+   "whoosh.short"
+  ],
+  [
+   11,
+   "four",
+   "hit"
+  ]
+ ]
+}

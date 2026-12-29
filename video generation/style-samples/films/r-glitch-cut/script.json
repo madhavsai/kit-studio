@@ -1,0 +1,170 @@
+{
+ "css": [
+  "Rubik Glitch"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Rubik Glitch",
+  "w": 400,
+  "bg": "spot",
+  "bgc": [
+   "#1b1b24",
+   "#08080c"
+  ],
+  "bgk": "#08080c",
+  "ink": "#ffffff",
+  "ac": [
+   "#00f0ff",
+   "#ff2bd6",
+   "#f9f871"
+  ],
+  "trans": "cut",
+  "hit": 1,
+  "fin": [
+   "glitch",
+   "scan"
+  ],
+  "lw": 10,
+  "in": "slam",
+  "pan": "#17171f",
+  "r": 0
+ },
+ "lines": [
+  "Your memory isn't a video.",
+  "You think it's a video.",
+  "Every time you remember, you build it again. From bits.",
+  "The kitchen was yellow. Was it?",
+  "Your sister says that it was green.",
+  "In one study, people were asked about a car crash that they'd just watched.",
+  "How fast were they going, when they hit? About thirty-four.",
+  "How fast, when they smashed? Forty-one.",
+  "One word. The same film.",
+  "A week later, some of them remembered broken glass. There wasn't any.",
+  "So be kind to your sister. She's sure too.",
+  "The kitchen was blue."
+ ],
+ "scenes": [
+  {
+   "k": "type",
+   "t": "not a|video",
+   "hl": "not"
+  },
+  {
+   "k": "icon",
+   "i": "video",
+   "lab": "REC"
+  },
+  {
+   "k": "crowd",
+   "i": "square",
+   "n": 40,
+   "m": 27,
+   "c": 10,
+   "lab": "bits"
+  },
+  {
+   "k": "type",
+   "t": "Yellow?",
+   "hl": "yellow"
+  },
+  {
+   "k": "vs",
+   "a": [
+    "house",
+    "you",
+    "yellow"
+   ],
+   "b": [
+    "house",
+    "her",
+    "green"
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "car",
+   "lab": "1974"
+  },
+  {
+   "k": "num",
+   "b": 34,
+   "lab": "mph, “hit”"
+  },
+  {
+   "k": "num",
+   "b": 41,
+   "lab": "mph, “smashed”"
+  },
+  {
+   "k": "type",
+   "t": "1 word",
+   "hl": "1"
+  },
+  {
+   "k": "icon",
+   "i": "glass-water",
+   "lab": "there wasn't any"
+  },
+  {
+   "k": "type",
+   "t": "Both|sure",
+   "hl": "both"
+  },
+  {
+   "k": "type",
+   "t": "Blue",
+   "hl": "blue"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "memory",
+   "hit"
+  ],
+  [
+   1,
+   "video",
+   "pop"
+  ],
+  [
+   2,
+   "time",
+   "tick"
+  ],
+  [
+   4,
+   "sister",
+   "hit"
+  ],
+  [
+   5,
+   "people",
+   "pop"
+  ],
+  [
+   7,
+   "when",
+   "coin"
+  ],
+  [
+   8,
+   "same",
+   "hit"
+  ],
+  [
+   10,
+   "your",
+   "hit"
+  ],
+  [
+   11,
+   "blue",
+   "hit"
+  ]
+ ]
+}

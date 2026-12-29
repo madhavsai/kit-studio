@@ -1,0 +1,387 @@
+{
+ "css": [
+  "Rethink Sans:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Rethink Sans",
+  "w": 800,
+  "bg": "grad",
+  "bgc": [
+   "#dff3ea",
+   "#bfe3dc"
+  ],
+  "bgk": "#cdeae1",
+  "ink": "#173b3a",
+  "ac": [
+   "#ff7a59",
+   "#2a9d8f",
+   "#ffd166",
+   "#6c8cd5"
+  ],
+  "pan": "#fff",
+  "r": 20,
+  "trans": "up",
+  "td": 0.6,
+  "lw": 7,
+  "ph": "rgba(23,59,58,.15)"
+ },
+ "lines": [
+  "Follow one plastic bottle, after you've finished it.",
+  "In the bin, it's worth nothing. In the right bin, it's a material.",
+  "A lorry takes it to a big, loud hall.",
+  "A machine shines light on it, and knows in a moment what it's made of.",
+  "A puff of air pushes it off the belt.",
+  "Then it's washed, and cut into pieces like cornflakes.",
+  "Melt them, and pull them into thread.",
+  "About eight bottles make one T-shirt.",
+  "But how many get this far? Let's stack up all of the plastic ever made.",
+  "Nine percent was recycled. Twelve was burned. The rest is still somewhere.",
+  "So the best bottle is the one that you fill again.",
+  "And the second best knows which bin's its own."
+ ],
+ "scenes": [
+  {
+   "k": "iso",
+   "b": [
+    [
+     -3,
+     -3,
+     -0.3,
+     6,
+     6,
+     0.3,
+     "#8fd0b5",
+     0
+    ],
+    [
+     -1,
+     -1,
+     0,
+     2,
+     2,
+     1.4,
+     3
+    ]
+   ],
+   "i": [
+    [
+     "milk",
+     0,
+     0,
+     2.6,
+     170
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "trash-2",
+    "any bin",
+    "rubbish"
+   ],
+   "b": [
+    "recycle",
+    "this bin",
+    "plastic"
+   ]
+  },
+  {
+   "k": "iso",
+   "b": [
+    [
+     -4,
+     -2,
+     -0.3,
+     8,
+     4,
+     0.3,
+     "#8fd0b5",
+     0
+    ],
+    [
+     -3,
+     -1,
+     0,
+     1.6,
+     1,
+     1,
+     0
+    ],
+    [
+     1,
+     -1.5,
+     0,
+     2.6,
+     2.6,
+     1.8,
+     1
+    ]
+   ],
+   "i": [
+    [
+     "truck",
+     -2.4,
+     0.3,
+     2.1,
+     150
+    ],
+    [
+     "recycle",
+     2.2,
+     0,
+     3,
+     150
+    ]
+   ],
+   "lab": "the sorting hall"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "milk",
+     "bottle"
+    ],
+    [
+     "scan-line",
+     "light"
+    ],
+    [
+     "circle-check",
+     "PET"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "wind",
+   "lab": "puff"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "shower-head",
+     "wash"
+    ],
+    [
+     "scissors",
+     "cut"
+    ],
+    [
+     "snowflake",
+     "flakes"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "flame",
+     "melt"
+    ],
+    [
+     "spool",
+     "thread"
+    ],
+    [
+     "shirt",
+     "a shirt"
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "milk",
+   "n": 8,
+   "m": 8,
+   "c": 8,
+   "lab": "= 1 shirt, roughly"
+  },
+  {
+   "k": "iso",
+   "size": 88,
+   "b": [
+    [
+     -3.5,
+     -0.6,
+     0,
+     1.5,
+     1.5,
+     0.45,
+     1
+    ],
+    [
+     -1,
+     -0.6,
+     0,
+     1.5,
+     1.5,
+     0.6,
+     2
+    ],
+    [
+     1.5,
+     -0.6,
+     0,
+     1.5,
+     1.5,
+     3.9,
+     0
+    ]
+   ],
+   "i": [
+    [
+     "recycle",
+     -2.7,
+     0.2,
+     1.5,
+     110
+    ],
+    [
+     "flame",
+     -0.2,
+     0.2,
+     1.7,
+     110
+    ],
+    [
+     "trash-2",
+     2.3,
+     0.2,
+     5,
+     110
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "h": "All plastic to 2015",
+   "d": [
+    [
+     "recycled",
+     9
+    ],
+    [
+     "burned",
+     12
+    ],
+    [
+     "thrown away or lost",
+     79
+    ]
+   ],
+   "suf": "%"
+  },
+  {
+   "k": "icon",
+   "i": "glass-water",
+   "lab": "again"
+  },
+  {
+   "k": "iso",
+   "b": [
+    [
+     -3,
+     -3,
+     -0.3,
+     6,
+     6,
+     0.3,
+     "#8fd0b5",
+     0
+    ],
+    [
+     -2.4,
+     -0.5,
+     0,
+     1.2,
+     1.2,
+     1.4,
+     0
+    ],
+    [
+     -0.4,
+     -0.5,
+     0,
+     1.2,
+     1.2,
+     1.4,
+     1
+    ],
+    [
+     1.6,
+     -0.5,
+     0,
+     1.2,
+     1.2,
+     1.4,
+     2
+    ]
+   ],
+   "i": [
+    [
+     "recycle",
+     0.2,
+     0.1,
+     2.3,
+     130
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "plastic",
+   "land.light"
+  ],
+  [
+   1,
+   "nothing",
+   "hit"
+  ],
+  [
+   2,
+   "takes",
+   "land.light"
+  ],
+  [
+   4,
+   "pushes",
+   "pop"
+  ],
+  [
+   5,
+   "washed",
+   "pop"
+  ],
+  [
+   7,
+   "eight",
+   "tick"
+  ],
+  [
+   8,
+   "this",
+   "land.light"
+  ],
+  [
+   10,
+   "bottle",
+   "pop"
+  ],
+  [
+   11,
+   "best",
+   "land.light"
+  ]
+ ]
+}

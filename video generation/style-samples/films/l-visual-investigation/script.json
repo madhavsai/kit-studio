@@ -1,0 +1,240 @@
+{
+ "css": [
+  "Roboto Flex:wght@800"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Roboto Flex",
+  "w": 800,
+  "bgk": "#101214",
+  "ink": "#f2f2f2",
+  "ac": [
+   "#ffcc00",
+   "#ff5252",
+   "#7fc8ff"
+  ],
+  "tag": "#101214",
+  "tagc": "#ffcc00",
+  "r": 0,
+  "lc": "#ffcc00",
+  "trans": "fade",
+  "td": 0.5,
+  "lw": 6,
+  "ls": 44,
+  "pan": "rgba(255,255,255,.07)"
+ },
+ "lines": [
+  "This photo was posted at noon. It says, our picnic, today. Is that true?",
+  "First, the shadows. They're long. At noon, they'd be short.",
+  "Long shadows mean early, or late. So, which?",
+  "The tower's on the north side. So the shadow points east. The Sun's in the west.",
+  "It's evening. Not noon.",
+  "Next, the tree. It has flowers. That tree flowers in March.",
+  "It was posted in June.",
+  "Now look behind them. The crane.",
+  "That building was finished two years ago. The crane left.",
+  "So the picnic's real. It's just two years old.",
+  "Why say today? Look at who's in it. He's sitting at the end.",
+  "They miss him. That's all we found. We've closed the file."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.6,
+     0.72,
+     0.85,
+     "posted 12:00"
+    ]
+   ],
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.35,
+     0.35,
+     0.75,
+     0.75,
+     0,
+     0
+    ]
+   ],
+   "p": 2
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "sunrise",
+     "morning?"
+    ],
+    [
+     "sun",
+     "noon",
+     0
+    ],
+    [
+     "sunset",
+     "evening?"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "tower-control",
+     "north"
+    ],
+    [
+     "arrow-right",
+     "shadow: east"
+    ],
+    [
+     "sunset",
+     "Sun: west"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Evening",
+   "hl": "evening"
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.45,
+     0.4,
+     0.7,
+     0.2,
+     "March"
+    ]
+   ],
+   "p": 3
+  },
+  {
+   "k": "time",
+   "d": [
+    [
+     "Mar",
+     "flowers"
+    ],
+    [
+     "Jun",
+     "posted"
+    ]
+   ]
+  },
+  {
+   "k": "pic",
+   "o": [
+    [
+     0.6,
+     0.3,
+     170
+    ]
+   ],
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "l": [
+    [
+     0.5,
+     0.35,
+     0.72,
+     0.18,
+     "no crane now"
+    ]
+   ],
+   "p": 5
+  },
+  {
+   "k": "num",
+   "b": 2,
+   "lab": "years ago, one March evening"
+  },
+  {
+   "k": "pic",
+   "o": [
+    [
+     0.5,
+     0.45,
+     260
+    ]
+   ],
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "p": 7
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "photo",
+   "swell"
+  ],
+  [
+   1,
+   "shadows",
+   "swell"
+  ],
+  [
+   2,
+   "shadows",
+   "pop"
+  ],
+  [
+   4,
+   "noon",
+   "hit"
+  ],
+  [
+   5,
+   "tree",
+   "swell"
+  ],
+  [
+   7,
+   "behind",
+   "swell"
+  ],
+  [
+   8,
+   "building",
+   "swell"
+  ],
+  [
+   10,
+   "look",
+   "swell"
+  ],
+  [
+   11,
+   "miss",
+   "swell"
+  ]
+ ],
+ "pics": [
+  "family picnic on a park lawn beside a lone tree and a clock tower, photograph, long shadows",
+  "long shadow of a tree across grass, photograph from above",
+  "close-up of bright yellow blossoms on a tree branch, park behind",
+  "city park with a tall yellow construction crane in the distance behind trees, photograph",
+  "finished modern glass building above park trees, no crane, photograph",
+  "an elderly man smiling at the end of a picnic blanket, warm evening light, photograph",
+  "empty park lawn beside a lone tree at evening, photograph"
+ ],
+ "art": "realistic documentary photograph, no text, no letters, no watermark"
+}

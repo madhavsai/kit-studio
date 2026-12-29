@@ -1,0 +1,210 @@
+{
+ "css": [
+  "Lexend:wght@700"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Lexend",
+  "bg": "floor",
+  "bgc": [
+   "#3c2a63",
+   "#120b22"
+  ],
+  "bgk": "#120b22",
+  "ink": "#fff",
+  "ac": [
+   "#8f7bd8",
+   "#ffcf5c",
+   "#5ad1c8"
+  ],
+  "d3": 1,
+  "pan": "rgba(255,255,255,.1)",
+  "ps": "rgba(255,255,255,.3)",
+  "r": 26,
+  "trans": "push",
+  "td": 0.5,
+  "lw": 7,
+  "fin": [
+   "vig"
+  ]
+ },
+ "lines": [
+  "Small popcorn, one hundred and fifty. Large, three hundred.",
+  "Most people buy the small one. It's sensible.",
+  "So the cinema adds a third one. A medium. For two hundred and eighty.",
+  "Nobody wants it. It's nearly the price of the large.",
+  "It isn't for selling. It's for standing next to.",
+  "Because now the large looks like a bargain. Only twenty more.",
+  "And people move.",
+  "You've seen this. Basic, pro, and business.",
+  "One of them has a gold ring around it, and the word popular.",
+  "Ask yourself. Would I want this one, if the others weren't here?",
+  "Cover the other two with your hand. It works.",
+  "And then, you'll probably get the large anyway. It's a long film."
+ ],
+ "scenes": [
+  {
+   "k": "bars",
+   "d": [
+    [
+     "small",
+     150
+    ],
+    [
+     "large",
+     300
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "crowd",
+   "i": "popcorn",
+   "n": 40,
+   "m": 28,
+   "lab": "small"
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "small",
+     150
+    ],
+    [
+     "medium",
+     280
+    ],
+    [
+     "large",
+     300
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "icon",
+   "i": "circle-question-mark",
+   "lab": "who is this for?"
+  },
+  {
+   "k": "type",
+   "t": "A decoy",
+   "hl": "decoy"
+  },
+  {
+   "k": "num",
+   "b": 20,
+   "pre": "+",
+   "lab": "for a lot more popcorn"
+  },
+  {
+   "k": "bars",
+   "h": "What people buy (example)",
+   "d": [
+    [
+     "small",
+     35
+    ],
+    [
+     "medium",
+     3
+    ],
+    [
+     "large",
+     62
+    ]
+   ],
+   "suf": "%",
+   "hl": 2
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "circle",
+     "Basic"
+    ],
+    [
+     "star",
+     "Pro"
+    ],
+    [
+     "building-2",
+     "Business"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "star",
+   "lab": "“popular”"
+  },
+  {
+   "k": "icon",
+   "i": "eye-off",
+   "lab": "cover the others"
+  },
+  {
+   "k": "icon",
+   "i": "hand",
+   "lab": "really"
+  },
+  {
+   "k": "type",
+   "t": "Large,|please",
+   "hl": "large"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "popcorn",
+   "tick"
+  ],
+  [
+   1,
+   "people",
+   "tick"
+  ],
+  [
+   2,
+   "adds",
+   "tick"
+  ],
+  [
+   4,
+   "standing",
+   "hit"
+  ],
+  [
+   5,
+   "large",
+   "coin"
+  ],
+  [
+   7,
+   "this",
+   "pop"
+  ],
+  [
+   8,
+   "gold",
+   "pop"
+  ],
+  [
+   10,
+   "other",
+   "pop"
+  ],
+  [
+   11,
+   "probably",
+   "hit"
+  ]
+ ]
+}

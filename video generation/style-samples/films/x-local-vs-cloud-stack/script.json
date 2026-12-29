@@ -1,0 +1,216 @@
+{
+ "css": [
+  "Red Hat Display:wght@800"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Red Hat Display",
+  "w": 800,
+  "bg": "grad",
+  "bgc": [
+   "#dbe7ff",
+   "#f6f0ff"
+  ],
+  "bgk": "#e8ecff",
+  "ink": "#1a1f4a",
+  "ac": [
+   "#4457ff",
+   "#ff6f61",
+   "#17b890"
+  ],
+  "pan": "#fff",
+  "pshadow": "rgba(40,50,140,.14)",
+  "r": 32,
+  "trans": "up",
+  "td": 0.6,
+  "lw": 7,
+  "side": "rgba(26,31,74,.3)"
+ },
+ "lines": [
+  "There's a box under my desk, and there's a cloud. Both of them can think.",
+  "The cloud's enormous. It's somebody's building, full of machines.",
+  "The box has one good graphics card, and a fan that sounds like rain.",
+  "Ask the cloud something hard, and it's better. Let's be honest.",
+  "But your question has to travel. Out of the house, and back.",
+  "For a birthday poem, who cares? For someone's medical letter, I care.",
+  "The cloud charges for each word. The box charges for electricity.",
+  "So big, boring piles go to the box. Ten thousand photos, overnight.",
+  "And if the internet's down, the box doesn't notice.",
+  "It isn't a war. I use a rule.",
+  "Private, or lots of it? Box. Hard, and only once? Cloud.",
+  "And in winter, the box. It keeps my feet warm."
+ ],
+ "scenes": [
+  {
+   "k": "vs",
+   "a": [
+    "pc-case",
+    "box"
+   ],
+   "b": [
+    "cloud",
+    "cloud"
+   ],
+   "lab": "&"
+  },
+  {
+   "k": "crowd",
+   "i": "server",
+   "n": 84,
+   "m": 84,
+   "lab": "a small corner of it"
+  },
+  {
+   "k": "icon",
+   "i": "gpu",
+   "lab": "whirrr"
+  },
+  {
+   "k": "bars",
+   "h": "On hard questions (feeling, not data)",
+   "d": [
+    [
+     "box",
+     6
+    ],
+    [
+     "cloud",
+     9
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "house",
+     "your room"
+    ],
+    [
+     "cable",
+     "cable"
+    ],
+    [
+     "cloud",
+     "their building"
+    ]
+   ]
+  },
+  {
+   "k": "list",
+   "d": [
+    [
+     "cake",
+     "birthday poem: cloud"
+    ],
+    [
+     "file-heart",
+     "medical letter: box"
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "zap",
+    "box",
+    "per hour"
+   ],
+   "b": [
+    "receipt",
+    "cloud",
+    "per word"
+   ],
+   "lab": "≠"
+  },
+  {
+   "k": "num",
+   "b": 10000,
+   "lab": "photos, one night"
+  },
+  {
+   "k": "icon",
+   "i": "wifi-off",
+   "lab": "still thinking"
+  },
+  {
+   "k": "type",
+   "t": "One rule",
+   "hl": "rule"
+  },
+  {
+   "k": "stack",
+   "d": [
+    [
+     "hard, once",
+     "cloud"
+    ],
+    [
+     "lots of it",
+     "pc-case"
+    ],
+    [
+     "private",
+     "lock"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "heater",
+   "lab": "2-in-1"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "desk",
+   "hit"
+  ],
+  [
+   1,
+   "building",
+   "tick"
+  ],
+  [
+   2,
+   "graphics",
+   "pop"
+  ],
+  [
+   4,
+   "question",
+   "pop"
+  ],
+  [
+   5,
+   "poem",
+   "pop"
+  ],
+  [
+   7,
+   "piles",
+   "coin"
+  ],
+  [
+   8,
+   "notice",
+   "pop"
+  ],
+  [
+   10,
+   "lots",
+   "land.light"
+  ],
+  [
+   11,
+   "keeps",
+   "pop"
+  ]
+ ]
+}

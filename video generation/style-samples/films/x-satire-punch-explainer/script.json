@@ -3,49 +3,194 @@
   "Permanent Marker"
  ],
  "mood": "upbeat",
- "speed": 1.03,
+ "speed": 1.02,
+ "gap": 0.45,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Permanent Marker",
+  "w": 400,
+  "sty": "chalk",
+  "bgk": "#020202",
+  "ink": "#f8f8f4",
+  "ac": [
+   "#ff3d41",
+   "#5ddde5",
+   "#4de983",
+   "#62a6ff"
+  ],
+  "pan": "#15161a",
+  "ps": "#f8f8f4",
+  "r": 4,
+  "trans": "push",
+  "td": 0.25,
+  "lw": 9,
+  "skin": "#020202",
+  "on": "#020202",
+  "in": "slam"
+ },
  "lines": [
-  "Work is slow. So we add a meeting to ask why.",
-  "Now nobody has time to work. So work gets slower.",
-  "Good news! We have a meeting about that.",
-  "By Friday, you have eleven meetings about the work, and no work.",
-  "My advice? Cancel one. Tell nobody. See who notices."
+  "Work's slow. So we add a meeting, to ask why.",
+  "Now nobody's got time to work. So work gets slower.",
+  "Good news! We've got a meeting about that.",
+  "It's called a sync. Nobody knows who it's for. It's been running since two thousand and nine.",
+  "Fourteen people. One of them's talking. Two are cooking. One's a photo.",
+  "Somebody says, let's take this offline. We are online, Kevin. That's the whole problem.",
+  "So we make notes. The notes go in a folder. The folder has a folder.",
+  "Then a person's hired, to look after the meetings. They need to meet everyone.",
+  "By Friday, you've had eleven meetings about the work, and no work.",
+  "My advice? Cancel one. Tell nobody. See who notices.",
+  "Nobody noticed. It's been six months."
+ ],
+ "scenes": [
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "point",
+     "Why?!"
+    ]
+   ]
+  },
+  {
+   "k": "bars",
+   "d": [
+    [
+     "meetings",
+     9
+    ],
+    [
+     "work",
+     2
+    ]
+   ],
+   "v": "h"
+  },
+  {
+   "k": "type",
+   "t": "Good|news!",
+   "hl": "good"
+  },
+  {
+   "k": "icon",
+   "i": "calendar-sync",
+   "lab": "since 2009"
+  },
+  {
+   "k": "crowd",
+   "i": "user",
+   "n": 14,
+   "m": 1,
+   "c": 7,
+   "lab": "1 is talking"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.3,
+     "point",
+     "Offline!"
+    ],
+    [
+     0.7,
+     "shrug"
+    ]
+   ]
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "file-text",
+     "notes"
+    ],
+    [
+     "folder",
+     "folder"
+    ],
+    [
+     "folders",
+     "folder"
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.5,
+     "wave",
+     "Got a minute?"
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "users",
+    "meetings",
+    "11"
+   ],
+   "b": [
+    "hammer",
+    "work",
+    "0"
+   ],
+   "lab": "vs"
+  },
+  {
+   "k": "type",
+   "t": "Cancel|one",
+   "hl": "cancel"
+  },
+  {
+   "k": "num",
+   "b": 0,
+   "lab": "complaints"
+  }
  ],
  "fx": [
   [
    0,
    "meeting",
-   "stamp"
+   "pop"
   ],
   [
    1,
-   "slower",
-   "drop"
+   "work",
+   "tick"
   ],
   [
    2,
    "news",
-   "pop"
-  ],
-  [
-   2,
-   "meeting",
-   "stamp"
-  ],
-  [
-   3,
-   "eleven",
-   "land"
-  ],
-  [
-   3,
-   "no",
    "hit"
   ],
   [
    4,
-   "cancel",
-   "marker"
+   "people",
+   "tick"
+  ],
+  [
+   5,
+   "says",
+   "pop"
+  ],
+  [
+   7,
+   "hired",
+   "pop"
+  ],
+  [
+   8,
+   "eleven",
+   "hit"
+  ],
+  [
+   10,
+   "noticed",
+   "coin"
   ]
  ]
 }

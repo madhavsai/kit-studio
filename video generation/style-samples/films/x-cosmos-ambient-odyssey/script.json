@@ -1,0 +1,92 @@
+{
+ "css": [
+  "Raleway:wght@300",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.9,
+ "gap": 1.0,
+ "tail": 2.4,
+ "target": 55,
+ "art": "very slow dreamy deep space scene, galaxies, soft nebula, tiny Earth, dark violet and teal, realistic, vast emptiness, no text, no letters, no watermark",
+ "look": {
+  "font": "Raleway",
+  "w": 300,
+  "col": "#e8ecff",
+  "size": 80,
+  "sp": 3,
+  "title": "How far has our voice travelled?",
+  "ts": 92,
+  "trans": "fade",
+  "td": 1.6,
+  "fx": [
+   "dust"
+  ],
+  "words": [
+   [
+    4,
+    "light",
+    "at the speed of light",
+    "b"
+   ],
+   [
+    7,
+    "hundred",
+    "about 100 light years",
+    "b"
+   ],
+   [
+    8,
+    "thousand",
+    "the galaxy: 100,000 light years",
+    "b"
+   ]
+  ]
+ },
+ "lines": [
+  "Say something. Anything.",
+  "Your voice stops in this room. Sound needs air.",
+  "But about a hundred years ago, we began to use strong radio.",
+  "Songs. Weather. Football scores.",
+  "Some of it leaked past the air, and kept going, at the speed of light.",
+  "It passed Mars in minutes. It passed Neptune in hours.",
+  "It passed the nearest stars before the singers were old.",
+  "Today, the first of it is about a hundred light years away.",
+  "It sounds far. Our galaxy is a hundred thousand across.",
+  "On a map of it, our voice is a small dot.",
+  "And it's very faint now. Fainter than the noise of the stars.",
+  "Still. We said hello, without meaning to."
+ ],
+ "pics": [
+  "the Earth alone in dark space, soft light",
+  "a quiet dark room with a window full of stars",
+  "an old tall radio tower at night under the stars",
+  "an old wooden radio glowing in the dark, stars outside",
+  "faint rings of light spreading out from a tiny Earth",
+  "the blue planet Neptune in deep darkness, distant tiny Sun",
+  "a pair of close bright stars in a soft nebula",
+  "a thin glowing bubble around a tiny star in a huge star field",
+  "the whole Milky Way galaxy from outside, one tiny marked glow",
+  "a spiral galaxy seen from above, soft light, vast dark around",
+  "a faint fading ripple of light among many stars",
+  "a tiny blue Earth far away among endless stars"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   4,
+   "leaked",
+   "swell"
+  ],
+  [
+   7,
+   "hundred",
+   "tick"
+  ],
+  [
+   11,
+   "hello",
+   "swell"
+  ]
+ ]
+}

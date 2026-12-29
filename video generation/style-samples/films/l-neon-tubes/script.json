@@ -1,0 +1,119 @@
+{
+ "css": [
+  "Tilt Neon",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 0.95,
+ "gap": 0.5,
+ "tail": 2.4,
+ "target": 55,
+ "art": "glowing bent neon tube sign on a dark wet brick wall at night, glass tubes, pink, orange and turquoise glow, simple line shape, moody, no text, no letters, no watermark",
+ "look": {
+  "font": "Tilt Neon",
+  "w": 400,
+  "col": "#ffd9a8",
+  "sh": "#ff5a1f",
+  "sb": 50,
+  "size": 120,
+  "title": "OPEN",
+  "ts": 260,
+  "trans": "flash",
+  "flash": "#1a0610",
+  "td": 0.3,
+  "fx": [
+   "neon",
+   "grain"
+  ],
+  "gr": 0.08,
+  "words": [
+   [
+    2,
+    "dosa",
+    "DO  A",
+    "c",
+    300
+   ],
+   [
+    12,
+    "open",
+    "OPEN",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   11,
+   7,
+   8,
+   9,
+   12,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "Buzz. It's eleven at night, and the sign is waking up.",
+  "First, the pan lights up.",
+  "Then the word dosa, or most of it.",
+  "The S is broken. It broke in nineteen ninety-eight.",
+  "A man came to fix it. He ate two plates, and forgot.",
+  "Now people give directions by it. Turn left at the broken S.",
+  "Taxi drivers come here. Nurses. People who've missed the last bus.",
+  "At two, the cook sings. He's not good. Nobody has ever told him.",
+  "Nobody asks why you're awake.",
+  "The coffee's hot. The pan is hotter.",
+  "Last year, somebody offered to pay for a new S.",
+  "When it rains, the whole street turns pink, and the puddles are open too.",
+  "The owner said no. How would you find us? We're open."
+ ],
+ "pics": [
+  "a dark small Indian restaurant front at night with a neon sign just starting to glow",
+  "a neon tube sign in the shape of a round flat pan with steam",
+  "empty dark wet brick wall lit by pink and orange neon light",
+  "close-up of one broken dark neon glass tube on a brick wall, sparks",
+  "a neon tube sign in the shape of a man eating at a table",
+  "a wet night street with neon reflections, a scooter turning left",
+  "taxi drivers and nurses eating at small tables under neon light at night",
+  "a lonely young man with a plate of dosa under a neon glow, night",
+  "a neon tube sign in the shape of a steaming cup of coffee",
+  "a neon tube sign in the shape of a hand holding a coin",
+  "an old smiling Indian cook standing in a doorway under a glowing neon sign at night",
+  "a singing Indian cook at a hot round pan, steam, orange neon light",
+  "rain puddles on a street reflecting pink neon light"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "buzz",
+   "tick"
+  ],
+  [
+   1,
+   "pan",
+   "pop"
+  ],
+  [
+   3,
+   "broken",
+   "hit"
+  ],
+  [
+   9,
+   "coffee",
+   "pop"
+  ],
+  [
+   12,
+   "open",
+   "title"
+  ]
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "css": [
+  "Hanken Grotesk:wght@800"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Hanken Grotesk",
+  "w": 800,
+  "bgk": "#ffffff",
+  "ink": "#1a1a1a",
+  "ac": [
+   "#ff7a00",
+   "#1a1a1a",
+   "#ff7a00"
+  ],
+  "pan": "#f3f3f3",
+  "r": 16,
+  "trans": "push",
+  "td": 0.45,
+  "lw": 8,
+  "skin": "#fff",
+  "dim": "rgba(0,0,0,.25)",
+  "vsc": "#fff"
+ },
+ "lines": [
+  "This is Kay. Kay has an idea. The idea's orange.",
+  "Kay tells one friend. I'm going to do it, on Monday!",
+  "The friend says, wow! And Kay feels wonderful.",
+  "That's the problem. Kay's already had the party.",
+  "Some studies have found that telling people a goal can make you work less at it.",
+  "The clapping feels a bit like finishing.",
+  "So don't tell them the goal. Tell them the next small thing, and when.",
+  "Now the friend isn't a crowd. The friend's a clock.",
+  "At six, the clock says, well?",
+  "Kay shows page one. It's bad. But it's there.",
+  "Now you may say wow.",
+  "Big idea, small mouth."
+ ],
+ "scenes": [
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.42,
+     "stand"
+    ]
+   ],
+   "x": [
+    [
+     "lightbulb",
+     0.42,
+     0.18,
+     170
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.36,
+     "cheer",
+     "On Monday!"
+    ],
+    [
+     0.62,
+     "stand"
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.36,
+     "jump"
+    ],
+    [
+     0.62,
+     "cheer",
+     "Wow!"
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "party-popper",
+   "lab": "already"
+  },
+  {
+   "k": "bars",
+   "h": "Minutes worked (rough, one study)",
+   "d": [
+    [
+     "told people",
+     33
+    ],
+    [
+     "kept quiet",
+     45
+    ]
+   ],
+   "hl": 0
+  },
+  {
+   "k": "vs",
+   "a": [
+    "hand-metal",
+    "the clapping"
+   ],
+   "b": [
+    "flag",
+    "the finish"
+   ],
+   "lab": "≈"
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.36,
+     "point",
+     "Page one. By six."
+    ],
+    [
+     0.64,
+     "stand"
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "think"
+    ]
+   ],
+   "x": [
+    [
+     "alarm-clock",
+     0.62,
+     0.6,
+     300
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.36,
+     "think"
+    ],
+    [
+     0.64,
+     "point",
+     "Well?"
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "hold"
+    ]
+   ],
+   "x": [
+    [
+     "file-text",
+     0.53,
+     0.6,
+     150
+    ]
+   ]
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.36,
+     "cheer"
+    ],
+    [
+     0.64,
+     "cheer",
+     "Wow!"
+    ]
+   ]
+  },
+  {
+   "k": "type",
+   "t": "Small|mouth",
+   "hl": "small"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "idea",
+   "pop"
+  ],
+  [
+   1,
+   "friend",
+   "pop"
+  ],
+  [
+   2,
+   "says",
+   "pop"
+  ],
+  [
+   4,
+   "studies",
+   "tick"
+  ],
+  [
+   5,
+   "feels",
+   "hit"
+  ],
+  [
+   7,
+   "crowd",
+   "pop"
+  ],
+  [
+   8,
+   "says",
+   "pop"
+  ],
+  [
+   11,
+   "small",
+   "hit"
+  ]
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "css": [
+  "Sofia Sans Condensed:wght@900"
+ ],
+ "mood": "driving",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Sofia Sans Condensed",
+  "w": 900,
+  "up": 1,
+  "bgk": "#0b3d1e",
+  "ink": "#fff",
+  "ac": [
+   "#ffe600",
+   "#ffffff",
+   "#ff3b30"
+  ],
+  "tag": "#111",
+  "r": 0,
+  "trans": "cut",
+  "td": 0.3,
+  "lw": 11,
+  "lc": "#ffe600",
+  "ls": 48
+ },
+ "lines": [
+  "Everybody saw the goal. Watch the player who never touched the ball.",
+  "Here. She's number six. She's walking.",
+  "Look at her head. Left. Right. She's checking who's behind her.",
+  "The ball's over there. All of the white shirts are watching it.",
+  "Now she runs. Not to the ball. Away from it.",
+  "Two defenders have to follow her. They don't want to.",
+  "And see what they've left behind. A door.",
+  "Number nine walks through it.",
+  "One touch. Goal.",
+  "Number nine gets the cameras.",
+  "Number six is already walking back. Nobody's watching her. You are.",
+  "That's an assist. There isn't a box for it."
+ ],
+ "scenes": [
+  {
+   "k": "pic",
+   "o": [
+    [
+     0.62,
+     0.45,
+     120
+    ]
+   ],
+   "p": 1
+  },
+  {
+   "k": "pic",
+   "o": [
+    [
+     0.5,
+     0.45,
+     260
+    ]
+   ],
+   "p": 2
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.5,
+     0.2,
+     0.25,
+     0.25,
+     -0.2,
+     0
+    ],
+    [
+     0.5,
+     0.2,
+     0.75,
+     0.25,
+     0.2,
+     0
+    ]
+   ],
+   "p": 3
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.75,
+     0.5,
+     0.3,
+     0.55,
+     0.1,
+     1
+    ]
+   ],
+   "o": [
+    [
+     0.24,
+     0.58,
+     110
+    ]
+   ],
+   "p": 4
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.45,
+     0.6,
+     0.88,
+     0.4,
+     -0.1,
+     0
+    ]
+   ],
+   "p": 5
+  },
+  {
+   "k": "pic",
+   "o": [
+    [
+     0.3,
+     0.5,
+     170
+    ],
+    [
+     0.68,
+     0.5,
+     170
+    ]
+   ],
+   "p": 6
+  },
+  {
+   "k": "pic",
+   "o": [
+    [
+     0.5,
+     0.58,
+     250
+    ]
+   ],
+   "p": 7
+  },
+  {
+   "k": "pic",
+   "a": [
+    [
+     0.25,
+     0.75,
+     0.6,
+     0.5,
+     0.1,
+     0
+    ]
+   ],
+   "p": 8
+  },
+  {
+   "k": "pic",
+   "p": 9
+  },
+  {
+   "k": "pic",
+   "p": 10
+  },
+  {
+   "k": "pic",
+   "o": [
+    [
+     0.5,
+     0.5,
+     250
+    ]
+   ],
+   "p": 11
+  },
+  {
+   "k": "type",
+   "t": "0 assists",
+   "hl": "0",
+   "p": 12,
+   "pic": 1
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "goal",
+   "swell"
+  ],
+  [
+   1,
+   "number",
+   "swell"
+  ],
+  [
+   2,
+   "head",
+   "swell"
+  ],
+  [
+   4,
+   "ball",
+   "swell"
+  ],
+  [
+   5,
+   "have",
+   "swell"
+  ],
+  [
+   7,
+   "nine",
+   "swell"
+  ],
+  [
+   8,
+   "goal",
+   "swell"
+  ],
+  [
+   10,
+   "already",
+   "swell"
+  ],
+  [
+   11,
+   "there",
+   "hit"
+  ]
+ ],
+ "pics": [
+  "wide TV camera view of a football match, red team attacking against white team, plain shirts, stadium",
+  "a female footballer in a plain red shirt walking near midfield, stadium, telephoto",
+  "close-up of a female footballer in a plain red shirt looking over her shoulder, stadium background",
+  "wide view of many white-shirt football defenders turned toward the ball on the left side",
+  "a female footballer in a plain red shirt sprinting into empty grass, motion blur, stadium",
+  "two white-shirt defenders chasing a red-shirt female footballer, side view",
+  "large empty patch of green grass in front of a football goal, players far at the sides",
+  "a female striker in plain red running alone at the goalkeeper through empty space",
+  "one football hitting the back of a goal net seen from behind the net, one single goalkeeper in green lying on the grass",
+  "a red-shirt female footballer seen from behind celebrating with arms out in front of photographers, plain shirt with no logo and no number",
+  "a lone female footballer in plain red walking back to the centre circle, seen from behind",
+  "empty football pitch at night under floodlights, blurred"
+ ],
+ "art": "realistic sports broadcast photograph, plain shirts without logos or numbers, no text, no letters, no watermark"
+}

@@ -1,0 +1,219 @@
+{
+ "css": [
+  "Saira Condensed:wght@600"
+ ],
+ "mood": "focus",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Saira Condensed",
+  "up": 1,
+  "bg": "blue",
+  "bgk": "#0c2340",
+  "gl": "rgba(156,196,228,.10)",
+  "ink": "#f2f7fc",
+  "ac": [
+   "#f06449",
+   "#9cc4e4",
+   "#f5f1e8"
+  ],
+  "fill": "rgba(0,0,0,0)",
+  "pan": "rgba(156,196,228,.06)",
+  "ps": "#9cc4e4",
+  "r": 0,
+  "trans": "wipe",
+  "td": 0.6,
+  "lw": 5,
+  "ilw": 0.9,
+  "wall": "#f2f7fc",
+  "on": "#0c2340",
+  "block": "HAND PUMP  REV. C",
+  "sp": 1
+ },
+ "lines": [
+  "This is a hand pump. A village well. It works. Nobody under ten can use it.",
+  "So we took it apart. There are eleven pieces.",
+  "We measured the push. Twenty-two kilos, on the handle. That's a big suitcase.",
+  "Everyone said, make the handle longer.",
+  "We did. It hit the wall.",
+  "So we looked at every part, and asked what it cost, in kilos.",
+  "It wasn't the water. It was the seal. A ring of rubber, thinner than a finger.",
+  "It was too tight. It'd always been too tight. It was copied from an older drawing.",
+  "We cut a small lip into it, so that it only grips on the way up.",
+  "Nine kilos.",
+  "We changed one part of eleven. This is an invented pump. But check your seals."
+ ],
+ "scenes": [
+  {
+   "k": "solid",
+   "m": "bottle",
+   "wire": 1,
+   "c": 1,
+   "lab": "hand pump"
+  },
+  {
+   "k": "solid",
+   "m": "bottle",
+   "wire": 1,
+   "c": 1,
+   "ex": 1.1,
+   "lab": "11 parts"
+  },
+  {
+   "k": "num",
+   "b": 22,
+   "suf": " kg",
+   "lab": "to push"
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "old handle",
+     60
+    ],
+    [
+     "long handle",
+     95
+    ]
+   ]
+  },
+  {
+   "k": "icon",
+   "i": "construction",
+   "lab": "no"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Where the push goes (kg)",
+   "d": [
+    [
+     "seal",
+     13
+    ],
+    [
+     "water",
+     7
+    ],
+    [
+     "joints",
+     2
+    ]
+   ],
+   "hl": 0
+  },
+  {
+   "k": "ring",
+   "p": 0.6,
+   "lab": "the seal"
+  },
+  {
+   "k": "flow",
+   "n": [
+    [
+     "file-text",
+     "1961"
+    ],
+    [
+     "file-text",
+     "1984"
+    ],
+    [
+     "file-text",
+     "today"
+    ]
+   ]
+  },
+  {
+   "k": "vs",
+   "a": [
+    "circle",
+    "old seal"
+   ],
+   "b": [
+    "circle-dot",
+    "new seal"
+   ],
+   "lab": "→"
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "Push (kg)",
+   "d": [
+    [
+     "before",
+     22
+    ],
+    [
+     "after",
+     9
+    ]
+   ],
+   "hl": 1
+  },
+  {
+   "k": "stick",
+   "p": [
+    [
+     0.4,
+     "cheer",
+     "Water!"
+    ]
+   ],
+   "x": [
+    [
+     "droplets",
+     0.62,
+     0.5,
+     200
+    ]
+   ]
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "hand",
+   "swell"
+  ],
+  [
+   1,
+   "apart",
+   "swell"
+  ],
+  [
+   2,
+   "push",
+   "coin"
+  ],
+  [
+   4,
+   "wall",
+   "pop"
+  ],
+  [
+   5,
+   "every",
+   "tick"
+  ],
+  [
+   7,
+   "always",
+   "pop"
+  ],
+  [
+   8,
+   "into",
+   "hit"
+  ],
+  [
+   10,
+   "part",
+   "pop"
+  ]
+ ]
+}

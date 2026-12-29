@@ -1,0 +1,265 @@
+{
+ "css": [
+  "Familjen Grotesk:wght@700"
+ ],
+ "mood": "warm",
+ "speed": 0.98,
+ "gap": 0.5,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Familjen Grotesk",
+  "bgk": "#0a2a2b",
+  "ink": "#f1f7ee",
+  "ac": [
+   "#ffb703",
+   "#8ecae6",
+   "#ff7f6a"
+  ],
+  "dim": "rgba(241,247,238,.16)",
+  "pbg": "#0a2a2b",
+  "area": 1,
+  "trans": "fade",
+  "td": 0.5,
+  "lw": 9,
+  "pan": "rgba(255,255,255,.09)",
+  "r": 16
+ },
+ "lines": [
+  "This is how brave I felt, from the day I was born.",
+  "At four, I jumped off the shed. That's the top of the graph.",
+  "At five, I found out about hospitals.",
+  "School. It goes down slowly. Nobody notices.",
+  "At thirteen, somebody laughed when I sang. One person. Once.",
+  "It stays there for eleven years. Look how flat that is.",
+  "At twenty-four, I got lost in a city where I couldn't read the signs.",
+  "I had to ask. I had to point, and act out the word chicken.",
+  "Everybody laughed. And I was still alive.",
+  "I sing in the kitchen now. Badly.",
+  "I'm not going back on the shed. But the line's going the right way."
+ ],
+ "scenes": [
+  {
+   "k": "line",
+   "d": [
+    2,
+    4,
+    7
+   ],
+   "x": [
+    "0",
+    "2",
+    "4"
+   ],
+   "max": 10,
+   "min": 0,
+   "nonum": 1
+  },
+  {
+   "k": "line",
+   "d": [
+    2,
+    4,
+    7,
+    9.4
+   ],
+   "x": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "max": 10,
+   "min": 0,
+   "dec": 1,
+   "m": [
+    [
+     3,
+     "the shed"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    9.4,
+    9,
+    4
+   ],
+   "x": [
+    "4",
+    "",
+    "5"
+   ],
+   "max": 10,
+   "min": 0,
+   "dec": 1,
+   "m": [
+    [
+     2,
+     "plaster"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    4,
+    3.6,
+    3,
+    2.6,
+    2.2
+   ],
+   "x": [
+    "6",
+    "9",
+    "12"
+   ],
+   "max": 10,
+   "min": 0,
+   "dec": 1
+  },
+  {
+   "k": "line",
+   "d": [
+    2.6,
+    2.2,
+    0.6,
+    0.5
+   ],
+   "x": [
+    "12",
+    "13",
+    "14"
+   ],
+   "max": 10,
+   "min": 0,
+   "dec": 1,
+   "m": [
+    [
+     2,
+     "ha"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    0.6,
+    0.6,
+    0.6,
+    0.6,
+    0.6,
+    0.6,
+    0.6,
+    0.6
+   ],
+   "x": [
+    "13",
+    "18",
+    "24"
+   ],
+   "max": 10,
+   "min": 0,
+   "dec": 1
+  },
+  {
+   "k": "icon",
+   "i": "signpost-big",
+   "lab": "24"
+  },
+  {
+   "k": "icon",
+   "i": "drumstick",
+   "lab": "this, please"
+  },
+  {
+   "k": "line",
+   "d": [
+    0.6,
+    0.7,
+    3,
+    5.4
+   ],
+   "x": [
+    "24",
+    "",
+    "24 and a day"
+   ],
+   "max": 10,
+   "min": 0,
+   "dec": 1,
+   "m": [
+    [
+     3,
+     "chicken"
+    ]
+   ]
+  },
+  {
+   "k": "line",
+   "d": [
+    5.4,
+    5.8,
+    6.1,
+    6.6,
+    6.9
+   ],
+   "x": [
+    "25",
+    "30",
+    "36"
+   ],
+   "max": 10,
+   "min": 0,
+   "dec": 1
+  },
+  {
+   "k": "type",
+   "t": "Up, a bit",
+   "hl": "up"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "brave",
+   "riser"
+  ],
+  [
+   1,
+   "jumped",
+   "riser"
+  ],
+  [
+   2,
+   "found",
+   "riser"
+  ],
+  [
+   4,
+   "somebody",
+   "riser"
+  ],
+  [
+   5,
+   "there",
+   "riser"
+  ],
+  [
+   7,
+   "word",
+   "pop"
+  ],
+  [
+   8,
+   "laughed",
+   "riser"
+  ],
+  [
+   10,
+   "back",
+   "hit"
+  ]
+ ]
+}

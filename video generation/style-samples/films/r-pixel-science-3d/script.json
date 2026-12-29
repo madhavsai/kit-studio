@@ -1,0 +1,213 @@
+{
+ "css": [
+  "Jersey 15",
+  "Noto Color Emoji"
+ ],
+ "mood": "upbeat",
+ "speed": 0.98,
+ "gap": 0.55,
+ "tail": 2.2,
+ "target": 55,
+ "look": {
+  "font": "Jersey 15",
+  "w": 400,
+  "bg": "spot",
+  "bgc": [
+   "#3a2f6b",
+   "#120d2b"
+  ],
+  "bgk": "#120d2b",
+  "ink": "#ffffff",
+  "ac": [
+   "#ff7a5c",
+   "#ffd166",
+   "#5ce1e6",
+   "#9d7bff"
+  ],
+  "fin": [
+   [
+    "pixel",
+    384
+   ]
+  ],
+  "lev": 6,
+  "trans": "blocks",
+  "blk": "#5ce1e6",
+  "td": 0.4,
+  "lw": 12,
+  "d3": 1,
+  "pan": "#2b2356",
+  "ps": "#5ce1e6",
+  "r": 0,
+  "box": {
+   "y1": 900
+  },
+  "sub": 1,
+  "subo": "#000",
+  "subs": 48
+ },
+ "lines": [
+  "A volcano's a bottle of fizzy drink, with a hill on.",
+  "Deep down, the rock's so hot that it's soft.",
+  "There's gas in it, squeezed in, very small.",
+  "Pressure. High. The gas can't grow.",
+  "Then it finds a crack, and it goes up.",
+  "Less rock on top. Less pressure. The bubbles wake up.",
+  "They get bigger. They push. They all want to leave.",
+  "Runny magma lets them go. It glugs. You can walk away from it.",
+  "Sticky magma doesn't. It holds on, and holds on, and.",
+  "Boom.",
+  "So don't shake it. That's all the science there is.",
+  "The ash comes down. In a few years, it's a very good tomato farm."
+ ],
+ "scenes": [
+  {
+   "k": "solid",
+   "m": "bell",
+   "sp": 0.9
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "d": [
+    [
+     "oven",
+     250
+    ],
+    [
+     "magma",
+     1100
+    ]
+   ],
+   "suf": "°",
+   "hl": 1
+  },
+  {
+   "k": "solid",
+   "m": "ball",
+   "c": 0,
+   "sp": 1.4
+  },
+  {
+   "k": "ring",
+   "p": 0.95,
+   "lab": "pressure"
+  },
+  {
+   "k": "solid",
+   "m": "bottle",
+   "c": 2
+  },
+  {
+   "k": "size",
+   "d": [
+    [
+     "deep",
+     1,
+     "ball"
+    ],
+    [
+     "higher",
+     3,
+     "ball"
+    ],
+    [
+     "top",
+     9,
+     "ball"
+    ]
+   ]
+  },
+  {
+   "k": "crowd",
+   "i": "circle",
+   "n": 60,
+   "m": 60,
+   "c": 15
+  },
+  {
+   "k": "bars",
+   "v": "h",
+   "h": "How thick is it?",
+   "d": [
+    [
+     "runny",
+     15
+    ],
+    [
+     "sticky",
+     95
+    ]
+   ],
+   "hl": 0
+  },
+  {
+   "k": "ring",
+   "p": 0.99,
+   "lab": "uh oh"
+  },
+  {
+   "k": "type",
+   "t": "BOOM",
+   "hl": "boom",
+   "size": 460
+  },
+  {
+   "k": "solid",
+   "m": "bottle",
+   "c": 0,
+   "sp": 4
+  },
+  {
+   "k": "icon",
+   "i": "🍅"
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "fizzy",
+   "swell"
+  ],
+  [
+   1,
+   "down",
+   "tick"
+  ],
+  [
+   2,
+   "very",
+   "swell"
+  ],
+  [
+   4,
+   "finds",
+   "swell"
+  ],
+  [
+   5,
+   "rock",
+   "land.light"
+  ],
+  [
+   7,
+   "magma",
+   "tick"
+  ],
+  [
+   8,
+   "magma",
+   "riser"
+  ],
+  [
+   10,
+   "science",
+   "swell"
+  ],
+  [
+   11,
+   "down",
+   "pop"
+  ]
+ ]
+}
