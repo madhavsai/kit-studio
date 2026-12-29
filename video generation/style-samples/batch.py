@@ -14,6 +14,7 @@ if mode == "setup":
     for k in only:
         s = B[k]; p = D / "films" / k; p.mkdir(parents=True, exist_ok=True)
         (p / "script.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
+        if "pics" in s: (p / "film.js").write_text('export * from "/paint.js"\n')          # a picture film: see paint.js
         (p / "index.html").write_text(PAGE % (k, "&".join("family=" + x.replace(" ", "+") for x in s["css"])), encoding="utf-8")
     r = run(sys.executable, "sound.py", *only); print(r.stdout, r.stderr[-1500:])
 else:

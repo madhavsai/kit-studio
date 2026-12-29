@@ -1,0 +1,2038 @@
+{
+ "r-billboard-2-5d": {
+  "css": [
+   "Yatra One",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "flat painted 2D cut-out characters standing like billboards in a deep 3D street, layered parallax, warm evening light, hand-painted storybook, no text, no letters, no watermark",
+  "look": {
+   "font": "Yatra One",
+   "w": 400,
+   "col": "#fff3d6",
+   "out": "#4a2413",
+   "title": "The tailor's last order",
+   "ts": 120,
+   "trans": "push",
+   "td": 0.6,
+   "fx": [
+    "dust"
+   ],
+   "words": [
+    [
+     11,
+     "open",
+     "OPEN ON MONDAY",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "On the last day of the shop, one order was left.",
+   "The tailor had made shirts here for forty-one years.",
+   "The order was strange. One small jacket. No name. No measurements.",
+   "Only a note. You'll know the size.",
+   "He asked the barber. The barber said, not mine.",
+   "He asked the lady who sells flowers. She only smiled.",
+   "So he cut the cloth by feeling. Blue, with a green lining.",
+   "At six o'clock, he pulled the shutter halfway down.",
+   "And under the shutter came two small feet.",
+   "It was his granddaughter. Teach me, she said.",
+   "The jacket fitted. Of course it fitted.",
+   "The sign outside doesn't say closed now. It says, open on Monday."
+  ],
+  "pics": [
+   "an old narrow Indian street with a small tailor shop, evening",
+   "an old Indian tailor with round glasses and a measuring tape on his neck at a sewing machine in a small shop",
+   "a small order paper pinned on a wall of a tailor shop, scissors and thread",
+   "an old Indian tailor with round glasses and a measuring tape on his neck holding a small paper note, puzzled",
+   "an Indian barber with scissors shrugging outside a barber shop",
+   "a smiling Indian flower seller sitting among marigolds",
+   "an old Indian tailor with round glasses and a measuring tape on his neck cutting bright blue cloth on a wooden table",
+   "a half closed metal shutter of a small shop, golden light",
+   "small bare feet of a child visible under a half closed shutter",
+   "a small Indian girl with two braids standing in the doorway of a tailor shop",
+   "a small Indian girl wearing a bright blue jacket, spinning happily",
+   "an old Indian tailor with round glasses and a measuring tape on his neck and a small girl in a blue jacket standing outside a tailor shop at sunset"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "strange",
+    "tick"
+   ],
+   [
+    6,
+    "cut",
+    "marker"
+   ],
+   [
+    8,
+    "feet",
+    "pop"
+   ],
+   [
+    10,
+    "fitted",
+    "swell"
+   ]
+  ]
+ },
+ "r-cartoon-3d": {
+  "css": [
+   "Baloo 2:wght@800",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 1.0,
+  "gap": 0.4,
+  "tail": 2.4,
+  "target": 55,
+  "art": "cute toon-shaded 3D cartoon render, thick ink outline, rim light, chibi proportions, bright kitchen, glossy, no text, no letters, no watermark",
+  "look": {
+   "font": "Baloo 2",
+   "w": 800,
+   "col": "#fff",
+   "out": "#1e3a6e",
+   "title": "Why your milk boils over",
+   "ts": 120,
+   "trans": "push",
+   "td": 0.4,
+   "cut": 1,
+   "fx": [],
+   "words": [
+    [
+     3,
+     "skin",
+     "a skin on top",
+     "b"
+    ],
+    [
+     5,
+     "bubbles",
+     "steam, trapped",
+     "b"
+    ],
+    [
+     9,
+     "spoon",
+     "a wooden spoon",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "You looked away for three seconds.",
+   "Now there's milk on the stove, the floor, and somehow, the cat.",
+   "Water doesn't do this. So what's wrong with milk?",
+   "Milk has fat and protein. When it heats up, they make a thin skin on top.",
+   "At the bottom, the water in the milk is turning into steam.",
+   "The bubbles race up, and hit the skin. There's no way out.",
+   "More bubbles come. They make foam, and proteins keep the foam strong.",
+   "So the whole roof goes up. And up.",
+   "And over.",
+   "Put a wooden spoon across the pan. It breaks some bubbles, and buys you a moment.",
+   "Or turn the heat down early. Gentle heat, fewer bubbles.",
+   "Or just look at the milk. The milk only does this when you don't."
+  ],
+  "pics": [
+   "a cute cartoon boy looking at his phone next to a stove with a milk pan",
+   "a cartoon kitchen with milk spilled everywhere, an angry white cat",
+   "a cartoon pan of water boiling calmly beside a pan of milk",
+   "close-up of a cartoon pan of milk with a smooth creamy skin on the surface",
+   "cutaway of a cartoon pan with bubbles forming at the hot bottom",
+   "round cute cartoon bubbles with faces pushing up against a white ceiling",
+   "thick white foam rising inside a cartoon pan",
+   "milk foam rising like a dome above a cartoon pan, a scared spoon beside it",
+   "white milk foam pouring over the sides of a cartoon pan onto flames",
+   "a wooden spoon lying across the top of a cartoon milk pan",
+   "a cartoon hand turning a stove knob, small blue flame",
+   "a cartoon boy staring very closely at a pan of milk, a cat staring too"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "milk",
+    "hit"
+   ],
+   [
+    5,
+    "hit",
+    "pop"
+   ],
+   [
+    7,
+    "up",
+    "riser"
+   ],
+   [
+    8,
+    "over",
+    "hit"
+   ],
+   [
+    9,
+    "spoon",
+    "tick"
+   ]
+  ]
+ },
+ "r-city-night-glow": {
+  "css": [
+   "Outfit:wght@600",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.7,
+  "tail": 2.4,
+  "target": 55,
+  "art": "stylised dark city skyline at night, black towers with tiny lit windows, soft halo glow, deep blue sky, minimal, cinematic illustration, no text, no letters, no watermark",
+  "look": {
+   "font": "Outfit",
+   "w": 600,
+   "col": "#ffe7b0",
+   "sb": 30,
+   "title": "The city that saves its lights",
+   "ts": 104,
+   "trans": "fade",
+   "td": 1,
+   "fx": [
+    "dust"
+   ],
+   "words": [
+    [
+     3,
+     "stars",
+     "no stars",
+     "b"
+    ],
+    [
+     10,
+     "stars",
+     "4,000 stars",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "At night, this city used to shine like a coin.",
+   "Empty offices, all lit. Signs for shops that were closed.",
+   "The birds got lost between the towers.",
+   "And there were no stars. A child asked what they were for.",
+   "So the city tried one thing. After eleven, if nobody's there, it goes dark.",
+   "First, one tower. People thought it was broken.",
+   "Then the bridge. Then the stadium.",
+   "The street lamps stayed, but they learned to look down.",
+   "The birds found the river again.",
+   "The bill got smaller. The nights got longer.",
+   "And one evening, over the car park, there were stars.",
+   "The child counted to forty, and fell asleep."
+  ],
+  "pics": [
+   "a huge bright city skyline at night with thousands of lit windows",
+   "empty glowing office floors at night seen from outside",
+   "a flock of birds circling confused between glowing towers at night",
+   "a child at a window looking at an empty orange night sky above a city",
+   "a city skyline at night with half of the towers dark",
+   "one completely dark tower among bright towers at night",
+   "a dark bridge over a river at night, a few small lamps",
+   "street lamps with soft warm light cones pointing down on a quiet street",
+   "birds flying in a line above a dark river, moonlight",
+   "a dark calm city at night with a few warm windows",
+   "a sky full of stars above a dark city skyline",
+   "a child asleep by a window, stars outside above a dark city"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    4,
+    "dark",
+    "drop"
+   ],
+   [
+    5,
+    "one",
+    "tick"
+   ],
+   [
+    10,
+    "stars",
+    "swell"
+   ]
+  ]
+ },
+ "r-glossy-space": {
+  "css": [
+   "Unbounded:wght@600",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.55,
+  "tail": 2.4,
+  "target": 55,
+  "art": "glossy 3D render, chrome and pearl planets, glass rings, toy-like space station hotel, deep purple to blue gradient background, soft reflections, no text, no letters, no watermark",
+  "look": {
+   "font": "Unbounded",
+   "w": 600,
+   "col": "#fff",
+   "sh": "rgba(30,10,80,.8)",
+   "size": 80,
+   "title": "16 SUNRISES",
+   "ts": 130,
+   "trans": "light",
+   "td": 0.7,
+   "fx": [
+    "dust"
+   ],
+   "words": [
+    [
+     2,
+     "sixteen",
+     "16 a day",
+     "b"
+    ],
+    [
+     4,
+     "ninety",
+     "90 minutes",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Good morning. And in forty-five minutes, good night.",
+   "Welcome to a hotel that doesn't exist yet.",
+   "From here, you'd see about sixteen sunrises a day.",
+   "That part is real. Astronauts on the space station see it now.",
+   "They go around the Earth once in about ninety minutes.",
+   "So the kitchen has a question. When is breakfast?",
+   "The tea comes in a bag. The biscuits must not make crumbs.",
+   "Your bed is on the wall. All walls are the floor.",
+   "Put your phone down, and it stays in the air.",
+   "The pool was a bad idea. We don't talk about the pool.",
+   "Checkout is at eleven. Which eleven? Nobody knows.",
+   "But stay for one more. Look. Here it comes again."
+  ],
+  "pics": [
+   "a glossy toy-like space hotel above a blue planet at sunrise",
+   "a glossy round space hotel with glass windows and a ring",
+   "sunrise over the curved edge of a glossy blue planet",
+   "a glossy astronaut floating at a round window looking at a planet",
+   "a glowing ring orbit around a pearl blue planet",
+   "a floating breakfast in space, toast, eggs and a cup, glossy 3D",
+   "a floating silver drink bag and round biscuits, glossy 3D",
+   "a cosy sleeping bag fixed to the wall of a glossy space room",
+   "a smartphone floating in a glossy purple space room",
+   "giant wobbly blobs of water floating in a glossy space room, a rubber duck",
+   "a confused glossy robot receptionist with many clocks",
+   "bright sunrise glowing through a glass ring above a pearl planet"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "morning",
+    "title"
+   ],
+   [
+    8,
+    "stays",
+    "pop"
+   ],
+   [
+    9,
+    "pool",
+    "hit"
+   ],
+   [
+    11,
+    "comes",
+    "swell"
+   ]
+  ]
+ },
+ "r-hero-object-doc": {
+  "css": [
+   "Cormorant SC:wght@600",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.7,
+  "tail": 2.4,
+  "target": 55,
+  "art": "minimal documentary product photograph, one steel Indian tiffin box, pale seamless beige background, soft daylight, calm museum catalogue, no text, no letters, no watermark",
+  "look": {
+   "font": "Cormorant SC",
+   "w": 600,
+   "col": "#3a3128",
+   "sh": "rgba(255,255,255,.9)",
+   "sb": 20,
+   "size": 78,
+   "title": "The steel tiffin box",
+   "ts": 110,
+   "trans": "fade",
+   "td": 1,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.04,
+   "lab": "#555",
+   "words": [
+    [
+     2,
+     "three",
+     "three rooms and a roof",
+     "b"
+    ],
+    [
+     6,
+     "dent",
+     "one dent",
+     "b"
+    ],
+    [
+     11,
+     "home",
+     "home, by one o'clock",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "This is a lunch box.",
+   "It's also a small house.",
+   "It has three rooms, and a roof, and one strong arm that holds them together.",
+   "Rice lives at the bottom, because it's heavy.",
+   "Vegetables in the middle. They don't trust the curry.",
+   "At the top, something small, for later. Usually, it doesn't survive until later.",
+   "There's a dent here. Nineteen ninety-four, a railway platform.",
+   "There's a name, scratched with a nail, so it always comes back.",
+   "It has no battery. It has no app. It has never needed a manual.",
+   "It has been to school, to an office, and once, by mistake, to Pune.",
+   "Steel doesn't hold the smell. People do.",
+   "Open it anywhere, and it's one o'clock at home."
+  ],
+  "pics": [
+   "a round stacked steel tiffin box standing alone on a pale background",
+   "a stacked steel tiffin box, side view, long soft shadow",
+   "a steel tiffin box taken apart into three round containers, lid and handle clip",
+   "a round steel container filled with white rice, seen from above",
+   "a round steel container filled with green beans and spices from above",
+   "a small steel container with one round Indian sweet",
+   "close-up of a dent in a shiny steel container",
+   "close-up of a scratched mark on a steel lid, soft light",
+   "the clip handle of a steel tiffin box, close-up, clean",
+   "a steel tiffin box on an empty train seat, soft daylight",
+   "an open steel tiffin box with rising steam",
+   "hands opening a steel tiffin box on a pale table, warm light"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "holds",
+    "tick"
+   ],
+   [
+    6,
+    "dent",
+    "tick"
+   ],
+   [
+    9,
+    "pune",
+    "pop"
+   ],
+   [
+    11,
+    "open",
+    "swell"
+   ]
+  ]
+ },
+ "r-liminal-horror": {
+  "css": [
+   "Courier Prime:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.8,
+  "tail": 2.4,
+  "target": 55,
+  "art": "empty over-lit hotel corridor, liminal space, strange patterned carpet, long vanishing point, many identical doors, eerie realistic photograph, flash light, no text, no letters, no watermark",
+  "look": {
+   "font": "Courier Prime",
+   "w": 700,
+   "col": "#fff",
+   "sb": 14,
+   "size": 74,
+   "title": "ONE DOOR LONGER",
+   "ts": 110,
+   "trans": "flash",
+   "flash": "#000",
+   "td": 0.3,
+   "cut": 1,
+   "fx": [
+    "grain",
+    "flicker"
+   ],
+   "gr": 0.12,
+   "words": [
+    [
+     1,
+     "twelve",
+     "12 doors",
+     "l"
+    ],
+    [
+     4,
+     "thirteen",
+     "13 doors",
+     "l"
+    ],
+    [
+     8,
+     "fourteen",
+     "14 doors",
+     "l"
+    ]
+   ],
+   "mv": {
+    "0": [
+     1.02,
+     0.5,
+     0.5,
+     1.5,
+     0.5,
+     0.5
+    ],
+    "4": [
+     1.02,
+     0.5,
+     0.5,
+     1.5,
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "lines": [
+   "I clean the third floor. I know the third floor.",
+   "There are twelve doors. Six on each side.",
+   "I push the same trolley. I count without thinking.",
+   "Last Tuesday, I ran out of towels. I never run out of towels.",
+   "So I counted again. Thirteen.",
+   "The last door has no number. The carpet in front of it is new.",
+   "I asked at the desk. They said, there's no door there, look at the plan.",
+   "They came up with me. Twelve. They were kind about it.",
+   "I'm alone again now. There are fourteen.",
+   "And someone has hung a sign on the last one.",
+   "Please clean this room.",
+   "It's my handwriting."
+  ],
+  "pics": [
+   "a long bright hotel corridor with red patterned carpet and many doors",
+   "a symmetrical hotel corridor with six doors on each side",
+   "a housekeeping trolley with white towels in an empty hotel corridor",
+   "an empty shelf of a housekeeping trolley in a bright corridor",
+   "a very long hotel corridor with too many doors, vanishing point",
+   "a single hotel door with no number at the end of a corridor",
+   "a hotel reception desk at night, empty, one lamp",
+   "three hotel workers seen from behind looking down a long corridor",
+   "an extremely long hotel corridor going into darkness",
+   "a blank paper door hanger on a door handle, close-up",
+   "a hotel door slightly open with black darkness inside",
+   "extreme close-up of an old hand holding a small paper note in a dark corridor"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    4,
+    "thirteen",
+    "hit"
+   ],
+   [
+    8,
+    "fourteen",
+    "hit"
+   ],
+   [
+    9,
+    "sign",
+    "tick"
+   ],
+   [
+    11,
+    "handwriting",
+    "drop"
+   ]
+  ]
+ },
+ "r-miniature-room": {
+  "css": [
+   "Fredoka:wght@600",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.4,
+  "target": 55,
+  "art": "miniature diorama photograph of a tiny handmade room with felt mice characters in clothes, tilt-shift blur, warm light, saturated colours, tiny furniture, no text, no letters, no watermark",
+  "look": {
+   "font": "Fredoka",
+   "w": 600,
+   "col": "#fff",
+   "out": "#6b3a2a",
+   "title": "A dentist's room, for mice",
+   "ts": 112,
+   "trans": "iris",
+   "td": 0.8,
+   "fps": 12,
+   "fx": [
+    "dust"
+   ],
+   "words": [
+    [
+     4,
+     "cheese",
+     "too much cheese",
+     "b"
+    ],
+    [
+     11,
+     "brave",
+     "I WAS BRAVE",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Behind the wall of a real dentist, there's a smaller one.",
+   "The chair is a bottle cap. The lamp is a bicycle light.",
+   "This is Doctor Pip. She has very clean paws.",
+   "Her first patient is late, because he's hiding under the magazines.",
+   "His problem is cheese. He says it isn't cheese. It's cheese.",
+   "Open wide, she says. Wider. That's your ear.",
+   "In the waiting room, there's a fish tank with one very bored shrimp.",
+   "There's a sound. Everybody in the waiting room looks at the floor.",
+   "It's only the kettle.",
+   "Two minutes later, it's finished. It didn't hurt. He's almost disappointed.",
+   "She tells him to brush at night. He says he will. They both know.",
+   "And he gets a sticker. It says, I was brave."
+  ],
+  "pics": [
+   "a tiny doorway in a wooden skirting board with a warm light inside",
+   "a tiny dentist room with a chair made of a bottle cap and a bright lamp",
+   "a felt mouse dentist in a white coat and tiny glasses",
+   "a scared felt mouse hiding under a pile of tiny magazines",
+   "a felt mouse with a swollen cheek holding a tiny piece of cheese",
+   "a felt mouse dentist looking into the mouth of a mouse in a chair",
+   "a tiny waiting room with small chairs and a little fish tank",
+   "three felt mice sitting on tiny chairs looking nervous",
+   "a tiny silver kettle steaming on a tiny stove",
+   "a happy surprised felt mouse sitting up in a dentist chair",
+   "a felt mouse holding a very small toothbrush",
+   "a proud felt mouse walking home with a tiny round sticker on his chest"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    3,
+    "late",
+    "tick"
+   ],
+   [
+    7,
+    "sound",
+    "hit"
+   ],
+   [
+    8,
+    "kettle",
+    "pop"
+   ],
+   [
+    11,
+    "sticker",
+    "coin"
+   ]
+  ]
+ },
+ "r-process-3d-host": {
+  "css": [
+   "Rubik:wght@800",
+   "Inter:wght@500"
+  ],
+  "mood": "driving",
+  "speed": 1.0,
+  "gap": 0.45,
+  "tail": 2.4,
+  "target": 55,
+  "art": "3D render of a dark steel factory line, metal parts glowing orange with heat, sparks, a small friendly yellow robot guide with a hard hat, cinematic, no text, no letters, no watermark",
+  "look": {
+   "font": "Rubik",
+   "w": 800,
+   "col": "#fff",
+   "sh": "rgba(0,0,0,.9)",
+   "title": "How a steel plate is pressed",
+   "ts": 108,
+   "trans": "push",
+   "td": 0.5,
+   "cut": 1,
+   "fx": [
+    "embers"
+   ],
+   "words": [
+    [
+     1,
+     "disc",
+     "a flat disc",
+     "l"
+    ],
+    [
+     4,
+     "press",
+     "the press",
+     "l"
+    ],
+    [
+     7,
+     "trim",
+     "the trim",
+     "l"
+    ],
+    [
+     9,
+     "polish",
+     "the polish",
+     "l"
+    ]
+   ]
+  },
+  "lines": [
+   "Your dinner plate began as a very long roll of steel.",
+   "First, a cutter punches out a flat disc. Mind your fingers.",
+   "What's left looks like cheese. It gets melted, and used again.",
+   "The disc gets a little oil, so it can slide.",
+   "Now the press. A heavy steel shape comes down, once.",
+   "The metal doesn't break. It stretches, and takes the shape.",
+   "Go too fast, and it tears. Too slow, and lunch is late.",
+   "Next, a trim. The rough edge comes off in one long curl.",
+   "Then the rim is rolled over, so it won't cut your hand.",
+   "And a polish, until you can see your own face.",
+   "The robot checks one last thing. Does it ring?",
+   "Good. Now it only needs dinner."
+  ],
+  "pics": [
+   "a giant shiny roll of steel sheet in a dark factory, small yellow robot beside it",
+   "a machine punching round steel discs out of a sheet, sparks",
+   "a steel sheet full of round holes, a small yellow robot looking through one",
+   "a shiny round steel disc with oil on a conveyor belt",
+   "a huge hydraulic press coming down on a steel disc, orange light",
+   "close-up of steel bending into a plate shape inside a press, cutaway",
+   "a cracked steel plate held by a sad small yellow robot",
+   "a spinning steel plate being trimmed, a long curl of metal",
+   "close-up of the smooth rolled edge of a steel plate",
+   "a spinning polishing wheel on a steel plate, sparks, mirror shine",
+   "a small yellow robot tapping a shiny steel plate with a spoon",
+   "a stack of shiny steel plates with warm light, one filled with Indian food"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "punches",
+    "hit"
+   ],
+   [
+    4,
+    "down",
+    "hit"
+   ],
+   [
+    7,
+    "trim",
+    "marker"
+   ],
+   [
+    10,
+    "ring",
+    "bell"
+   ],
+   [
+    11,
+    "good",
+    "title"
+   ]
+  ]
+ },
+ "r-product-spin": {
+  "css": [
+   "Bodoni Moda:wght@600",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.7,
+  "tail": 2.4,
+  "target": 55,
+  "art": "luxury product photograph of a handmade brown leather shoe, seamless dark backdrop, big soft key light, faint floor reflection, glossy, no text, no letters, no watermark",
+  "look": {
+   "font": "Bodoni Moda",
+   "w": 600,
+   "col": "#f1dfc6",
+   "sb": 20,
+   "title": "One pair",
+   "ts": 170,
+   "trans": "light",
+   "td": 0.8,
+   "fx": [
+    "dust",
+    "grain"
+   ],
+   "gr": 0.05,
+   "words": [
+    [
+     3,
+     "sixty",
+     "60 cuts and stitches later",
+     "b"
+    ],
+    [
+     8,
+     "wax",
+     "wax, breath, cloth",
+     "b"
+    ],
+    [
+     11,
+     "pair",
+     "One pair.",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Turn it slowly.",
+   "Before this was a shoe, it was a drawing of somebody's foot.",
+   "Then a wooden foot, the same size, with the same difficult little toe.",
+   "The leather is cut by hand. There are more than sixty small steps after that.",
+   "It's pulled over the wood, wet, and left alone to remember.",
+   "You can't hurry leather. It'll hurry you back, later, on a long walk.",
+   "Two needles, one thread, from both sides, through the same hole.",
+   "The heel goes on in layers, like a small staircase.",
+   "Then wax. Then breath. Then a cloth, for an hour.",
+   "The person who made it has flat feet, and wears sandals.",
+   "The light goes round. There's nothing to hide.",
+   "One pair. For one person. Good morning, sir."
+  ],
+  "pics": [
+   "a brown leather shoe on a dark reflective floor, side view",
+   "a paper outline of a foot on a dark table with a pencil",
+   "a carved wooden shoe last on a dark background",
+   "hands cutting brown leather with a knife on a dark table",
+   "brown leather stretched over a wooden shoe last with small nails",
+   "close-up of the grain of brown leather, soft light",
+   "close-up of two needles stitching a leather shoe sole",
+   "close-up of a stacked leather heel of a shoe",
+   "a hand polishing a brown leather shoe with a cloth, dark background",
+   "an old shoemaker sitting in a dark workshop, warm lamp",
+   "a glossy brown leather shoe from the front, dramatic light",
+   "a pair of brown leather shoes side by side on a dark reflective floor"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "slowly",
+    "whoosh.long"
+   ],
+   [
+    3,
+    "cut",
+    "marker"
+   ],
+   [
+    8,
+    "wax",
+    "tick"
+   ],
+   [
+    11,
+    "pair",
+    "title"
+   ]
+  ]
+ },
+ "r-terrain-flyover": {
+  "css": [
+   "Marcellus",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "stylised aerial landscape, layered fog ridges in atmospheric perspective, big gradient sky with a pale sun disc, Himalayan mountains, painterly 3D, no text, no letters, no watermark",
+  "look": {
+   "font": "Marcellus",
+   "w": 400,
+   "col": "#fff",
+   "sh": "rgba(20,30,60,.7)",
+   "title": "Where the Ganga starts",
+   "ts": 120,
+   "trans": "fade",
+   "td": 1.2,
+   "fx": [
+    "fog"
+   ],
+   "words": [
+    [
+     3,
+     "gaumukh",
+     "Gaumukh",
+     "b"
+    ],
+    [
+     5,
+     "bhagirathi",
+     "Bhagirathi",
+     "b"
+    ],
+    [
+     8,
+     "devprayag",
+     "Devprayag",
+     "b"
+    ],
+    [
+     11,
+     "ganga",
+     "Ganga",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Fly north, until the fields run out.",
+   "The hills come first. Then the real mountains stand up behind them.",
+   "Up here there's a long river of ice. It's called the Gangotri glacier.",
+   "At its end, there's a dark mouth in the ice. People call it Gaumukh.",
+   "The water comes out grey and loud, and too cold to hold.",
+   "But this isn't the Ganga yet. Its name here is Bhagirathi.",
+   "It cuts down through stone, past pine trees, past small temples.",
+   "From another valley, another river is coming. The Alaknanda.",
+   "At Devprayag, they meet. For a while, you can see two colours.",
+   "And from here, it has the name everyone knows.",
+   "It'll pass hundreds of millions of people before it finds the sea.",
+   "All that, from one cold mouth in the ice. Ganga."
+  ],
+  "pics": [
+   "aerial view of green plains meeting the first hills at sunrise",
+   "layers of misty blue mountain ridges at sunrise",
+   "a long glacier winding between high Himalayan peaks",
+   "an ice cave at the snout of a glacier with grey water rushing out",
+   "a rushing grey mountain stream among boulders and ice",
+   "a turquoise river in a deep pine valley, aerial view",
+   "a small stone temple beside a mountain river, pine trees, mist",
+   "two deep mountain valleys with rivers, aerial view",
+   "two rivers of different colours meeting below a small hill town, aerial view",
+   "one wide green river leaving the mountains, aerial, golden light",
+   "a very wide calm river in a flat plain at sunset with small boats",
+   "a pale sun over endless misty mountain ridges and a shining river"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "north",
+    "whoosh.long"
+   ],
+   [
+    3,
+    "gaumukh",
+    "tick"
+   ],
+   [
+    8,
+    "meet",
+    "swell"
+   ],
+   [
+    11,
+    "ganga",
+    "title"
+   ]
+  ]
+ },
+ "r-variety-captions": {
+  "css": [
+   "Lilita One",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 1.04,
+  "gap": 0.4,
+  "tail": 2.4,
+  "target": 55,
+  "art": "colourful comedy TV photo of a middle-aged Indian father with a moustache in a small sushi restaurant, funny expression, bright studio light, no text, no letters, no watermark",
+  "look": {
+   "font": "Lilita One",
+   "w": 400,
+   "col": "#ffe600",
+   "out": "#e4007f",
+   "size": 150,
+   "title": "FATHER TRIES SUSHI",
+   "ts": 150,
+   "trans": "flash",
+   "td": 0.25,
+   "cut": 1,
+   "fx": [],
+   "words": [
+    [
+     1,
+     "cold",
+     "COLD?!",
+     "tr"
+    ],
+    [
+     3,
+     "green",
+     "AVOCADO?",
+     "b"
+    ],
+    [
+     5,
+     "everything",
+     "ALL OF IT!!",
+     "b",
+     190
+    ],
+    [
+     6,
+     "silence",
+     "...",
+     "c",
+     300
+    ],
+    [
+     7,
+     "brain",
+     "BRAIN: OFFLINE",
+     "b"
+    ],
+    [
+     11,
+     "tomorrow",
+     "TOMORROW??",
+     "b",
+     190
+    ]
+   ]
+  },
+  "lines": [
+   "Father has never tried sushi. Father has opinions about sushi.",
+   "The rice is cold, he says. Who gave you cold rice? Are you poor?",
+   "The chef says nothing. The chef has seen fathers before.",
+   "He finds a small green ball. Ah, he says. Avocado.",
+   "No, says everyone.",
+   "He eats everything. The whole green ball.",
+   "Silence.",
+   "His nose has left the room. His brain is following it.",
+   "He drinks his water. He drinks everybody's water. He drinks the flowers' water.",
+   "Then he sits down. He's quiet. He tries one more piece.",
+   "Hmm, he says. We all lean in.",
+   "Not enough salt. Are we coming tomorrow?"
+  ],
+  "pics": [
+   "a middle-aged Indian father with a moustache looking suspiciously at a plate of sushi",
+   "a middle-aged Indian father with a moustache pointing at rice, shocked",
+   "a calm Japanese chef behind a counter with folded arms",
+   "close-up of a small ball of green wasabi on a plate",
+   "a family at a sushi table with hands raised in panic",
+   "a middle-aged Indian father with a moustache eating a green ball from chopsticks proudly",
+   "a middle-aged Indian father with a moustache frozen, eyes very wide, red face",
+   "a middle-aged Indian father with a moustache crying and holding his nose",
+   "a middle-aged Indian father with a moustache drinking from a flower vase",
+   "a middle-aged Indian father with a moustache calmly eating one piece of sushi",
+   "a family leaning in close over a table watching a father",
+   "a middle-aged Indian father with a moustache smiling with thumbs up, empty plates"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "cold",
+    "hit"
+   ],
+   [
+    3,
+    "avocado",
+    "pop"
+   ],
+   [
+    5,
+    "everything",
+    "riser"
+   ],
+   [
+    6,
+    "silence",
+    "hit"
+   ],
+   [
+    8,
+    "drinks",
+    "drop"
+   ],
+   [
+    11,
+    "tomorrow",
+    "coin"
+   ]
+  ]
+ },
+ "r-claymation": {
+  "css": [
+   "Chewy",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.4,
+  "target": 55,
+  "art": "claymation stop motion photograph, lumpy matte plasticine, fingerprint marks, slightly crooked shapes, warm soft light, miniature garden set, no text, no letters, no watermark",
+  "look": {
+   "font": "Chewy",
+   "w": 400,
+   "col": "#fff6d8",
+   "out": "#4a5a1e",
+   "title": "The snail taxi",
+   "ts": 170,
+   "trans": "push",
+   "td": 0.4,
+   "fps": 12,
+   "cut": 1,
+   "fx": [],
+   "words": [
+    [
+     2,
+     "arrive",
+     "WE ARRIVE.",
+     "b"
+    ],
+    [
+     11,
+     "sunday",
+     "SEE YOU SUNDAY",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "A snail opened a taxi service. Everybody laughed.",
+   "The grasshopper has a faster one, they said. It's green, and it jumps.",
+   "The snail painted a sign. We are slow, but we arrive.",
+   "On Monday, nobody came. On Tuesday, it rained.",
+   "On Wednesday, a very old beetle climbed on. I'm in no hurry, she said.",
+   "They went past the roses. She'd lived here all her life, and never seen the roses.",
+   "They stopped to look at a drop of water. It had the whole garden in it.",
+   "She told him about the winter of the big frost.",
+   "By evening, they had travelled four metres.",
+   "How much is it? she asked. He said, I forgot to look.",
+   "The next day, there was a queue.",
+   "The grasshopper was in it, too. See you on Sunday, said the snail."
+  ],
+  "pics": [
+   "a clay snail with a yellow taxi sign on its shell waiting proudly beside a clay garden path, laughing clay ants",
+   "a clay grasshopper jumping with a frightened clay beetle on its back",
+   "a clay snail with a yellow taxi sign on its shell painting a small blank wooden sign",
+   "a clay snail with a yellow taxi sign on its shell alone under a clay leaf in the rain",
+   "an old clay beetle with glasses climbing onto a snail's shell",
+   "a clay snail carrying an old beetle past huge clay roses",
+   "a big shiny water drop on a clay leaf, a snail and a beetle looking at it",
+   "a clay snail and an old beetle talking under clay stars",
+   "a clay garden path at sunset with a small snail and a long shiny trail",
+   "a clay snail with a yellow taxi sign on its shell smiling shyly at an old clay beetle",
+   "a long queue of clay insects waiting beside a clay snail taxi",
+   "a clay grasshopper waiting politely in a queue behind clay ants"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "jumps",
+    "pop"
+   ],
+   [
+    3,
+    "rained",
+    "drop"
+   ],
+   [
+    8,
+    "metres",
+    "swell"
+   ],
+   [
+    10,
+    "queue",
+    "coin"
+   ]
+  ]
+ },
+ "r-game-story-shorts": {
+  "css": [
+   "Silkscreen:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 1.02,
+  "gap": 0.4,
+  "tail": 2.4,
+  "target": 55,
+  "art": "original voxel world made of small cubes with noisy colours, blocky character in an orange hoodie, torch light, video game screenshot without interface, no text, no letters, no watermark",
+  "look": {
+   "font": "Silkscreen",
+   "w": 700,
+   "col": "#fff",
+   "out": "#111",
+   "size": 96,
+   "title": "A DOOR IN MY BASEMENT",
+   "ts": 108,
+   "trans": "flash",
+   "flash": "#000",
+   "td": 0.25,
+   "cut": 1,
+   "fps": 20,
+   "fx": [],
+   "words": [
+    [
+     2,
+     "door",
+     "NEW DOOR FOUND",
+     "b"
+    ],
+    [
+     5,
+     "torches",
+     "TORCHES: 2",
+     "tl"
+    ],
+    [
+     8,
+     "torch",
+     "TORCHES: 1",
+     "tl"
+    ],
+    [
+     11,
+     "basement",
+     "TO BE CONTINUED",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "I built this house. I dug this basement myself.",
+   "So why is there a door I've never seen?",
+   "It wasn't here yesterday. I'm sure. The door's older than the house.",
+   "I opened it. Obviously I opened it.",
+   "Stairs. Going down. For a really long time.",
+   "I had two torches and half a sandwich.",
+   "Then I heard digging. It wasn't me. I'd stopped.",
+   "The wall opened, and a light came through.",
+   "It was a person, with one torch, and half a sandwich.",
+   "He said, what are you doing in my basement?",
+   "We looked up. There were two ladders.",
+   "Tonight, we're digging down together. Under both our basements, there's another door."
+  ],
+  "pics": [
+   "a cosy small voxel house on a green hill at sunset",
+   "a dark voxel basement with chests and one strange iron door",
+   "close-up of an old voxel door covered in moss, torch light",
+   "a blocky character in an orange hoodie opening a dark door",
+   "an endless voxel staircase going down into darkness",
+   "a blocky character in an orange hoodie holding a torch in a dark tunnel",
+   "a dark voxel tunnel with fresh cracks in the wall, dust",
+   "bright light coming through a hole in a voxel stone wall",
+   "a blocky character in a blue hoodie holding a torch in a hole in a wall",
+   "two blocky characters facing each other in a tunnel, orange hoodie and blue hoodie",
+   "two wooden voxel ladders side by side going up to two bright holes",
+   "a giant ancient voxel door deep underground, two small characters in front"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "door",
+    "hit"
+   ],
+   [
+    4,
+    "stairs",
+    "drop"
+   ],
+   [
+    6,
+    "digging",
+    "tick"
+   ],
+   [
+    7,
+    "light",
+    "riser"
+   ],
+   [
+    11,
+    "door",
+    "hit"
+   ]
+  ]
+ },
+ "r-lego-brick": {
+  "css": [
+   "Archivo Black",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.4,
+  "target": 55,
+  "art": "macro photograph of a tall model skyscraper built of small studded plastic toy bricks on a baseplate, glossy plastic, clean studio background, toy figures, no text, no letters, no watermark",
+  "look": {
+   "font": "Archivo Black",
+   "w": 400,
+   "col": "#fff",
+   "out": "#1547a0",
+   "size": 92,
+   "title": "Tall things must bend",
+   "ts": 120,
+   "trans": "push",
+   "td": 0.45,
+   "cut": 1,
+   "fps": 12,
+   "fx": [],
+   "words": [
+    [
+     4,
+     "sway",
+     "SWAY",
+     "b"
+    ],
+    [
+     7,
+     "core",
+     "THE CORE",
+     "b"
+    ],
+    [
+     9,
+     "ball",
+     "A HEAVY BALL",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Build a tower. Now blow on it.",
+   "On a real skyscraper, the wind pushes like a very large, patient hand.",
+   "If the tower is stiff and thin, the push goes straight to the bottom.",
+   "Crack. So engineers don't fight the wind. They let the tower move a little.",
+   "The top of a very tall building can sway by tens of centimetres.",
+   "It's normal. It's meant to do that. Please finish your coffee.",
+   "Three things keep it safe. First, deep feet.",
+   "Second, a strong core up the middle, where the lifts are.",
+   "Third, corners that are cut or rounded, so the wind can't get a grip.",
+   "And some towers hang a heavy ball near the top.",
+   "The tower goes left, the ball is late, and pulls it back.",
+   "So blow again. Harder. Still here."
+  ],
+  "pics": [
+   "a tall narrow toy brick tower on a baseplate, a toy figure blowing at it",
+   "a tall toy brick skyscraper with small toy clouds beside it",
+   "a leaning toy brick tower with cracks near its base",
+   "scattered broken toy bricks from a fallen tower",
+   "the top of a toy brick skyscraper leaning slightly, side view",
+   "a toy minifigure in an office at the top of a tower holding a tiny coffee cup",
+   "cutaway of a toy brick tower with deep foundation bricks underground",
+   "a toy brick skyscraper cut open showing a thick central core with a lift",
+   "a toy brick skyscraper with rounded corners, seen from above",
+   "a big yellow toy ball hanging on strings inside the top of a toy brick tower",
+   "a big yellow ball swinging inside a leaning toy brick tower",
+   "a proud toy minifigure standing on top of a tall toy brick skyscraper"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "tower",
+    "pop"
+   ],
+   [
+    3,
+    "crack",
+    "hit"
+   ],
+   [
+    7,
+    "core",
+    "tick"
+   ],
+   [
+    9,
+    "ball",
+    "drop"
+   ],
+   [
+    11,
+    "here",
+    "title"
+   ]
+  ]
+ },
+ "r-low-poly-city": {
+  "css": [
+   "Rajdhani:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.55,
+  "tail": 2.4,
+  "target": 55,
+  "art": "low-poly 3D city of Jaipur, faceted pink palaces and towers, few flat colours, thick soft fog, sunset light, minimal, no text, no letters, no watermark",
+  "look": {
+   "font": "Rajdhani",
+   "w": 700,
+   "col": "#fff",
+   "sh": "rgba(120,30,60,.8)",
+   "size": 110,
+   "title": "A postcard from Jaipur",
+   "ts": 150,
+   "trans": "fade",
+   "td": 0.9,
+   "fx": [
+    "fog"
+   ],
+   "words": [
+    [
+     2,
+     "1876",
+     "1876",
+     "b"
+    ],
+    [
+     5,
+     "953",
+     "953 windows",
+     "b"
+    ],
+    [
+     11,
+     "pink",
+     "Come soon.",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Dear you. I'm writing this from a roof.",
+   "Everything's pink here. It isn't an accident.",
+   "They say the city was painted in 1876, to welcome a prince. It stayed that way.",
+   "The streets are straight. Somebody planned them almost three hundred years ago.",
+   "There's a palace that's nearly all windows.",
+   "People say 953 of them. I counted to sixty, and bought a lassi.",
+   "The windows were for women of the court, to watch the street, unseen.",
+   "And for the wind. Stand behind them in May. You'll understand.",
+   "On the hill there's a fort. It changes colour every ten minutes.",
+   "Kites. I haven't told you about the kites.",
+   "The fog is coming in now, and the towers are floating.",
+   "I wish you were here. Bring something that isn't pink."
+  ],
+  "pics": [
+   "low-poly rooftops of an old pink Indian city at sunset",
+   "a low-poly pink city street with arches",
+   "low-poly painters on ladders painting a pink palace wall",
+   "aerial view of a low-poly pink city with a grid of straight streets",
+   "a low-poly pink palace facade with many small arched windows",
+   "close-up of many small low-poly pink arched windows with golden light",
+   "silhouettes of women behind low-poly lattice windows",
+   "inside a low-poly pink palace corridor, light through lattice windows",
+   "a low-poly golden hill fort at sunset",
+   "many colourful low-poly kites over pink rooftops",
+   "low-poly pink towers rising above thick fog, orange sky",
+   "one small figure sitting on a pink low-poly roof watching the sunset"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "painted",
+    "marker"
+   ],
+   [
+    5,
+    "953",
+    "tick"
+   ],
+   [
+    9,
+    "kites",
+    "pop"
+   ],
+   [
+    11,
+    "wish",
+    "swell"
+   ]
+  ]
+ },
+ "r-pixel-16bit": {
+  "css": [
+   "Press Start 2P",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 0.95,
+  "gap": 0.45,
+  "tail": 2.4,
+  "target": 55,
+  "art": "16-bit pixel art game scene, limited palette, ordered dithering, a small paper boy with a red cap and a bicycle, medieval castle, side view, no text, no letters, no watermark",
+  "look": {
+   "font": "Press Start 2P",
+   "w": 400,
+   "col": "#ffe08a",
+   "out": "#1a1030",
+   "size": 54,
+   "title": "NEWS FOR THE CASTLE",
+   "ts": 70,
+   "trans": "push",
+   "td": 0.35,
+   "fps": 12,
+   "fx": [
+    "scan"
+   ],
+   "words": [
+    [
+     3,
+     "level",
+     "LEVEL 1: THE BRIDGE",
+     "t"
+    ],
+    [
+     5,
+     "level",
+     "LEVEL 2: THE GUARD",
+     "t"
+    ],
+    [
+     8,
+     "level",
+     "LEVEL 3: THE DRAGON",
+     "t"
+    ],
+    [
+     11,
+     "seven",
+     "SEE YOU AT 7",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Six in the morning. One bicycle. One newspaper left.",
+   "The address says, the castle.",
+   "Nobody's delivered there for two hundred years. He doesn't know that.",
+   "Level one. The bridge. It has a hole. He has a bicycle. Jump!",
+   "Behind him, the skeletons are clapping.",
+   "Level two. The guard. Password? Newspaper, he says. Correct.",
+   "Inside, it's dark, and there are nine hundred stairs. He carries the bicycle.",
+   "There's a door with smoke coming out.",
+   "Level three. The dragon is in bed. She has reading glasses.",
+   "At last, says the dragon. What happened with the war?",
+   "Which one? says the boy. He sits down. It takes all day.",
+   "She pays him with one gold coin. Tomorrow at seven?"
+  ],
+  "pics": [
+   "a small paper boy with a red cap on a bicycle at dawn in a pixel village",
+   "a big dark pixel castle on a high rock, dawn sky",
+   "a paper boy with a red cap riding a bicycle toward a castle on a hill",
+   "a paper boy on a bicycle jumping over a broken wooden bridge",
+   "pixel skeletons clapping beside a broken bridge",
+   "a huge pixel armoured guard at a gate looking down at a small boy",
+   "a tiny boy carrying a bicycle up a giant pixel castle staircase",
+   "a huge pixel wooden door with smoke and red light around it",
+   "a big green pixel dragon in a huge bed wearing small reading glasses",
+   "a green pixel dragon looking eagerly at a small paper boy",
+   "a small paper boy with a red cap reading a newspaper to a green pixel dragon",
+   "a paper boy with a red cap riding home at sunset holding a gold coin"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    3,
+    "jump",
+    "pop"
+   ],
+   [
+    5,
+    "correct",
+    "click.confirm"
+   ],
+   [
+    8,
+    "dragon",
+    "hit"
+   ],
+   [
+    11,
+    "coin",
+    "coin"
+   ]
+  ]
+ },
+ "r-roblox-blocky": {
+  "css": [
+   "Titan One",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 1.03,
+  "gap": 0.35,
+  "tail": 2.4,
+  "target": 55,
+  "art": "original 3D render of soft rounded blocky toy avatars with simple dot faces, smooth plastic, neon trim, bright pizza shop, no text, no letters, no watermark",
+  "look": {
+   "font": "Titan One",
+   "w": 400,
+   "col": "#fff",
+   "out": "#d1301f",
+   "title": "MY PIZZA SHOP",
+   "ts": 160,
+   "trans": "push",
+   "td": 0.35,
+   "cut": 1,
+   "fx": [],
+   "words": [
+    [
+     1,
+     "hundred",
+     "₹100",
+     "tr"
+    ],
+    [
+     4,
+     "forty",
+     "₹40",
+     "tr"
+    ],
+    [
+     7,
+     "ten",
+     "₹10",
+     "tr"
+    ],
+    [
+     11,
+     "hired",
+     "FIRED. THEN HIRED.",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "I opened a pizza shop with my best friend. Big mistake.",
+   "Day one. We sold ten pizzas, and made a hundred rupees of profit.",
+   "I counted it twice. I put it in the box.",
+   "Day two. We sold ten pizzas again. Easy.",
+   "But the box said forty.",
+   "I asked my friend. He said, business is hard. He had cheese on his face.",
+   "So I put in a camera.",
+   "Day three. Profit, ten rupees. Now I had the video.",
+   "Four in the afternoon. One slice. Five past four. Another slice.",
+   "He was eating the profit. With extra olives.",
+   "I made a rule. Every slice you eat, you write down, and you pay for.",
+   "He quit. Then he came back as a customer. Then I hired him. We're rich now."
+  ],
+  "pics": [
+   "two blocky toy avatars proudly standing in front of a new pizza shop",
+   "a blocky toy avatar behind a pizza counter with happy blocky customers",
+   "a blocky toy avatar putting coins in a small box",
+   "a blocky toy avatar taking pizzas out of a big oven",
+   "a blocky toy avatar looking shocked into a nearly empty money box",
+   "a blocky toy avatar with cheese on its face looking innocent",
+   "a small security camera on the ceiling of a pizza shop",
+   "a blocky toy avatar watching a small monitor in a dark room",
+   "a blocky toy avatar secretly eating a slice of pizza behind a counter",
+   "a blocky toy avatar sitting among many empty pizza boxes, happy and full",
+   "a blocky toy avatar pointing at a blank notice board",
+   "two blocky toy avatars dancing in a busy pizza shop with neon lights"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "profit",
+    "coin"
+   ],
+   [
+    4,
+    "forty",
+    "hit"
+   ],
+   [
+    6,
+    "camera",
+    "snap"
+   ],
+   [
+    8,
+    "slice",
+    "pop"
+   ],
+   [
+    11,
+    "rich",
+    "coin"
+   ]
+  ]
+ },
+ "r-synthwave-vhs": {
+  "css": [
+   "Monoton",
+   "Inter:wght@500"
+  ],
+  "mood": "driving",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.4,
+  "target": 55,
+  "art": "synthwave 1980s scene, striped sun, neon grid floor, purple and pink glow, arcade video game parlour, silhouettes, VHS look, no text, no letters, no watermark",
+  "look": {
+   "font": "Monoton",
+   "w": 400,
+   "col": "#ff9ae0",
+   "sh": "#7a1fff",
+   "sb": 40,
+   "size": 96,
+   "title": "THE LAST PARLOUR",
+   "ts": 120,
+   "trans": "flash",
+   "flash": "#ff2fa0",
+   "td": 0.3,
+   "cut": 1,
+   "fx": [
+    "neon",
+    "scan",
+    "grain"
+   ],
+   "gr": 0.12,
+   "words": [
+    [
+     2,
+     "coin",
+     "ONE COIN",
+     "b"
+    ],
+    [
+     6,
+     "score",
+     "HIGH SCORE",
+     "b"
+    ],
+    [
+     11,
+     "insert",
+     "INSERT COIN",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "There was one video parlour left in our town.",
+   "It smelled of dust and hot plastic. It was the best smell in the world.",
+   "One coin. Three lives. Nobody could call you in there.",
+   "The older boys stood behind you, and breathed.",
+   "Then everybody got a phone. The parlour got quiet.",
+   "On the last night, the owner left every machine on.",
+   "On machine nine, there was still my high score. Three letters.",
+   "I had nineteen minutes, and one coin.",
+   "My hands remembered. Left, left, jump. My knees didn't.",
+   "I lost, of course. Somebody behind me said, my turn.",
+   "It was my daughter. She'd found a coin on the floor.",
+   "We stayed until the sun came up in stripes. Insert coin."
+  ],
+  "pics": [
+   "a small neon-lit arcade building at night, striped sun behind",
+   "rows of glowing arcade machines in a dark purple room",
+   "a hand putting a coin into a glowing arcade machine",
+   "silhouettes of teenagers standing behind a player at an arcade machine",
+   "an empty dark arcade with only one glowing machine",
+   "a dark arcade with all machines glowing brightly, nobody there",
+   "close-up of a glowing arcade screen with abstract neon shapes",
+   "a man in a suit standing in a neon arcade, silhouette",
+   "close-up of hands on an arcade joystick and glowing buttons",
+   "a small child silhouette looking up at a man beside an arcade machine",
+   "a small girl silhouette holding up a glowing coin in a neon arcade",
+   "silhouettes of a man and a small girl walking on a neon grid road toward a striped sun"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "coin",
+    "coin"
+   ],
+   [
+    5,
+    "on",
+    "riser"
+   ],
+   [
+    8,
+    "jump",
+    "pop"
+   ],
+   [
+    9,
+    "lost",
+    "drop"
+   ],
+   [
+    11,
+    "insert",
+    "coin"
+   ]
+  ]
+ },
+ "r-boil-line": {
+  "css": [
+   "Gochi Hand",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 0.95,
+  "gap": 0.4,
+  "tail": 2.4,
+  "target": 55,
+  "art": "hand-drawn wobbly ink outlines with loose flat colour slightly outside the lines, sketchy animation frame, white background, funny, no text, no letters, no watermark",
+  "look": {
+   "font": "Gochi Hand",
+   "w": 400,
+   "col": "#1d1d1d",
+   "sh": "rgba(255,255,255,.95)",
+   "sb": 18,
+   "title": "Why cats sit on your work",
+   "ts": 130,
+   "size": 110,
+   "trans": "push",
+   "td": 0.35,
+   "fps": 8,
+   "cut": 1,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.04,
+   "lab": "#444",
+   "words": [
+    [
+     3,
+     "warm",
+     "1. it's warm",
+     "b"
+    ],
+    [
+     5,
+     "looking",
+     "2. you're looking at it",
+     "b"
+    ],
+    [
+     7,
+     "smells",
+     "3. it smells of you",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "You have a deadline. You also have a cat.",
+   "The house has eleven soft places. She's chosen your keyboard.",
+   "She's written forty pages of the letter J.",
+   "Reason one. It's warm. Cats like places much warmer than we do.",
+   "You made a heater, and then you put your work on it.",
+   "Reason two. You're looking at it.",
+   "If you look at a thing all day, and not at her, that thing is where she should be.",
+   "Reason three. It smells of you. That may help her feel safe.",
+   "So give her an empty box, next to the laptop.",
+   "Pretend to work in the box. Look very busy.",
+   "She'll take it from you in four minutes.",
+   "Now finish quickly. She's looking at the printer."
+  ],
+  "pics": [
+   "a worried person at a desk with a laptop, a round grey cat with a very serious face watching",
+   "a round grey cat with a very serious face sitting on a laptop keyboard",
+   "a laptop screen full of scribbles, a round grey cat with a very serious face lying across it",
+   "a round grey cat with a very serious face sleeping on a warm glowing laptop",
+   "a person pointing at a laptop with heat waves, confused",
+   "a person staring at a paper, a round grey cat with a very serious face staring at the person",
+   "a round grey cat with a very serious face sitting on top of a paper in front of a person's face",
+   "a round grey cat with a very serious face rubbing her cheek on a book",
+   "an empty cardboard box on a desk beside a laptop",
+   "a person seriously typing inside an empty cardboard box, a round grey cat with a very serious face watching",
+   "a round grey cat with a very serious face sitting proudly inside a cardboard box",
+   "a round grey cat with a very serious face staring at a printer from a desk"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "keyboard",
+    "key"
+   ],
+   [
+    3,
+    "warm",
+    "pop"
+   ],
+   [
+    5,
+    "looking",
+    "pop"
+   ],
+   [
+    7,
+    "smells",
+    "pop"
+   ],
+   [
+    10,
+    "four",
+    "tick"
+   ],
+   [
+    11,
+    "printer",
+    "hit"
+   ]
+  ]
+ },
+ "r-cut-paper": {
+  "css": [
+   "Boogaloo",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.4,
+  "target": 55,
+  "art": "layered cut paper illustration, every shape a sheet of paper with hard drop shadow, torn edges, visible paper grain, bright garden colours, no text, no letters, no watermark",
+  "look": {
+   "font": "Boogaloo",
+   "w": 400,
+   "col": "#fff",
+   "out": "#2d5a3a",
+   "title": "Who watered the plants?",
+   "ts": 140,
+   "trans": "tear",
+   "td": 0.7,
+   "fps": 12,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.04,
+   "words": [
+    [
+     2,
+     "key",
+     "one key",
+     "b"
+    ],
+    [
+     7,
+     "tomato",
+     "one tomato",
+     "b"
+    ],
+    [
+     11,
+     "wednesdays",
+     "Wednesdays.",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "We went away for three weeks. We have eleven plants.",
+   "I asked the neighbour. I'd never really spoken to him.",
+   "I gave him a key, and a list. It was a long list.",
+   "On the beach, I worried about the fern.",
+   "When we came home, the door was locked, and the list was on the table.",
+   "He'd added notes. The fern likes music. The small one's lonely, so I moved it.",
+   "The balcony was like a jungle. A polite jungle.",
+   "And there, on the oldest plant, was a tomato. We don't grow tomatoes.",
+   "I knocked on his door, with the tomato, and a knife, and some salt.",
+   "He has no plants at all. He was watching ours, for years, from his window.",
+   "Now there's a chair for him, next to the fern.",
+   "He comes on Wednesdays. He says it's for the plants."
+  ],
+  "pics": [
+   "a balcony with eleven potted plants made of cut paper, suitcases",
+   "two paper apartment doors facing each other in a corridor",
+   "a paper hand giving a key and a long blank paper list to another hand",
+   "a paper person on a beach chair thinking about a fern",
+   "a long blank paper list on a table in a quiet paper room",
+   "close-up of a paper list with small drawn doodles of plants",
+   "a balcony overflowing with big green cut paper leaves and flowers",
+   "one bright red paper tomato on a green plant",
+   "a paper person knocking on a door holding a tomato on a plate",
+   "an old man made of cut paper looking out of a bare window at a green balcony",
+   "two paper chairs on a green balcony beside a fern, evening light",
+   "an old paper man and a paper person drinking tea on a green balcony"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "key",
+    "tick"
+   ],
+   [
+    6,
+    "jungle",
+    "swell"
+   ],
+   [
+    7,
+    "tomato",
+    "pop"
+   ],
+   [
+    8,
+    "knocked",
+    "tock"
+   ],
+   [
+    11,
+    "wednesdays",
+    "coin"
+   ]
+  ]
+ }
+}

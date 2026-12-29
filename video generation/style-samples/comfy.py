@@ -16,8 +16,9 @@ SHOTS={
 5:("A quiet empty old Indian street at sunrise, one small girl in a white and navy school uniform with two braids standing alone in the middle distance, full body, looking up at a flock of pigeons in the air between old painted buildings, long shadows, golden haze, wide shot, clear foreground",
    "Pigeons fly up between the buildings, the girl watches them, light haze drifts, very slow push in"),
 }
+FRONT=False   # True: go before what is waiting
 def post(g):
-    r=u.Request(B+'/prompt',json.dumps({'prompt':g}).encode(),{'Content-Type':'application/json'})
+    r=u.Request(B+'/prompt',json.dumps({'prompt':g,'front':FRONT}).encode(),{'Content-Type':'application/json'})
     try: i=json.load(u.urlopen(r))['prompt_id']
     except u.HTTPError as e: sys.exit(e.read().decode()[:1500])
     return i

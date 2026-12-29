@@ -1,0 +1,96 @@
+{
+ "css": [
+  "Tiro Devanagari Hindi",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.7,
+ "tail": 2.6,
+ "art": "traditional Indian leather shadow puppet theatre, dark translucent coloured puppets with perforated patterns, joined limbs, glowing amber cloth screen, no text, no letters, no watermark",
+ "look": {
+  "font": "Tiro Devanagari Hindi",
+  "w": 400,
+  "col": "#ffe6b0",
+  "sh": "rgba(60,10,0,.95)",
+  "frame": "screen",
+  "title": "The deer and the hunter",
+  "ts": 120,
+  "trans": "cloth",
+  "td": 1,
+  "fps": 12,
+  "fx": [
+   "flicker",
+   "grain"
+  ],
+  "gr": 0.07,
+  "acts": [],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   10,
+   4,
+   5,
+   6,
+   7,
+   8,
+   11,
+   9
+  ],
+  "words": []
+ },
+ "lines": [
+  "Behind the cloth, there is a lamp. In front of the lamp, there is a story.",
+  "A golden deer lived in the forest, and no one could catch her.",
+  "So the king sent for his cleverest hunter.",
+  "He didn't run. He sat under a tree, and played the flute.",
+  "He played all evening. Then he went home, and came back the next day.",
+  "On the first night, the deer listened from far away.",
+  "On the seventh night, she came close enough to touch.",
+  "The hunter lifted his net. And then he stopped playing.",
+  "It was very quiet. He found that he missed her listening.",
+  "So he told the king: there is no such deer.",
+  "The king was not pleased. He sent for another hunter. But that is another story.",
+  "Some nights, in that forest, you can still hear the flute."
+ ],
+ "pics": [
+  "an empty glowing amber cloth screen with two decorative trees at the sides",
+  "one golden deer puppet with antlers and perforated patterns walking in the middle of a decorative forest of patterned trees",
+  "a hunter puppet with a turban, moustache and bow walking through a decorative palace gate",
+  "a hunter puppet sitting under a big patterned tree playing a flute",
+  "a deer puppet far behind patterned trees at night, big moon",
+  "one golden deer puppet with antlers standing very close to a sitting hunter puppet with a flute, big moon behind",
+  "a hunter puppet standing with a net held high, moon behind",
+  "a hunter puppet looking down sadly at a flute in his hands",
+  "a king puppet with a big crown on a throne and a hunter puppet bowing",
+  "a hunter puppet playing the flute and a deer puppet lying beside him under a big moon",
+  "a hunter puppet walking home under stars with a flute in his hand",
+  "an angry king puppet with a big crown waving his arms, a guard puppet"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "deer",
+   "pop"
+  ],
+  [
+   3,
+   "flute",
+   "swell"
+  ],
+  [
+   7,
+   "stopped",
+   "drop"
+  ],
+  [
+   11,
+   "flute",
+   "title"
+  ]
+ ],
+ "target": 55
+}

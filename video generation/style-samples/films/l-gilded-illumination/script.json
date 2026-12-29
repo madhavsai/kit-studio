@@ -1,0 +1,108 @@
+{
+ "css": [
+  "UnifrakturCook:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.65,
+ "tail": 2.6,
+ "art": "medieval illuminated manuscript miniature, gold leaf, rich ultramarine and vermilion, flat perspective, ornate, tempera on vellum, no text, no letters, no watermark",
+ "look": {
+  "font": "UnifrakturCook",
+  "col": "#f7dc8c",
+  "sh": "rgba(40,10,0,.95)",
+  "frame": "gold",
+  "paper": "#ecd9ae",
+  "title": "The First Loaf",
+  "trans": "door",
+  "td": 0.9,
+  "fps": 0,
+  "fx": [
+   "dust",
+   "grain"
+  ],
+  "gr": 0.05,
+  "lab": "#3a2a18",
+  "words": [
+   [
+    11,
+    "first",
+    "The First Loaf",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   10,
+   5,
+   6,
+   7,
+   8,
+   11,
+   9
+  ],
+  "acts": []
+ },
+ "lines": [
+  "There was a baker who gave away the first loaf.",
+  "Every morning, before the sun, somebody would knock.",
+  "A soldier. A widow. A boy with no shoes. He never asked a name.",
+  "The other bakers laughed at him. You are giving away the best one, they said.",
+  "No, he said. I am only giving away the first.",
+  "And all the town knew the smell of that oven.",
+  "Then came the winter when the flour ran out.",
+  "The oven went cold. The baker lay in his bed, and nobody was baking.",
+  "Before the sun, somebody knocked.",
+  "It was the soldier, and the widow, and the boy, who was a man now.",
+  "We don't know how to bake, said the soldier. So we had to try it eleven times.",
+  "And in his hands was a loaf, still warm. It was their first."
+ ],
+ "pics": [
+  "an old medieval baker with a white beard, a brown hood and a white apron at the door of a small bakery holding a golden loaf of bread, a walled town behind",
+  "a poor traveller knocking on a wooden door at dawn, stars in a deep blue sky",
+  "a soldier, a widow in black and a barefoot boy standing in a line at a bakery door",
+  "three rich fat bakers in fine robes laughing and pointing",
+  "an old medieval baker with a white beard, a brown hood and a white apron smiling with his hand on his heart, golden halo of light from the oven",
+  "a medieval town deep in snow, empty flour sacks, grey sky, black crows",
+  "an old medieval baker with a white beard, a brown hood and a white apron lying ill in a wooden bed under a red blanket, cold dark oven beside him",
+  "a wooden door seen from inside a dark room, golden light coming through the cracks",
+  "a soldier, a widow in black and a tall young man standing at the door in the snow, smiling, holding a basket",
+  "hands holding out a glowing golden loaf of bread, light rays, snow falling",
+  "smoke from a bakery chimney drifting over a walled medieval town, people at windows",
+  "a soldier, a widow and a young man covered in flour baking bread at a big oven, burned loaves around"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "knock",
+   "tick"
+  ],
+  [
+   3,
+   "laughed",
+   "pop"
+  ],
+  [
+   6,
+   "winter",
+   "drop"
+  ],
+  [
+   8,
+   "knocked",
+   "tick"
+  ],
+  [
+   11,
+   "warm",
+   "title"
+  ]
+ ],
+ "target": 55
+}

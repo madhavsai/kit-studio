@@ -1,0 +1,147 @@
+{
+ "css": [
+  "Bangers",
+  "Inter:wght@500"
+ ],
+ "mood": "driving",
+ "speed": 1.02,
+ "gap": 0.6,
+ "tail": 2.6,
+ "art": "black and white Japanese manga panel, bold ink, screentone dots, dramatic angle, high contrast, one small red accent, no text, no letters, no watermark",
+ "look": {
+  "font": "Bangers",
+  "w": 400,
+  "col": "#fff",
+  "out": "#0a0a0a",
+  "frame": "panel",
+  "paper": "#ffffff",
+  "title": "THE LAST OVER",
+  "ts": 190,
+  "trans": "slice",
+  "td": 0.45,
+  "cut": 1,
+  "fps": 12,
+  "fx": [
+   "speed"
+  ],
+  "lab": "#000",
+  "size": 170,
+  "words": [
+   [
+    0,
+    "eleven",
+    "11 RUNS",
+    "t"
+   ],
+   [
+    3,
+    "four",
+    "FOUR!",
+    "t",
+    260
+   ],
+   [
+    4,
+    "dot",
+    "DOT.",
+    "t",
+    220
+   ],
+   [
+    6,
+    "one",
+    "1 BALL",
+    "t",
+    240
+   ],
+   [
+    11,
+    "six",
+    "SIX!!",
+    "t",
+    320
+   ]
+  ],
+  "at": {
+   "1": [
+    0.5,
+    0.4
+   ]
+  },
+  "order": [
+   0,
+   1,
+   11,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12,
+   9,
+   10
+  ],
+  "acts": []
+ },
+ "lines": [
+  "Six balls left. Eleven runs to win.",
+  "His bat has a crack. Nobody else knows.",
+  "It was his father's bat.",
+  "First ball. Four!",
+  "Second. Nothing. Third. A dot. The bowler smiles.",
+  "Fourth. They run one. They run two. He dives.",
+  "Fifth. Missed. One ball now, and five to win.",
+  "The crowd stops breathing.",
+  "He looks at the crack, and turns the bat around.",
+  "The bowler runs. The ground shakes.",
+  "He thinks of a small street, and a tennis ball, and his father, bowling slowly.",
+  "Crack! Six!",
+  "The bat is in two pieces. He never lets go of either one."
+ ],
+ "pics": [
+  "a packed cricket stadium at night under floodlights, dramatic low angle, scoreboard glowing",
+  "a tired young Indian cricketer with a helmet and pads looking down at a crack in his wooden bat, close-up",
+  "a tired young Indian cricketer with a helmet and pads hitting a powerful shot, ball flying at the viewer, motion lines",
+  "a tall fierce fast bowler smiling, sweat on his face, holding a red cricket ball",
+  "a tired young Indian cricketer with a helmet and pads diving full length on the ground toward the crease, dust flying",
+  "a red cricket ball flying past a cricket bat, extreme close-up, motion lines",
+  "thousands of silent cricket fans with open mouths and wide eyes, hands on heads",
+  "extreme close-up of determined eyes behind a cricket helmet grille",
+  "a fast bowler running and leaping at full speed toward the viewer, dust, dramatic perspective",
+  "a tired young Indian cricketer with a helmet and pads follow-through after a huge hit, broken bat splinters flying, ball high in the sky among floodlights",
+  "a tired young Indian cricketer with a helmet and pads smiling and crying on the pitch holding two pieces of a broken bat, teammates running toward him",
+  "an old framed photograph of a father and small son holding a cricket bat",
+  "a small boy playing cricket in a narrow Indian street with his father bowling"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   3,
+   "four",
+   "hit"
+  ],
+  [
+   5,
+   "dives",
+   "whoosh.short"
+  ],
+  [
+   7,
+   "stops",
+   "drop"
+  ],
+  [
+   9,
+   "runs",
+   "riser"
+  ],
+  [
+   11,
+   "crack",
+   "hit"
+  ]
+ ],
+ "target": 55
+}

@@ -1,0 +1,117 @@
+{
+ "css": [
+  "Caveat:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.65,
+ "tail": 2.6,
+ "art": "loose urban sketch, black ink pen lines and light watercolour wash, unfinished white paper edges, drawn on the spot, sketchbook, no text, no letters, no watermark",
+ "look": {
+  "font": "Caveat",
+  "col": "#22303c",
+  "sh": "rgba(255,253,245,.95)",
+  "sb": 20,
+  "frame": "paper",
+  "paper": "#fbf7ec",
+  "title": "The corner house",
+  "ts": 170,
+  "trans": "brush",
+  "td": 1.1,
+  "fps": 8,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.04,
+  "lab": "#555",
+  "size": 120,
+  "words": [
+   [
+    1,
+    "leans",
+    "it leans",
+    "r"
+   ],
+   [
+    5,
+    "chair",
+    "draw the chair",
+    "r"
+   ],
+   [
+    11,
+    "yellow",
+    "the yellow one",
+    "r"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   10,
+   4,
+   5,
+   6,
+   7,
+   8,
+   11,
+   9
+  ],
+  "acts": []
+ },
+ "lines": [
+  "Sit on the wall across the road, and look for a long time.",
+  "Start with the balcony. It leans. Let it lean.",
+  "Now the wires. There are too many. Draw them all anyway.",
+  "Mix one blue with one brown, and lay in the shadow, before the sun moves.",
+  "Don't draw every brick. Draw three, and people will see the rest.",
+  "Somebody has put out a chair. So draw the chair.",
+  "Now somebody is sitting in it. He is looking at you.",
+  "He walks over. He looks at the page. The door is wrong, he says.",
+  "It used to be yellow. My wife liked yellow.",
+  "You have one yellow left in the box.",
+  "It's nearly dry. You wet it, and it wakes up.",
+  "So the house in your book has a yellow door."
+ ],
+ "pics": [
+  "an old two-storey Indian corner house with a balcony, seen from across the street",
+  "close view of an old leaning wooden balcony with carved railings and plants",
+  "a tangle of electric wires and a pole in front of an old Indian house, crows",
+  "deep blue shadow falling across the wall and door of an old Indian house",
+  "an empty plastic chair outside an old blue wooden door",
+  "an old Indian man with glasses sitting on a chair outside a blue door, looking at the viewer",
+  "an old Indian man with glasses leaning over to look at an open sketchbook",
+  "a bright yellow wooden door in an old wall with a flowering plant",
+  "a small watercolour paint box with one bright yellow pan, a brush, a jar of water",
+  "an old two-storey Indian corner house with a leaning balcony and a bright yellow door, an old man sitting outside",
+  "a brick wall of an old house, only a few bricks drawn in detail, a window",
+  "a wet brush touching bright yellow paint, drops of yellow on paper"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "look",
+   "marker"
+  ],
+  [
+   6,
+   "looking",
+   "tick"
+  ],
+  [
+   8,
+   "yellow",
+   "pop"
+  ],
+  [
+   11,
+   "yellow",
+   "title"
+  ]
+ ],
+ "target": 55
+}

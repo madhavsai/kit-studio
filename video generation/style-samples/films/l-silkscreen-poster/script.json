@@ -1,0 +1,115 @@
+{
+ "css": [
+  "Limelight",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.6,
+ "art": "vintage silkscreen travel poster, a few flat colours, three greens and cream, bold simplified shapes, grainy ink, 1930s, no text, no letters, no watermark",
+ "look": {
+  "font": "Limelight",
+  "w": 400,
+  "col": "#0f3d2c",
+  "sh": "rgba(250,241,216,.95)",
+  "sb": 26,
+  "frame": "paper",
+  "paper": "#f4ead0",
+  "title": "MUNNAR",
+  "ts": 240,
+  "tw": "c",
+  "trans": "print",
+  "td": 1.0,
+  "fx": [
+   "fog",
+   "grain"
+  ],
+  "fog": "rgba(244,238,214,.35)",
+  "gr": 0.08,
+  "lab": "#555",
+  "size": 130,
+  "words": [
+   [
+    3,
+    "cooler",
+    "COME UP",
+    "b"
+   ],
+   [
+    11,
+    "munnar",
+    "MUNNAR",
+    "b",
+    240
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   10,
+   5,
+   6,
+   7,
+   11,
+   8,
+   9
+  ],
+  "acts": []
+ },
+ "lines": [
+  "Three greens, and a mist. That's all you need to draw it.",
+  "Dark green for the forest.",
+  "Bright green for the tea, cut like a carpet, hill after hill.",
+  "And one soft green, far away, where it's already raining. Come up. It's cooler here.",
+  "The road has more bends than reasons.",
+  "The driver uses the horn the way other people use a full stop.",
+  "At the last bend, there is a man selling hot tea with too much ginger. Stop there.",
+  "In the morning, women walk into the hills with baskets on their backs, and disappear into the green.",
+  "By noon the cloud has eaten the hotel.",
+  "There's nothing to see, and everybody is at the window, looking.",
+  "You'll pack for the sun, and buy a sweater.",
+  "Everyone does. Munnar."
+ ],
+ "pics": [
+  "rolling tea plantation hills in three greens with white mist between them",
+  "a dark green mountain forest with tall trees and mist",
+  "curved rows of tea bushes covering round hills, small path",
+  "far soft green mountains with rain clouds, a small winding road",
+  "a hairpin mountain road with one small red bus",
+  "a tiny roadside tea stall on a mountain bend, a man pouring tea, steam",
+  "women tea pickers with baskets on their backs walking between tea rows in the morning",
+  "a small white hotel on a hill half hidden in a cloud",
+  "a traveller with a suitcase and a big red sweater on a misty viewpoint",
+  "wide view of tea hills at sunrise with a big pale sun and mist",
+  "a red bus meeting a lorry on a narrow mountain bend, tea hills",
+  "people at a hotel window looking out at white mist"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "dark",
+   "stamp"
+  ],
+  [
+   2,
+   "bright",
+   "stamp"
+  ],
+  [
+   3,
+   "soft",
+   "stamp"
+  ],
+  [
+   11,
+   "munnar",
+   "title"
+  ]
+ ],
+ "target": 55
+}

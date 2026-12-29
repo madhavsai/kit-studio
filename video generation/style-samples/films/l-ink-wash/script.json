@@ -1,0 +1,97 @@
+{
+ "css": [
+  "Ma Shan Zheng",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.88,
+ "gap": 1.0,
+ "tail": 2.6,
+ "art": "traditional Chinese ink wash painting, sumi ink, misty mountains, large empty paper space, soft wet edges, few strokes, one tiny red accent, no text, no letters, no watermark",
+ "look": {
+  "font": "Ma Shan Zheng",
+  "w": 400,
+  "col": "#1a1a1a",
+  "sh": "rgba(246,240,226,.95)",
+  "sb": 26,
+  "title": "The boat and the mountain",
+  "ts": 130,
+  "trans": "ink",
+  "td": 1.6,
+  "fx": [
+   "fog",
+   "grain"
+  ],
+  "gr": 0.05,
+  "lab": "#333",
+  "water": [
+   0,
+   1,
+   2,
+   5,
+   7,
+   10
+  ],
+  "mv": {},
+  "order": [
+   0,
+   1,
+   2,
+   10,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "words": [],
+  "acts": []
+ },
+ "lines": [
+  "An old boat lies on a slow river.",
+  "Every day, the river asks it: where are you going?",
+  "Ask the river, says the boat.",
+  "The river likes this answer. It carries the boat a little further.",
+  "The mountain hears this, and laughs. You two are always leaving. I have never moved.",
+  "Then how do you know, says the boat, that you are a mountain?",
+  "The mountain thinks about this for a thousand years.",
+  "Rain falls on it. The rain takes a little stone, and carries it down.",
+  "The stone becomes sand. The sand becomes a riverbank.",
+  "And one evening, the boat comes to rest against it.",
+  "Oh, says the mountain. So this is moving."
+ ],
+ "pics": [
+  "an old empty wooden boat on a wide misty river, far mountains",
+  "a wide river winding between misty mountains, a tiny boat",
+  "a small boat with a tiny fisherman in a straw hat, mist, reeds",
+  "one huge steep mountain above the clouds, pine trees",
+  "a small boat under an enormous mountain, seen from the water",
+  "a mountain in four soft layers of mist, a tiny temple, birds in the distance",
+  "rain falling on a mountain, a thin waterfall running down the rock",
+  "a quiet sandy riverbank with reeds and one heron",
+  "an old empty boat resting on a sandy riverbank at evening, one small red sun",
+  "vast empty mist, faint far mountains, one tiny boat, one small red sun",
+  "a long bend of a river with a tiny boat drifting, willow branches"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   4,
+   "laughs",
+   "drop"
+  ],
+  [
+   7,
+   "rain",
+   "swell"
+  ],
+  [
+   10,
+   "moving",
+   "title"
+  ]
+ ],
+ "target": 55
+}

@@ -1,0 +1,2298 @@
+{
+ "l-archive-lighttable": {
+  "css": [
+   "Special Elite",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "old family photograph print lying on a glowing white light table, magnifying loupe and tweezers beside it, seen from above, archive room, soft shadows, no text, no letters, no watermark",
+  "look": {
+   "font": "Special Elite",
+   "w": 400,
+   "col": "#2a2118",
+   "box": "rgba(250,246,236,.94)",
+   "size": 74,
+   "title": "One counter, three generations",
+   "ts": 92,
+   "trans": "light",
+   "td": 0.8,
+   "fx": [
+    "dust",
+    "grain"
+   ],
+   "gr": 0.06,
+   "lab": "#2a2118",
+   "words": [
+    [
+     1,
+     "nineteen",
+     "1962",
+     "l"
+    ],
+    [
+     4,
+     "eighty",
+     "1987",
+     "l"
+    ],
+    [
+     8,
+     "this",
+     "Today",
+     "l"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11,
+    7,
+    8,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "Put the first photograph on the light table.",
+   "It's from nineteen sixty-two. A young man stands behind a wooden counter.",
+   "Look closer. A brass scale. Three trays of sweets. No fan.",
+   "He isn't smiling. Cameras were serious things.",
+   "Now the next one. Nineteen eighty-seven, and the colours have gone orange.",
+   "The same counter. The same scale. The son has his father's ears.",
+   "Someone's thumb is in the corner. They kept the picture anyway.",
+   "On the back, in blue ink, it says, the day the new sign came.",
+   "And this one was taken last week.",
+   "She has a card machine, and a queue out of the door.",
+   "Slide all three together, and line up the counter.",
+   "Everything around it has changed. The wood has only become darker."
+  ],
+  "pics": [
+   "a black and white 1960s photograph of a small Indian sweet shop front",
+   "a black and white 1960s photograph of a young Indian man behind a wooden sweet shop counter",
+   "a black and white close photograph of a brass weighing scale and trays of Indian sweets",
+   "a black and white portrait photograph of a serious young Indian shopkeeper",
+   "a faded orange 1980s colour photograph of an Indian man with a moustache behind the same wooden sweet shop counter",
+   "a faded 1980s colour photograph of a smiling Indian shopkeeper with big ears beside a brass scale",
+   "a faded 1980s colour photograph of an Indian family in front of a sweet shop, a blurred thumb covering one corner",
+   "a sharp modern colour photograph of a young Indian woman in an apron behind an old wooden sweet shop counter",
+   "a modern colour photograph of a long queue of customers outside a small Indian sweet shop in the evening",
+   "three photographs from different years overlapped in a row, all showing the same wooden shop counter",
+   "a close photograph of a dark worn wooden shop counter with an old brass scale on it",
+   "the back of an old photograph with faded blue handwriting scribbles and a yellow stain"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "photograph",
+    "tick"
+   ],
+   [
+    4,
+    "next",
+    "tick"
+   ],
+   [
+    8,
+    "last",
+    "tick"
+   ],
+   [
+    10,
+    "slide",
+    "whoosh.short"
+   ]
+  ]
+ },
+ "l-art-deco": {
+  "css": [
+   "Limelight",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "1920s art deco poster illustration, black and gold, geometric sunburst lines, elegant symmetry, stylised figures, metallic gold on black lacquer, no text, no letters, no watermark",
+  "look": {
+   "font": "Limelight",
+   "w": 400,
+   "col": "#f0cf7a",
+   "sh": "rgba(0,0,0,.95)",
+   "sb": 24,
+   "title": "OPENING NIGHT",
+   "trans": "door",
+   "td": 0.8,
+   "fx": [
+    "dust",
+    "vig"
+   ],
+   "words": [
+    [
+     11,
+     "serious",
+     "DOORS AT EIGHT",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    11,
+    4,
+    5,
+    6,
+    7,
+    8,
+    12,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "Tonight, the hotel opens.",
+   "For two years, it was a hole in the ground, and an argument.",
+   "Now the brass is polished. The floor is like water.",
+   "The lift boy has practised one word all week. Up.",
+   "The carpet arrived this morning. It was the wrong red. It has been forgiven.",
+   "In the kitchen, forty plates wait in a line, like dancers.",
+   "The band is nervous. The trumpet player checks his shoes.",
+   "Outside, the first car stops.",
+   "A woman in silver steps out, and doesn't look at anybody.",
+   "The owner looks at the clock. He looks at the door.",
+   "Somebody straightens a flower that was already straight.",
+   "Doors at eight. Dress like it matters. Someone was very serious.",
+   "The doors open. And the band forgets to be afraid."
+  ],
+  "pics": [
+   "a grand art deco hotel tower at night with golden light rays behind it",
+   "construction workers on steel beams high above a city, golden sun behind",
+   "a huge empty hotel lobby with a shining black floor and golden columns",
+   "a young lift attendant in a neat uniform standing beside golden lift doors",
+   "chefs in tall white hats in a perfect row behind rows of plates",
+   "a jazz band in black suits with trumpets and a piano on a golden stage",
+   "a long 1920s car arriving at a hotel entrance at night, a doorman with an umbrella",
+   "an elegant woman in a silver 1920s dress and headband walking up a red carpet",
+   "a nervous man in a tuxedo looking at a huge golden art deco clock",
+   "giant golden hotel doors opening with light coming out, tiny guests in front",
+   "couples dancing in a grand golden ballroom, jazz band playing, confetti",
+   "workers rolling out a long red carpet on golden stairs",
+   "a maid carefully arranging tall white lilies in a black vase"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "hotel",
+    "title"
+   ],
+   [
+    3,
+    "up",
+    "pop"
+   ],
+   [
+    7,
+    "car",
+    "whoosh.short"
+   ],
+   [
+    12,
+    "open",
+    "swell"
+   ]
+  ]
+ },
+ "l-backrooms": {
+  "css": [
+   "VT323",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.8,
+  "tail": 2.4,
+  "target": 55,
+  "art": "grainy 2000s camcorder footage frame, empty yellow office rooms, stained carpet, humming fluorescent ceiling lights, liminal space, unsettling, low quality video, no text, no letters, no watermark",
+  "look": {
+   "font": "VT323",
+   "w": 400,
+   "col": "#f4f2dc",
+   "sh": "rgba(0,0,0,.9)",
+   "sb": 10,
+   "size": 80,
+   "title": "FLOOR 7",
+   "tw": "tl",
+   "ts": 96,
+   "trans": "flash",
+   "flash": "#0a0a06",
+   "td": 0.35,
+   "cut": 1,
+   "fps": 15,
+   "fx": [
+    "scan",
+    "grain",
+    "flicker"
+   ],
+   "gr": 0.2,
+   "words": [
+    [
+     1,
+     "six",
+     "THE BUILDING HAS 6 FLOORS",
+     "b"
+    ],
+    [
+     11,
+     "seven",
+     "FLOOR 7",
+     "tl"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    11,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "The lift stopped at seven.",
+   "Our building has six floors.",
+   "I thought it was a joke. I held up the camera, and I walked out.",
+   "There are desks, but no chairs. There's a carpet, and it's wet.",
+   "The lights are humming. All of them, the same note.",
+   "I can hear a phone ringing. I can't find the phone.",
+   "Every window looks into another room.",
+   "I turned left four times. I should be back at the lift. I'm not.",
+   "There's a desk with my name on it. Nobody has my name here.",
+   "And on the desk, there's a cup of tea.",
+   "It's still warm.",
+   "Somewhere behind me, the lift says, floor seven."
+  ],
+  "pics": [
+   "view from inside an old lift, doors opening onto an empty yellow corridor",
+   "a long empty yellow corridor with many identical doors and ceiling lights",
+   "a large empty yellow room with random pillars and stained beige carpet",
+   "rows of empty office desks without chairs in a yellow room, damp dark carpet",
+   "fluorescent ceiling lights seen from below, one of them dim",
+   "an office window looking into another identical yellow room with another window",
+   "a corner where four identical yellow corridors meet",
+   "a single old desk with a nameplate and a lamp in the middle of an empty yellow room",
+   "a white cup of tea on an old office desk, faint steam, yellow light",
+   "extreme close-up of a cup of tea with steam, dark doorway far behind",
+   "an open lift glowing at the far end of a dark yellow corridor",
+   "an old beige telephone on the floor of an empty yellow corridor"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "stopped",
+    "tick"
+   ],
+   [
+    4,
+    "humming",
+    "swell"
+   ],
+   [
+    8,
+    "desk",
+    "hit"
+   ],
+   [
+    10,
+    "warm",
+    "drop"
+   ],
+   [
+    11,
+    "seven",
+    "tick"
+   ]
+  ]
+ },
+ "l-brick-toy": {
+  "css": [
+   "Baloo 2:wght@800",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "macro photograph of a scene built entirely from small plastic toy building bricks with studs, toy minifigure people, bright colours, shallow depth of field, studio light, no text, no letters, no watermark",
+  "look": {
+   "font": "Baloo 2",
+   "w": 800,
+   "col": "#fff",
+   "out": "#b3261e",
+   "title": "A petrol pump in 30 bricks",
+   "ts": 104,
+   "trans": "push",
+   "td": 0.45,
+   "fps": 12,
+   "cut": 1,
+   "fx": [],
+   "words": [
+    [
+     11,
+     "thirty",
+     "THIRTY-ONE",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    11,
+    5,
+    6,
+    7,
+    12,
+    8,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "Let's build a petrol pump. You get thirty bricks.",
+   "Click. Four grey ones for the ground.",
+   "Click, click. Two white posts.",
+   "Now the roof. Red, because it should be seen from far away.",
+   "One brick is the pump. One tiny black hose. Careful.",
+   "Every good building needs a sign. Ours is just one yellow brick. Use your imagination.",
+   "And here comes our first customer, in a very small lorry.",
+   "He waits.",
+   "He's still waiting. We forgot something.",
+   "He has turned off his engine. He's reading a very small newspaper.",
+   "Nobody works here!",
+   "Click. A person. That's brick number thirty-one, but we won't tell.",
+   "Full tank. Off he goes. Now, who's building the tea stall?"
+  ],
+  "pics": [
+   "a pile of colourful loose toy bricks on a white table",
+   "a small flat grey base plate made of toy bricks, a few loose bricks around",
+   "two white toy brick posts standing on a grey base",
+   "a small toy brick petrol station with a red roof, no people",
+   "close-up of a toy brick fuel pump with a black hose",
+   "a toy brick yellow lorry arriving at a toy brick petrol station",
+   "a toy minifigure lorry driver sitting in a yellow toy lorry, waiting",
+   "an empty toy brick petrol station with a lorry, nobody serving",
+   "a toy minifigure driver standing with arms raised in an empty toy petrol station",
+   "a smiling toy minifigure worker in a red cap standing at a toy fuel pump",
+   "a toy yellow lorry driving away on a toy brick road, a small toy tea stall half built",
+   "a tall toy brick pole with one yellow brick on top beside a toy petrol station",
+   "a toy minifigure driver reading a tiny newspaper leaning on a yellow toy lorry"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "click",
+    "pop"
+   ],
+   [
+    2,
+    "click",
+    "pop"
+   ],
+   [
+    3,
+    "roof",
+    "pop"
+   ],
+   [
+    6,
+    "lorry",
+    "whoosh.short"
+   ],
+   [
+    10,
+    "nobody",
+    "hit"
+   ],
+   [
+    11,
+    "click",
+    "pop"
+   ],
+   [
+    12,
+    "full",
+    "coin"
+   ]
+  ]
+ },
+ "l-colored-pencil": {
+  "css": [
+   "Patrick Hand",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "soft coloured pencil science illustration on white paper, visible pencil strokes, cross-section, gentle natural colours, nature field guide, no text, no letters, no watermark",
+  "look": {
+   "font": "Patrick Hand",
+   "w": 400,
+   "col": "#2f4a3a",
+   "sh": "rgba(255,255,255,.95)",
+   "sb": 20,
+   "title": "What a tree does in winter",
+   "ts": 110,
+   "size": 88,
+   "trans": "brush",
+   "td": 1,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.05,
+   "lab": "#456",
+   "words": [
+    [
+     3,
+     "buds",
+     "next year's leaves",
+     "b"
+    ],
+    [
+     8,
+     "fungi",
+     "threads of fungi",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "In winter, a tree looks as if it's sleeping.",
+   "It dropped its leaves on purpose. Leaves lose water, and frozen ground gives none back.",
+   "Before each leaf fell, the tree closed the door behind it.",
+   "Next year's leaves are already packed, inside these little buds.",
+   "Under the bark, the living cells get ready for the cold.",
+   "Some water moves out of them, and sugar builds up inside. Sugar helps stop ice.",
+   "Now look below the snow.",
+   "The soil down here is warmer than the air. On mild days, roots may still grow.",
+   "Thin threads of fungi are wrapped around them, trading food for minerals.",
+   "One spoon of this soil can hold more living things than there are people on Earth.",
+   "A tree can't walk to a warmer place. So it prepares.",
+   "And one morning, the door opens again."
+  ],
+  "pics": [
+   "a large bare oak tree on a snowy field, quiet winter sky",
+   "brown autumn leaves falling from a branch onto the first snow",
+   "close-up of a twig showing the small scar where a leaf fell off",
+   "cross-section of a winter tree bud with tiny folded green leaves inside",
+   "cross-section of a tree trunk showing bark, inner bark and rings",
+   "enlarged plant cells in a row, some with small ice crystals between them",
+   "cutaway of a tree in snow showing wide roots spreading under the soil",
+   "tree roots in brown soil with a sleeping beetle and an earthworm",
+   "fine white fungal threads around the tips of tree roots, close-up",
+   "a bare tree in heavy snowfall with a small bird on a branch",
+   "fresh green leaves opening from a bud in spring sunlight",
+   "a spoon of dark soil with many tiny creatures and threads drawn around it"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "closed",
+    "tick"
+   ],
+   [
+    6,
+    "below",
+    "whoosh.short"
+   ],
+   [
+    11,
+    "opens",
+    "swell"
+   ]
+  ]
+ },
+ "l-comic-history": {
+  "css": [
+   "Bangers",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "funny satirical history cartoon, thick black outlines, flat colours, big heads, exaggerated faces, 18th century France, comic style, no text, no letters, no watermark",
+  "look": {
+   "font": "Bangers",
+   "w": 400,
+   "col": "#ffe14a",
+   "out": "#1a1a1a",
+   "title": "THE POTATO PLOT",
+   "trans": "push",
+   "td": 0.4,
+   "cut": 1,
+   "fx": [
+    "dots"
+   ],
+   "words": [
+    [
+     2,
+     "potato",
+     "POTATO",
+     "b"
+    ],
+    [
+     7,
+     "guards",
+     "GUARDS!",
+     "b"
+    ],
+    [
+     11,
+     "stole",
+     "IT WORKED",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    11,
+    4,
+    5,
+    6,
+    7,
+    12,
+    8,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "France, the seventeen hundreds. Everybody's hungry.",
+   "One man has the answer. His name is Parmentier.",
+   "His answer is the potato.",
+   "People hate it. It grows underground. It must be for pigs.",
+   "In one region, they said it gave you terrible diseases. It didn't.",
+   "He gives dinners. He gives the king a flower from the plant.",
+   "Still nothing. So, the story goes, he tries a trick.",
+   "He plants a field of them, and he puts guards around it.",
+   "Now everybody wants to know what's in the field.",
+   "If the king is guarding it, it must be delicious!",
+   "And at night, the guards go home.",
+   "So people come, and they steal the potatoes. All of them.",
+   "Historians aren't sure it happened like that. But chips did."
+  ],
+  "pics": [
+   "hungry French peasants looking at an empty cooking pot",
+   "a proud 18th century French pharmacist in a wig holding up a potato like a jewel",
+   "a single lumpy potato on a velvet cushion, everyone staring at it",
+   "disgusted French villagers backing away from a potato, a happy pig beside them",
+   "a French king with a tall wig wearing a small purple potato flower, a pharmacist bowing",
+   "an 18th century pharmacist in a wig smiling slyly, rubbing his hands",
+   "soldiers with muskets guarding an ordinary potato field very seriously",
+   "curious villagers peeking over a wooden fence at guarded soldiers",
+   "an empty potato field at night with a moon, a guard walking away yawning",
+   "villagers sneaking out of a field at night with sacks full of potatoes",
+   "a joyful crowd of 18th century people eating potatoes at a long table",
+   "a doctor in a black cloak pointing in horror at a small potato",
+   "a villager whispering to another villager with big excited eyes"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "potato",
+    "title"
+   ],
+   [
+    3,
+    "hate",
+    "hit"
+   ],
+   [
+    7,
+    "guards",
+    "hit"
+   ],
+   [
+    10,
+    "night",
+    "whoosh.short"
+   ],
+   [
+    11,
+    "steal",
+    "coin"
+   ],
+   [
+    12,
+    "chips",
+    "pop"
+   ]
+  ]
+ },
+ "l-crayon-world": {
+  "css": [
+   "Gaegu:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "3D world made of wax crayon drawings, rough crayon texture on every surface, childlike shapes, deep perspective, bright colours, paper sky, no text, no letters, no watermark",
+  "look": {
+   "font": "Gaegu",
+   "col": "#fff8e0",
+   "out": "#3a4a7a",
+   "title": "Grandfather's scooter",
+   "ts": 130,
+   "trans": "brush",
+   "td": 0.8,
+   "fps": 10,
+   "mv": {
+    "0": [
+     1.02,
+     0.5,
+     0.5,
+     1.4,
+     0.5,
+     0.5
+    ],
+    "3": [
+     1.02,
+     0.5,
+     0.5,
+     1.4,
+     0.5,
+     0.5
+    ],
+    "6": [
+     1.02,
+     0.5,
+     0.5,
+     1.4,
+     0.5,
+     0.5
+    ]
+   },
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.05,
+   "words": [],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    6,
+    7,
+    8,
+    12,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "We draw the road as we go.",
+   "First the scooter. Blue. No, lighter. That's it.",
+   "Then Grandfather, with his glasses, and the shirt he likes.",
+   "Past the school. Everybody's at the windows.",
+   "Past the shop where he always says, I'll pay you tomorrow.",
+   "Past the river. Draw some fish. He'd want fish.",
+   "Someone has to hold the shopping. So we draw Grandmother, too.",
+   "Up the hill. The scooter doesn't like the hill.",
+   "Down the hill. The scooter loves the hill.",
+   "He's waving at everybody. Everybody's waving back.",
+   "He says, hold on tight. He says it even when we're standing still.",
+   "There isn't any more paper. So the road goes into the sky.",
+   "Keep going, Grandfather. I'll sharpen the blue."
+  ],
+  "pics": [
+   "an empty winding crayon road going far away through green hills",
+   "a pale blue scooter parked on a crayon road",
+   "an old Indian grandfather with white hair and glasses riding a pale blue scooter, front view, smiling",
+   "an old Indian grandfather with white hair and glasses riding a pale blue scooter passing a school with children waving from the windows",
+   "an old Indian grandfather with white hair and glasses riding a pale blue scooter passing a small village shop, the shopkeeper waving",
+   "an old Indian grandfather with white hair and glasses riding a pale blue scooter crossing a small bridge over a blue river with big fish",
+   "an old Indian grandfather with white hair and glasses riding a pale blue scooter going slowly up a very steep green hill, puffs of smoke",
+   "an old Indian grandfather with white hair and glasses riding a pale blue scooter racing down a green hill, scarf flying",
+   "an old Indian grandfather with white hair and glasses riding a pale blue scooter waving, many villagers and a dog waving beside the road",
+   "an old Indian grandfather with white hair and glasses riding a pale blue scooter riding on a crayon road that rises into the clouds",
+   "a child's hand holding a blue crayon over a drawing of a scooter in the sky",
+   "an old Indian grandfather with white hair and glasses riding a pale blue scooter with a smiling grandmother in a red sari sitting behind him holding shopping bags",
+   "a small grandchild hugging grandfather from behind on a pale blue scooter"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "scooter",
+    "pop"
+   ],
+   [
+    7,
+    "up",
+    "drop"
+   ],
+   [
+    8,
+    "down",
+    "whoosh.short"
+   ],
+   [
+    11,
+    "sky",
+    "swell"
+   ]
+  ]
+ },
+ "l-dark-documentary": {
+  "css": [
+   "Cormorant Garamond:wght@500",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.8,
+  "tail": 2.4,
+  "target": 55,
+  "art": "very dark underwater documentary photograph, faint light beam, deep black water, silt particles, barely visible ancient stone, minimal, cinematic, no text, no letters, no watermark",
+  "look": {
+   "font": "Cormorant Garamond",
+   "w": 500,
+   "col": "#cfe6e2",
+   "sb": 16,
+   "size": 72,
+   "title": "THE CITY UNDER THE LAKE",
+   "ts": 84,
+   "sp": 8,
+   "trans": "light",
+   "td": 1,
+   "fx": [
+    "dust",
+    "grain",
+    "vig"
+   ],
+   "gr": 0.12,
+   "vg": 0.7,
+   "words": [
+    [
+     5,
+     "wall",
+     "a wall",
+     "l"
+    ],
+    [
+     8,
+     "street",
+     "a street",
+     "l"
+    ],
+    [
+     10,
+     "valley",
+     "the valley, before",
+     "l"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    11,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "A farmer went fishing on the lake.",
+   "His net caught on something, and it didn't come free.",
+   "He pulled. It pulled back.",
+   "He thought it was a tree. The lake is full of drowned trees.",
+   "So a diver went down.",
+   "In the mud, there was a wall.",
+   "It was too straight for nature. It had a corner.",
+   "They switched on the sonar, and waited for the picture.",
+   "One line. Then another. Then a whole street.",
+   "Doorways. A well. Steps that go down, into the dark.",
+   "Once, this was a valley, with people in it. Then the water came.",
+   "This story is invented. Lakes that hide old streets are not."
+  ],
+  "pics": [
+   "a small wooden boat alone on a black lake at night, one lamp",
+   "a fishing net going down into dark green water",
+   "close-up of hands pulling a wet rope in the dark",
+   "a diver with a single torch descending into black water",
+   "a torch beam on a low ancient stone wall under water",
+   "the corner of an ancient stone building under dark water",
+   "a dim green sonar screen in a dark boat cabin, reflected on a face",
+   "an ancient submerged street between low stone walls, dark water",
+   "ancient stone steps under water leading down into blackness",
+   "a misty ancient village in a valley at dusk, faint lights",
+   "a still black lake at dawn with mountains and thin mist",
+   "dead drowned tree branches in dark green water"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "caught",
+    "tick"
+   ],
+   [
+    5,
+    "wall",
+    "hit"
+   ],
+   [
+    8,
+    "street",
+    "swell"
+   ],
+   [
+    10,
+    "water",
+    "drop"
+   ]
+  ]
+ },
+ "l-double-exposure": {
+  "css": [
+   "Cormorant Garamond:ital,wght@1,500",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.8,
+  "tail": 2.4,
+  "target": 55,
+  "art": "double exposure photograph, a human silhouette filled with a sea landscape, white background, fine art, soft blue and grey tones, no text, no letters, no watermark",
+  "look": {
+   "font": "Cormorant Garamond",
+   "w": 500,
+   "st": "italic",
+   "col": "#23404f",
+   "sh": "rgba(255,255,255,.95)",
+   "sb": 26,
+   "title": "The fisherman and the sea",
+   "ts": 108,
+   "size": 90,
+   "trans": "fade",
+   "td": 1.4,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.05,
+   "lab": "#345",
+   "words": [
+    [
+     10,
+     "hear",
+     "I still hear it",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11,
+    7,
+    8,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "Look at his face, and wait.",
+   "He was nine the first time. His father held the back of his shirt.",
+   "He learned the wind before he learned to read.",
+   "There were good years. The boat came home low in the water.",
+   "There was one night he doesn't talk about.",
+   "There were daughters, and school fees, and a new engine.",
+   "Now his knees are bad. His son-in-law has the boat.",
+   "He still wakes at four, and lies there, listening to the wind.",
+   "The doctor said, rest. The town is quiet, and very dry.",
+   "How long since you were on the water? they ask him.",
+   "One day, he says. I still hear it.",
+   "Put a shell to your ear. That's what he's like, all the time."
+  ],
+  "pics": [
+   "side profile of an old Indian fisherman filled with gentle ocean waves",
+   "silhouette of a father and small son filled with a sunrise over the sea",
+   "profile of a young boy, his head filled with dark clouds and wind over the sea",
+   "silhouette of a strong man filled with a fishing boat and hundreds of fish",
+   "profile of a man with closed eyes filled with a violent storm wave",
+   "silhouette of a man with two daughters filled with a harbour and boats",
+   "silhouette of an old man with a walking stick filled with an empty beach",
+   "an old man sitting on a chair, his body filled with a calm grey horizon",
+   "profile of an old bearded man filled with a flat silver sea and one gull",
+   "profile of an old man smiling with closed eyes filled with a glowing sunset sea",
+   "a large sea shell silhouette filled with ocean waves, held by an old hand",
+   "silhouette of an old man lying in bed filled with a dark windy sea before dawn"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    4,
+    "night",
+    "drop"
+   ],
+   [
+    10,
+    "hear",
+    "swell"
+   ]
+  ]
+ },
+ "l-firefly-pointillism": {
+  "css": [
+   "Quicksand:wght@600",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.8,
+  "tail": 2.4,
+  "target": 55,
+  "art": "picture made only of thousands of tiny glowing yellow-green dots of light on black, firefly pointillism, dark night, magical, sparse, no text, no letters, no watermark",
+  "look": {
+   "font": "Quicksand",
+   "w": 600,
+   "col": "#e6ff9a",
+   "sh": "#7bd10a",
+   "sb": 34,
+   "title": "One light, then a thousand",
+   "ts": 104,
+   "trans": "ink",
+   "td": 1.4,
+   "fx": [
+    "embers",
+    "vig"
+   ],
+   "vg": 0.3,
+   "words": [
+    [
+     8,
+     "tree",
+     "the whole tree",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    11,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "It's dark by the river.",
+   "One firefly blinks.",
+   "Nobody answers.",
+   "He waits, and he blinks again. It's the only word he knows.",
+   "The frogs aren't listening. The moon isn't listening.",
+   "Far away, across the water, one answers.",
+   "Then two. Then ten.",
+   "At first, they're all out of time, like people clapping.",
+   "Then something happens. The whole tree blinks at once.",
+   "In some places, fireflies really do this. No one is counting for them.",
+   "Each one just watches its neighbours, and moves a little closer to their time.",
+   "It started with one, who didn't stop when nobody answered."
+  ],
+  "pics": [
+   "a wide dark river with trees on both banks drawn in faint glowing dots",
+   "one single bright glowing firefly in complete darkness above grass",
+   "a dark empty forest drawn in very few faint glowing dots",
+   "close-up of a firefly with a glowing belly, drawn in dots of light",
+   "two small lights on opposite sides of a dark river, reflections in the water",
+   "ten glowing fireflies above a dark river bank",
+   "many fireflies scattered at different brightness around a large dark tree",
+   "a huge tree glowing brightly with thousands of fireflies, reflected in the river",
+   "a row of trees along a river all glowing with fireflies",
+   "two fireflies face to face, glowing, drawn in dots",
+   "one bright firefly in front, a glowing forest far behind",
+   "a frog on a leaf and a thin moon drawn in faint glowing dots"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "blinks",
+    "pop"
+   ],
+   [
+    5,
+    "answers",
+    "pop"
+   ],
+   [
+    8,
+    "whole",
+    "swell"
+   ]
+  ]
+ },
+ "l-hd-2d": {
+  "css": [
+   "Pixelify Sans:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "HD-2D pixel art game scene, detailed pixel characters in a 3D diorama world, tilt shift depth of field, soft volumetric light, bloom, night, no text, no letters, no watermark",
+  "look": {
+   "font": "Pixelify Sans",
+   "col": "#ffe9b0",
+   "out": "#1c1530",
+   "title": "The Lamp Keeper's Daughter",
+   "ts": 100,
+   "size": 84,
+   "trans": "light",
+   "td": 0.8,
+   "fps": 15,
+   "fx": [
+    "embers",
+    "vig"
+   ],
+   "vg": 0.35,
+   "words": [
+    [
+     11,
+     "smallest",
+     "CHAPTER ONE: COMPLETE",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "The village lamps were going out, one by one.",
+   "The old keeper was too ill to climb his ladder.",
+   "So his daughter took the smallest lamp, and walked into the forest.",
+   "The fire has a mother, he had told her. Find the first flame.",
+   "The path asked her to be afraid. She said, maybe later.",
+   "She crossed the bridge that sings.",
+   "In the middle, a plank was missing. She jumped. She didn't tell anyone about that part.",
+   "She gave half of her bread to a fox. He knew the way.",
+   "And under the mountain, there it was. Older than the village.",
+   "It didn't ask what she wanted. It just leaned over.",
+   "By morning, every lamp was lit.",
+   "And the smallest one, she kept."
+  ],
+  "pics": [
+   "a small medieval village at night with a few street lamps, most of them dark",
+   "an old lamp keeper in bed, a ladder leaning on the wall, a dim room",
+   "a small girl with a long scarf and braids carrying a tiny glowing lamp entering a huge dark forest",
+   "an old man telling a story to a small girl beside a fireplace",
+   "a small girl with a long scarf and braids carrying a tiny glowing lamp on a narrow path between giant twisted trees with glowing eyes",
+   "a small girl with a long scarf and braids carrying a tiny glowing lamp crossing an old rope bridge over a misty gorge",
+   "a small girl with a long scarf and braids carrying a tiny glowing lamp sitting beside a small red fox, sharing bread",
+   "a giant ancient flame burning in a stone temple inside a cave",
+   "a small girl with a long scarf and braids carrying a tiny glowing lamp holding up her lamp to a giant gentle flame",
+   "a small medieval village at dawn with all street lamps glowing gold",
+   "a small girl with a long scarf and braids carrying a tiny glowing lamp sitting on a roof at sunrise with a red fox",
+   "a small girl with a long scarf and braids carrying a tiny glowing lamp jumping over a gap in a rope bridge"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "out",
+    "drop"
+   ],
+   [
+    2,
+    "forest",
+    "whoosh.short"
+   ],
+   [
+    7,
+    "bread",
+    "coin"
+   ],
+   [
+    8,
+    "mountain",
+    "swell"
+   ],
+   [
+    11,
+    "kept",
+    "title"
+   ]
+  ]
+ },
+ "l-kino-montage": {
+  "css": [
+   "Oswald:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "driving",
+  "speed": 0.95,
+  "gap": 0.45,
+  "tail": 2.4,
+  "target": 55,
+  "art": "1920s constructivist photomontage poster, black, red and cream, diagonal composition, cut-out photographs of workers and steel, bold geometry, no text, no letters, no watermark",
+  "look": {
+   "font": "Oswald",
+   "col": "#f2e8d5",
+   "box": "#c4201c",
+   "size": 120,
+   "title": "THE BRIDGE",
+   "ts": 190,
+   "trans": "slice",
+   "td": 0.4,
+   "cut": 1,
+   "fx": [
+    "scratch",
+    "grain"
+   ],
+   "gr": 0.14,
+   "words": [
+    [
+     1,
+     "hands",
+     "HANDS",
+     "l"
+    ],
+    [
+     2,
+     "rope",
+     "ROPE",
+     "r"
+    ],
+    [
+     3,
+     "steel",
+     "STEEL",
+     "l"
+    ],
+    [
+     7,
+     "four",
+     "FOUR YEARS",
+     "r"
+    ],
+    [
+     12,
+     "across",
+     "ACROSS",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    11,
+    4,
+    5,
+    6,
+    7,
+    12,
+    8,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "There's a river, and there's no bridge.",
+   "Hands.",
+   "Rope.",
+   "Steel.",
+   "The drawings came from a city, by train, in a box, and they were wrong.",
+   "One woman carries water for ninety men, and nobody writes down her name.",
+   "In the rains, the river takes the first tower. They start again.",
+   "Four years. More rope. More hands.",
+   "A cook. A welder. A boy who counts the bolts.",
+   "In the evening they sing. The song has a hundred and six verses.",
+   "From two sides, two arms of steel, reaching.",
+   "The last bolt goes in. Nobody shouts. They just look.",
+   "Then the first bus comes, with its horn on, all the way across."
+  ],
+  "pics": [
+   "a wide river between two cliffs, a tiny ferry, red diagonal shapes",
+   "many raised working hands in a diagonal line, red background",
+   "thick ropes pulled by a line of workers, strong diagonal",
+   "giant steel beams crossing, black and red",
+   "a woman carrying two water buckets in front of a giant steel bridge tower",
+   "a steel tower falling into a raging river, workers watching",
+   "rows of workers climbing a half-built steel bridge",
+   "portraits of a cook, a welder with a mask and a boy, cut-out photomontage",
+   "two halves of a steel bridge almost meeting over a river",
+   "a worker tightening the last large bolt on a steel bridge, sun behind",
+   "an old bus crossing a completed steel bridge, crowds cheering",
+   "engineers around a table with large bridge drawings, one pointing angrily",
+   "workers singing around a fire beneath a half-built steel bridge at night"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "hands",
+    "hit"
+   ],
+   [
+    2,
+    "rope",
+    "hit"
+   ],
+   [
+    3,
+    "steel",
+    "hit"
+   ],
+   [
+    6,
+    "river",
+    "drop"
+   ],
+   [
+    10,
+    "steel",
+    "swell"
+   ],
+   [
+    12,
+    "across",
+    "title"
+   ]
+  ]
+ },
+ "l-lowpoly-island": {
+  "css": [
+   "Nunito:wght@800",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.75,
+  "tail": 2.4,
+  "target": 55,
+  "art": "low-poly isometric 3D diorama, small floating island in a calm turquoise sea, simple facets, soft glow, pastel colours, clean background, no text, no letters, no watermark",
+  "look": {
+   "font": "Nunito",
+   "w": 800,
+   "col": "#fff",
+   "sh": "rgba(10,50,80,.8)",
+   "title": "An island that runs on wind",
+   "ts": 110,
+   "trans": "fade",
+   "td": 0.9,
+   "fx": [],
+   "words": [
+    [
+     2,
+     "nine",
+     "1 turbine, 9 houses",
+     "b"
+    ],
+    [
+     9,
+     "early",
+     "dinner at five",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    11,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "This is a very small island.",
+   "It has one hill, and on the hill, one wind turbine.",
+   "Below it, nine houses, a school, and a boat that needs paint.",
+   "When the wind blows, everything's on. Lights. Fridges. One very loud radio.",
+   "The teacher is also the postman. On Sundays, he's the ferry.",
+   "The extra power goes into a battery, in a shed behind the school.",
+   "But some days, the sea is flat, and the blades stop.",
+   "Then a small light in each kitchen turns yellow.",
+   "Nobody complains. They know what it means.",
+   "Everybody cooks early, and they eat together, outside.",
+   "The battery sleeps. The radio sleeps. The stars are very good.",
+   "And at four in the morning, one blade moves."
+  ],
+  "pics": [
+   "a tiny green island with one hill",
+   "a white wind turbine on a green hill of a small island",
+   "nine small houses with coloured roofs, a tiny school and a boat at a pier",
+   "a small island village at dusk with all windows glowing, turbine turning",
+   "a small shed with battery boxes beside a tiny school, glowing cables",
+   "a still turbine on a small island, flat mirror sea, no wind",
+   "a cosy low-poly kitchen with a small yellow light on the wall",
+   "villagers standing outside small houses talking, calm evening",
+   "people eating at one long table on a small island at sunset",
+   "a dark small island under a huge starry sky",
+   "a wind turbine on a small island at first dawn light, soft clouds",
+   "a man with a post bag and a small boat at the pier of a tiny island"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    3,
+    "on",
+    "pop"
+   ],
+   [
+    6,
+    "stop",
+    "drop"
+   ],
+   [
+    7,
+    "yellow",
+    "tick"
+   ],
+   [
+    11,
+    "moves",
+    "swell"
+   ]
+  ]
+ },
+ "l-memphis-diorama": {
+  "css": [
+   "Rubik Mono One",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 0.95,
+  "gap": 0.4,
+  "tail": 2.4,
+  "target": 55,
+  "art": "playful 3D pastel diorama in 1980s Memphis design, squiggles, stripes, pink stairs, yellow balls, terrazzo, soft studio light, toy-like, no text, no letters, no watermark",
+  "look": {
+   "font": "Rubik Mono One",
+   "w": 400,
+   "col": "#fff",
+   "out": "#ff4f8b",
+   "size": 92,
+   "title": "SUMMER SALE",
+   "ts": 140,
+   "trans": "push",
+   "td": 0.45,
+   "fx": [],
+   "words": [
+    [
+     6,
+     "fan",
+     "TINY FAN",
+     "b"
+    ],
+    [
+     13,
+     "friday",
+     "STARTS FRIDAY",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    11,
+    5,
+    6,
+    12,
+    7,
+    8,
+    13,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "Our shop window was boring. So we built a town in it.",
+   "It has pink stairs that don't go anywhere.",
+   "It has a yellow ball that never stops.",
+   "Down the slide, round the squiggle, and back up again.",
+   "There's a swimming pool for sunglasses.",
+   "We have a palm tree. It's a triangle on a stick. It's doing its best.",
+   "There's a tiny fan, for the tiny heat.",
+   "A cat came to look. The cat stayed.",
+   "Everything's plastic, everything's pink, and nobody's sorry.",
+   "Children stop first. Then the people who are holding their hands.",
+   "Is it art? No. It's shirts. But they're good shirts.",
+   "One man stood here for twenty minutes. He said he was waiting for a bus.",
+   "Half the price, while the ball is still rolling.",
+   "It starts on Friday. Come and say hello to the cat."
+  ],
+  "pics": [
+   "a colourful miniature town of simple shapes inside a shop window",
+   "pink stairs leading to nowhere with striped columns",
+   "a yellow ball rolling along a curved striped track",
+   "a yellow ball on a spiral slide with squiggle shapes",
+   "a tiny turquoise swimming pool with sunglasses floating in it",
+   "a tiny pastel electric fan next to a palm tree made of shapes",
+   "a real white cat sitting among pastel geometric toy buildings",
+   "small colourful toy figures of children and parents looking at a pastel display",
+   "colourful patterned summer shirts hanging on a pastel striped rail",
+   "a big yellow ball between two giant pastel arches with checker floor",
+   "a white cat sleeping on pink stairs in a pastel miniature town",
+   "a palm tree made of a green triangle and a striped stick, pastel background",
+   "a crowd of pink and turquoise geometric shapes and arches",
+   "a small toy man in a suit standing in front of a colourful pastel display"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "stairs",
+    "pop"
+   ],
+   [
+    2,
+    "ball",
+    "pop"
+   ],
+   [
+    3,
+    "slide",
+    "whoosh.short"
+   ],
+   [
+    7,
+    "cat",
+    "coin"
+   ],
+   [
+    13,
+    "friday",
+    "title"
+   ]
+  ]
+ },
+ "l-microscope": {
+  "css": [
+   "IBM Plex Mono:wght@500",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.7,
+  "tail": 2.4,
+  "target": 55,
+  "art": "microscope photograph, scientific micrograph, shallow focus, high detail, circular field, dark background, no text, no letters, no watermark",
+  "look": {
+   "font": "IBM Plex Mono",
+   "w": 500,
+   "col": "#d8fff0",
+   "sb": 14,
+   "size": 54,
+   "title": "What's on your phone?",
+   "ts": 86,
+   "trans": "iris",
+   "td": 0.7,
+   "fx": [
+    "dust",
+    "grain"
+   ],
+   "gr": 0.07,
+   "words": [
+    [
+     2,
+     "fingerprint",
+     "fingerprint ridges, about 0.5 mm apart",
+     "b"
+    ],
+    [
+     4,
+     "salt",
+     "salt crystals",
+     "b"
+    ],
+    [
+     5,
+     "cotton",
+     "cotton fibre",
+     "b"
+    ],
+    [
+     8,
+     "bacteria",
+     "bacteria, a few thousandths of a mm",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "It looks clean.",
+   "Let's go closer.",
+   "This is your fingerprint. The lines are oil and sweat.",
+   "Closer.",
+   "These perfect little boxes are salt. You had chips.",
+   "This rope is one cotton thread from your pocket.",
+   "The blue one beside it comes from someone else's shirt. You sat on a bus.",
+   "And this grey flake is you. A piece of old skin.",
+   "Closer again. Now we need a much stronger microscope. These are bacteria.",
+   "Most of them do nothing at all. They live on your hands already.",
+   "Your screen is a small map of your day. Lunch. Pocket. Thumb.",
+   "A soft cloth, a little of the right cleaner, and the map is gone."
+  ],
+  "pics": [
+   "a clean black smartphone on a dark table, one light reflection",
+   "macro photograph of a phone screen edge with faint smudges and dust",
+   "greasy fingerprint ridges on glass, glowing under side light",
+   "tiny oil droplets on glass, microscope photograph, blue light",
+   "cubic salt crystals under a microscope, glowing edges",
+   "twisted cotton fibres under a microscope, coloured",
+   "flat dry skin flakes under an electron microscope, grey",
+   "rod-shaped bacteria under an electron microscope, coloured green and purple",
+   "round and rod-shaped bacteria groups in soft colours, electron microscope",
+   "a phone screen under blue forensic light showing many fingerprints and dust",
+   "a hand wiping a black phone with a blue microfibre cloth",
+   "one bright blue textile fibre crossing a white fibre, microscope photograph"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "closer",
+    "whoosh.short"
+   ],
+   [
+    3,
+    "closer",
+    "whoosh.short"
+   ],
+   [
+    4,
+    "salt",
+    "tick"
+   ],
+   [
+    8,
+    "closer",
+    "whoosh.short"
+   ],
+   [
+    11,
+    "gone",
+    "swell"
+   ]
+  ]
+ },
+ "l-neon-tubes": {
+  "css": [
+   "Tilt Neon",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.4,
+  "target": 55,
+  "art": "glowing bent neon tube sign on a dark wet brick wall at night, glass tubes, pink, orange and turquoise glow, simple line shape, moody, no text, no letters, no watermark",
+  "look": {
+   "font": "Tilt Neon",
+   "w": 400,
+   "col": "#ffd9a8",
+   "sh": "#ff5a1f",
+   "sb": 50,
+   "size": 120,
+   "title": "OPEN",
+   "ts": 260,
+   "trans": "flash",
+   "flash": "#1a0610",
+   "td": 0.3,
+   "fx": [
+    "neon",
+    "grain"
+   ],
+   "gr": 0.08,
+   "words": [
+    [
+     2,
+     "dosa",
+     "DO  A",
+     "c",
+     300
+    ],
+    [
+     12,
+     "open",
+     "OPEN",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11,
+    7,
+    8,
+    9,
+    12,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "Buzz. It's eleven at night, and the sign is waking up.",
+   "First, the pan lights up.",
+   "Then the word dosa, or most of it.",
+   "The S is broken. It broke in nineteen ninety-eight.",
+   "A man came to fix it. He ate two plates, and forgot.",
+   "Now people give directions by it. Turn left at the broken S.",
+   "Taxi drivers come here. Nurses. People who've missed the last bus.",
+   "At two, the cook sings. He's not good. Nobody has ever told him.",
+   "Nobody asks why you're awake.",
+   "The coffee's hot. The pan is hotter.",
+   "Last year, somebody offered to pay for a new S.",
+   "When it rains, the whole street turns pink, and the puddles are open too.",
+   "The owner said no. How would you find us? We're open."
+  ],
+  "pics": [
+   "a dark small Indian restaurant front at night with a neon sign just starting to glow",
+   "a neon tube sign in the shape of a round flat pan with steam",
+   "empty dark wet brick wall lit by pink and orange neon light",
+   "close-up of one broken dark neon glass tube on a brick wall, sparks",
+   "a neon tube sign in the shape of a man eating at a table",
+   "a wet night street with neon reflections, a scooter turning left",
+   "taxi drivers and nurses eating at small tables under neon light at night",
+   "a lonely young man with a plate of dosa under a neon glow, night",
+   "a neon tube sign in the shape of a steaming cup of coffee",
+   "a neon tube sign in the shape of a hand holding a coin",
+   "an old smiling Indian cook standing in a doorway under a glowing neon sign at night",
+   "a singing Indian cook at a hot round pan, steam, orange neon light",
+   "rain puddles on a street reflecting pink neon light"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "buzz",
+    "tick"
+   ],
+   [
+    1,
+    "pan",
+    "pop"
+   ],
+   [
+    3,
+    "broken",
+    "hit"
+   ],
+   [
+    9,
+    "coffee",
+    "pop"
+   ],
+   [
+    12,
+    "open",
+    "title"
+   ]
+  ]
+ },
+ "l-newsreel": {
+  "css": [
+   "Playfair Display:wght@800",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 1.08,
+  "gap": 0.3,
+  "tail": 2.4,
+  "target": 55,
+  "art": "1920s black and white newsreel film frame, scratched old film, crowds in an Indian village, soft focus, high contrast, vintage, no text, no letters, no watermark",
+  "look": {
+   "font": "Playfair Display",
+   "w": 800,
+   "col": "#f4f0e4",
+   "sb": 10,
+   "size": 84,
+   "title": "ELECTRIC LIGHT!",
+   "ts": 130,
+   "trans": "flash",
+   "flash": "#000",
+   "td": 0.25,
+   "cut": 1,
+   "fps": 16,
+   "frame": "film",
+   "fx": [
+    "scratch",
+    "grain",
+    "vig"
+   ],
+   "gr": 0.24,
+   "words": [
+    [
+     4,
+     "switch",
+     "THE SWITCH!",
+     "c"
+    ],
+    [
+     9,
+     "cow",
+     "UNIMPRESSED",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    11,
+    5,
+    6,
+    12,
+    7,
+    8,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "Sensational news from the countryside! Electric light has come to the village!",
+   "Crowds! Look at them! They've been here since breakfast!",
+   "There's a band! They know three songs, and they've played them all twice!",
+   "Here's the mayor! He has a new hat, and a very long speech!",
+   "And now, ladies and gentlemen, the switch!",
+   "The speech has now lasted for one hour! The trumpet player is asleep!",
+   "Light! From a glass ball! With no oil, and no smoke!",
+   "Grandmothers are amazed! Children are amazed!",
+   "One man has tried to blow it out! It can't be done!",
+   "This cow is not amazed!",
+   "The moths have arrived! They've never been so happy!",
+   "Tonight, a boy will read a book after dark, for the first time!",
+   "What next? A telephone? Good night, everybody!"
+  ],
+  "pics": [
+   "a village square with a new wooden electric pole and a large crowd",
+   "a big cheerful crowd of villagers in turbans and saris looking up",
+   "a village brass band marching with trumpets and drums",
+   "a fat mayor with a big hat and a moustache speaking from a wooden stage",
+   "close-up of a hand on a large old electric knife switch",
+   "a single bright electric bulb glowing on a pole at dusk above a crowd",
+   "an old grandmother and children with open mouths looking up in wonder",
+   "a bored cow chewing, looking at the camera",
+   "many moths flying around a glowing bulb at night",
+   "a small boy reading a book under an electric bulb at night",
+   "a village at night with one shining street light, people waving goodbye",
+   "a trumpet player asleep on a chair among a village crowd",
+   "a villager with a turban blowing at a glowing electric bulb"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "news",
+    "title"
+   ],
+   [
+    4,
+    "switch",
+    "tick"
+   ],
+   [
+    6,
+    "light",
+    "hit"
+   ],
+   [
+    9,
+    "cow",
+    "pop"
+   ],
+   [
+    12,
+    "good",
+    "swell"
+   ]
+  ]
+ },
+ "l-paper-popup": {
+  "css": [
+   "Fredoka:wght@600",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.7,
+  "tail": 2.4,
+  "target": 55,
+  "art": "3D paper pop-up book photograph, folded card layers standing up from an open book, paper craft, soft shadows, bright colours, children's book, no text, no letters, no watermark",
+  "look": {
+   "font": "Fredoka",
+   "w": 600,
+   "col": "#fff",
+   "out": "#2b6a5a",
+   "title": "The dragon who could not fold",
+   "ts": 100,
+   "trans": "page",
+   "td": 1,
+   "fps": 12,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.04,
+   "words": [
+    [
+     10,
+     "wing",
+     "one wing out",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "Open the page, and he stands up.",
+   "He's a very good dragon. He has forty teeth, and all of them are paper.",
+   "Every night, the book closes. All the dragons fold down flat.",
+   "Except him. He has one wing that will not fold.",
+   "They tried to push it. They tried to ask nicely.",
+   "So the book never closed properly. There was always a little gap.",
+   "The pirates on page nine said they could hear wind.",
+   "The princess was angry. There's a draught, she said.",
+   "Then one evening, a small girl was looking for something to read.",
+   "Hundreds of books, all shut. All the same.",
+   "And one, with a red wing, waving.",
+   "She opened the page. And he stood up."
+  ],
+  "pics": [
+   "a green paper dragon standing up from an open pop-up book",
+   "close-up of a green paper dragon with many paper teeth smiling",
+   "a half-closed pop-up book with paper dragons folding down",
+   "a green paper dragon looking worried at his large red paper wing",
+   "small paper knights pushing a big red paper dragon wing",
+   "an old book on a shelf not fully closed, a red paper wing sticking out",
+   "a cross paper princess in a paper castle tower wrapped in a blanket",
+   "a small girl looking up at a tall bookshelf at bedtime",
+   "a tall shelf full of closed plain books",
+   "one book on a shelf with a red paper wing sticking out like a wave",
+   "a small girl in bed, delighted, a green paper dragon rising from an open book",
+   "two paper pirates in a pop-up book ship looking up nervously"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "stands",
+    "pop"
+   ],
+   [
+    2,
+    "closes",
+    "whoosh.short"
+   ],
+   [
+    3,
+    "wing",
+    "tick"
+   ],
+   [
+    10,
+    "wing",
+    "coin"
+   ],
+   [
+    11,
+    "stood",
+    "swell"
+   ]
+  ]
+ },
+ "l-scifi-toon": {
+  "css": [
+   "Chewy",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 1.04,
+  "gap": 0.45,
+  "tail": 2.4,
+  "target": 55,
+  "art": "goofy adult sci-fi sitcom cartoon, wobbly thin outlines, flat bright colours, messy space laboratory, neon green portals, silly aliens, no text, no letters, no watermark",
+  "look": {
+   "font": "Chewy",
+   "w": 400,
+   "col": "#b8ff5a",
+   "out": "#14233a",
+   "title": "SUPPORT CALL",
+   "trans": "push",
+   "td": 0.35,
+   "cut": 1,
+   "fx": [
+    "dots"
+   ],
+   "words": [
+    [
+     5,
+     "off",
+     "OFF. AND ON.",
+     "b"
+    ],
+    [
+     9,
+     "two",
+     "TWO OF HIM",
+     "b"
+    ],
+    [
+     13,
+     "nine",
+     "9 IN THE QUEUE",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    11,
+    4,
+    12,
+    5,
+    6,
+    7,
+    8,
+    13,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "Hello, Dimension Twelve support. How can I ruin your day?",
+   "Hi. My universe has stopped.",
+   "Stopped how? Is it frozen, or is it just quiet?",
+   "There's a bird outside. It's been in the same place since Tuesday.",
+   "Birds do that sometimes. Did you spill anything on the universe?",
+   "Okay. Have you tried turning it off, and on again?",
+   "Only soup.",
+   "The universe? I can do that?",
+   "Behind the fridge.",
+   "Okay. I did it. It works! But now there are two of me.",
+   "Is the other one nicer?",
+   "He has better hair, too. Neither of us has any hair, but his is better.",
+   "Yes. He's already done the washing up.",
+   "Then keep that one. Please hold. There are nine of you in the queue."
+  ],
+  "pics": [
+   "a tired purple alien with a headset at a messy call centre desk in space",
+   "a goofy bald scientist with huge round glasses and a green lab coat holding a phone, a frozen spaceship behind him",
+   "a purple alien with a headset rolling its three eyes",
+   "a bird frozen in mid-air outside a round space window",
+   "a giant red switch on a wall labelled with a planet picture, alien hand pointing",
+   "a goofy bald scientist with huge round glasses and a green lab coat looking shocked at a giant red switch",
+   "a dirty fridge pulled away from the wall, a glowing cosmic switch behind it",
+   "a goofy bald scientist with huge round glasses and a green lab coat standing next to an identical copy of himself, both surprised",
+   "a purple alien with a headset leaning forward with interest",
+   "two identical bald scientists, one happily washing dishes, the other jealous",
+   "nine identical bald scientists with green lab coats standing in a line holding phones",
+   "a suspicious purple alien with a headset looking at a form",
+   "a goofy bald scientist with huge round glasses and a green lab coat looking guilty with an empty soup bowl, green soup on a glowing machine",
+   "two identical bald scientists comparing their shiny heads in a mirror"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "stopped",
+    "hit"
+   ],
+   [
+    5,
+    "off",
+    "tick"
+   ],
+   [
+    9,
+    "works",
+    "pop"
+   ],
+   [
+    9,
+    "two",
+    "coin"
+   ],
+   [
+    13,
+    "nine",
+    "title"
+   ]
+  ]
+ },
+ "l-silent-film": {
+  "css": [
+   "Limelight",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "1920s black and white silent comedy film frame, sepia, soft vignette, actor with a bowler hat and small moustache, old city street, slapstick, no text, no letters, no watermark",
+  "look": {
+   "font": "Limelight",
+   "w": 400,
+   "col": "#f4ecd8",
+   "box": "rgba(12,10,8,.9)",
+   "size": 76,
+   "title": "THE UMBRELLA THIEF",
+   "ts": 96,
+   "trans": "iris",
+   "td": 0.9,
+   "fps": 16,
+   "frame": "film",
+   "fx": [
+    "scratch",
+    "grain",
+    "vig",
+    [
+     "rain",
+     7,
+     10
+    ]
+   ],
+   "gr": 0.2,
+   "words": [
+    [
+     3,
+     "foolish",
+     "HOW FOOLISH!",
+     "b"
+    ],
+    [
+     6,
+     "thunder",
+     "THUNDER",
+     "b"
+    ],
+    [
+     10,
+     "sorry",
+     "SORRY.",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    11,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "A sunny street. A man with no umbrella, and no plans.",
+   "Outside a cafe, an umbrella is standing all alone.",
+   "He looks left. He looks right. He takes it.",
+   "Everybody laughs. An umbrella, in this weather? How foolish!",
+   "He walks proudly. He even opens it.",
+   "A small dog follows him. The dog has understood everything.",
+   "Then, thunder.",
+   "Now everybody runs. And everybody looks at him.",
+   "Eleven people are under one umbrella. He's not one of them.",
+   "And among them, dry and smiling, is the owner.",
+   "He lifts his hat. A lot of water comes out. Sorry.",
+   "She holds the umbrella a little higher. There's room for twelve."
+  ],
+  "pics": [
+   "a man in a bowler hat strolling down a sunny old city street",
+   "a single black umbrella leaning against a cafe wall",
+   "a man in a bowler hat sneaking away with an umbrella on tiptoe",
+   "elegant people laughing and pointing at a man with an open umbrella in the sun",
+   "a man in a bowler hat walking proudly with an open umbrella in bright sunshine",
+   "dark storm clouds above old city rooftops, lightning",
+   "people running in heavy rain on an old street",
+   "a crowd of people squeezed under one small umbrella, a wet man in a bowler hat outside",
+   "a smiling large lady holding an umbrella in the rain with a crowd around her",
+   "a wet man lifting his bowler hat, water pouring out of it",
+   "a lady sharing an umbrella with a wet man in a bowler hat, both smiling, rain",
+   "a small white dog following a man in a bowler hat with an open umbrella"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "takes",
+    "pop"
+   ],
+   [
+    3,
+    "laughs",
+    "coin"
+   ],
+   [
+    6,
+    "thunder",
+    "hit"
+   ],
+   [
+    10,
+    "water",
+    "drop"
+   ],
+   [
+    11,
+    "twelve",
+    "swell"
+   ]
+  ]
+ }
+}

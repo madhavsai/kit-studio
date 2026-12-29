@@ -1,0 +1,103 @@
+{
+ "css": [
+  "Cinzel Decorative:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.6,
+ "art": "stained glass window, thick black lead lines, jewel colours of cobalt, ruby and gold, light glowing through the glass, gothic, no text, no letters, no watermark",
+ "look": {
+  "font": "Cinzel Decorative",
+  "col": "#ffe9b0",
+  "sh": "rgba(255,180,60,.8)",
+  "sb": 36,
+  "title": "The Bell",
+  "ts": 190,
+  "trans": "light",
+  "td": 1.1,
+  "fx": [
+   "rays",
+   "dust",
+   "grain",
+   "vig"
+  ],
+  "vg": 0.6,
+  "gr": 0.05,
+  "cut": 0,
+  "order": [
+   0,
+   1,
+   10,
+   2,
+   3,
+   4,
+   5,
+   6,
+   11,
+   7,
+   8,
+   9
+  ],
+  "words": [],
+  "acts": []
+ },
+ "lines": [
+  "In the old town, the bell was rung by hand. One rope, one man.",
+  "He rang it for weddings. He rang it for bread.",
+  "He rang it for lost children, until they found their way home.",
+  "The night he died, nobody took the rope.",
+  "That was the night the river rose.",
+  "It came over the wall without a sound. The town was asleep.",
+  "And the bell rang.",
+  "It rang so hard that the windows shook. People ran out in their nightclothes, and saw the water.",
+  "Get up, it said. It had never said anything else so clearly.",
+  "They climbed the hill together, and they counted. Nobody was missing.",
+  "In the morning, they went to look for the ringer.",
+  "The tower was locked. The rope was dry. And it was still moving."
+ ],
+ "pics": [
+  "a bell ringer pulling a rope under a large golden bell in a tower",
+  "a wedding couple under a church arch with flowers and a golden bell above",
+  "an empty bell tower at night, a rope hanging in moonlight, one candle",
+  "a dark blue river flood rising with swirling waves around houses at night",
+  "sleeping houses under a night sky, water flowing in the streets",
+  "a large golden bell swinging with bright rays of light in all directions",
+  "frightened townspeople with lanterns looking at a flood at night",
+  "a crowd of townspeople with lanterns climbing a green hill at night under stars",
+  "sunrise over a flooded town with a church tower standing in the water",
+  "a rope swinging in an empty bell tower with golden morning light coming in",
+  "a small child walking home through a dark forest toward a church tower with golden light",
+  "a sleeping family in a bed waking up, golden light rays through a window"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   3,
+   "rope",
+   "drop"
+  ],
+  [
+   4,
+   "river",
+   "riser"
+  ],
+  [
+   6,
+   "bell",
+   "title"
+  ],
+  [
+   9,
+   "nobody",
+   "swell"
+  ],
+  [
+   11,
+   "moving",
+   "title"
+  ]
+ ],
+ "target": 55
+}

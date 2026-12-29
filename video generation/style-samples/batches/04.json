@@ -1,0 +1,2234 @@
+{
+ "l-cel-anime-80s": {
+  "css": [
+   "Monoton",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.75,
+  "tail": 2.6,
+  "art": "1980s hand-painted cel anime screenshot, neon pink and deep blue night, soft film bloom, VHS colour, painted background, no text, no letters, no watermark",
+  "look": {
+   "font": "Monoton",
+   "w": 400,
+   "col": "#fff0fa",
+   "sh": "#7a0050",
+   "sb": 30,
+   "title": "LAST TRAIN",
+   "trans": "flash",
+   "flash": "#ff5cb8",
+   "cut": 1,
+   "fps": 12,
+   "fx": [
+    "neon",
+    [
+     "rain",
+     0,
+     5
+    ],
+    "scan",
+    "grain"
+   ],
+   "gr": 0.12,
+   "words": [
+    [
+     11,
+     "morning",
+     "MORNING",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    10,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    9
+   ],
+   "acts": []
+  },
+  "lines": [
+   "The last train leaves at eleven fifty-two.",
+   "She has one ticket, and nobody to give it to.",
+   "Behind her, the city is still dancing.",
+   "They said they would come together. That was the plan, all summer.",
+   "Then he got a job in another city, and stopped finishing his letters.",
+   "The doors open. The doors wait.",
+   "She counts to ten, and then she counts to ten again.",
+   "So she gets on, and sits by the window, and the city starts to move.",
+   "At the next stop, an old man asks if the seat is free. It is.",
+   "He is going to the sea. He has never seen it.",
+   "I kept meaning to go, he says. For fifty years.",
+   "In the morning, neither has she."
+  ],
+  "pics": [
+   "a small elevated city train station at night in the rain, neon signs reflected on the wet platform",
+   "a young Indian woman with a short black bob and a red jacket standing alone on the wet platform holding a small paper ticket, looking down",
+   "huge neon city skyline at night, glowing signs, rain, elevated roads with light trails",
+   "a young Indian woman with a short black bob and a red jacket and a young man with messy hair laughing on a rooftop at dusk, city below",
+   "open train doors seen from the platform, warm empty carriage inside, rain falling",
+   "extreme close-up of the eyes of a young Indian woman with a short black bob and a red jacket, neon light reflected in them",
+   "a young Indian woman with a short black bob and a red jacket sitting by a train window at night, blurred neon lights passing outside",
+   "a kind old man in a brown coat and hat standing in a night train carriage next to an empty seat",
+   "moonlit sea seen from a night train running along the coast, purple sky",
+   "sunrise over the sea, a young Indian woman with a short black bob and a red jacket and an old man in a brown coat standing on an empty beach, seen from behind, pink sky",
+   "a young man with messy hair writing at a desk at night under a lamp, unfinished letter",
+   "an old man in a brown coat smiling sadly, reflected in a night train window"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "train",
+    "whoosh.long"
+   ],
+   [
+    5,
+    "doors",
+    "tick"
+   ],
+   [
+    9,
+    "sea",
+    "swell"
+   ],
+   [
+    11,
+    "morning",
+    "title"
+   ]
+  ],
+  "target": 55
+ },
+ "l-crayon-book": {
+  "css": [
+   "Gaegu:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.95,
+  "tail": 2.6,
+  "art": "child's wax crayon drawing on rough paper, thick waxy strokes, visible scribbles, naive, bright colours, no text, no letters, no watermark",
+  "look": {
+   "font": "Gaegu",
+   "frame": "book",
+   "paper": "#f6ecd6",
+   "trans": "page",
+   "td": 1,
+   "fps": 6,
+   "sub": 1,
+   "subs": 56,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.05,
+   "lab": "#6b5a45",
+   "cut": 0,
+   "title": null,
+   "order": [
+    0,
+    1,
+    2,
+    9,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    8
+   ],
+   "words": [],
+   "acts": []
+  },
+  "lines": [
+   "There was once a very small cloud, who was afraid of thunder.",
+   "When thunder came, he hid behind the hill.",
+   "He hid behind the moon.",
+   "He hid behind a very tall tree. A bird told him to move.",
+   "Once, he hid behind a cow. It didn't work.",
+   "Boom, said the sky. The little cloud began to cry, and it rained on the cow.",
+   "Please don't go, said a big voice. It is only me.",
+   "I am loud because I am shy, said thunder. I never know what to say.",
+   "So the little cloud taught him to whisper.",
+   "Hello, whispered thunder. It came out like a cat purring.",
+   "And that is why, some nights, you only hear thunder from very far away."
+  ],
+  "pics": [
+   "a small round pale blue cloud with a shy smiling face alone in a big blue sky above green hills",
+   "a small round pale blue cloud with a shy smiling face hiding behind a green hill, only the eyes showing, dark sky",
+   "a small round pale blue cloud with a shy smiling face peeking from behind a big yellow moon at night, stars",
+   "a small round pale blue cloud with a shy smiling face hiding behind a surprised black and white cow in a green field",
+   "a small round pale blue cloud with a shy smiling face crying big blue raindrops onto a black and white cow under an umbrella",
+   "a huge dark purple storm cloud with a gentle worried face filling the sky, a small round pale blue cloud with a shy smiling face looking up at it",
+   "a huge dark purple storm cloud blushing with pink cheeks, looking down shyly",
+   "a small round pale blue cloud with a shy smiling face whispering into the ear of a huge dark purple storm cloud, both smiling",
+   "a child in bed looking out of a window at two clouds smiling far away over the hills at night",
+   "a small round pale blue cloud with a shy smiling face hiding behind a tall green tree, an angry red bird",
+   "a huge dark purple storm cloud purring like a cat, a small cat on a roof looking up"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "hid",
+    "pop"
+   ],
+   [
+    4,
+    "cow",
+    "coin"
+   ],
+   [
+    5,
+    "boom",
+    "hit"
+   ],
+   [
+    10,
+    "thunder",
+    "swell"
+   ]
+  ],
+  "target": 55
+ },
+ "l-engraving": {
+  "css": [
+   "IM Fell English:ital@0;1",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.55,
+  "tail": 2.6,
+  "art": "antique copperplate engraving, fine black hatching lines on aged cream paper, 18th century scientific plate, sepia, lightly hand-coloured, no text, no letters, no watermark",
+  "look": {
+   "font": "IM Fell English",
+   "w": 400,
+   "col": "#2c1c0e",
+   "sh": "rgba(247,236,208,.95)",
+   "sb": 26,
+   "title": "The Fever Tree",
+   "trans": "ink",
+   "td": 1.1,
+   "fx": [
+    "dust",
+    "grain",
+    "vig"
+   ],
+   "vg": 0.3,
+   "lab": "#3a2a18",
+   "size": 84,
+   "words": [
+    [
+     1,
+     "cinchona",
+     "Cinchona",
+     "b"
+    ],
+    [
+     6,
+     "1820",
+     "Quinine, 1820",
+     "b"
+    ],
+    [
+     11,
+     "one",
+     "One bitter tree",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    10,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    11,
+    8,
+    9
+   ],
+   "acts": []
+  },
+  "lines": [
+   "High in the Andes, there is a tree with a bitter bark.",
+   "It is called cinchona. Grind the bark, and you get a powder that fights a fever.",
+   "It is so bitter that people mixed it with sugar, wine, or water.",
+   "That fever was malaria. In hot countries, it decided who lived.",
+   "People in the mountains knew the bark first. Then priests carried it to Europe.",
+   "Some people there refused it. They thought it was a trick.",
+   "In 1820, two chemists in Paris found what made it work, and named it quinine.",
+   "Then empires wanted the tree itself. Seeds were carried out in secret.",
+   "Soon there were whole hillsides of it, in India and in Java.",
+   "One plant had become a machine of empire.",
+   "With a spoon of bitter powder, armies went where they could not go before.",
+   "Look at the leaf. So much history, on one small branch."
+  ],
+  "pics": [
+   "steep misty Andes mountains covered with cloud forest, a tall slender tree in front",
+   "botanical plate of a cinchona branch with leaves, small pink flowers, seed pods and a piece of bark",
+   "a giant mosquito drawn as a scientific plate, with enlarged details of the head and wing",
+   "a sailing ship leaving a South American harbour with mountains behind, crates on the shore",
+   "18th century European doctors in wigs arguing around a table with a jar of powder",
+   "two chemists in an early 19th century laboratory with glass retorts, flames and jars",
+   "a man hiding small seed bags in a wooden box at night by lantern light in a jungle",
+   "a colonial plantation on terraced tropical hills, rows of young trees, workers carrying baskets",
+   "a column of 19th century soldiers marching through a tropical jungle",
+   "close-up engraving of a single leaf with fine veins, a small beetle beside it",
+   "an antique bottle, a wine glass, sugar lumps and a jar of powder on a table",
+   "a map table with a globe, compasses, plants in glass cases and ships in the window"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "cinchona",
+    "marker"
+   ],
+   [
+    6,
+    "quinine",
+    "title"
+   ],
+   [
+    7,
+    "secret",
+    "tick"
+   ],
+   [
+    10,
+    "armies",
+    "hit"
+   ]
+  ],
+  "target": 55
+ },
+ "l-gilded-illumination": {
+  "css": [
+   "UnifrakturCook:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.65,
+  "tail": 2.6,
+  "art": "medieval illuminated manuscript miniature, gold leaf, rich ultramarine and vermilion, flat perspective, ornate, tempera on vellum, no text, no letters, no watermark",
+  "look": {
+   "font": "UnifrakturCook",
+   "col": "#f7dc8c",
+   "sh": "rgba(40,10,0,.95)",
+   "frame": "gold",
+   "paper": "#ecd9ae",
+   "title": "The First Loaf",
+   "trans": "door",
+   "td": 0.9,
+   "fps": 0,
+   "fx": [
+    "dust",
+    "grain"
+   ],
+   "gr": 0.05,
+   "lab": "#3a2a18",
+   "words": [
+    [
+     11,
+     "first",
+     "The First Loaf",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    10,
+    5,
+    6,
+    7,
+    8,
+    11,
+    9
+   ],
+   "acts": []
+  },
+  "lines": [
+   "There was a baker who gave away the first loaf.",
+   "Every morning, before the sun, somebody would knock.",
+   "A soldier. A widow. A boy with no shoes. He never asked a name.",
+   "The other bakers laughed at him. You are giving away the best one, they said.",
+   "No, he said. I am only giving away the first.",
+   "And all the town knew the smell of that oven.",
+   "Then came the winter when the flour ran out.",
+   "The oven went cold. The baker lay in his bed, and nobody was baking.",
+   "Before the sun, somebody knocked.",
+   "It was the soldier, and the widow, and the boy, who was a man now.",
+   "We don't know how to bake, said the soldier. So we had to try it eleven times.",
+   "And in his hands was a loaf, still warm. It was their first."
+  ],
+  "pics": [
+   "an old medieval baker with a white beard, a brown hood and a white apron at the door of a small bakery holding a golden loaf of bread, a walled town behind",
+   "a poor traveller knocking on a wooden door at dawn, stars in a deep blue sky",
+   "a soldier, a widow in black and a barefoot boy standing in a line at a bakery door",
+   "three rich fat bakers in fine robes laughing and pointing",
+   "an old medieval baker with a white beard, a brown hood and a white apron smiling with his hand on his heart, golden halo of light from the oven",
+   "a medieval town deep in snow, empty flour sacks, grey sky, black crows",
+   "an old medieval baker with a white beard, a brown hood and a white apron lying ill in a wooden bed under a red blanket, cold dark oven beside him",
+   "a wooden door seen from inside a dark room, golden light coming through the cracks",
+   "a soldier, a widow in black and a tall young man standing at the door in the snow, smiling, holding a basket",
+   "hands holding out a glowing golden loaf of bread, light rays, snow falling",
+   "smoke from a bakery chimney drifting over a walled medieval town, people at windows",
+   "a soldier, a widow and a young man covered in flour baking bread at a big oven, burned loaves around"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "knock",
+    "tick"
+   ],
+   [
+    3,
+    "laughed",
+    "pop"
+   ],
+   [
+    6,
+    "winter",
+    "drop"
+   ],
+   [
+    8,
+    "knocked",
+    "tick"
+   ],
+   [
+    11,
+    "warm",
+    "title"
+   ]
+  ],
+  "target": 55
+ },
+ "l-impasto": {
+  "css": [
+   "Playfair Display:ital,wght@1,700",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.6,
+  "art": "thick impasto oil painting, heavy palette knife ridges, swirling visible brush strokes, glowing yellow and orange, post-impressionist, no text, no letters, no watermark",
+  "look": {
+   "font": "Playfair Display",
+   "st": "italic",
+   "col": "#fff3c4",
+   "title": "Mango season",
+   "trans": "brush",
+   "td": 0.9,
+   "fps": 8,
+   "fx": [
+    "grain",
+    "vig"
+   ],
+   "vg": 0.35,
+   "words": [
+    [
+     2,
+     "thick",
+     "Thick yellow.",
+     "l"
+    ],
+    [
+     10,
+     "july",
+     "July.",
+     "l",
+     150
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    6,
+    7,
+    11,
+    8,
+    9
+   ],
+   "acts": []
+  },
+  "lines": [
+   "In April, the whole market turns yellow.",
+   "The mango seller stacks them like small suns.",
+   "Thick yellow. Thick heat. Even the shadows are orange.",
+   "She presses one with her thumb, and smells it, and says no. Then she says yes.",
+   "At home, nobody uses a plate.",
+   "The juice runs down to the elbow. That is how you know it is a good one.",
+   "The stones are planted in the garden, every year. Every year, the goat finds them.",
+   "For two months, her hands smell of it. The house smells of it. The letters smell of it.",
+   "Then one morning, the clouds arrive.",
+   "People run for the washing. The children run the other way.",
+   "July. The seller is there, in the same place, and he has only pears.",
+   "She buys some. She says they are very nice. They both know."
+  ],
+  "pics": [
+   "a crowded Indian fruit market overflowing with heaps of yellow mangoes, hot sun",
+   "an old Indian fruit seller with a white moustache and turban arranging a pyramid of mangoes",
+   "an empty Indian street at noon in burning yellow light with long orange shadows",
+   "an Indian grandmother in a green sari holding a mango to her nose, eyes closed",
+   "four Indian children eating mangoes on a doorstep, juice on their hands and faces, laughing",
+   "close-up of two hands squeezing a ripe mango, golden juice running down",
+   "an Indian kitchen window with mangoes on the sill, warm light, a letter and a clay pot",
+   "huge dark blue monsoon clouds over a yellow mango orchard, first wind in the trees",
+   "an old Indian fruit seller with a white moustache in the rain with a small pile of green pears, grey blue light",
+   "an Indian grandmother in a green sari and an old fruit seller smiling at each other in the rain under an umbrella",
+   "a white goat eating in a small garden, mango stones on the ground",
+   "Indian children running into the first monsoon rain, women pulling washing from a line"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "yellow",
+    "swell"
+   ],
+   [
+    3,
+    "no",
+    "tick"
+   ],
+   [
+    3,
+    "yes",
+    "pop"
+   ],
+   [
+    8,
+    "clouds",
+    "whoosh.long"
+   ],
+   [
+    10,
+    "july",
+    "drop"
+   ]
+  ],
+  "target": 55
+ },
+ "l-ink-wash": {
+  "css": [
+   "Ma Shan Zheng",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.88,
+  "gap": 1.0,
+  "tail": 2.6,
+  "art": "traditional Chinese ink wash painting, sumi ink, misty mountains, large empty paper space, soft wet edges, few strokes, one tiny red accent, no text, no letters, no watermark",
+  "look": {
+   "font": "Ma Shan Zheng",
+   "w": 400,
+   "col": "#1a1a1a",
+   "sh": "rgba(246,240,226,.95)",
+   "sb": 26,
+   "title": "The boat and the mountain",
+   "ts": 130,
+   "trans": "ink",
+   "td": 1.6,
+   "fx": [
+    "fog",
+    "grain"
+   ],
+   "gr": 0.05,
+   "lab": "#333",
+   "water": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    10
+   ],
+   "mv": {},
+   "order": [
+    0,
+    1,
+    2,
+    10,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "words": [],
+   "acts": []
+  },
+  "lines": [
+   "An old boat lies on a slow river.",
+   "Every day, the river asks it: where are you going?",
+   "Ask the river, says the boat.",
+   "The river likes this answer. It carries the boat a little further.",
+   "The mountain hears this, and laughs. You two are always leaving. I have never moved.",
+   "Then how do you know, says the boat, that you are a mountain?",
+   "The mountain thinks about this for a thousand years.",
+   "Rain falls on it. The rain takes a little stone, and carries it down.",
+   "The stone becomes sand. The sand becomes a riverbank.",
+   "And one evening, the boat comes to rest against it.",
+   "Oh, says the mountain. So this is moving."
+  ],
+  "pics": [
+   "an old empty wooden boat on a wide misty river, far mountains",
+   "a wide river winding between misty mountains, a tiny boat",
+   "a small boat with a tiny fisherman in a straw hat, mist, reeds",
+   "one huge steep mountain above the clouds, pine trees",
+   "a small boat under an enormous mountain, seen from the water",
+   "a mountain in four soft layers of mist, a tiny temple, birds in the distance",
+   "rain falling on a mountain, a thin waterfall running down the rock",
+   "a quiet sandy riverbank with reeds and one heron",
+   "an old empty boat resting on a sandy riverbank at evening, one small red sun",
+   "vast empty mist, faint far mountains, one tiny boat, one small red sun",
+   "a long bend of a river with a tiny boat drifting, willow branches"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    4,
+    "laughs",
+    "drop"
+   ],
+   [
+    7,
+    "rain",
+    "swell"
+   ],
+   [
+    10,
+    "moving",
+    "title"
+   ]
+  ],
+  "target": 55
+ },
+ "l-manga-panels": {
+  "css": [
+   "Bangers",
+   "Inter:wght@500"
+  ],
+  "mood": "driving",
+  "speed": 1.02,
+  "gap": 0.6,
+  "tail": 2.6,
+  "art": "black and white Japanese manga panel, bold ink, screentone dots, dramatic angle, high contrast, one small red accent, no text, no letters, no watermark",
+  "look": {
+   "font": "Bangers",
+   "w": 400,
+   "col": "#fff",
+   "out": "#0a0a0a",
+   "frame": "panel",
+   "paper": "#ffffff",
+   "title": "THE LAST OVER",
+   "ts": 190,
+   "trans": "slice",
+   "td": 0.45,
+   "cut": 1,
+   "fps": 12,
+   "fx": [
+    "speed"
+   ],
+   "lab": "#000",
+   "size": 170,
+   "words": [
+    [
+     0,
+     "eleven",
+     "11 RUNS",
+     "t"
+    ],
+    [
+     3,
+     "four",
+     "FOUR!",
+     "t",
+     260
+    ],
+    [
+     4,
+     "dot",
+     "DOT.",
+     "t",
+     220
+    ],
+    [
+     6,
+     "one",
+     "1 BALL",
+     "t",
+     240
+    ],
+    [
+     11,
+     "six",
+     "SIX!!",
+     "t",
+     320
+    ]
+   ],
+   "at": {
+    "1": [
+     0.5,
+     0.4
+    ]
+   },
+   "order": [
+    0,
+    1,
+    11,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    12,
+    9,
+    10
+   ],
+   "acts": []
+  },
+  "lines": [
+   "Six balls left. Eleven runs to win.",
+   "His bat has a crack. Nobody else knows.",
+   "It was his father's bat.",
+   "First ball. Four!",
+   "Second. Nothing. Third. A dot. The bowler smiles.",
+   "Fourth. They run one. They run two. He dives.",
+   "Fifth. Missed. One ball now, and five to win.",
+   "The crowd stops breathing.",
+   "He looks at the crack, and turns the bat around.",
+   "The bowler runs. The ground shakes.",
+   "He thinks of a small street, and a tennis ball, and his father, bowling slowly.",
+   "Crack! Six!",
+   "The bat is in two pieces. He never lets go of either one."
+  ],
+  "pics": [
+   "a packed cricket stadium at night under floodlights, dramatic low angle, dark stands, no scoreboard, no screens",
+   "a tired young Indian cricketer with a helmet and pads looking down at a crack in his wooden bat, close-up",
+   "a tired young Indian cricketer with a helmet and pads hitting a powerful shot, ball flying at the viewer, motion lines",
+   "a tall fierce fast bowler smiling, sweat on his face, holding a red cricket ball",
+   "a tired young Indian cricketer with a helmet and pads diving full length on the ground toward the crease, dust flying",
+   "a red cricket ball flying past the edge of a plain unmarked wooden cricket bat, extreme close-up, motion lines",
+   "thousands of silent cricket fans with open mouths and wide eyes, hands on heads",
+   "extreme close-up of determined eyes behind a cricket helmet grille",
+   "a fast bowler running and leaping at full speed toward the viewer, dust, dramatic perspective",
+   "a tired young Indian cricketer with a helmet and pads follow-through after a huge hit, broken bat splinters flying, ball high in the sky among floodlights",
+   "a tired young Indian cricketer with a helmet and pads smiling and crying on the pitch holding two pieces of a broken bat, teammates running toward him",
+   "an old framed photograph of a father and small son holding a cricket bat",
+   "a small boy playing cricket in a narrow Indian street with his father bowling"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    3,
+    "four",
+    "hit"
+   ],
+   [
+    5,
+    "dives",
+    "whoosh.short"
+   ],
+   [
+    7,
+    "stops",
+    "drop"
+   ],
+   [
+    9,
+    "runs",
+    "riser"
+   ],
+   [
+    11,
+    "crack",
+    "hit"
+   ]
+  ],
+  "target": 55
+ },
+ "l-midcentury-toon": {
+  "css": [
+   "Lobster",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.6,
+  "art": "1950s mid-century modern advertising cartoon, limited flat colours, teal mustard and coral, offset print texture, simple geometric shapes, no text, no letters, no watermark",
+  "look": {
+   "font": "Lobster",
+   "w": 400,
+   "col": "#17324d",
+   "box": "#f6d36b",
+   "boxr": 20,
+   "title": "Mr Gupta gets a password",
+   "ts": 130,
+   "trans": "push",
+   "td": 0.5,
+   "fps": 12,
+   "fx": [
+    "dots",
+    "grain"
+   ],
+   "gr": 0.07,
+   "lab": "#222",
+   "size": 96,
+   "words": [
+    [
+     1,
+     "birthday",
+     "His birthday!",
+     "b"
+    ],
+    [
+     3,
+     "dog",
+     "The dog!",
+     "b"
+    ],
+    [
+     8,
+     "four",
+     "Four odd words",
+     "b"
+    ],
+    [
+     11,
+     "unlucky",
+     "Good night, thief",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    6,
+    7,
+    8,
+    11,
+    9
+   ],
+   "acts": []
+  },
+  "lines": [
+   "Meet Mr Gupta. Mr Gupta needs a password.",
+   "Easy, he says. My birthday!",
+   "What a coincidence, says the thief. I was about to try that.",
+   "All right, says Mr Gupta. The name of my dog!",
+   "But Mr Gupta has told everyone about his dog. There are photos.",
+   "The thief already likes the dog.",
+   "So now the thief has the password, and a new friend.",
+   "So Mrs Gupta puts down her tea.",
+   "Pick four words that have nothing to do with each other, she says. And tell nobody.",
+   "Umbrella. Pineapple. Trombone. Snowman.",
+   "It sounds like a terrible dream. That is why it works.",
+   "The thief tries all night. Then he goes home. Unlucky fellow!"
+  ],
+  "pics": [
+   "Mr Gupta, a plump cheerful man with a round face, small moustache, bow tie and brown suit standing proudly beside a big 1950s computer",
+   "Mr Gupta, a plump cheerful man with a round face, small moustache, bow tie and brown suit holding a birthday cake with candles, happy",
+   "a sneaky cartoon burglar in a striped shirt and eye mask, grinning, holding a key",
+   "Mr Gupta, a plump cheerful man with a round face, small moustache, bow tie and brown suit proudly holding a small sausage dog",
+   "a wall full of framed pictures of a small sausage dog, a burglar looking at them",
+   "a burglar in a striped shirt and eye mask petting a happy sausage dog",
+   "an elegant woman with cat-eye glasses and a teal sari putting down a teacup, raised eyebrow",
+   "a floating umbrella, a pineapple, a trombone and a snowman arranged in a row",
+   "a pineapple playing a trombone next to a snowman holding an umbrella",
+   "a tired burglar walking home at sunrise with his head down, a big locked door behind him",
+   "a burglar at a big 1950s computer with a happy sausage dog on his lap",
+   "Mr Gupta, a plump cheerful man with a round face, small moustache, bow tie and brown suit asleep in bed, a pineapple and a snowman floating above him"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "birthday",
+    "coin"
+   ],
+   [
+    2,
+    "coincidence",
+    "drop"
+   ],
+   [
+    9,
+    "umbrella",
+    "pop"
+   ],
+   [
+    9,
+    "pineapple",
+    "pop"
+   ],
+   [
+    9,
+    "trombone",
+    "pop"
+   ],
+   [
+    9,
+    "snowman",
+    "pop"
+   ],
+   [
+    11,
+    "unlucky",
+    "title"
+   ]
+  ],
+  "target": 55
+ },
+ "l-paper-lantern": {
+  "css": [
+   "Philosopher:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.6,
+  "art": "layered paper-cut lightbox, many layers of cut paper with depth, glowing from behind, deep blue night and warm orange light, soft shadows between layers, no text, no letters, no watermark",
+  "look": {
+   "font": "Philosopher",
+   "col": "#ffe2a0",
+   "sh": "rgba(255,150,40,.9)",
+   "sb": 34,
+   "title": "The bus home",
+   "trans": "light",
+   "td": 0.9,
+   "fx": [
+    "dust",
+    [
+     "snow",
+     11,
+     11
+    ],
+    "grain",
+    "vig"
+   ],
+   "snow": "rgba(255,200,90,.8)",
+   "gr": 0.05,
+   "words": [
+    [
+     0,
+     "eleven",
+     "Eleven hours",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    6,
+    7,
+    11,
+    8,
+    9
+   ],
+   "acts": []
+  },
+  "lines": [
+   "The bus home for Diwali takes eleven hours.",
+   "He has one small window, and one bag, and a box of sweets on his knees.",
+   "The first town is dark. Just one tea stall, with one bulb.",
+   "In the second town, there are three lamps on a wall.",
+   "The child in front of him counts them out loud.",
+   "Ten. Forty. A hundred. Then the houses come too fast to count.",
+   "The driver turns off the radio. Nobody asks him to turn it on again.",
+   "Every town has a few more lights than the last.",
+   "By midnight, the hills look like the sky.",
+   "He thinks about all the kitchens. Everybody is frying something.",
+   "He gets down at the last stop. The road is lit, on both sides, all the way.",
+   "At the end of it, someone is holding a lamp, and pretending she wasn't waiting."
+  ],
+  "pics": [
+   "a small old bus on a mountain road at night, headlights glowing, layered hills",
+   "a young man sitting by a bus window with a box of sweets on his lap",
+   "a tiny roadside tea stall with a single glowing bulb in the dark hills",
+   "three small clay oil lamps glowing on a low wall, dark village behind",
+   "a little girl with two braids pressing her hands on a bus window, light on her face",
+   "a village on a hillside with dozens of glowing windows and lamps",
+   "a long valley at night with chains of small lights along the roads and rivers",
+   "dark hills covered with thousands of tiny lights under a starry sky",
+   "a path between two long rows of clay oil lamps leading to a small house",
+   "an old Indian mother in a sari standing in a doorway holding a glowing lamp, smiling, fireworks above, home",
+   "a bus driver seen from behind, windscreen full of small lights at night",
+   "a warm kitchen window at night, a family cooking sweets together"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "one",
+    "pop"
+   ],
+   [
+    3,
+    "three",
+    "pop"
+   ],
+   [
+    5,
+    "ten",
+    "tick"
+   ],
+   [
+    5,
+    "forty",
+    "tick"
+   ],
+   [
+    5,
+    "hundred",
+    "tick"
+   ],
+   [
+    11,
+    "lamp",
+    "swell"
+   ]
+  ],
+  "target": 55
+ },
+ "l-papercut-red": {
+  "css": [
+   "ZCOOL XiaoWei",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.9,
+  "tail": 2.6,
+  "art": "traditional red paper-cut art, intricate cut-out patterns, bright red paper on deep midnight blue, flat, festive, delicate lace-like holes, no text, no letters, no watermark",
+  "look": {
+   "font": "ZCOOL XiaoWei",
+   "w": 400,
+   "col": "#ffd9a8",
+   "sh": "rgba(90,0,0,.9)",
+   "title": "The Returning Swallows",
+   "ts": 130,
+   "trans": "tear",
+   "td": 0.9,
+   "fps": 12,
+   "fx": [
+    "petals",
+    "grain"
+   ],
+   "petal": "rgba(214,30,40,.9)",
+   "gr": 0.06,
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    10,
+    4,
+    5,
+    6,
+    11,
+    7,
+    8,
+    9
+   ],
+   "words": [],
+   "acts": []
+  },
+  "lines": [
+   "Grandmother folds the red paper twice, and picks up her scissors.",
+   "Snip. A door.",
+   "Snip, snip. A lantern on each side.",
+   "Now a roof, and under the roof, an empty nest.",
+   "Who lives there? asks the child. Nobody, says Grandmother. Not yet.",
+   "The swallows left when the cold came, she says. They always leave.",
+   "Do they forget us? asks the child.",
+   "Grandmother doesn't answer. She is cutting something very small.",
+   "The scraps fall on the floor, like leaves.",
+   "Then she opens the paper.",
+   "Snip. Two birds, coming home, to the same roof.",
+   "Outside the window, somebody starts to sing."
+  ],
+  "pics": [
+   "an old woman's hands cutting red paper with scissors, red scraps falling",
+   "a decorated round doorway with lattice patterns",
+   "two ornate festival lanterns hanging beside a doorway",
+   "a curved tiled roof with a small empty bird nest under it, plum blossom branch",
+   "two swallows flying away over snowy mountains and bare trees",
+   "a small child looking up at a grandmother, both in patterned jackets",
+   "close-up of an old smiling woman with round glasses holding tiny scissors",
+   "a huge unfolded symmetrical circle pattern with flowers, fish and lanterns",
+   "two swallows flying toward a tiled roof with a nest, spring blossoms, lanterns",
+   "a real spring village street with lanterns and people celebrating, two swallows above",
+   "a small child pointing at an empty bird nest under a roof",
+   "many small red paper pieces falling onto a floor around tiny shoes"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "snip",
+    "tick"
+   ],
+   [
+    2,
+    "snip",
+    "tick"
+   ],
+   [
+    2,
+    "snip",
+    "tick"
+   ],
+   [
+    9,
+    "opens",
+    "swell"
+   ],
+   [
+    10,
+    "snip",
+    "tick"
+   ],
+   [
+    10,
+    "two",
+    "title"
+   ]
+  ],
+  "target": 55
+ },
+ "l-rubber-hose": {
+  "css": [
+   "Chango",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 1.0,
+  "gap": 0.6,
+  "tail": 2.6,
+  "art": "1930s black and white cartoon of kitchen objects, the only characters are teapots, cups, spoons and pans with simple round faces and thin bendy arms and legs, no people, no animals, no mice, old film grain, inked outlines, painted grey background, no text, no letters, no watermark",
+  "look": {
+   "font": "Chango",
+   "w": 400,
+   "col": "#f4f0e4",
+   "out": "#111",
+   "frame": "film",
+   "title": "THE DANCING TEAPOT",
+   "ts": 96,
+   "trans": "iris",
+   "td": 1,
+   "fps": 12,
+   "fx": [
+    "scratch",
+    "grain",
+    "vig"
+   ],
+   "gr": 0.2,
+   "vg": 0.6,
+   "size": 96,
+   "acts": [],
+   "words": [
+    [
+     11,
+     "end",
+     "THE END",
+     "c",
+     170
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    10,
+    4,
+    5,
+    6,
+    7,
+    11,
+    8,
+    9
+   ]
+  },
+  "lines": [
+   "It's midnight in the kitchen!",
+   "The teapot has been standing still all day, and she can't stand it any more.",
+   "One foot goes tap. The other foot goes tap, tap.",
+   "Toot! goes the kettle. He is the band.",
+   "He only knows one song. Luckily, it's a good one.",
+   "Now the cups are up! The spoons are up! The frying pan is on drums!",
+   "The sugar jumps in. Oh dear. Too much tea. He dissolves.",
+   "Don't worry, he says. I'm sweeter this way.",
+   "Then, footsteps! Everybody freeze!",
+   "Nobody breathes. The clock covers its eyes.",
+   "The cook looks around. A teapot. Some cups. How strange. The tea is already hot.",
+   "The end!"
+  ],
+  "pics": [
+   "a 1930s kitchen at night with nobody in it, moonlight through the window, shelves with plain cups and pans, clock at midnight",
+   "one round white teapot with a shy face and thin bendy legs standing alone on a kitchen counter in moonlight",
+   "a round white teapot with a happy face and thin bendy legs dancing on a wooden kitchen table",
+   "a whistling cartoon kettle with a face playing a trumpet, steam notes",
+   "a round white teapot with a happy face dancing in a spotlight on a kitchen counter, music notes, cups watching",
+   "a worried cartoon sugar cube with a face melting in a cup of tea",
+   "a happy cartoon face made in the surface of tea in a cup, winking",
+   "a kitchen shelf of cups with scared faces, a long dark human shadow on the wall behind them",
+   "one worried kitchen candle with a face, lit, standing in a candle holder beside a round white teapot that is standing very still",
+   "a round white teapot, cups and spoons with faces bowing on a small stage with curtains",
+   "a line of cartoon spoons and forks clapping their hands on a shelf",
+   "a cartoon wall clock with a face covering its eyes with its hands"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "tap",
+    "tick"
+   ],
+   [
+    2,
+    "tap",
+    "tick"
+   ],
+   [
+    3,
+    "toot",
+    "whoosh.short"
+   ],
+   [
+    5,
+    "drums",
+    "hit"
+   ],
+   [
+    6,
+    "jumps",
+    "drop"
+   ],
+   [
+    8,
+    "freeze",
+    "stamp"
+   ],
+   [
+    11,
+    "end",
+    "title"
+   ]
+  ],
+  "target": 55
+ },
+ "l-shadow-puppet": {
+  "css": [
+   "Tiro Devanagari Hindi",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.7,
+  "tail": 2.6,
+  "art": "traditional Indian leather shadow puppet theatre, dark translucent coloured puppets with perforated patterns, joined limbs, glowing amber cloth screen, no text, no letters, no watermark",
+  "look": {
+   "font": "Tiro Devanagari Hindi",
+   "w": 400,
+   "col": "#ffe6b0",
+   "sh": "rgba(60,10,0,.95)",
+   "frame": "screen",
+   "title": "The deer and the hunter",
+   "ts": 120,
+   "trans": "cloth",
+   "td": 1,
+   "fps": 12,
+   "fx": [
+    "flicker",
+    "grain"
+   ],
+   "gr": 0.07,
+   "acts": [],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    10,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    9
+   ],
+   "words": []
+  },
+  "lines": [
+   "Behind the cloth, there is a lamp. In front of the lamp, there is a story.",
+   "A golden deer lived in the forest, and no one could catch her.",
+   "So the king sent for his cleverest hunter.",
+   "He didn't run. He sat under a tree, and played the flute.",
+   "He played all evening. Then he went home, and came back the next day.",
+   "On the first night, the deer listened from far away.",
+   "On the seventh night, she came close enough to touch.",
+   "The hunter lifted his net. And then he stopped playing.",
+   "It was very quiet. He found that he missed her listening.",
+   "So he told the king: there is no such deer.",
+   "The king was not pleased. He sent for another hunter. But that is another story.",
+   "Some nights, in that forest, you can still hear the flute."
+  ],
+  "pics": [
+   "an empty glowing amber cloth screen with two decorative trees at the sides",
+   "one golden deer puppet with antlers and perforated patterns walking in the middle of a decorative forest of patterned trees",
+   "a hunter puppet with a turban, moustache and bow walking through a decorative palace gate",
+   "a hunter puppet sitting under a big patterned tree playing a flute",
+   "a deer puppet far behind patterned trees at night, big moon",
+   "one golden deer puppet with antlers standing very close to a sitting hunter puppet with a flute, big moon behind",
+   "a hunter puppet standing with a net held high, moon behind",
+   "a hunter puppet looking down sadly at a flute in his hands",
+   "a king puppet with a big crown on a throne and a hunter puppet bowing",
+   "a hunter puppet playing the flute and a deer puppet lying beside him under a big moon",
+   "a hunter puppet walking home under stars with a flute in his hand",
+   "an angry king puppet with a big crown waving his arms, a guard puppet"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "deer",
+    "pop"
+   ],
+   [
+    3,
+    "flute",
+    "swell"
+   ],
+   [
+    7,
+    "stopped",
+    "drop"
+   ],
+   [
+    11,
+    "flute",
+    "title"
+   ]
+  ],
+  "target": 55
+ },
+ "l-silkscreen-poster": {
+  "css": [
+   "Limelight",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.6,
+  "art": "vintage silkscreen travel poster, a few flat colours, three greens and cream, bold simplified shapes, grainy ink, 1930s, no text, no letters, no watermark",
+  "look": {
+   "font": "Limelight",
+   "w": 400,
+   "col": "#0f3d2c",
+   "sh": "rgba(250,241,216,.95)",
+   "sb": 26,
+   "frame": "paper",
+   "paper": "#f4ead0",
+   "title": "MUNNAR",
+   "ts": 240,
+   "tw": "c",
+   "trans": "print",
+   "td": 1.0,
+   "fx": [
+    "fog",
+    "grain"
+   ],
+   "fog": "rgba(244,238,214,.35)",
+   "gr": 0.08,
+   "lab": "#555",
+   "size": 130,
+   "words": [
+    [
+     3,
+     "cooler",
+     "COME UP",
+     "b"
+    ],
+    [
+     11,
+     "munnar",
+     "MUNNAR",
+     "b",
+     240
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    10,
+    5,
+    6,
+    7,
+    11,
+    8,
+    9
+   ],
+   "acts": []
+  },
+  "lines": [
+   "Three greens, and a mist. That's all you need to draw it.",
+   "Dark green for the forest.",
+   "Bright green for the tea, cut like a carpet, hill after hill.",
+   "And one soft green, far away, where it's already raining. Come up. It's cooler here.",
+   "The road has more bends than reasons.",
+   "The driver uses the horn the way other people use a full stop.",
+   "At the last bend, there is a man selling hot tea with too much ginger. Stop there.",
+   "In the morning, women walk into the hills with baskets on their backs, and disappear into the green.",
+   "By noon the cloud has eaten the hotel.",
+   "There's nothing to see, and everybody is at the window, looking.",
+   "You'll pack for the sun, and buy a sweater.",
+   "Everyone does. Munnar."
+  ],
+  "pics": [
+   "rolling tea plantation hills in three greens with white mist between them",
+   "a dark green mountain forest with tall trees and mist",
+   "curved rows of tea bushes covering round hills, small path",
+   "far soft green mountains with rain clouds, a small winding road",
+   "a hairpin mountain road with one small red bus",
+   "a tiny roadside tea stall on a mountain bend, a man pouring tea, steam",
+   "women tea pickers with baskets on their backs walking between tea rows in the morning",
+   "a small white hotel on a hill half hidden in a cloud",
+   "a traveller with a suitcase and a big red sweater on a misty viewpoint",
+   "wide view of tea hills at sunrise with a big pale sun and mist",
+   "a red bus meeting a lorry on a narrow mountain bend, tea hills",
+   "people at a hotel window looking out at white mist"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "dark",
+    "stamp"
+   ],
+   [
+    2,
+    "bright",
+    "stamp"
+   ],
+   [
+    3,
+    "soft",
+    "stamp"
+   ],
+   [
+    11,
+    "munnar",
+    "title"
+   ]
+  ],
+  "target": 55
+ },
+ "l-stained-glass": {
+  "css": [
+   "Cinzel Decorative:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.6,
+  "art": "stained glass window, thick black lead lines, jewel colours of cobalt, ruby and gold, light glowing through the glass, gothic, no text, no letters, no watermark",
+  "look": {
+   "font": "Cinzel Decorative",
+   "col": "#ffe9b0",
+   "sh": "rgba(255,180,60,.8)",
+   "sb": 36,
+   "title": "The Bell",
+   "ts": 190,
+   "trans": "light",
+   "td": 1.1,
+   "fx": [
+    "rays",
+    "dust",
+    "grain",
+    "vig"
+   ],
+   "vg": 0.6,
+   "gr": 0.05,
+   "cut": 0,
+   "order": [
+    0,
+    1,
+    10,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11,
+    7,
+    8,
+    9
+   ],
+   "words": [],
+   "acts": []
+  },
+  "lines": [
+   "In the old town, the bell was rung by hand. One rope, one man.",
+   "He rang it for weddings. He rang it for bread.",
+   "He rang it for lost children, until they found their way home.",
+   "The night he died, nobody took the rope.",
+   "That was the night the river rose.",
+   "It came over the wall without a sound. The town was asleep.",
+   "And the bell rang.",
+   "It rang so hard that the windows shook. People ran out in their nightclothes, and saw the water.",
+   "Get up, it said. It had never said anything else so clearly.",
+   "They climbed the hill together, and they counted. Nobody was missing.",
+   "In the morning, they went to look for the ringer.",
+   "The tower was locked. The rope was dry. And it was still moving."
+  ],
+  "pics": [
+   "a bell ringer pulling a rope under a large golden bell in a tower",
+   "a wedding couple under a church arch with flowers and a golden bell above",
+   "an empty bell tower at night, a rope hanging in moonlight, one candle",
+   "a dark blue river flood rising with swirling waves around houses at night",
+   "sleeping houses under a night sky, water flowing in the streets",
+   "a large golden bell swinging with bright rays of light in all directions",
+   "frightened townspeople with lanterns looking at a flood at night",
+   "a crowd of townspeople with lanterns climbing a green hill at night under stars",
+   "sunrise over a flooded town with a church tower standing in the water",
+   "a rope swinging in an empty bell tower with golden morning light coming in",
+   "a small child walking home through a dark forest toward a church tower with golden light",
+   "a sleeping family in a bed waking up, golden light rays through a window"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    3,
+    "rope",
+    "drop"
+   ],
+   [
+    4,
+    "river",
+    "riser"
+   ],
+   [
+    6,
+    "bell",
+    "title"
+   ],
+   [
+    9,
+    "nobody",
+    "swell"
+   ],
+   [
+    11,
+    "moving",
+    "title"
+   ]
+  ],
+  "target": 55
+ },
+ "l-tilt-shift": {
+  "css": [
+   "Quicksand:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 0.95,
+  "gap": 0.75,
+  "tail": 2.6,
+  "art": "real aerial photograph with tilt-shift miniature effect, tiny people like toys, very shallow depth of field, saturated colours, high angle, no text, no letters, no watermark",
+  "look": {
+   "font": "Quicksand",
+   "col": "#fff",
+   "title": "The tiny flower market",
+   "ts": 130,
+   "trans": "fade",
+   "td": 0.35,
+   "fps": 10,
+   "cut": 1,
+   "fx": [
+    "vig"
+   ],
+   "vg": 0.3,
+   "words": [
+    [
+     3,
+     "four",
+     "4 a.m.",
+     "tl"
+    ],
+    [
+     11,
+     "nine",
+     "9 a.m.",
+     "tl"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    10,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    9
+   ],
+   "acts": []
+  },
+  "lines": [
+   "From up here, it is a toy.",
+   "The lorry is a toy. The men lifting the sacks are toys.",
+   "Even the shouting is very small.",
+   "They have been here since four in the morning.",
+   "The tea man has already sold two hundred cups.",
+   "Orange comes in from the left, and yellow from the right.",
+   "A tiny woman ties a garland without looking at her hands.",
+   "A tiny cow tries the breakfast. It is roses.",
+   "Somebody buys one flower. Somebody buys four hundred kilos.",
+   "From up here, it all looks easy.",
+   "You can't hear the prices. You can't feel the cold water on your feet.",
+   "By nine, it is gone. A man sweeps the street, and the dust is orange."
+  ],
+  "pics": [
+   "Indian flower market street from high above, rows of orange and yellow flower heaps, tiny people",
+   "a small colourful Indian lorry being unloaded by tiny men carrying flower sacks",
+   "two tiny flower sellers arguing over a heap of marigolds, seen from above",
+   "a flower market before dawn, lit by bulbs, tiny people, blue light, from above",
+   "baskets of orange marigolds and yellow flowers carried on heads through a crowded lane, from above",
+   "a tiny woman in a pink sari tying a flower garland, sitting between flower heaps, from above",
+   "a cow eating roses from a market stall, tiny people waving arms, from above",
+   "a decorated white car covered in flowers next to a market stall, tiny people, from above",
+   "a wide aerial view of an Indian city with the flower market street glowing orange in the middle",
+   "one tiny man sweeping an empty street with orange petals everywhere, from above",
+   "a tiny tea seller with a kettle among flower sacks and small cups, from above",
+   "tiny barefoot men walking in puddles between flower heaps, from above"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "lorry",
+    "pop"
+   ],
+   [
+    2,
+    "shouting",
+    "tick"
+   ],
+   [
+    7,
+    "roses",
+    "coin"
+   ],
+   [
+    11,
+    "gone",
+    "whoosh.long"
+   ]
+  ],
+  "target": 55
+ },
+ "l-ukiyoe": {
+  "css": [
+   "Kurale",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.7,
+  "tail": 2.6,
+  "art": "Japanese ukiyo-e woodblock print, Prussian blue gradients, fine outlines, flat colour, visible wood grain, Indian riverside setting, no text, no letters, no watermark",
+  "look": {
+   "font": "Kurale",
+   "w": 400,
+   "col": "#fdf3dc",
+   "sh": "rgba(10,30,60,.95)",
+   "frame": "paper",
+   "paper": "#efe2c4",
+   "title": "Rain at the Ghat",
+   "ts": 130,
+   "trans": "fade",
+   "td": 0.8,
+   "fps": 12,
+   "fx": [
+    [
+     "rain",
+     1,
+     8
+    ],
+    "grain"
+   ],
+   "rain": "rgba(25,35,60,.5)",
+   "gr": 0.07,
+   "lab": "#555",
+   "water": [
+    0,
+    3,
+    7,
+    10,
+    11
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    10,
+    5,
+    6,
+    7,
+    11,
+    8,
+    9
+   ],
+   "words": [],
+   "acts": []
+  },
+  "lines": [
+   "The sky over the river goes dark at three o'clock.",
+   "Then the rain comes down, in straight lines, as if somebody had ruled them.",
+   "A man runs up the steps with a mat over his head.",
+   "A boatman doesn't run. He is wet already.",
+   "Under the arch, five strangers stand very close, and look in five directions.",
+   "One of them is getting married tomorrow. She doesn't say so.",
+   "A dog comes in. They make room.",
+   "The river takes the rain, and says nothing about it.",
+   "Somebody laughs. Somebody opens a paper bag, and there are peanuts.",
+   "For ten minutes, they are a kind of family.",
+   "Then it stops, all at once.",
+   "They step out, and go home, in five directions."
+  ],
+  "pics": [
+   "stone river steps of an Indian ghat with temples, dark blue storm cloud coming over a wide river",
+   "heavy rain falling in straight lines over an Indian riverside temple and steps",
+   "a man running up stone steps holding a straw mat over his head, bent forward in rain",
+   "a boatman in a wooden boat on a river in heavy rain, calm, straw hat",
+   "five people of different ages standing under a stone arch, sheltering from rain",
+   "a wet dog walking under a stone arch between the legs of people sheltering from rain",
+   "rain drops making rings on a wide dark blue river, one boat",
+   "people under a stone arch sharing peanuts from a paper bag, smiling, rain behind",
+   "sunlight breaking through clouds over a wet riverside temple and river, rainbow",
+   "five small figures walking away in different directions on wet stone steps by a river, orange evening sky",
+   "a young woman with flowers in her hair standing under a stone arch looking at the rain",
+   "a warm group of strangers and a wet dog sitting on steps under a stone arch, heavy rain outside"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "rain",
+    "swell"
+   ],
+   [
+    2,
+    "runs",
+    "whoosh.short"
+   ],
+   [
+    6,
+    "dog",
+    "pop"
+   ],
+   [
+    10,
+    "stops",
+    "drop"
+   ]
+  ],
+  "target": 55
+ },
+ "l-urban-sketch": {
+  "css": [
+   "Caveat:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.65,
+  "tail": 2.6,
+  "art": "loose urban sketch, black ink pen lines and light watercolour wash, unfinished white paper edges, drawn on the spot, sketchbook, no text, no letters, no watermark",
+  "look": {
+   "font": "Caveat",
+   "col": "#22303c",
+   "sh": "rgba(255,253,245,.95)",
+   "sb": 20,
+   "frame": "paper",
+   "paper": "#fbf7ec",
+   "title": "The corner house",
+   "ts": 170,
+   "trans": "brush",
+   "td": 1.1,
+   "fps": 8,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.04,
+   "lab": "#555",
+   "size": 120,
+   "words": [
+    [
+     1,
+     "leans",
+     "it leans",
+     "r"
+    ],
+    [
+     5,
+     "chair",
+     "draw the chair",
+     "r"
+    ],
+    [
+     11,
+     "yellow",
+     "the yellow one",
+     "r"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    10,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    9
+   ],
+   "acts": []
+  },
+  "lines": [
+   "Sit on the wall across the road, and look for a long time.",
+   "Start with the balcony. It leans. Let it lean.",
+   "Now the wires. There are too many. Draw them all anyway.",
+   "Mix one blue with one brown, and lay in the shadow, before the sun moves.",
+   "Don't draw every brick. Draw three, and people will see the rest.",
+   "Somebody has put out a chair. So draw the chair.",
+   "Now somebody is sitting in it. He is looking at you.",
+   "He walks over. He looks at the page. The door is wrong, he says.",
+   "It used to be yellow. My wife liked yellow.",
+   "You have one yellow left in the box.",
+   "It's nearly dry. You wet it, and it wakes up.",
+   "So the house in your book has a yellow door."
+  ],
+  "pics": [
+   "an old two-storey Indian corner house with a balcony, seen from across the street",
+   "close view of an old leaning wooden balcony with carved railings and plants",
+   "a tangle of electric wires and a pole in front of an old Indian house, crows",
+   "deep blue shadow falling across the wall and door of an old Indian house",
+   "an empty plastic chair outside an old blue wooden door",
+   "an old Indian man with glasses sitting on a chair outside a blue door, looking at the viewer",
+   "an old Indian man with glasses leaning over to look at an open sketchbook",
+   "a bright yellow wooden door in an old wall with a flowering plant",
+   "a small watercolour paint box with one bright yellow pan, a brush, a jar of water",
+   "an old two-storey Indian corner house with a leaning balcony and a bright yellow door, an old man sitting outside",
+   "a brick wall of an old house, only a few bricks drawn in detail, a window",
+   "a wet brush touching bright yellow paint, drops of yellow on paper"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "look",
+    "marker"
+   ],
+   [
+    6,
+    "looking",
+    "tick"
+   ],
+   [
+    8,
+    "yellow",
+    "pop"
+   ],
+   [
+    11,
+    "yellow",
+    "title"
+   ]
+  ],
+  "target": 55
+ },
+ "l-vintage-collage": {
+  "css": [
+   "Rye",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.55,
+  "tail": 2.6,
+  "art": "vintage collage of cut-out Victorian engravings, torn coloured paper, old postage stamps, aged newsprint, teal, ochre and brick red paper shapes, no text, no letters, no watermark",
+  "look": {
+   "font": "Rye",
+   "w": 400,
+   "col": "#fbf0d6",
+   "out": "#3a2118",
+   "title": "The Umbrella",
+   "ts": 170,
+   "trans": "tear",
+   "td": 0.7,
+   "fps": 8,
+   "fx": [
+    "dust",
+    "grain"
+   ],
+   "gr": 0.09,
+   "size": 100,
+   "words": [
+    [
+     1,
+     "kings",
+     "For kings",
+     "b"
+    ],
+    [
+     3,
+     "london",
+     "London, 1750s",
+     "b"
+    ],
+    [
+     9,
+     "thirty",
+     "30 years",
+     "b",
+     150
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    10,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    9
+   ],
+   "acts": []
+  },
+  "lines": [
+   "The umbrella was not invented for rain.",
+   "It was invented for the sun. In Egypt and Assyria, it was held over kings.",
+   "The bigger the shade, the bigger the person.",
+   "Then, in the seventeen fifties, a man in London took one out in the rain.",
+   "In that city, at that time, no man did such a thing.",
+   "His name was Jonas Hanway, and people laughed.",
+   "A gentleman takes a carriage, they said. An umbrella means that you can't afford one.",
+   "The coach drivers hated it most. Rain was good for business. They threw rubbish at him.",
+   "He kept walking.",
+   "He did it for about thirty years.",
+   "Little by little, other wet people started to think about it.",
+   "And in all that time, it kept raining. So in the end, London gave in."
+  ],
+  "pics": [
+   "a large open antique umbrella engraving in the middle, sun rays, torn paper",
+   "an ancient Assyrian king with a servant holding a fringed parasol above him",
+   "a tiny man under a giant ornate parasol, crowns and stars",
+   "an 18th century gentleman with a wig and long coat walking with an umbrella in the rain in London",
+   "18th century street crowd laughing and pointing, cut-out engravings",
+   "an 18th century horse carriage splashing in a puddle, coachman, engraving cut-out",
+   "an angry coachman with a whip on a carriage, vegetables flying in the air",
+   "a gentleman with an umbrella walking away through a rainy street, seen from behind",
+   "a big pocket watch, a calendar and an old umbrella, torn paper",
+   "an aerial view of a crowded rainy London street full of black umbrellas, old engraving",
+   "18th century gentlemen in wigs getting wet in the rain, refusing an umbrella",
+   "several 18th century people in a rainy street looking at an umbrella with interest"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "sun",
+    "pop"
+   ],
+   [
+    1,
+    "kings",
+    "stamp"
+   ],
+   [
+    5,
+    "laughed",
+    "drop"
+   ],
+   [
+    7,
+    "threw",
+    "hit"
+   ],
+   [
+    11,
+    "london",
+    "title"
+   ]
+  ],
+  "target": 55
+ },
+ "l-watercolor": {
+  "css": [
+   "Cormorant Infant:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.75,
+  "tail": 2.6,
+  "art": "delicate wet-in-wet watercolour painting, soft bleeding edges, pale paper, muted greens and warm greys, lots of white space, no text, no letters, no watermark",
+  "look": {
+   "font": "Cormorant Infant",
+   "col": "#3b4a45",
+   "sh": "rgba(252,250,242,.95)",
+   "sb": 26,
+   "title": "The long walk to water",
+   "ts": 130,
+   "trans": "ink",
+   "td": 1.4,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.04,
+   "lab": "#555",
+   "words": [
+    [
+     6,
+     "nine",
+     "Nine days",
+     "b"
+    ]
+   ],
+   "order": [
+    0,
+    1,
+    10,
+    2,
+    3,
+    4,
+    5,
+    11,
+    6,
+    7,
+    8,
+    9
+   ],
+   "acts": []
+  },
+  "lines": [
+   "The oldest one walks in front.",
+   "The river has been dry for a month. Everyone is looking at her.",
+   "She doesn't know where the water is now. But she remembers a pond.",
+   "When she was small, in another bad year, her mother walked this way.",
+   "There was a tree with a broken arm. There was a white hill. And after the hill, there was water.",
+   "That was forty years ago.",
+   "They walk for nine days. The little ones hold on to tails.",
+   "At night, they sleep standing up, very close together.",
+   "On the tenth day, there is a tree. It has no arm at all now. But she stops, and touches it.",
+   "Then the white hill.",
+   "They smell it before they see it. The little ones start to run.",
+   "She drinks last."
+  ],
+  "pics": [
+   "an old elephant leading a family of elephants across a dry savannah",
+   "a dry cracked riverbed with a few dead trees, an elephant family standing",
+   "a baby elephant holding the tail of its mother with its trunk, golden light",
+   "a lone tree with one broken branch and a white hill in the distance",
+   "close-up of the wise wrinkled eye of an old elephant",
+   "a line of elephants walking in dust at sunset, small ones between big ones",
+   "an old elephant touching a dead tree trunk with its trunk",
+   "a white hill above dry grass with tiny elephants walking toward it",
+   "two baby elephants running with ears open through green grass",
+   "an elephant family drinking at a quiet green pond with trees reflected, an old elephant standing behind",
+   "a faded memory of a round pond with trees, pale and dreamy",
+   "an elephant family sleeping close together under a big moon"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    5,
+    "forty",
+    "swell"
+   ],
+   [
+    8,
+    "touches",
+    "tick"
+   ],
+   [
+    10,
+    "run",
+    "whoosh.long"
+   ],
+   [
+    11,
+    "last",
+    "title"
+   ]
+  ],
+  "target": 55
+ },
+ "l-woodcut": {
+  "css": [
+   "Pirata One",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.55,
+  "tail": 2.6,
+  "art": "rough black and white woodcut print, bold carved lines, strong contrast, medieval folk tale, cream paper, one flat dark blue tint, no text, no letters, no watermark",
+  "look": {
+   "font": "Pirata One",
+   "w": 400,
+   "col": "#fbf4e2",
+   "out": "#111",
+   "title": "The Carpenter and the Moon",
+   "ts": 130,
+   "trans": "flash",
+   "flash": "#0c0c0c",
+   "td": 0.5,
+   "fps": 8,
+   "cut": 1,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.12,
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    10,
+    6,
+    7,
+    8,
+    9
+   ],
+   "words": [],
+   "acts": []
+  },
+  "lines": [
+   "A carpenter once told the king that he could build a chair out of moonlight.",
+   "He had been drinking. The king had not.",
+   "You have until morning, said the king. Or I'll have your hands.",
+   "So the carpenter sat in his workshop, and looked up. Clouds. Nothing but clouds.",
+   "He built a chair anyway. What else could he do? He knew how to build a chair.",
+   "He left out the back. He left out the seat. He made it so thin, there was hardly any wood in it.",
+   "His wife came in, and looked at it. You are going to lose your hands, she said, and gave him some soup.",
+   "In the morning, the king came. This is a frame, he said. Where is the moonlight?",
+   "Wait, said the carpenter.",
+   "They waited all day. Night came. The clouds opened.",
+   "And there, in the empty frame, sat the moon."
+  ],
+  "pics": [
+   "a young bearded carpenter with rolled sleeves boasting before a king on a throne in a stone hall",
+   "a stern king with a crown and long beard pointing his finger",
+   "two guards with spears beside a wooden workshop door at night",
+   "a young bearded carpenter with rolled sleeves looking up through a window at a dark cloudy night sky",
+   "a young bearded carpenter with rolled sleeves planing wood on a workbench by candlelight, shavings flying",
+   "a very thin elegant wooden chair frame without a seat in a workshop",
+   "an angry king looking at a thin chair frame in a workshop",
+   "a young bearded carpenter with rolled sleeves raising one hand calmly, bowing slightly",
+   "a full moon breaking through clouds above a village and workshop",
+   "a thin wooden chair frame in front of a window with a bright full moon shining exactly inside the frame",
+   "a woman with a headscarf holding a bowl of soup in a workshop at night"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "king",
+    "drop"
+   ],
+   [
+    2,
+    "hands",
+    "hit"
+   ],
+   [
+    4,
+    "built",
+    "tick"
+   ],
+   [
+    9,
+    "opened",
+    "swell"
+   ],
+   [
+    10,
+    "moon",
+    "title"
+   ]
+  ],
+  "target": 55
+ }
+}

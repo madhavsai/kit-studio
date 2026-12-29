@@ -1,0 +1,110 @@
+{
+ "css": [
+  "Kurale",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.7,
+ "tail": 2.6,
+ "art": "Japanese ukiyo-e woodblock print, Prussian blue gradients, fine outlines, flat colour, visible wood grain, Indian riverside setting, no text, no letters, no watermark",
+ "look": {
+  "font": "Kurale",
+  "w": 400,
+  "col": "#fdf3dc",
+  "sh": "rgba(10,30,60,.95)",
+  "frame": "paper",
+  "paper": "#efe2c4",
+  "title": "Rain at the Ghat",
+  "ts": 130,
+  "trans": "fade",
+  "td": 0.8,
+  "fps": 12,
+  "fx": [
+   [
+    "rain",
+    1,
+    8
+   ],
+   "grain"
+  ],
+  "rain": "rgba(25,35,60,.5)",
+  "gr": 0.07,
+  "lab": "#555",
+  "water": [
+   0,
+   3,
+   7,
+   10,
+   11
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   10,
+   5,
+   6,
+   7,
+   11,
+   8,
+   9
+  ],
+  "words": [],
+  "acts": []
+ },
+ "lines": [
+  "The sky over the river goes dark at three o'clock.",
+  "Then the rain comes down, in straight lines, as if somebody had ruled them.",
+  "A man runs up the steps with a mat over his head.",
+  "A boatman doesn't run. He is wet already.",
+  "Under the arch, five strangers stand very close, and look in five directions.",
+  "One of them is getting married tomorrow. She doesn't say so.",
+  "A dog comes in. They make room.",
+  "The river takes the rain, and says nothing about it.",
+  "Somebody laughs. Somebody opens a paper bag, and there are peanuts.",
+  "For ten minutes, they are a kind of family.",
+  "Then it stops, all at once.",
+  "They step out, and go home, in five directions."
+ ],
+ "pics": [
+  "stone river steps of an Indian ghat with temples, dark blue storm cloud coming over a wide river",
+  "heavy rain falling in straight lines over an Indian riverside temple and steps",
+  "a man running up stone steps holding a straw mat over his head, bent forward in rain",
+  "a boatman in a wooden boat on a river in heavy rain, calm, straw hat",
+  "five people of different ages standing under a stone arch, sheltering from rain",
+  "a wet dog walking under a stone arch between the legs of people sheltering from rain",
+  "rain drops making rings on a wide dark blue river, one boat",
+  "people under a stone arch sharing peanuts from a paper bag, smiling, rain behind",
+  "sunlight breaking through clouds over a wet riverside temple and river, rainbow",
+  "five small figures walking away in different directions on wet stone steps by a river, orange evening sky",
+  "a young woman with flowers in her hair standing under a stone arch looking at the rain",
+  "a warm group of strangers and a wet dog sitting on steps under a stone arch, heavy rain outside"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "rain",
+   "swell"
+  ],
+  [
+   2,
+   "runs",
+   "whoosh.short"
+  ],
+  [
+   6,
+   "dog",
+   "pop"
+  ],
+  [
+   10,
+   "stops",
+   "drop"
+  ]
+ ],
+ "target": 55
+}

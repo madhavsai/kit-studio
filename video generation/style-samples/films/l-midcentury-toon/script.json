@@ -1,0 +1,138 @@
+{
+ "css": [
+  "Lobster",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.6,
+ "art": "1950s mid-century modern advertising cartoon, limited flat colours, teal mustard and coral, offset print texture, simple geometric shapes, no text, no letters, no watermark",
+ "look": {
+  "font": "Lobster",
+  "w": 400,
+  "col": "#17324d",
+  "box": "#f6d36b",
+  "boxr": 20,
+  "title": "Mr Gupta gets a password",
+  "ts": 130,
+  "trans": "push",
+  "td": 0.5,
+  "fps": 12,
+  "fx": [
+   "dots",
+   "grain"
+  ],
+  "gr": 0.07,
+  "lab": "#222",
+  "size": 96,
+  "words": [
+   [
+    1,
+    "birthday",
+    "His birthday!",
+    "b"
+   ],
+   [
+    3,
+    "dog",
+    "The dog!",
+    "b"
+   ],
+   [
+    8,
+    "four",
+    "Four odd words",
+    "b"
+   ],
+   [
+    11,
+    "unlucky",
+    "Good night, thief",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   6,
+   7,
+   8,
+   11,
+   9
+  ],
+  "acts": []
+ },
+ "lines": [
+  "Meet Mr Gupta. Mr Gupta needs a password.",
+  "Easy, he says. My birthday!",
+  "What a coincidence, says the thief. I was about to try that.",
+  "All right, says Mr Gupta. The name of my dog!",
+  "But Mr Gupta has told everyone about his dog. There are photos.",
+  "The thief already likes the dog.",
+  "So now the thief has the password, and a new friend.",
+  "So Mrs Gupta puts down her tea.",
+  "Pick four words that have nothing to do with each other, she says. And tell nobody.",
+  "Umbrella. Pineapple. Trombone. Snowman.",
+  "It sounds like a terrible dream. That is why it works.",
+  "The thief tries all night. Then he goes home. Unlucky fellow!"
+ ],
+ "pics": [
+  "Mr Gupta, a plump cheerful man with a round face, small moustache, bow tie and brown suit standing proudly beside a big 1950s computer",
+  "Mr Gupta, a plump cheerful man with a round face, small moustache, bow tie and brown suit holding a birthday cake with candles, happy",
+  "a sneaky cartoon burglar in a striped shirt and eye mask, grinning, holding a key",
+  "Mr Gupta, a plump cheerful man with a round face, small moustache, bow tie and brown suit proudly holding a small sausage dog",
+  "a wall full of framed pictures of a small sausage dog, a burglar looking at them",
+  "a burglar in a striped shirt and eye mask petting a happy sausage dog",
+  "an elegant woman with cat-eye glasses and a teal sari putting down a teacup, raised eyebrow",
+  "a floating umbrella, a pineapple, a trombone and a snowman arranged in a row",
+  "a pineapple playing a trombone next to a snowman holding an umbrella",
+  "a tired burglar walking home at sunrise with his head down, a big locked door behind him",
+  "a burglar at a big 1950s computer with a happy sausage dog on his lap",
+  "Mr Gupta, a plump cheerful man with a round face, small moustache, bow tie and brown suit asleep in bed, a pineapple and a snowman floating above him"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "birthday",
+   "coin"
+  ],
+  [
+   2,
+   "coincidence",
+   "drop"
+  ],
+  [
+   9,
+   "umbrella",
+   "pop"
+  ],
+  [
+   9,
+   "pineapple",
+   "pop"
+  ],
+  [
+   9,
+   "trombone",
+   "pop"
+  ],
+  [
+   9,
+   "snowman",
+   "pop"
+  ],
+  [
+   11,
+   "unlucky",
+   "title"
+  ]
+ ],
+ "target": 55
+}

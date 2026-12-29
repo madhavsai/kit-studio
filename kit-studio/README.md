@@ -38,3 +38,7 @@ Projects are in `data/kits`; deleted ones go to `data/deleted`. A video's own ch
 when the drawing code changes. `_backup-2026-12-29/` holds the code from before the three tools were joined.
 
 For testing, use a copy: set `KIT_DATA`, `KIT_PORT` and `EDITOR_DATA`, then run uvicorn on that port.
+
+## Shared copy on GitHub
+`python share.py` writes `../kit-studio-share` (private repo github.com/madhavsai/kit-studio); then commit and push from there. It leaves out projects, recordings, keys, the Hop
+styles and other makers' folders, and stops if it finds a key or email. Its front page is `SHARE_README.md`; extra files are in `share-extra/`.

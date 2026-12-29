@@ -1,0 +1,117 @@
+{
+ "css": [
+  "Philosopher:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.6,
+ "art": "layered paper-cut lightbox, many layers of cut paper with depth, glowing from behind, deep blue night and warm orange light, soft shadows between layers, no text, no letters, no watermark",
+ "look": {
+  "font": "Philosopher",
+  "col": "#ffe2a0",
+  "sh": "rgba(255,150,40,.9)",
+  "sb": 34,
+  "title": "The bus home",
+  "trans": "light",
+  "td": 0.9,
+  "fx": [
+   "dust",
+   [
+    "snow",
+    11,
+    11
+   ],
+   "grain",
+   "vig"
+  ],
+  "snow": "rgba(255,200,90,.8)",
+  "gr": 0.05,
+  "words": [
+   [
+    0,
+    "eleven",
+    "Eleven hours",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   6,
+   7,
+   11,
+   8,
+   9
+  ],
+  "acts": []
+ },
+ "lines": [
+  "The bus home for Diwali takes eleven hours.",
+  "He has one small window, and one bag, and a box of sweets on his knees.",
+  "The first town is dark. Just one tea stall, with one bulb.",
+  "In the second town, there are three lamps on a wall.",
+  "The child in front of him counts them out loud.",
+  "Ten. Forty. A hundred. Then the houses come too fast to count.",
+  "The driver turns off the radio. Nobody asks him to turn it on again.",
+  "Every town has a few more lights than the last.",
+  "By midnight, the hills look like the sky.",
+  "He thinks about all the kitchens. Everybody is frying something.",
+  "He gets down at the last stop. The road is lit, on both sides, all the way.",
+  "At the end of it, someone is holding a lamp, and pretending she wasn't waiting."
+ ],
+ "pics": [
+  "a small old bus on a mountain road at night, headlights glowing, layered hills",
+  "a young man sitting by a bus window with a box of sweets on his lap",
+  "a tiny roadside tea stall with a single glowing bulb in the dark hills",
+  "three small clay oil lamps glowing on a low wall, dark village behind",
+  "a little girl with two braids pressing her hands on a bus window, light on her face",
+  "a village on a hillside with dozens of glowing windows and lamps",
+  "a long valley at night with chains of small lights along the roads and rivers",
+  "dark hills covered with thousands of tiny lights under a starry sky",
+  "a path between two long rows of clay oil lamps leading to a small house",
+  "an old Indian mother in a sari standing in a doorway holding a glowing lamp, smiling, fireworks above, home",
+  "a bus driver seen from behind, windscreen full of small lights at night",
+  "a warm kitchen window at night, a family cooking sweets together"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "one",
+   "pop"
+  ],
+  [
+   3,
+   "three",
+   "pop"
+  ],
+  [
+   5,
+   "ten",
+   "tick"
+  ],
+  [
+   5,
+   "forty",
+   "tick"
+  ],
+  [
+   5,
+   "hundred",
+   "tick"
+  ],
+  [
+   11,
+   "lamp",
+   "swell"
+  ]
+ ],
+ "target": 55
+}

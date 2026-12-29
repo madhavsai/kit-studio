@@ -1,0 +1,93 @@
+{
+ "css": [
+  "Gaegu:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.95,
+ "tail": 2.6,
+ "art": "child's wax crayon drawing on rough paper, thick waxy strokes, visible scribbles, naive, bright colours, no text, no letters, no watermark",
+ "look": {
+  "font": "Gaegu",
+  "frame": "book",
+  "paper": "#f6ecd6",
+  "trans": "page",
+  "td": 1,
+  "fps": 6,
+  "sub": 1,
+  "subs": 56,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.05,
+  "lab": "#6b5a45",
+  "cut": 0,
+  "title": null,
+  "order": [
+   0,
+   1,
+   2,
+   9,
+   3,
+   4,
+   5,
+   6,
+   7,
+   10,
+   8
+  ],
+  "words": [],
+  "acts": []
+ },
+ "lines": [
+  "There was once a very small cloud, who was afraid of thunder.",
+  "When thunder came, he hid behind the hill.",
+  "He hid behind the moon.",
+  "He hid behind a very tall tree. A bird told him to move.",
+  "Once, he hid behind a cow. It didn't work.",
+  "Boom, said the sky. The little cloud began to cry, and it rained on the cow.",
+  "Please don't go, said a big voice. It is only me.",
+  "I am loud because I am shy, said thunder. I never know what to say.",
+  "So the little cloud taught him to whisper.",
+  "Hello, whispered thunder. It came out like a cat purring.",
+  "And that is why, some nights, you only hear thunder from very far away."
+ ],
+ "pics": [
+  "a small round pale blue cloud with a shy smiling face alone in a big blue sky above green hills",
+  "a small round pale blue cloud with a shy smiling face hiding behind a green hill, only the eyes showing, dark sky",
+  "a small round pale blue cloud with a shy smiling face peeking from behind a big yellow moon at night, stars",
+  "a small round pale blue cloud with a shy smiling face hiding behind a surprised black and white cow in a green field",
+  "a small round pale blue cloud with a shy smiling face crying big blue raindrops onto a black and white cow under an umbrella",
+  "a huge dark purple storm cloud with a gentle worried face filling the sky, a small round pale blue cloud with a shy smiling face looking up at it",
+  "a huge dark purple storm cloud blushing with pink cheeks, looking down shyly",
+  "a small round pale blue cloud with a shy smiling face whispering into the ear of a huge dark purple storm cloud, both smiling",
+  "a child in bed looking out of a window at two clouds smiling far away over the hills at night",
+  "a small round pale blue cloud with a shy smiling face hiding behind a tall green tree, an angry red bird",
+  "a huge dark purple storm cloud purring like a cat, a small cat on a roof looking up"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "hid",
+   "pop"
+  ],
+  [
+   4,
+   "cow",
+   "coin"
+  ],
+  [
+   5,
+   "boom",
+   "hit"
+  ],
+  [
+   10,
+   "thunder",
+   "swell"
+  ]
+ ],
+ "target": 55
+}

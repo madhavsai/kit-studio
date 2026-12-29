@@ -1,0 +1,121 @@
+{
+ "css": [
+  "Rye",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.55,
+ "tail": 2.6,
+ "art": "vintage collage of cut-out Victorian engravings, torn coloured paper, old postage stamps, aged newsprint, teal, ochre and brick red paper shapes, no text, no letters, no watermark",
+ "look": {
+  "font": "Rye",
+  "w": 400,
+  "col": "#fbf0d6",
+  "out": "#3a2118",
+  "title": "The Umbrella",
+  "ts": 170,
+  "trans": "tear",
+  "td": 0.7,
+  "fps": 8,
+  "fx": [
+   "dust",
+   "grain"
+  ],
+  "gr": 0.09,
+  "size": 100,
+  "words": [
+   [
+    1,
+    "kings",
+    "For kings",
+    "b"
+   ],
+   [
+    3,
+    "london",
+    "London, 1750s",
+    "b"
+   ],
+   [
+    9,
+    "thirty",
+    "30 years",
+    "b",
+    150
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   10,
+   4,
+   5,
+   6,
+   7,
+   8,
+   11,
+   9
+  ],
+  "acts": []
+ },
+ "lines": [
+  "The umbrella was not invented for rain.",
+  "It was invented for the sun. In Egypt and Assyria, it was held over kings.",
+  "The bigger the shade, the bigger the person.",
+  "Then, in the seventeen fifties, a man in London took one out in the rain.",
+  "In that city, at that time, no man did such a thing.",
+  "His name was Jonas Hanway, and people laughed.",
+  "A gentleman takes a carriage, they said. An umbrella means that you can't afford one.",
+  "The coach drivers hated it most. Rain was good for business. They threw rubbish at him.",
+  "He kept walking.",
+  "He did it for about thirty years.",
+  "Little by little, other wet people started to think about it.",
+  "And in all that time, it kept raining. So in the end, London gave in."
+ ],
+ "pics": [
+  "a large open antique umbrella engraving in the middle, sun rays, torn paper",
+  "an ancient Assyrian king with a servant holding a fringed parasol above him",
+  "a tiny man under a giant ornate parasol, crowns and stars",
+  "an 18th century gentleman with a wig and long coat walking with an umbrella in the rain in London",
+  "18th century street crowd laughing and pointing, cut-out engravings",
+  "an 18th century horse carriage splashing in a puddle, coachman, engraving cut-out",
+  "an angry coachman with a whip on a carriage, vegetables flying in the air",
+  "a gentleman with an umbrella walking away through a rainy street, seen from behind",
+  "a big pocket watch, a calendar and an old umbrella, torn paper",
+  "an aerial view of a crowded rainy London street full of black umbrellas, old engraving",
+  "18th century gentlemen in wigs getting wet in the rain, refusing an umbrella",
+  "several 18th century people in a rainy street looking at an umbrella with interest"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "sun",
+   "pop"
+  ],
+  [
+   1,
+   "kings",
+   "stamp"
+  ],
+  [
+   5,
+   "laughed",
+   "drop"
+  ],
+  [
+   7,
+   "threw",
+   "hit"
+  ],
+  [
+   11,
+   "london",
+   "title"
+  ]
+ ],
+ "target": 55
+}

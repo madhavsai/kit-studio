@@ -1,0 +1,106 @@
+{
+ "css": [
+  "ZCOOL XiaoWei",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.9,
+ "tail": 2.6,
+ "art": "traditional red paper-cut art, intricate cut-out patterns, bright red paper on deep midnight blue, flat, festive, delicate lace-like holes, no text, no letters, no watermark",
+ "look": {
+  "font": "ZCOOL XiaoWei",
+  "w": 400,
+  "col": "#ffd9a8",
+  "sh": "rgba(90,0,0,.9)",
+  "title": "The Returning Swallows",
+  "ts": 130,
+  "trans": "tear",
+  "td": 0.9,
+  "fps": 12,
+  "fx": [
+   "petals",
+   "grain"
+  ],
+  "petal": "rgba(214,30,40,.9)",
+  "gr": 0.06,
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   10,
+   4,
+   5,
+   6,
+   11,
+   7,
+   8,
+   9
+  ],
+  "words": [],
+  "acts": []
+ },
+ "lines": [
+  "Grandmother folds the red paper twice, and picks up her scissors.",
+  "Snip. A door.",
+  "Snip, snip. A lantern on each side.",
+  "Now a roof, and under the roof, an empty nest.",
+  "Who lives there? asks the child. Nobody, says Grandmother. Not yet.",
+  "The swallows left when the cold came, she says. They always leave.",
+  "Do they forget us? asks the child.",
+  "Grandmother doesn't answer. She is cutting something very small.",
+  "The scraps fall on the floor, like leaves.",
+  "Then she opens the paper.",
+  "Snip. Two birds, coming home, to the same roof.",
+  "Outside the window, somebody starts to sing."
+ ],
+ "pics": [
+  "an old woman's hands cutting red paper with scissors, red scraps falling",
+  "a decorated round doorway with lattice patterns",
+  "two ornate festival lanterns hanging beside a doorway",
+  "a curved tiled roof with a small empty bird nest under it, plum blossom branch",
+  "two swallows flying away over snowy mountains and bare trees",
+  "a small child looking up at a grandmother, both in patterned jackets",
+  "close-up of an old smiling woman with round glasses holding tiny scissors",
+  "a huge unfolded symmetrical circle pattern with flowers, fish and lanterns",
+  "two swallows flying toward a tiled roof with a nest, spring blossoms, lanterns",
+  "a real spring village street with lanterns and people celebrating, two swallows above",
+  "a small child pointing at an empty bird nest under a roof",
+  "many small red paper pieces falling onto a floor around tiny shoes"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "snip",
+   "tick"
+  ],
+  [
+   2,
+   "snip",
+   "tick"
+  ],
+  [
+   2,
+   "snip",
+   "tick"
+  ],
+  [
+   9,
+   "opens",
+   "swell"
+  ],
+  [
+   10,
+   "snip",
+   "tick"
+  ],
+  [
+   10,
+   "two",
+   "title"
+  ]
+ ],
+ "target": 55
+}

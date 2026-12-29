@@ -1,0 +1,98 @@
+{
+ "css": [
+  "Pirata One",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.55,
+ "tail": 2.6,
+ "art": "rough black and white woodcut print, bold carved lines, strong contrast, medieval folk tale, cream paper, one flat dark blue tint, no text, no letters, no watermark",
+ "look": {
+  "font": "Pirata One",
+  "w": 400,
+  "col": "#fbf4e2",
+  "out": "#111",
+  "title": "The Carpenter and the Moon",
+  "ts": 130,
+  "trans": "flash",
+  "flash": "#0c0c0c",
+  "td": 0.5,
+  "fps": 8,
+  "cut": 1,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.12,
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   6,
+   7,
+   8,
+   9
+  ],
+  "words": [],
+  "acts": []
+ },
+ "lines": [
+  "A carpenter once told the king that he could build a chair out of moonlight.",
+  "He had been drinking. The king had not.",
+  "You have until morning, said the king. Or I'll have your hands.",
+  "So the carpenter sat in his workshop, and looked up. Clouds. Nothing but clouds.",
+  "He built a chair anyway. What else could he do? He knew how to build a chair.",
+  "He left out the back. He left out the seat. He made it so thin, there was hardly any wood in it.",
+  "His wife came in, and looked at it. You are going to lose your hands, she said, and gave him some soup.",
+  "In the morning, the king came. This is a frame, he said. Where is the moonlight?",
+  "Wait, said the carpenter.",
+  "They waited all day. Night came. The clouds opened.",
+  "And there, in the empty frame, sat the moon."
+ ],
+ "pics": [
+  "a young bearded carpenter with rolled sleeves boasting before a king on a throne in a stone hall",
+  "a stern king with a crown and long beard pointing his finger",
+  "two guards with spears beside a wooden workshop door at night",
+  "a young bearded carpenter with rolled sleeves looking up through a window at a dark cloudy night sky",
+  "a young bearded carpenter with rolled sleeves planing wood on a workbench by candlelight, shavings flying",
+  "a very thin elegant wooden chair frame without a seat in a workshop",
+  "an angry king looking at a thin chair frame in a workshop",
+  "a young bearded carpenter with rolled sleeves raising one hand calmly, bowing slightly",
+  "a full moon breaking through clouds above a village and workshop",
+  "a thin wooden chair frame in front of a window with a bright full moon shining exactly inside the frame",
+  "a woman with a headscarf holding a bowl of soup in a workshop at night"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "king",
+   "drop"
+  ],
+  [
+   2,
+   "hands",
+   "hit"
+  ],
+  [
+   4,
+   "built",
+   "tick"
+  ],
+  [
+   9,
+   "opened",
+   "swell"
+  ],
+  [
+   10,
+   "moon",
+   "title"
+  ]
+ ],
+ "target": 55
+}

@@ -1,0 +1,112 @@
+{
+ "css": [
+  "Playfair Display:ital,wght@1,700",
+  "Inter:wght@500"
+ ],
+ "mood": "warm",
+ "speed": 0.95,
+ "gap": 0.6,
+ "tail": 2.6,
+ "art": "thick impasto oil painting, heavy palette knife ridges, swirling visible brush strokes, glowing yellow and orange, post-impressionist, no text, no letters, no watermark",
+ "look": {
+  "font": "Playfair Display",
+  "st": "italic",
+  "col": "#fff3c4",
+  "title": "Mango season",
+  "trans": "brush",
+  "td": 0.9,
+  "fps": 8,
+  "fx": [
+   "grain",
+   "vig"
+  ],
+  "vg": 0.35,
+  "words": [
+   [
+    2,
+    "thick",
+    "Thick yellow.",
+    "l"
+   ],
+   [
+    10,
+    "july",
+    "July.",
+    "l",
+    150
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   10,
+   6,
+   7,
+   11,
+   8,
+   9
+  ],
+  "acts": []
+ },
+ "lines": [
+  "In April, the whole market turns yellow.",
+  "The mango seller stacks them like small suns.",
+  "Thick yellow. Thick heat. Even the shadows are orange.",
+  "She presses one with her thumb, and smells it, and says no. Then she says yes.",
+  "At home, nobody uses a plate.",
+  "The juice runs down to the elbow. That is how you know it is a good one.",
+  "The stones are planted in the garden, every year. Every year, the goat finds them.",
+  "For two months, her hands smell of it. The house smells of it. The letters smell of it.",
+  "Then one morning, the clouds arrive.",
+  "People run for the washing. The children run the other way.",
+  "July. The seller is there, in the same place, and he has only pears.",
+  "She buys some. She says they are very nice. They both know."
+ ],
+ "pics": [
+  "a crowded Indian fruit market overflowing with heaps of yellow mangoes, hot sun",
+  "an old Indian fruit seller with a white moustache and turban arranging a pyramid of mangoes",
+  "an empty Indian street at noon in burning yellow light with long orange shadows",
+  "an Indian grandmother in a green sari holding a mango to her nose, eyes closed",
+  "four Indian children eating mangoes on a doorstep, juice on their hands and faces, laughing",
+  "close-up of two hands squeezing a ripe mango, golden juice running down",
+  "an Indian kitchen window with mangoes on the sill, warm light, a letter and a clay pot",
+  "huge dark blue monsoon clouds over a yellow mango orchard, first wind in the trees",
+  "an old Indian fruit seller with a white moustache in the rain with a small pile of green pears, grey blue light",
+  "an Indian grandmother in a green sari and an old fruit seller smiling at each other in the rain under an umbrella",
+  "a white goat eating in a small garden, mango stones on the ground",
+  "Indian children running into the first monsoon rain, women pulling washing from a line"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "yellow",
+   "swell"
+  ],
+  [
+   3,
+   "no",
+   "tick"
+  ],
+  [
+   3,
+   "yes",
+   "pop"
+  ],
+  [
+   8,
+   "clouds",
+   "whoosh.long"
+  ],
+  [
+   10,
+   "july",
+   "drop"
+  ]
+ ],
+ "target": 55
+}

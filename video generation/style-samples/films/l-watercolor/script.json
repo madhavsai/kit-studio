@@ -1,0 +1,101 @@
+{
+ "css": [
+  "Cormorant Infant:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.75,
+ "tail": 2.6,
+ "art": "delicate wet-in-wet watercolour painting, soft bleeding edges, pale paper, muted greens and warm greys, lots of white space, no text, no letters, no watermark",
+ "look": {
+  "font": "Cormorant Infant",
+  "col": "#3b4a45",
+  "sh": "rgba(252,250,242,.95)",
+  "sb": 26,
+  "title": "The long walk to water",
+  "ts": 130,
+  "trans": "ink",
+  "td": 1.4,
+  "fx": [
+   "grain"
+  ],
+  "gr": 0.04,
+  "lab": "#555",
+  "words": [
+   [
+    6,
+    "nine",
+    "Nine days",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   10,
+   2,
+   3,
+   4,
+   5,
+   11,
+   6,
+   7,
+   8,
+   9
+  ],
+  "acts": []
+ },
+ "lines": [
+  "The oldest one walks in front.",
+  "The river has been dry for a month. Everyone is looking at her.",
+  "She doesn't know where the water is now. But she remembers a pond.",
+  "When she was small, in another bad year, her mother walked this way.",
+  "There was a tree with a broken arm. There was a white hill. And after the hill, there was water.",
+  "That was forty years ago.",
+  "They walk for nine days. The little ones hold on to tails.",
+  "At night, they sleep standing up, very close together.",
+  "On the tenth day, there is a tree. It has no arm at all now. But she stops, and touches it.",
+  "Then the white hill.",
+  "They smell it before they see it. The little ones start to run.",
+  "She drinks last."
+ ],
+ "pics": [
+  "an old elephant leading a family of elephants across a dry savannah",
+  "a dry cracked riverbed with a few dead trees, an elephant family standing",
+  "a baby elephant holding the tail of its mother with its trunk, golden light",
+  "a lone tree with one broken branch and a white hill in the distance",
+  "close-up of the wise wrinkled eye of an old elephant",
+  "a line of elephants walking in dust at sunset, small ones between big ones",
+  "an old elephant touching a dead tree trunk with its trunk",
+  "a white hill above dry grass with tiny elephants walking toward it",
+  "two baby elephants running with ears open through green grass",
+  "an elephant family drinking at a quiet green pond with trees reflected, an old elephant standing behind",
+  "a faded memory of a round pond with trees, pale and dreamy",
+  "an elephant family sleeping close together under a big moon"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   5,
+   "forty",
+   "swell"
+  ],
+  [
+   8,
+   "touches",
+   "tick"
+  ],
+  [
+   10,
+   "run",
+   "whoosh.long"
+  ],
+  [
+   11,
+   "last",
+   "title"
+  ]
+ ],
+ "target": 55
+}

@@ -1,0 +1,116 @@
+{
+ "css": [
+  "IM Fell English:ital@0;1",
+  "Inter:wght@500"
+ ],
+ "mood": "calm",
+ "speed": 0.95,
+ "gap": 0.55,
+ "tail": 2.6,
+ "art": "antique copperplate engraving, fine black hatching lines on aged cream paper, 18th century scientific plate, sepia, lightly hand-coloured, no text, no letters, no watermark",
+ "look": {
+  "font": "IM Fell English",
+  "w": 400,
+  "col": "#2c1c0e",
+  "sh": "rgba(247,236,208,.95)",
+  "sb": 26,
+  "title": "The Fever Tree",
+  "trans": "ink",
+  "td": 1.1,
+  "fx": [
+   "dust",
+   "grain",
+   "vig"
+  ],
+  "vg": 0.3,
+  "lab": "#3a2a18",
+  "size": 84,
+  "words": [
+   [
+    1,
+    "cinchona",
+    "Cinchona",
+    "b"
+   ],
+   [
+    6,
+    "1820",
+    "Quinine, 1820",
+    "b"
+   ],
+   [
+    11,
+    "one",
+    "One bitter tree",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   10,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   11,
+   8,
+   9
+  ],
+  "acts": []
+ },
+ "lines": [
+  "High in the Andes, there is a tree with a bitter bark.",
+  "It is called cinchona. Grind the bark, and you get a powder that fights a fever.",
+  "It is so bitter that people mixed it with sugar, wine, or water.",
+  "That fever was malaria. In hot countries, it decided who lived.",
+  "People in the mountains knew the bark first. Then priests carried it to Europe.",
+  "Some people there refused it. They thought it was a trick.",
+  "In 1820, two chemists in Paris found what made it work, and named it quinine.",
+  "Then empires wanted the tree itself. Seeds were carried out in secret.",
+  "Soon there were whole hillsides of it, in India and in Java.",
+  "One plant had become a machine of empire.",
+  "With a spoon of bitter powder, armies went where they could not go before.",
+  "Look at the leaf. So much history, on one small branch."
+ ],
+ "pics": [
+  "steep misty Andes mountains covered with cloud forest, a tall slender tree in front",
+  "botanical plate of a cinchona branch with leaves, small pink flowers, seed pods and a piece of bark",
+  "a giant mosquito drawn as a scientific plate, with enlarged details of the head and wing",
+  "a sailing ship leaving a South American harbour with mountains behind, crates on the shore",
+  "18th century European doctors in wigs arguing around a table with a jar of powder",
+  "two chemists in an early 19th century laboratory with glass retorts, flames and jars",
+  "a man hiding small seed bags in a wooden box at night by lantern light in a jungle",
+  "a colonial plantation on terraced tropical hills, rows of young trees, workers carrying baskets",
+  "a column of 19th century soldiers marching through a tropical jungle",
+  "close-up engraving of a single leaf with fine veins, a small beetle beside it",
+  "an antique bottle, a wine glass, sugar lumps and a jar of powder on a table",
+  "a map table with a globe, compasses, plants in glass cases and ships in the window"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "cinchona",
+   "marker"
+  ],
+  [
+   6,
+   "quinine",
+   "title"
+  ],
+  [
+   7,
+   "secret",
+   "tick"
+  ],
+  [
+   10,
+   "armies",
+   "hit"
+  ]
+ ],
+ "target": 55
+}

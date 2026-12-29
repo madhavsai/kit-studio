@@ -1,0 +1,2005 @@
+{
+ "x-billion-dark-cinema": {
+  "css": [
+   "Cinzel:wght@600",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.8,
+  "tail": 2.4,
+  "target": 55,
+  "art": "dark cinematic photograph, black and deep gold, low key light, slow luxury mood, minimal, an elderly Indian businessman seen from behind or in shadow, no text, no letters, no watermark",
+  "look": {
+   "font": "Cinzel",
+   "w": 600,
+   "col": "#e9c77b",
+   "sb": 20,
+   "size": 84,
+   "title": "THE QUIET OWNER",
+   "ts": 120,
+   "trans": "light",
+   "td": 1,
+   "fx": [
+    "dust",
+    "grain",
+    "vig"
+   ],
+   "gr": 0.08,
+   "words": [
+    [
+     4,
+     "rent",
+     "He owns the building.",
+     "b"
+    ],
+    [
+     11,
+     "quiet",
+     "Quiet.",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "There's a man who sits at the back of the cafe.",
+   "Same table. Same coffee. A shirt with a repaired collar.",
+   "Young men come in and talk loudly about money.",
+   "They park badly. They leave their keys where you can see them.",
+   "He says nothing. They pay him rent.",
+   "He bought the first room in this street with four years of not buying other things.",
+   "When it earned, he didn't celebrate. He bought the room next door.",
+   "Once, somebody asked him for the secret. He seemed embarrassed.",
+   "I waited, he said. It was very boring.",
+   "People want a better story than that. So they went to ask someone louder.",
+   "He finishes his coffee. He takes the cup back to the counter himself.",
+   "Some things grow best where it's quiet."
+  ],
+  "pics": [
+   "an old man sitting alone in the back of a dark cafe, one warm lamp",
+   "close-up of a white coffee cup on a dark wooden table, gold light",
+   "young men in expensive suits laughing in a dark golden cafe",
+   "shiny car keys on a dark table, gold light",
+   "a tall old building at night with golden windows, seen from below",
+   "a narrow old street at dusk, one lit window",
+   "two lit windows side by side in a dark old building",
+   "an old man's hands folded on a table, dark, gold light",
+   "an old clock on a dark wall, golden light",
+   "an empty chair at a dark cafe table",
+   "an old man walking to a cafe counter with a cup, silhouette",
+   "an old man walking away down a dark street with golden street lamps"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    4,
+    "rent",
+    "hit"
+   ],
+   [
+    8,
+    "boring",
+    "tock"
+   ],
+   [
+    11,
+    "quiet",
+    "swell"
+   ]
+  ]
+ },
+ "x-naval-convoy-chart": {
+  "css": [
+   "Special Elite",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.55,
+  "tail": 2.4,
+  "target": 55,
+  "art": "moody oil-painted 1940s naval scene, grey North Atlantic, merchant ships in fog, war diary mood, muted blue-grey, no text, no letters, no watermark",
+  "look": {
+   "font": "Special Elite",
+   "w": 400,
+   "col": "#efe6cf",
+   "size": 70,
+   "title": "WHY SHIPS CROSSED IN A GROUP",
+   "ts": 92,
+   "trans": "fade",
+   "td": 0.9,
+   "fx": [
+    "fog",
+    "grain"
+   ],
+   "gr": 0.1,
+   "fog": "rgba(190,205,215,.22)",
+   "words": [
+    [
+     0,
+     "1941",
+     "North Atlantic, 1941",
+     "tl"
+    ],
+    [
+     5,
+     "dot",
+     "one dot, or one bigger dot",
+     "b"
+    ],
+    [
+     8,
+     "escorts",
+     "the escorts",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "The North Atlantic, 1941. Forty ships, and no lights.",
+   "They carry wheat, fuel, and boots. Under the water, submarines are looking for them.",
+   "It looks like a mistake. Forty ships together is a very big target.",
+   "Surely it's safer to go alone, and hide?",
+   "But think about the sea. It's enormous. From a submarine, you can see a few miles.",
+   "Forty ships alone make forty dots to find. Together, they're one dot, a little bigger.",
+   "So most days, the submarine sees nothing at all.",
+   "And when it does find them, it can only attack a few before it has to hide.",
+   "Because the escorts are there, small fast warships, listening.",
+   "Slowest ship sets the speed. Nobody likes that. Everybody does it.",
+   "Many ships were still lost, and many sailors.",
+   "But together, more of them saw the harbour."
+  ],
+  "pics": [
+   "a large group of dark merchant ships at night on a rough grey sea",
+   "a submarine under dark green water, seen from the side",
+   "aerial view of forty ships in neat rows on a grey ocean",
+   "one lonely merchant ship on a huge empty grey ocean",
+   "view through a periscope of an empty grey horizon",
+   "an old naval chart with a small cluster of ship models on it",
+   "a tired submarine captain at a periscope in dim red light",
+   "an explosion far away on a dark sea at night, ships in silhouette",
+   "a small warship cutting through big waves, spray",
+   "an old rusty merchant ship with thick smoke, other ships beside it",
+   "an empty lifeboat on a calm grey sea at dawn",
+   "ships arriving at a misty harbour at dawn, small crowd waving"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "submarines",
+    "drop"
+   ],
+   [
+    5,
+    "dot",
+    "tick"
+   ],
+   [
+    7,
+    "attack",
+    "hit"
+   ],
+   [
+    11,
+    "harbour",
+    "swell"
+   ]
+  ]
+ },
+ "x-finance-diorama-3d": {
+  "css": [
+   "Playfair Display:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.4,
+  "target": 55,
+  "art": "film-like miniature diorama on an old wooden desk, 17th century Dutch objects, gold coins, papers, tulips, candle light, shallow depth of field, no text, no letters, no watermark",
+  "look": {
+   "font": "Playfair Display",
+   "w": 700,
+   "col": "#f7e3b0",
+   "title": "The tulip that cost a house",
+   "ts": 112,
+   "trans": "push",
+   "td": 0.7,
+   "cut": 1,
+   "fx": [
+    "dust",
+    "vig"
+   ],
+   "vg": 0.35,
+   "words": [
+    [
+     0,
+     "1637",
+     "Haarlem, 1637",
+     "b"
+    ],
+    [
+     5,
+     "paper",
+     "selling paper",
+     "b"
+    ],
+    [
+     8,
+     "february",
+     "February",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Holland, 1637. This is a flower. It costs as much as a house.",
+   "Tulips are new here, and the striped ones are rare.",
+   "You can't make more of them quickly. A bulb takes years.",
+   "So the price goes up. And when a price goes up, people come to watch.",
+   "Then they come to buy.",
+   "In winter, the bulbs are under the ground. So they sell paper, a promise of a bulb.",
+   "The paper is sold again. And again. In a tavern, with beer.",
+   "Nobody here wants a flower.",
+   "Then, one day in February, there's an auction, and nobody bids.",
+   "In days, the promises are worth almost nothing.",
+   "Later writers said it ruined the whole country. Historians now think it hurt far fewer people.",
+   "The flower didn't change at all. It opened in April, like always."
+  ],
+  "pics": [
+   "one red and white striped tulip in a glass on an old desk with gold coins",
+   "a striped red and white tulip close-up beside an old botanical drawing",
+   "brown tulip bulbs on a wooden desk with a small brass scale",
+   "miniature Dutch merchants in black hats around a table with a bulb",
+   "a crowded candle-lit Dutch tavern with men in black hats raising hands",
+   "old paper contracts with wax seals on a wooden desk beside a candle",
+   "beer mugs, gold coins and paper notes on a tavern table",
+   "a wilted tulip forgotten among piles of gold coins",
+   "an empty tavern auction room with empty chairs, cold light",
+   "paper notes burning in a candle flame on an old desk",
+   "an old open history book with a pressed tulip",
+   "a sunny field of tulips seen through an old Dutch window"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "house",
+    "title"
+   ],
+   [
+    3,
+    "up",
+    "riser"
+   ],
+   [
+    6,
+    "again",
+    "coin"
+   ],
+   [
+    8,
+    "nobody",
+    "drop"
+   ],
+   [
+    11,
+    "opened",
+    "swell"
+   ]
+  ]
+ },
+ "x-heritage-architecture-walk": {
+  "css": [
+   "Eczar:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.55,
+  "tail": 2.4,
+  "target": 55,
+  "art": "realistic 3D reconstruction of the medieval Indian city of Hampi in its great days, granite temples, carved pillars, busy bazaar, golden light, no text, no letters, no watermark",
+  "look": {
+   "font": "Eczar",
+   "w": 700,
+   "col": "#fff0cf",
+   "title": "Hampi, before it fell",
+   "ts": 120,
+   "trans": "fade",
+   "td": 1,
+   "fx": [
+    "dust"
+   ],
+   "words": [
+    [
+     0,
+     "1520",
+     "around 1520",
+     "b"
+    ],
+    [
+     5,
+     "chariot",
+     "the stone chariot",
+     "b"
+    ],
+    [
+     10,
+     "1565",
+     "1565",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Come in by the north road. It's about 1520.",
+   "You'll smell it first. Pepper, horses, and jasmine.",
+   "The market street is wide, with stone pillars on both sides.",
+   "Travellers wrote that jewels were sold here, in the open.",
+   "A visitor from Portugal said the city looked as large as Rome.",
+   "Here's the stone chariot. It's a small temple, made to look ready to leave.",
+   "Put your hand on the pillar. It's cold, even now.",
+   "Water comes in on stone channels, to pools with steps like folded paper.",
+   "The queen's elephants live better than most people.",
+   "In the evening, there are lamps on every step.",
+   "In 1565, there was a battle, far from here. The army lost. The city was attacked and left.",
+   "The road is still here. So are the stones. Walk slowly."
+  ],
+  "pics": [
+   "a wide stone road leading to a grand medieval Indian city among giant granite boulders",
+   "baskets of spices and jasmine garlands in a medieval Indian bazaar",
+   "a long medieval Indian market street with stone pillared halls on both sides, crowds",
+   "a merchant selling red gems and pearls on a cloth in a medieval Indian bazaar",
+   "a Portuguese traveller in 16th century clothes looking over a huge Indian city from a hill",
+   "a carved granite stone chariot temple in a courtyard, golden light",
+   "a hand touching a finely carved granite temple pillar",
+   "a geometric stepped stone tank filled with clear water",
+   "decorated elephants in front of a long domed stone elephant stable",
+   "a medieval Indian temple tower at dusk with thousands of oil lamps",
+   "a medieval Indian city with smoke at sunset, empty street",
+   "ruins of Hampi today, stone pillars among boulders at sunrise"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "market",
+    "whoosh.long"
+   ],
+   [
+    5,
+    "chariot",
+    "tick"
+   ],
+   [
+    10,
+    "battle",
+    "drop"
+   ],
+   [
+    11,
+    "road",
+    "swell"
+   ]
+  ]
+ },
+ "x-ancient-athens-3d": {
+  "css": [
+   "Philosopher:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.4,
+  "target": 55,
+  "art": "clean 3D architectural reconstruction of the ancient Indus city of Mohenjo-daro, brick streets, great bath with colonnade, clear sky, soft daylight, no text, no letters, no watermark",
+  "look": {
+   "font": "Philosopher",
+   "w": 700,
+   "col": "#fff",
+   "sh": "rgba(70,30,10,.85)",
+   "title": "A day at the Great Bath",
+   "ts": 120,
+   "trans": "push",
+   "td": 0.7,
+   "fx": [
+    "dust"
+   ],
+   "words": [
+    [
+     3,
+     "twelve",
+     "12 m × 7 m",
+     "b"
+    ],
+    [
+     5,
+     "bitumen",
+     "bitumen: natural tar",
+     "b"
+    ],
+    [
+     10,
+     "read",
+     "not yet read",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "It's morning in Mohenjo-daro, about four and a half thousand years ago.",
+   "The streets are straight. The drains are covered.",
+   "At the high end of the city, there's a pool.",
+   "It's about twelve metres long, and seven wide. Deeper than you are tall.",
+   "There are steps at both ends. The bricks fit so well that you can't push a knife between them.",
+   "Behind them, there's a layer of bitumen, a natural tar, to keep the water in.",
+   "A well fills it. A big drain empties it.",
+   "Small rooms stand around the sides. Someone's waiting in one.",
+   "Why did they come? To wash? To pray? We think it was important. We don't know.",
+   "There's no palace here that we're sure of. No giant king in stone.",
+   "They left writing, very small, on seals. Nobody has read it yet.",
+   "But the pool, we understand. It's hot. The water is cool."
+  ],
+  "pics": [
+   "aerial view of an ancient brick city with straight streets beside a river, morning",
+   "an ancient brick street with a covered drain along the side",
+   "a large rectangular ancient brick pool in a courtyard with columns",
+   "an ancient brick pool seen from above, still clear water",
+   "close-up of very precise ancient brickwork and steps going into water",
+   "cutaway of an ancient brick wall with a black tar layer",
+   "a tall arched ancient brick drain, a person standing inside for scale",
+   "a small ancient brick room with a doorway, soft light",
+   "people in simple cotton clothes standing around an ancient pool",
+   "a small ancient stone sculpture of a bearded man, museum light",
+   "an ancient square stone seal with an animal carving",
+   "sunlight on rippling water in an ancient brick pool, columns reflected"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "pool",
+    "tick"
+   ],
+   [
+    6,
+    "well",
+    "drop"
+   ],
+   [
+    10,
+    "seals",
+    "tock"
+   ],
+   [
+    11,
+    "water",
+    "swell"
+   ]
+  ]
+ },
+ "x-astrum-space-odyssey": {
+  "css": [
+   "Jost:wght@500",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "realistic space photograph, Saturn and its rings, a small golden spacecraft with a white dish antenna, deep black space, cinematic light, no text, no letters, no watermark",
+  "look": {
+   "font": "Jost",
+   "w": 500,
+   "col": "#f3e9d2",
+   "size": 70,
+   "sp": 2,
+   "title": "THE SPACECRAFT THAT DIVED INTO SATURN",
+   "ts": 74,
+   "trans": "fade",
+   "td": 1.2,
+   "fx": [
+    "dust"
+   ],
+   "words": [
+    [
+     0,
+     "1997",
+     "1997",
+     "b"
+    ],
+    [
+     1,
+     "2004",
+     "2004",
+     "b"
+    ],
+    [
+     7,
+     "twenty",
+     "22 dives",
+     "b"
+    ],
+    [
+     9,
+     "september",
+     "15 September 2017",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "In 1997, a spacecraft called Cassini left the Earth.",
+   "It took seven years to reach Saturn. It arrived in 2004.",
+   "It was supposed to stay for four years. It stayed for thirteen.",
+   "It dropped a small lander on Titan, a moon with lakes of liquid gas.",
+   "It flew through water that sprays out of a little white moon, Enceladus.",
+   "Under that ice, there's an ocean. Maybe something could live there.",
+   "But the fuel was nearly gone. And a dead spacecraft can fall anywhere.",
+   "So they gave it one last job. Twenty-two dives, between the rings and the planet.",
+   "No one had ever been in there.",
+   "On the fifteenth of September, 2017, it turned towards the clouds.",
+   "It kept its antenna pointed at home for as long as it could.",
+   "It burned up, so that it could never harm the little white moon."
+  ],
+  "pics": [
+   "a rocket launch at night with bright flame",
+   "a tiny spacecraft approaching the planet Saturn with rings",
+   "Saturn with its rings lit by the Sun from behind",
+   "an orange foggy moon surface with a dark lake and small rounded stones",
+   "a small white icy moon with jets of water spraying into space",
+   "cutaway of an icy moon with a dark blue ocean under the ice",
+   "a golden spacecraft floating silently in shadow above Saturn's rings",
+   "a small spacecraft flying through the gap between Saturn and its rings",
+   "Saturn's rings seen from very close, thousands of thin lines",
+   "a spacecraft descending toward golden clouds of Saturn",
+   "a spacecraft glowing with heat in the upper clouds of Saturn",
+   "a tiny bright streak of light above the huge golden planet Saturn"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "left",
+    "whoosh.long"
+   ],
+   [
+    7,
+    "dives",
+    "riser"
+   ],
+   [
+    9,
+    "turned",
+    "drop"
+   ],
+   [
+    11,
+    "burned",
+    "swell"
+   ]
+  ]
+ },
+ "x-cellular-bio-3d": {
+  "css": [
+   "Comfortaa:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.4,
+  "target": 55,
+  "art": "bioluminescent microscopic 3D world inside a living cell, deep blue, glowing filaments and round vesicles, underwater light, scientific but dreamy, no text, no letters, no watermark",
+  "look": {
+   "font": "Comfortaa",
+   "w": 700,
+   "col": "#bff6ff",
+   "sh": "rgba(0,20,60,.95)",
+   "size": 76,
+   "title": "The little walker",
+   "ts": 130,
+   "trans": "iris",
+   "td": 0.8,
+   "fx": [
+    "dust"
+   ],
+   "words": [
+    [
+     2,
+     "kinesin",
+     "kinesin",
+     "b"
+    ],
+    [
+     4,
+     "eight",
+     "8 nanometres a step",
+     "b"
+    ],
+    [
+     6,
+     "hundred",
+     "about 100 steps a second",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Right now, inside you, something is walking.",
+   "It has two feet, a long thin body, and no head at all.",
+   "It's a protein. Its name is kinesin.",
+   "It walks along a thin track, like a rope through a dark sea.",
+   "Each step is eight nanometres. That's eight millionths of a millimetre.",
+   "And for every step, it spends one tiny packet of energy.",
+   "When it's in a hurry, it can take about a hundred steps in a second.",
+   "On its back, it pulls a bag much bigger than itself.",
+   "Inside the bag, there may be a message, for the far end of a nerve.",
+   "That nerve can be a metre long. For the walker, it's a journey of days.",
+   "There are crowds of them in there. Nobody gives directions.",
+   "You're sitting still. But you've never been empty, or quiet."
+  ],
+  "pics": [
+   "a glowing blue cell interior with long filaments, wide view",
+   "a glowing two-legged molecular motor protein walking on a filament",
+   "close-up of a glowing protein with two rounded feet on a tube",
+   "a long glowing microtubule stretching through blue darkness",
+   "close-up of a protein foot touching a beaded glowing track",
+   "a small bright spark of light beside a glowing protein foot",
+   "a glowing motor protein moving fast with light trails on a filament",
+   "a small two-legged protein pulling a huge glowing round bubble along a filament",
+   "a translucent glowing sphere filled with tiny bright particles",
+   "a very long glowing nerve fibre going into the distance",
+   "many small glowing motor proteins carrying bubbles on many crossing filaments",
+   "a silhouette of a sitting person filled with glowing blue filaments"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "kinesin",
+    "tick"
+   ],
+   [
+    5,
+    "energy",
+    "pop"
+   ],
+   [
+    7,
+    "bag",
+    "swell"
+   ]
+  ]
+ },
+ "x-cosmos-ambient-odyssey": {
+  "css": [
+   "Raleway:wght@300",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.9,
+  "gap": 1.0,
+  "tail": 2.4,
+  "target": 55,
+  "art": "very slow dreamy deep space scene, galaxies, soft nebula, tiny Earth, dark violet and teal, realistic, vast emptiness, no text, no letters, no watermark",
+  "look": {
+   "font": "Raleway",
+   "w": 300,
+   "col": "#e8ecff",
+   "size": 80,
+   "sp": 3,
+   "title": "How far has our voice travelled?",
+   "ts": 92,
+   "trans": "fade",
+   "td": 1.6,
+   "fx": [
+    "dust"
+   ],
+   "words": [
+    [
+     4,
+     "light",
+     "at the speed of light",
+     "b"
+    ],
+    [
+     7,
+     "hundred",
+     "about 100 light years",
+     "b"
+    ],
+    [
+     8,
+     "thousand",
+     "the galaxy: 100,000 light years",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Say something. Anything.",
+   "Your voice stops in this room. Sound needs air.",
+   "But about a hundred years ago, we began to use strong radio.",
+   "Songs. Weather. Football scores.",
+   "Some of it leaked past the air, and kept going, at the speed of light.",
+   "It passed Mars in minutes. It passed Neptune in hours.",
+   "It passed the nearest stars before the singers were old.",
+   "Today, the first of it is about a hundred light years away.",
+   "It sounds far. Our galaxy is a hundred thousand across.",
+   "On a map of it, our voice is a small dot.",
+   "And it's very faint now. Fainter than the noise of the stars.",
+   "Still. We said hello, without meaning to."
+  ],
+  "pics": [
+   "the Earth alone in dark space, soft light",
+   "a quiet dark room with a window full of stars",
+   "an old tall radio tower at night under the stars",
+   "an old wooden radio glowing in the dark, stars outside",
+   "faint rings of light spreading out from a tiny Earth",
+   "the blue planet Neptune in deep darkness, distant tiny Sun",
+   "a pair of close bright stars in a soft nebula",
+   "a thin glowing bubble around a tiny star in a huge star field",
+   "the whole Milky Way galaxy from outside, one tiny marked glow",
+   "a spiral galaxy seen from above, soft light, vast dark around",
+   "a faint fading ripple of light among many stars",
+   "a tiny blue Earth far away among endless stars"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    4,
+    "leaked",
+    "swell"
+   ],
+   [
+    7,
+    "hundred",
+    "tick"
+   ],
+   [
+    11,
+    "hello",
+    "swell"
+   ]
+  ]
+ },
+ "x-speculative-ship-systems": {
+  "css": [
+   "Saira Condensed:wght@800",
+   "Inter:wght@500"
+  ],
+  "mood": "driving",
+  "speed": 1.0,
+  "gap": 0.45,
+  "tail": 2.4,
+  "target": 55,
+  "art": "detailed sci-fi concept art, comic-book ink and colour, giant space elevator cable rising from an ocean platform, engineering cutaway, no text, no letters, no watermark",
+  "look": {
+   "font": "Saira Condensed",
+   "w": 800,
+   "col": "#0c1420",
+   "box": "#ffc62e",
+   "size": 88,
+   "title": "COULD WE BUILD A LIFT TO SPACE?",
+   "ts": 110,
+   "trans": "slice",
+   "td": 0.45,
+   "cut": 1,
+   "gut": "#ffc62e",
+   "fx": [
+    "dots"
+   ],
+   "words": [
+    [
+     2,
+     "thirty",
+     "36,000 KM UP",
+     "l"
+    ],
+    [
+     4,
+     "counterweight",
+     "COUNTERWEIGHT",
+     "l"
+    ],
+    [
+     6,
+     "cable",
+     "THE PROBLEM: THE CABLE",
+     "l"
+    ],
+    [
+     9,
+     "nanotubes",
+     "CARBON NANOTUBES",
+     "l"
+    ]
+   ]
+  },
+  "lines": [
+   "Rockets are loud, and mostly fuel. What if we took the lift?",
+   "The idea's old, and the physics works. On paper.",
+   "Go up about thirty-six thousand kilometres, over the equator.",
+   "There, an orbit takes exactly one day. So the station stays above one spot.",
+   "Hang a cable down. Put a counterweight further out, to keep it tight.",
+   "Now a climber can go up it, with no rocket at all. It takes about a week.",
+   "Here's the problem. The cable has to hold itself.",
+   "Make it from steel, and it would snap under its own weight, long before that.",
+   "We need something far stronger, and far lighter.",
+   "Carbon nanotubes might be strong enough. So far, the perfect ones are tiny.",
+   "Then there's lightning, old satellites, and one very long fall.",
+   "So, not yet. But press the button, and be patient."
+  ],
+  "pics": [
+   "a giant space elevator cable rising from the ocean into space, tiny ships below",
+   "an engineer's desk with drawings of a cable from Earth to space",
+   "a space station above the Earth's equator with a cable going down",
+   "the Earth from space with a glowing ring orbit and one station",
+   "a long cable from Earth to a big rock counterweight far in space",
+   "a round climbing vehicle with solar panels on a cable above clouds",
+   "close-up of a giant cable under extreme tension, strands breaking",
+   "a snapped giant steel cable whipping through clouds",
+   "a scientist holding up a tiny thread of black material in a laboratory",
+   "a glowing honeycomb carbon tube under a microscope",
+   "lightning striking a huge cable tower in the ocean, satellites above",
+   "a finger pressing a glowing lift button inside a futuristic cabin with stars outside"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "lift",
+    "title"
+   ],
+   [
+    2,
+    "up",
+    "riser"
+   ],
+   [
+    7,
+    "snap",
+    "hit"
+   ],
+   [
+    10,
+    "lightning",
+    "hit"
+   ],
+   [
+    11,
+    "button",
+    "click.confirm"
+   ]
+  ]
+ },
+ "x-illustrated-civilization-story": {
+  "css": [
+   "Alegreya:ital,wght@0,700;1,700",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.4,
+  "target": 55,
+  "art": "hand-drawn ink portrait and scene on pale cream paper, brown wash, ancient scholars, dry humour, history book illustration, no text, no letters, no watermark",
+  "look": {
+   "font": "Alegreya",
+   "w": 700,
+   "col": "#3a2412",
+   "sh": "rgba(250,240,220,.95)",
+   "sb": 22,
+   "title": "Who invented zero?",
+   "ts": 140,
+   "trans": "ink",
+   "td": 0.9,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.06,
+   "lab": "#4a3828",
+   "words": [
+    [
+     1,
+     "babylon",
+     "Babylon",
+     "b"
+    ],
+    [
+     2,
+     "maya",
+     "the Maya",
+     "b"
+    ],
+    [
+     5,
+     "628",
+     "628 CE",
+     "b"
+    ],
+    [
+     9,
+     "baghdad",
+     "Baghdad",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Who invented nothing?",
+   "In Babylon, writers left a gap in their numbers. Later, they put a small mark in it.",
+   "The Maya, far away, drew a shell. Nobody told anybody.",
+   "But these were empty chairs. They said, there's nothing here.",
+   "In India, somebody asked a stranger question. What if nothing is a number?",
+   "In 628, Brahmagupta wrote down rules for it.",
+   "Take a number from itself, and you get it. Add it to anything, and nothing happens.",
+   "Then he tried to divide by it, and got into trouble.",
+   "To be fair, so has everyone since.",
+   "The idea travelled with traders, to Baghdad, and then to Europe.",
+   "Some people in Europe didn't trust it. A number that can be made from air?",
+   "Now it's half of everything your phone knows."
+  ],
+  "pics": [
+   "an empty round clay bowl on a wooden table, ink drawing",
+   "a Babylonian scribe pressing marks into a clay tablet",
+   "a Maya scholar painting a shell symbol on a stone wall in the jungle",
+   "a row of wooden chairs, one of them empty, ink drawing",
+   "an ancient Indian scholar sitting under a tree thinking, palm leaf manuscripts",
+   "an ancient Indian mathematician writing with a stylus on a palm leaf",
+   "an ancient Indian teacher with students and small piles of pebbles",
+   "a confused ancient scholar surrounded by scattered palm leaves",
+   "a modern student with head on desk among papers, ink drawing",
+   "a camel caravan with books and scrolls crossing a desert toward a city with domes",
+   "medieval European merchants looking suspiciously at a round symbol on a table",
+   "a hand holding a modern phone drawn in brown ink"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "nothing",
+    "drop"
+   ],
+   [
+    4,
+    "nothing",
+    "tick"
+   ],
+   [
+    5,
+    "rules",
+    "marker"
+   ],
+   [
+    7,
+    "divide",
+    "hit"
+   ],
+   [
+    11,
+    "phone",
+    "pop"
+   ]
+  ]
+ },
+ "x-schooloflife-vintage-collage": {
+  "css": [
+   "Abril Fatface",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.7,
+  "tail": 2.4,
+  "target": 55,
+  "art": "vintage paper collage, black ink engraving figures on white paper, one bright orange shape, minimal, thoughtful, editorial, no text, no letters, no watermark",
+  "look": {
+   "font": "Abril Fatface",
+   "w": 400,
+   "col": "#111",
+   "sh": "rgba(255,255,255,.95)",
+   "sb": 22,
+   "title": "Why we're rude at home",
+   "ts": 130,
+   "size": 88,
+   "trans": "tear",
+   "td": 0.7,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.05,
+   "lab": "#333",
+   "words": [
+    [
+     4,
+     "safe",
+     "because it's safe",
+     "b"
+    ],
+    [
+     10,
+     "tired",
+     "“I'm tired. It isn't you.”",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "All day, you were charming.",
+   "You smiled at a man who sent the wrong file, twice.",
+   "Then you came home, and you were cruel about a spoon.",
+   "Why do we give strangers our best, and family what's left?",
+   "One reason is almost sweet. We do it because it's safe.",
+   "The man with the wrong file might leave. The person with the spoon won't.",
+   "So all the things we couldn't say at work come out in the kitchen.",
+   "It isn't really about the spoon. It's hardly ever about the spoon.",
+   "But safe isn't the same as made of stone.",
+   "They keep count, quietly. Everybody does.",
+   "So try one small sentence, at the door. I'm tired. It isn't you.",
+   "And wash the spoon."
+  ],
+  "pics": [
+   "a polite engraved gentleman bowing, orange circle behind him",
+   "an engraved office worker smiling at a pile of papers, orange square",
+   "a single large engraved spoon with an orange sun behind it",
+   "an engraved couple sitting far apart at a long table, orange shape between them",
+   "an engraved house with an orange door",
+   "an engraved open door and a person waiting inside, orange light",
+   "an engraved kettle with black smoke filling a room, orange flame",
+   "many engraved spoons falling like rain, one orange",
+   "an engraved cracked heart-shaped stone with an orange line",
+   "an engraved old woman knitting with orange thread",
+   "an engraved tired man at a doorway holding his hat, orange light behind",
+   "an engraved hand holding a shining spoon above water, orange circle"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "spoon",
+    "hit"
+   ],
+   [
+    4,
+    "safe",
+    "tick"
+   ],
+   [
+    7,
+    "spoon",
+    "coin"
+   ],
+   [
+    11,
+    "wash",
+    "pop"
+   ]
+  ]
+ },
+ "x-teded-editorial-cutout": {
+  "css": [
+   "Gaegu:wght@700",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "soft layered paper-cut storybook illustration, textured coloured paper, gentle shadows, warm desert colours, no text, no letters, no watermark",
+  "look": {
+   "font": "Gaegu",
+   "w": 700,
+   "col": "#fff",
+   "out": "#5a3320",
+   "title": "The crow and the empty pot",
+   "ts": 130,
+   "trans": "page",
+   "td": 0.9,
+   "fps": 12,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.04,
+   "words": [
+    [
+     4,
+     "pebble",
+     "one pebble",
+     "b"
+    ],
+    [
+     8,
+     "rising",
+     "the water is rising",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "It hadn't rained for ninety days.",
+   "A crow found a pot. At the bottom, there was water.",
+   "Her neck was too short. She tried twice, to be sure.",
+   "She pushed the pot. The pot didn't move. It was a serious pot.",
+   "So she sat down, and looked at a pebble.",
+   "You know this story. Everybody tells you about the clever part.",
+   "They don't tell you about pebble number nine, when nothing had changed.",
+   "Or pebble twenty, when a goat came by and laughed.",
+   "The water was rising. But only she could see it, and only a little.",
+   "Pebble thirty-one. Pebble thirty-two.",
+   "And then, one drink. The best one anybody's ever had.",
+   "She left the pebbles in. For the goat."
+  ],
+  "pics": [
+   "a dry paper-cut desert landscape with a big orange sun and a dead tree",
+   "a small clever black crow made of cut paper looking into a tall clay pot",
+   "a small clever black crow made of cut paper with its head stuck in a tall clay pot",
+   "a small clever black crow made of cut paper pushing against a big heavy clay pot",
+   "a small clever black crow made of cut paper staring at one small round pebble",
+   "a small paper-cut audience of animals listening to a storyteller",
+   "a small clever black crow made of cut paper very tired holding a pebble in its beak beside a pot, hot sun",
+   "a laughing paper-cut goat beside a tired crow and a pot",
+   "cutaway of a clay pot with pebbles at the bottom and water rising",
+   "a small clever black crow made of cut paper dropping a pebble into a clay pot, big sun setting",
+   "a small clever black crow made of cut paper happily drinking from a full clay pot",
+   "a paper-cut goat drinking from a clay pot full of pebbles, a crow flying away at sunset"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    4,
+    "pebble",
+    "pop"
+   ],
+   [
+    6,
+    "nine",
+    "drop"
+   ],
+   [
+    7,
+    "laughed",
+    "pop"
+   ],
+   [
+    9,
+    "pebble",
+    "tick"
+   ],
+   [
+    10,
+    "drink",
+    "swell"
+   ]
+  ]
+ },
+ "f-15-tactile-gouache-motion": {
+  "css": [
+   "Caveat Brush",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.55,
+  "tail": 2.4,
+  "target": 55,
+  "art": "hand-painted gouache illustration, thick matte paint, visible brush texture, soft rounded shapes, green and coral palette, no text, no letters, no watermark",
+  "look": {
+   "font": "Caveat Brush",
+   "w": 400,
+   "col": "#fff6e2",
+   "out": "#27503f",
+   "title": "The gardener who planted for later",
+   "ts": 110,
+   "trans": "brush",
+   "td": 1,
+   "fps": 10,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.05,
+   "words": [
+    [
+     3,
+     "thirty",
+     "ready in thirty years",
+     "b"
+    ],
+    [
+     11,
+     "shade",
+     "shade",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "There was a hill with no trees. Not one.",
+   "A woman came with a small spade, and a bag of seeds.",
+   "What are you planting? asked a man. Shade, she said.",
+   "When will it be ready? In about thirty years.",
+   "He looked at her grey hair, and he was kind enough to say nothing.",
+   "She carried water every evening. The goats ate half of it. She planted it again.",
+   "The trees came up to her knee. Then to her shoulder.",
+   "She talked to them. Mostly about the goats.",
+   "One spring, she didn't come. The rain came instead.",
+   "The trees went on without being told.",
+   "Now there are children on the hill. It's a very hot day.",
+   "They don't know why it's here. They just sit down in the shade."
+  ],
+  "pics": [
+   "a bare round green hill under a big pale sky",
+   "an old woman gardener with a straw hat and a blue dress walking up a bare hill with a spade and a bag",
+   "an old woman gardener with a straw hat and a blue dress kneeling and planting a seed, a man on the path watching",
+   "an old woman gardener with a straw hat and a blue dress smiling up at a tall man in a hat",
+   "a tall man in a hat scratching his head on a hill path",
+   "goats eating tiny green plants on a hill, an old woman running toward them",
+   "an old woman gardener with a straw hat and a blue dress standing between small young trees",
+   "an old woman gardener with a straw hat and a blue dress sitting beside a small tree talking to it",
+   "soft rain on a hill with young trees, an empty path, a spade left standing",
+   "tall green trees growing on a round hill",
+   "children running up a hill full of big green trees, hot yellow sky",
+   "children sitting in the cool shade under a huge tree, a small old spade by the trunk"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "shade",
+    "tick"
+   ],
+   [
+    5,
+    "goats",
+    "pop"
+   ],
+   [
+    8,
+    "rain",
+    "drop"
+   ],
+   [
+    10,
+    "children",
+    "coin"
+   ],
+   [
+    11,
+    "shade",
+    "swell"
+   ]
+  ]
+ },
+ "f-17-cinemascope-35mm-trailer": {
+  "css": [
+   "Bebas Neue",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.9,
+  "tail": 2.4,
+  "target": 55,
+  "art": "cinematic 35mm anamorphic film still, wide shot, grainy, uneasy mood, remote dry village, old stone well, teal and orange dusk, no text, no letters, no watermark",
+  "look": {
+   "font": "Bebas Neue",
+   "w": 400,
+   "col": "#f0e6d6",
+   "size": 100,
+   "sp": 10,
+   "title": "THIS SUMMER",
+   "ts": 110,
+   "trans": "light",
+   "td": 0.8,
+   "fx": [
+    "grain",
+    "vig",
+    "dust"
+   ],
+   "gr": 0.13,
+   "words": [
+    [
+     3,
+     "answered",
+     "IT ANSWERED",
+     "b"
+    ],
+    [
+     7,
+     "deeper",
+     "DEEPER",
+     "b"
+    ],
+    [
+     11,
+     "well",
+     "THE WELL",
+     "c",
+     260
+    ]
+   ]
+  },
+  "lines": [
+   "In this village, the well had been dry for eleven years.",
+   "Children still dropped stones in it, and counted.",
+   "One. Two. Three. Tap.",
+   "Then one evening, a girl called her name down. And it answered.",
+   "Not an echo. An echo doesn't get your name wrong.",
+   "Her father brought a rope.",
+   "The village stood around, and nobody stood close.",
+   "He went deeper than the rope was long.",
+   "In the morning, there was water. It was warm.",
+   "Don't drink it, said the oldest woman. She wouldn't say why.",
+   "But it was so hot. And the girl was so thirsty.",
+   "The Well."
+  ],
+  "pics": [
+   "an old stone well in the middle of an empty dusty village square at dusk",
+   "two children leaning over an old stone well, dry land",
+   "view straight down into a deep dark stone well",
+   "a young girl alone at an old well at dusk, wind in her hair",
+   "close-up of a frightened young girl's face lit from below, dusk",
+   "a man with a long rope and a lantern beside a stone well at night",
+   "villagers standing in a wide circle around a well at night with lanterns",
+   "a man with a lantern hanging on a rope deep inside a dark stone shaft",
+   "still dark water filling an old stone well to the top at dawn",
+   "an old woman's face in shadow with a shawl, one hand raised",
+   "a hand reaching toward dark water in a stone well",
+   "an empty village square with an old well at night, one lantern on the ground"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "tap",
+    "tock"
+   ],
+   [
+    3,
+    "answered",
+    "drop"
+   ],
+   [
+    7,
+    "deeper",
+    "riser"
+   ],
+   [
+    9,
+    "drink",
+    "hit"
+   ],
+   [
+    11,
+    "well",
+    "title"
+   ]
+  ]
+ },
+ "f-22-optical-lens-monograph": {
+  "css": [
+   "EB Garamond:ital,wght@0,500;1,500",
+   "Inter:wght@500"
+  ],
+  "mood": "calm",
+  "speed": 0.95,
+  "gap": 0.6,
+  "tail": 2.4,
+  "target": 55,
+  "art": "black and white close-up craft photograph, optical glass lens workshop, old hands, fine dust, soft window light, shallow focus, fine grain, no text, no letters, no watermark",
+  "look": {
+   "font": "EB Garamond",
+   "w": 500,
+   "st": "italic",
+   "col": "#fff",
+   "size": 80,
+   "title": "The man who grinds lenses",
+   "ts": 108,
+   "trans": "fade",
+   "td": 1.1,
+   "fx": [
+    "dust",
+    "grain"
+   ],
+   "gr": 0.1,
+   "words": [
+    [
+     3,
+     "sand",
+     "sand, then finer sand",
+     "b"
+    ],
+    [
+     7,
+     "wavelength",
+     "less than a wavelength of light",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "He begins with a piece of glass as thick as a book.",
+   "It isn't clear yet. It looks like ice on a bad road.",
+   "He presses it on a metal bowl, and turns it. Round, and round.",
+   "Between them, there's wet sand. Then finer sand. Then something finer than flour.",
+   "He doesn't look at it much. He listens.",
+   "When the sound changes, it's time to stop.",
+   "Then he polishes, for hours, with a soft black cloth of pitch.",
+   "The last mistakes are smaller than a wavelength of light. He takes those out by hand.",
+   "He holds it up. For the first time, there's nothing there.",
+   "And through it, everything.",
+   "Somewhere, someone will take a picture of their child with this.",
+   "They'll never think about the glass. He says that's how he knows it's good."
+  ],
+  "pics": [
+   "a thick round block of raw optical glass on a workshop table",
+   "a cloudy rough round glass disc held in two hands",
+   "old hands turning a glass disc on a metal grinding bowl",
+   "wet grey grinding powder around a glass lens, close-up",
+   "side profile of an old craftsman with closed eyes, workshop",
+   "close-up of an old craftsman's ear and grey hair, soft light",
+   "hands polishing a round lens on a dark polishing tool",
+   "a perfect clear lens with thin curved rainbow-like rings, black and white",
+   "an old hand holding up a perfectly clear lens against a window",
+   "a landscape upside down inside a round glass lens",
+   "an old camera on a table by a window, soft light",
+   "an old craftsman smiling slightly in a dark workshop by the window"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "round",
+    "whoosh.long"
+   ],
+   [
+    5,
+    "stop",
+    "tock"
+   ],
+   [
+    8,
+    "nothing",
+    "swell"
+   ],
+   [
+    10,
+    "picture",
+    "snap"
+   ]
+  ]
+ },
+ "f-33-inflatable-ceramic-3d": {
+  "css": [
+   "Fredoka:wght@600",
+   "Inter:wght@500"
+  ],
+  "mood": "warm",
+  "speed": 0.95,
+  "gap": 0.55,
+  "tail": 2.4,
+  "target": 55,
+  "art": "soft puffy inflatable 3D characters, matte ceramic finish, pastel seamless background, rounded shapes, studio light, minimal, no text, no letters, no watermark",
+  "look": {
+   "font": "Fredoka",
+   "w": 600,
+   "col": "#fff",
+   "sh": "rgba(180,60,60,.55)",
+   "sb": 26,
+   "title": "The balloon who feared corners",
+   "ts": 108,
+   "trans": "push",
+   "td": 0.45,
+   "fx": [],
+   "words": [
+    [
+     3,
+     "corner",
+     "CORNER!",
+     "b"
+    ],
+    [
+     8,
+     "pop",
+     "pop?",
+     "c",
+     220
+    ]
+   ]
+  },
+  "lines": [
+   "This is Bo. Bo is round, and careful.",
+   "Bo is afraid of pins. That's normal.",
+   "But Bo is also afraid of tables, and books, and triangles.",
+   "Anything with a corner.",
+   "So he lived in the middle of the room.",
+   "One day, a cube moved in. She had eight corners. She said hello.",
+   "Bo rolled away. She waited. Bo rolled back, a little.",
+   "She said, I'm afraid of stairs. I go down them very badly.",
+   "He laughed so much that he bumped right into her. And nothing went pop.",
+   "It turns out that she was soft, too.",
+   "Now he sits on her, to look out of the window.",
+   "There's a cactus outside. They're thinking about it."
+  ],
+  "pics": [
+   "a puffy inflatable red balloon character with small eyes and tiny feet standing alone looking worried",
+   "a puffy inflatable red balloon character with small eyes and tiny feet hiding from a giant soft puffy pin",
+   "a puffy inflatable red balloon character with small eyes and tiny feet surrounded by a puffy table, a puffy book and a puffy triangle",
+   "a puffy inflatable red balloon character with small eyes and tiny feet looking up at a huge soft puffy cube",
+   "a puffy inflatable red balloon character with small eyes and tiny feet standing exactly in the middle of an empty pastel room",
+   "a friendly puffy pink cube character with small eyes and tiny feet waving",
+   "a puffy inflatable red balloon character with small eyes and tiny feet peeking at a puffy pink cube character from far away",
+   "a puffy pink cube character tumbling down soft puffy stairs",
+   "a puffy inflatable red balloon character with small eyes and tiny feet bumping into a puffy pink cube character, both surprised",
+   "a puffy inflatable red balloon character with small eyes and tiny feet hugging a puffy pink cube character",
+   "a puffy inflatable red balloon character with small eyes and tiny feet sitting on top of a puffy pink cube character beside a round window",
+   "a round puffy green cactus character with small eyes outside a round window, waving"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "pins",
+    "tick"
+   ],
+   [
+    3,
+    "corner",
+    "hit"
+   ],
+   [
+    5,
+    "hello",
+    "pop"
+   ],
+   [
+    8,
+    "bumped",
+    "land"
+   ],
+   [
+    11,
+    "cactus",
+    "coin"
+   ]
+  ]
+ },
+ "f-37-tokyo-risograph-zine": {
+  "css": [
+   "DotGothic16",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.5,
+  "tail": 2.4,
+  "target": 55,
+  "art": "two-colour risograph print, fluorescent pink and blue ink, grainy misregistered texture, narrow Tokyo alley at night, tiny ramen bar, no text, no letters, no watermark",
+  "look": {
+   "font": "DotGothic16",
+   "w": 400,
+   "col": "#fff",
+   "out": "#1d2f8f",
+   "size": 92,
+   "title": "Six stools and a cook",
+   "ts": 120,
+   "trans": "print",
+   "td": 0.8,
+   "fps": 12,
+   "paper": "#f6efe6",
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.1,
+   "words": [
+    [
+     0,
+     "six",
+     "6 stools",
+     "b"
+    ],
+    [
+     4,
+     "eleven",
+     "11 p.m.",
+     "b"
+    ],
+    [
+     11,
+     "seven",
+     "7 stools",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "There are six stools, one cook, and one kind of soup.",
+   "You can touch both walls from the middle.",
+   "The cook is called Ken. He speaks about nine words a night.",
+   "Stool one is a taxi driver. He takes his gloves off to eat.",
+   "At eleven, stool four is always the nurse.",
+   "Stool six wobbles. People who sit on it come back anyway.",
+   "Nobody talks. The soup is loud enough.",
+   "One night in August, there's a seventh person. He's about eight years old.",
+   "He's looking for his father. Stool one stands up so fast that it falls over.",
+   "Ken puts down a small bowl. No charge, he says. That's two of his nine words.",
+   "The next evening, there's a box beside the wall.",
+   "Now there are seven."
+  ],
+  "pics": [
+   "a tiny Japanese ramen bar with six empty stools, night",
+   "a very narrow Tokyo alley at night with small lanterns",
+   "a serious Japanese cook with a headband behind a counter, steam",
+   "a taxi driver with a cap eating noodles at a counter",
+   "a tired nurse eating soup at a small counter, night",
+   "one crooked wooden stool at a counter",
+   "close-up of a bowl of ramen with steam, egg and noodles",
+   "a small boy standing at the door of a tiny ramen bar at night",
+   "a taxi driver hugging a small boy in a tiny bar, a stool on the floor",
+   "a cook placing a small bowl of soup on a counter in front of a child",
+   "a wooden box used as a small stool in a tiny ramen bar",
+   "a tiny ramen bar seen from the alley, seven people inside, warm light"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    2,
+    "nine",
+    "tick"
+   ],
+   [
+    6,
+    "loud",
+    "pop"
+   ],
+   [
+    8,
+    "falls",
+    "hit"
+   ],
+   [
+    9,
+    "bowl",
+    "land.light"
+   ],
+   [
+    11,
+    "seven",
+    "title"
+   ]
+  ]
+ },
+ "a-ps2": {
+  "css": [
+   "Audiowide",
+   "Inter:wght@500"
+  ],
+  "mood": "driving",
+  "speed": 1.03,
+  "gap": 0.4,
+  "tail": 2.4,
+  "target": 55,
+  "art": "early 2000s console video game graphics, low polygon 3D, wet neon night city street, blurry textures, yellow taxi, rain, third person view, no interface, no text, no letters, no watermark",
+  "look": {
+   "font": "Audiowide",
+   "w": 400,
+   "col": "#ffe95a",
+   "out": "#10142a",
+   "size": 84,
+   "title": "ONE LAST FARE",
+   "ts": 130,
+   "trans": "flash",
+   "flash": "#000",
+   "td": 0.25,
+   "cut": 1,
+   "fps": 20,
+   "fx": [
+    "rain",
+    "scan"
+   ],
+   "words": [
+    [
+     0,
+     "mission",
+     "MISSION: LAST FARE",
+     "b"
+    ],
+    [
+     4,
+     "speed",
+     "SPEED 41",
+     "tr"
+    ],
+    [
+     7,
+     "wanted",
+     "TIME 02:10",
+     "tr"
+    ],
+    [
+     11,
+     "passed",
+     "MISSION PASSED",
+     "c",
+     150
+    ]
+   ]
+  },
+  "lines": [
+   "Mission. Take one last fare. Then you can go home.",
+   "An old man gets in. He's holding a cake, on his knees.",
+   "Airport, he says. Fast. But don't drop the cake.",
+   "It's raining. It's always raining in this city.",
+   "Speed, forty-one. The cake moves a little to the left.",
+   "You take the shortcut, through the fish market. Boxes. Sorry. More boxes.",
+   "The cake's fine. The old man isn't.",
+   "Two minutes left. The bridge is going up.",
+   "You don't slow down. This is that kind of game.",
+   "Airport. Doors. An old lady is standing there, with one bag.",
+   "I thought you'd forgotten, she says. He opens the box. It's upside down.",
+   "They eat it with their hands. Mission passed."
+  ],
+  "pics": [
+   "a yellow taxi parked under a neon sign in the rain, low polygon city",
+   "an old man with a big cake box in the back seat of a taxi, low polygon",
+   "a taxi driver looking in the mirror at an old man with a cake",
+   "a wet low polygon city street with neon reflections and rain",
+   "a yellow taxi driving fast on a wet neon street, behind view",
+   "a yellow taxi crashing through cardboard boxes in a night market",
+   "an old man screaming in a taxi holding a cake box high",
+   "a drawbridge opening at night in front of a yellow taxi, city lights",
+   "a yellow taxi flying through the air over an open bridge at night",
+   "an old woman with a suitcase at an airport entrance at night, low polygon",
+   "an old man opening a box with a squashed cake, an old woman laughing",
+   "an old couple and a taxi driver eating cake beside a yellow taxi in the rain"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    0,
+    "mission",
+    "title"
+   ],
+   [
+    5,
+    "boxes",
+    "hit"
+   ],
+   [
+    7,
+    "bridge",
+    "riser"
+   ],
+   [
+    8,
+    "slow",
+    "whoosh.long"
+   ],
+   [
+    11,
+    "passed",
+    "title"
+   ]
+  ]
+ },
+ "s-collage-skill": {
+  "css": [
+   "Special Elite",
+   "Inter:wght@500"
+  ],
+  "mood": "upbeat",
+  "speed": 1.0,
+  "gap": 0.45,
+  "tail": 2.4,
+  "target": 55,
+  "art": "photo collage documentary, cut-out vintage photographs with white edges, old maps, torn paper, tape, Mumbai, warm sepia and red, no text, no letters, no watermark",
+  "look": {
+   "font": "Special Elite",
+   "w": 400,
+   "col": "#fff8e6",
+   "box": "#a8281e",
+   "size": 78,
+   "title": "The men who carry lunch",
+   "ts": 108,
+   "trans": "tear",
+   "td": 0.6,
+   "cut": 1,
+   "fps": 12,
+   "fx": [
+    "grain"
+   ],
+   "gr": 0.07,
+   "words": [
+    [
+     1,
+     "1890",
+     "since about 1890",
+     "b"
+    ],
+    [
+     5,
+     "marks",
+     "colours, letters, numbers",
+     "b"
+    ],
+    [
+     7,
+     "stations",
+     "change here",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "It's ten in the morning, and Mumbai is hungry in advance.",
+   "Since about 1890, these men have carried lunch from kitchens to offices.",
+   "Home food. Your own kitchen, but at your desk.",
+   "A man collects thirty boxes, by bicycle.",
+   "At the station, they're sorted on the ground, very fast.",
+   "There's no app. There are marks on the lid, a few colours, letters and numbers.",
+   "Many of the men left school early. The code was made for that.",
+   "The boxes change hands several times, between trains and stations.",
+   "The train stops for less than a minute. So do they.",
+   "By about one o'clock, the right box is on the right desk.",
+   "Mistakes happen. They're so rare that people have come to study them.",
+   "And in the afternoon, all of it goes home again. Empty."
+  ],
+  "pics": [
+   "a busy Mumbai street collage with old photographs and a map",
+   "a Mumbai lunch delivery man in a white cap and white shirt carrying many steel lunch boxes on a long wooden tray on his head",
+   "hands packing rice and curry into a round steel lunch box, collage",
+   "a Mumbai lunch delivery man in a white cap and white shirt on a bicycle covered with hanging lunch boxes",
+   "many steel lunch boxes sorted on a railway platform by men in white caps",
+   "close-up of round steel lids with small painted coloured marks",
+   "portrait collage of three men in white caps smiling",
+   "a crowded Mumbai local train with men carrying trays of lunch boxes, collage",
+   "men in white caps running on a platform beside a train, collage",
+   "a steel lunch box on an office desk, old photograph collage",
+   "business students with notebooks watching a man in a white cap, collage",
+   "empty steel lunch boxes on a bicycle at sunset, collage"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "carried",
+    "whoosh.short"
+   ],
+   [
+    4,
+    "sorted",
+    "tick"
+   ],
+   [
+    8,
+    "train",
+    "hit"
+   ],
+   [
+    9,
+    "right",
+    "coin"
+   ],
+   [
+    11,
+    "empty",
+    "pop"
+   ]
+  ]
+ },
+ "s-cinematic-skill": {
+  "css": [
+   "Cormorant SC:wght@600",
+   "Inter:wght@500"
+  ],
+  "mood": "focus",
+  "speed": 0.95,
+  "gap": 0.9,
+  "tail": 2.4,
+  "target": 55,
+  "art": "dark cinematic film opening shot, one old lit shop at the end of an empty street, rain, deep shadows, single warm light, 35mm, no text, no letters, no watermark",
+  "look": {
+   "font": "Cormorant SC",
+   "w": 600,
+   "col": "#e9dcc3",
+   "size": 84,
+   "sp": 6,
+   "title": "THE LAST SHOP ON THE STREET",
+   "ts": 86,
+   "trans": "light",
+   "td": 1.1,
+   "fx": [
+    [
+     "rain",
+     0,
+     5
+    ],
+    "grain",
+    "vig"
+   ],
+   "gr": 0.1,
+   "words": [
+    [
+     3,
+     "knock",
+     "11:58",
+     "tl"
+    ],
+    [
+     8,
+     "nineteen",
+     "1974",
+     "b"
+    ],
+    [
+     11,
+     "open",
+     "Chapter one",
+     "b"
+    ]
+   ]
+  },
+  "lines": [
+   "Every shop on this street has closed.",
+   "Except one.",
+   "Inside, an old woman is winding a clock that nobody has asked for.",
+   "Two minutes to midnight. A knock.",
+   "She doesn't look surprised. She looks at the clock.",
+   "A man comes in. His coat is dry.",
+   "I've come for my watch, he says.",
+   "She takes down a box, from the highest shelf. There's dust on everything but that.",
+   "The ticket says, nineteen seventy-four.",
+   "He hasn't changed at all.",
+   "You're late, she says.",
+   "And every clock in the shop starts at once. Open the box."
+  ],
+  "pics": [
+   "an empty dark street in the rain with closed shutters",
+   "one small lit shop at the end of a dark empty street, rain",
+   "an old woman winding a wall clock in a dim shop full of clocks",
+   "a dark shop door with rain on the glass, a shape outside",
+   "close-up of an old woman's eyes, clock light reflected",
+   "a tall man in a long dark coat in a doorway, rain behind him",
+   "close-up of an open gloved hand, waiting, dark",
+   "an old small wooden box on a high shelf in a dark shop",
+   "an old paper ticket on a wooden counter, blurred, warm light",
+   "a man's face half in shadow, calm, dark shop",
+   "an old woman smiling slightly in lamp light behind a counter",
+   "a dark shop full of glowing clocks, a small open box with light inside"
+  ],
+  "cuts": [],
+  "fx": [
+   [
+    1,
+    "one",
+    "drop"
+   ],
+   [
+    3,
+    "knock",
+    "tock"
+   ],
+   [
+    7,
+    "box",
+    "tick"
+   ],
+   [
+    9,
+    "changed",
+    "hit"
+   ],
+   [
+    11,
+    "clock",
+    "swell"
+   ]
+  ]
+ }
+}

@@ -10,6 +10,8 @@ for id in sys.argv[1:]:
     v = s.get("voice", "af_heart"); files = voice.speak(s["lines"], "en", HERE / "cache", voice=v, speed=s.get("speed", .97))
     t, lines, gaps = s.get("lead", .5), [], s.get("gaps", {})
     clips = []
+    if "target" in s and len(files) > 1:                          # spread the pauses so the film is about this long
+        said = sum(len(voice.read(f)) for f in files) / voice.RATE; s["gap"] = min(1.7, max(.35, (s["target"] - t - s.get("tail", 1.6) - said) / (len(files) - 1)))
     for i, (f, text) in enumerate(zip(files, s["lines"])):
         n = len(voice.read(f)) / voice.RATE
         lines.append(dict(s=round(t, 3), e=round(t + n, 3), text=text, words=[[w, round(a + t, 3), round(b + t, 3)] for w, a, b in voice.times(f, text, n)]))

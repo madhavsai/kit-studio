@@ -1,0 +1,109 @@
+{
+ "css": [
+  "Monoton",
+  "Inter:wght@500"
+ ],
+ "mood": "focus",
+ "speed": 0.95,
+ "gap": 0.75,
+ "tail": 2.6,
+ "art": "1980s hand-painted cel anime screenshot, neon pink and deep blue night, soft film bloom, VHS colour, painted background, no text, no letters, no watermark",
+ "look": {
+  "font": "Monoton",
+  "w": 400,
+  "col": "#fff0fa",
+  "sh": "#7a0050",
+  "sb": 30,
+  "title": "LAST TRAIN",
+  "trans": "flash",
+  "flash": "#ff5cb8",
+  "cut": 1,
+  "fps": 12,
+  "fx": [
+   "neon",
+   [
+    "rain",
+    0,
+    5
+   ],
+   "scan",
+   "grain"
+  ],
+  "gr": 0.12,
+  "words": [
+   [
+    11,
+    "morning",
+    "MORNING",
+    "b"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   10,
+   4,
+   5,
+   6,
+   7,
+   8,
+   11,
+   9
+  ],
+  "acts": []
+ },
+ "lines": [
+  "The last train leaves at eleven fifty-two.",
+  "She has one ticket, and nobody to give it to.",
+  "Behind her, the city is still dancing.",
+  "They said they would come together. That was the plan, all summer.",
+  "Then he got a job in another city, and stopped finishing his letters.",
+  "The doors open. The doors wait.",
+  "She counts to ten, and then she counts to ten again.",
+  "So she gets on, and sits by the window, and the city starts to move.",
+  "At the next stop, an old man asks if the seat is free. It is.",
+  "He is going to the sea. He has never seen it.",
+  "I kept meaning to go, he says. For fifty years.",
+  "In the morning, neither has she."
+ ],
+ "pics": [
+  "a small elevated city train station at night in the rain, neon signs reflected on the wet platform",
+  "a young Indian woman with a short black bob and a red jacket standing alone on the wet platform holding a small paper ticket, looking down",
+  "huge neon city skyline at night, glowing signs, rain, elevated roads with light trails",
+  "a young Indian woman with a short black bob and a red jacket and a young man with messy hair laughing on a rooftop at dusk, city below",
+  "open train doors seen from the platform, warm empty carriage inside, rain falling",
+  "extreme close-up of the eyes of a young Indian woman with a short black bob and a red jacket, neon light reflected in them",
+  "a young Indian woman with a short black bob and a red jacket sitting by a train window at night, blurred neon lights passing outside",
+  "a kind old man in a brown coat and hat standing in a night train carriage next to an empty seat",
+  "moonlit sea seen from a night train running along the coast, purple sky",
+  "sunrise over the sea, a young Indian woman with a short black bob and a red jacket and an old man in a brown coat standing on an empty beach, seen from behind, pink sky",
+  "a young man with messy hair writing at a desk at night under a lamp, unfinished letter",
+  "an old man in a brown coat smiling sadly, reflected in a night train window"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   0,
+   "train",
+   "whoosh.long"
+  ],
+  [
+   5,
+   "doors",
+   "tick"
+  ],
+  [
+   9,
+   "sea",
+   "swell"
+  ],
+  [
+   11,
+   "morning",
+   "title"
+  ]
+ ],
+ "target": 55
+}

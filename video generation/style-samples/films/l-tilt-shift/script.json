@@ -1,0 +1,106 @@
+{
+ "css": [
+  "Quicksand:wght@700",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 0.95,
+ "gap": 0.75,
+ "tail": 2.6,
+ "art": "real aerial photograph with tilt-shift miniature effect, tiny people like toys, very shallow depth of field, saturated colours, high angle, no text, no letters, no watermark",
+ "look": {
+  "font": "Quicksand",
+  "col": "#fff",
+  "title": "The tiny flower market",
+  "ts": 130,
+  "trans": "fade",
+  "td": 0.35,
+  "fps": 10,
+  "cut": 1,
+  "fx": [
+   "vig"
+  ],
+  "vg": 0.3,
+  "words": [
+   [
+    3,
+    "four",
+    "4 a.m.",
+    "tl"
+   ],
+   [
+    11,
+    "nine",
+    "9 a.m.",
+    "tl"
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   10,
+   4,
+   5,
+   6,
+   7,
+   8,
+   11,
+   9
+  ],
+  "acts": []
+ },
+ "lines": [
+  "From up here, it is a toy.",
+  "The lorry is a toy. The men lifting the sacks are toys.",
+  "Even the shouting is very small.",
+  "They have been here since four in the morning.",
+  "The tea man has already sold two hundred cups.",
+  "Orange comes in from the left, and yellow from the right.",
+  "A tiny woman ties a garland without looking at her hands.",
+  "A tiny cow tries the breakfast. It is roses.",
+  "Somebody buys one flower. Somebody buys four hundred kilos.",
+  "From up here, it all looks easy.",
+  "You can't hear the prices. You can't feel the cold water on your feet.",
+  "By nine, it is gone. A man sweeps the street, and the dust is orange."
+ ],
+ "pics": [
+  "Indian flower market street from high above, rows of orange and yellow flower heaps, tiny people",
+  "a small colourful Indian lorry being unloaded by tiny men carrying flower sacks",
+  "two tiny flower sellers arguing over a heap of marigolds, seen from above",
+  "a flower market before dawn, lit by bulbs, tiny people, blue light, from above",
+  "baskets of orange marigolds and yellow flowers carried on heads through a crowded lane, from above",
+  "a tiny woman in a pink sari tying a flower garland, sitting between flower heaps, from above",
+  "a cow eating roses from a market stall, tiny people waving arms, from above",
+  "a decorated white car covered in flowers next to a market stall, tiny people, from above",
+  "a wide aerial view of an Indian city with the flower market street glowing orange in the middle",
+  "one tiny man sweeping an empty street with orange petals everywhere, from above",
+  "a tiny tea seller with a kettle among flower sacks and small cups, from above",
+  "tiny barefoot men walking in puddles between flower heaps, from above"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   1,
+   "lorry",
+   "pop"
+  ],
+  [
+   2,
+   "shouting",
+   "tick"
+  ],
+  [
+   7,
+   "roses",
+   "coin"
+  ],
+  [
+   11,
+   "gone",
+   "whoosh.long"
+  ]
+ ],
+ "target": 55
+}

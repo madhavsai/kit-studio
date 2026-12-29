@@ -1,0 +1,122 @@
+{
+ "css": [
+  "Chango",
+  "Inter:wght@500"
+ ],
+ "mood": "upbeat",
+ "speed": 1.0,
+ "gap": 0.6,
+ "tail": 2.6,
+ "art": "1930s black and white cartoon of kitchen objects, the only characters are teapots, cups, spoons and pans with simple round faces and thin bendy arms and legs, no people, no animals, no mice, old film grain, inked outlines, painted grey background, no text, no letters, no watermark",
+ "look": {
+  "font": "Chango",
+  "w": 400,
+  "col": "#f4f0e4",
+  "out": "#111",
+  "frame": "film",
+  "title": "THE DANCING TEAPOT",
+  "ts": 96,
+  "trans": "iris",
+  "td": 1,
+  "fps": 12,
+  "fx": [
+   "scratch",
+   "grain",
+   "vig"
+  ],
+  "gr": 0.2,
+  "vg": 0.6,
+  "size": 96,
+  "acts": [],
+  "words": [
+   [
+    11,
+    "end",
+    "THE END",
+    "c",
+    170
+   ]
+  ],
+  "order": [
+   0,
+   1,
+   2,
+   3,
+   10,
+   4,
+   5,
+   6,
+   7,
+   11,
+   8,
+   9
+  ]
+ },
+ "lines": [
+  "It's midnight in the kitchen!",
+  "The teapot has been standing still all day, and she can't stand it any more.",
+  "One foot goes tap. The other foot goes tap, tap.",
+  "Toot! goes the kettle. He is the band.",
+  "He only knows one song. Luckily, it's a good one.",
+  "Now the cups are up! The spoons are up! The frying pan is on drums!",
+  "The sugar jumps in. Oh dear. Too much tea. He dissolves.",
+  "Don't worry, he says. I'm sweeter this way.",
+  "Then, footsteps! Everybody freeze!",
+  "Nobody breathes. The clock covers its eyes.",
+  "The cook looks around. A teapot. Some cups. How strange. The tea is already hot.",
+  "The end!"
+ ],
+ "pics": [
+  "a 1930s kitchen at night with nobody in it, moonlight through the window, shelves with plain cups and pans, clock at midnight",
+  "one round white teapot with a shy face and thin bendy legs standing alone on a kitchen counter in moonlight",
+  "a round white teapot with a happy face and thin bendy legs dancing on a wooden kitchen table",
+  "a whistling cartoon kettle with a face playing a trumpet, steam notes",
+  "a round white teapot with a happy face dancing in a spotlight on a kitchen counter, music notes, cups watching",
+  "a worried cartoon sugar cube with a face melting in a cup of tea",
+  "a happy cartoon face made in the surface of tea in a cup, winking",
+  "a kitchen shelf of cups with scared faces, a long dark human shadow on the wall behind them",
+  "one worried kitchen candle with a face, lit, standing in a candle holder beside a round white teapot that is standing very still",
+  "a round white teapot, cups and spoons with faces bowing on a small stage with curtains",
+  "a line of cartoon spoons and forks clapping their hands on a shelf",
+  "a cartoon wall clock with a face covering its eyes with its hands"
+ ],
+ "cuts": [],
+ "fx": [
+  [
+   2,
+   "tap",
+   "tick"
+  ],
+  [
+   2,
+   "tap",
+   "tick"
+  ],
+  [
+   3,
+   "toot",
+   "whoosh.short"
+  ],
+  [
+   5,
+   "drums",
+   "hit"
+  ],
+  [
+   6,
+   "jumps",
+   "drop"
+  ],
+  [
+   8,
+   "freeze",
+   "stamp"
+  ],
+  [
+   11,
+   "end",
+   "title"
+  ]
+ ],
+ "target": 55
+}
