@@ -42,3 +42,7 @@ For testing, use a copy: set `KIT_DATA`, `KIT_PORT` and `EDITOR_DATA`, then run 
 ## Shared copy on GitHub
 `python share.py` writes `../kit-studio-share` (private repo github.com/madhavsai/kit-studio); then commit and push from there. It leaves out projects, recordings, keys, the Hop
 styles and other makers' folders, and stops if it finds a key or email. Its front page is `SHARE_README.md`; extra files are in `share-extra/`.
+
+## Styles on the make page (2026-12-31)
+
+The make page and Settings show every library style (`static/style-looks.json`, written by `python style_looks.py`; run it after rebuilding the library). A style gives its colours, type and background to Kit Studio's own diagrams; it doesn't copy the film's drawings. Clicking a style in **Styles** chooses it. Favorites are kept in `data/favorites.json`.

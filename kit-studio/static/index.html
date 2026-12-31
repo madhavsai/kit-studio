@@ -31,6 +31,7 @@
       <label><input type="radio" name="kind" value="course"><b>Course</b><span>Modules of lessons, with reels to promote it</span></label>
     </div>
     <label class="field">What is it about?<textarea id="topic" rows="2" placeholder="For example: how a payment gateway keeps working when one bank is down"></textarea></label>
+    <fieldset><legend>Style</legend><div id="newLook"></div></fieldset>
     <details class="group" id="material"><summary>Use my own material</summary><div class="in">
       <label class="drop" id="drop">
         <input type="file" id="files" multiple accept=".pdf,.docx,.html,.htm,.txt,.md">
@@ -43,7 +44,6 @@
         <label class="field">to page<input id="last" inputmode="numeric" placeholder="Last"></label>
       </div></div></details>
     <fieldset><legend>How much</legend><div id="amount"></div><p id="total" role="status"></p></fieldset>
-    <fieldset><legend>Look</legend><div id="newLook"></div></fieldset>
     <fieldset><legend>Languages</legend><div class="chips" id="newLangs"></div></fieldset>
     <div id="newMore"></div>
     <div class="presets"><label>Preset <select id="preset"></select></label><button type="button" class="quiet" id="dropPreset" hidden>Delete preset</button>

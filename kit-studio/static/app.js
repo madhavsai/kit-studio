@@ -40,7 +40,7 @@ async function route() {
   if (vid !== S.vid || (lang && lang !== S.lang)) { S.video = null; delete S.drawn.vview; }
   S.vid = vid || null; S.lang = lang || S.lang;
   $('new').hidden = !!S.id || styles; $('kit').hidden = !S.id; $('styles').hidden = !styles; $('navStyles').classList.toggle('on', styles);
-  if (styles) { const f = $('styles').firstElementChild; if (!f.src) f.src = f.dataset.src; document.title = 'Styles | Kit Studio'; } else if (!S.id) document.title = 'Kit Studio';
+  if (styles) { const f = $('styles').firstElementChild; if (!f.src) f.src = f.dataset.src; else f.contentWindow.starred?.(); document.title = 'Styles | Kit Studio'; } else if (!S.id) document.title = 'Kit Studio';
   if (changed) { $('kitTitle').textContent = ''; ['doc', 'log', 'vlist', 'vview', 'exports', 'setForm'].forEach(x => $(x).innerHTML = ''); $('approve').hidden = true; $('sayText').value = S.drafts['say-' + S.id] || ''; }
   for (const t of ['plan', 'videos', 'settings', 'sell']) $(t).hidden = t !== S.tab;
   document.querySelectorAll('[data-tab]').forEach(a => { a.href = `#${S.id}/${a.dataset.tab}`; a.classList.toggle('on', a.dataset.tab === S.tab); });
@@ -86,7 +86,7 @@ $('drop').addEventListener('drop', e => { if (e.dataTransfer.files.length) { $('
 /* the form is drawn from the chosen kind's defaults; what you changed yourself is kept when you switch kind */
 function drawNew(from) {
   const kind = $('newForm').elements.kind.value, s = { ...O.all.defaults, depth: 'standard', ...O.all.kinds[kind], ...S.form, ...from, kind };
-  $('amount').innerHTML = AMOUNT[kind](s); $('newLook').innerHTML = looks(s);
+  $('amount').innerHTML = AMOUNT[kind](s); const at = $('newLook').querySelector('.looks2')?.scrollTop || 0; $('newLook').innerHTML = looks(s); sift($('newLook')); $('newLook').querySelector('.looks2').scrollTop = at;
   const open = [...$('newMore').querySelectorAll('details')].map(d => d.open);
   $('newMore').innerHTML = ['content', 'voice', 'captions', 'sound', 'brand'].map((g, i) => group(g, s, open[i])).join('');
   $('total').textContent = total(s);
@@ -111,7 +111,11 @@ $('savePreset').onclick = async () => {
 $('dropPreset').onclick = async () => { const n = $('preset').value; try { await api('presets/' + encodeURIComponent(n), undefined, 'DELETE'); delete O.all.presets[n]; drawPresets(); toast(`Deleted “${n}”.`); } catch (e) { toast(e.message); } };
 /* called by the style library */
 window.kitOptions = () => O.all;
-window.useLook = set => { Object.assign(S.form, set); drawNew(); location.hash = 'new'; toast('Chosen for your next video.'); };
+window.useLook = async set => {
+  Object.assign(S.form, set); drawNew(); location.hash = 'new'; await new Promise(r => setTimeout(r, 60));
+  if (set.theme) { showChosen($('newLook')); window.scrollTo(0, 0); toast(`Style chosen: ${O.all.looks[set.theme].name}`); } else { $('newMore').querySelector('.caps').closest('details').open = true; toast('Captions chosen for your next video.'); }
+};
+window.kitFavorite = setFavorite;
 $('newForm').onsubmit = async e => {
   e.preventDefault(); if ($('newGo').disabled) return;
   const f = new FormData();
@@ -326,9 +330,9 @@ function projectSettings(k) {
   if ($('setForm').contains(document.activeElement) && S.drawn.setForm) return;
   const s = { ...O.all.defaults, ...k.settings };
   put('setForm', [k.id, k.settings], () => `<p class="lead">For every video in this project. To change one video only, ask for it under that video.</p>
-    <fieldset><legend>Look</legend>${looks(s)}</fieldset>${['voice', 'captions', 'sound', 'brand'].map(g => group(g, s, true)).join('')}
+    <fieldset><legend>Style</legend>${looks(s)}</fieldset>${['voice', 'captions', 'sound', 'brand'].map(g => group(g, s, true)).join('')}
     ${k.settings.kind ? group('content', s, false).replace('Content<', 'Content, for scripts not written yet<') : ''}
-    <label class="tick"><input type="checkbox" id="remake" checked> Make the finished videos again with these settings</label><button class="go">Save settings</button>`);
+    <label class="tick"><input type="checkbox" id="remake" checked> Make the finished videos again with these settings</label><button class="go">Save settings</button>`) && (sift($('setForm')), showChosen($('setForm')));
 }
 $('setForm').onsubmit = e => {
   e.preventDefault();

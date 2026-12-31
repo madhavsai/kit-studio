@@ -61,10 +61,11 @@ MATERIAL:
 {source}"""
 
 
-def _settings_help():
-    rows = {"theme": options.THEMES, "captions": options.CAPTIONS, "voice": options.VOICES, "pause": list(options.PAUSES), "music": {k: v[0] for k, v in sound.MOODS.items()},
+def _settings_help(said):
+    rows = {"theme": options.themes_for(said), "captions": options.CAPTIONS, "voice": options.VOICES, "pause": list(options.PAUSES), "music": {k: v[0] for k, v in sound.MOODS.items()},
             "music_volume": list(sound.VOLUME), "fx": sound.FX}
     out = [f'  "{k}": ' + (", ".join(f"{a} ({b})" for a, b in v.items()) if isinstance(v, dict) else ", ".join(v)) for k, v in rows.items()]
+    out[0] += ", or the number of any style in the library, such as \"57\""
     return "\n".join(out + ['  "speed": 0.75-1.3 (0.97 is normal)', '  "captions_wide": true or false (captions on widescreen videos too)', '  "accent", "marker": "#rrggbb" or "" for the look\'s own',
                             '  "handle": short text such as @name shown on the video, or ""', '  "logo": true or false', '  "quality": 720, 1080 or 2160', '  "fps": 30 or 60'])
 
@@ -98,6 +99,8 @@ def log(kid, vid):
 
 def _merge(own, change):
     """Settings after a change, made safe; what didn't come out valid stays as it was."""
+    if "theme" in change and not options.find_theme(change["theme"]):
+        change = {k: v for k, v in change.items() if k != "theme"}
     ok = options.clean({k: options.get(own, k) for k in HOW} | change | {"kind": "youtube"})
     return {k: ok[k] for k in change if k in HOW}
 
@@ -110,7 +113,7 @@ def run(kid, vid, lang, said, say):
     book, have = log(kid, vid), files(kid)
     slim = [{"scene": i, "kind": x["kind"], "title": x["title"], **({"shows": x["draw"][:200]} if x.get("draw") else {}), "beats": [b["say"] for b in x["beats"]]} for i, x in enumerate(s["scenes"])]
     now = kit["settings"] | own
-    r = ask(EDIT.format(settings=_settings_help(), roles=", ".join(f"{k} ({v})" for k, v in sound.SAID.items()), langs=", ".join(f"{k} {v}" for k, v in core.LANGS.items()),
+    r = ask(EDIT.format(settings=_settings_help(said), roles=", ".join(f"{k} ({v})" for k, v in sound.SAID.items()), langs=", ".join(f"{k} {v}" for k, v in core.LANGS.items()),
                         title=s["title"], form="vertical short" if s["form"] == "short" else "widescreen", seconds=maker.status(kid, vid, lang).get("seconds") or "?",
                         now=json.dumps({k: options.get(now, k) for k in HOW}), thumb=json.dumps(st["thumb"], ensure_ascii=False), files=", ".join(have) or "none",
                         script=json.dumps(slim, ensure_ascii=False), history="\n".join(f'{m["who"]}: {m["text"]}' for m in book["log"][-8:]) or "nothing yet", said=said), SMART, 0.2)
@@ -190,7 +193,7 @@ def run(kid, vid, lang, said, say):
                 n = op.get("scene")
                 t["scene"] = next((i for i, x in enumerate(s["scenes"]) if isinstance(n, int) and 0 <= n < len(keep) and x is keep[n]), None)
                 t["image"] = op["image"] if op.get("image") in have else None
-                t["theme"] = op["theme"] if op.get("theme") in options.THEMES else None
+                t["theme"] = options.find_theme(op.get("theme"))
                 t["marker"] = op["marker"] if re.fullmatch(r"#[0-9a-fA-F]{6}", str(op.get("marker") or "")) else None
                 st["thumb"], drew = t, True
             elif kind == "use_file":

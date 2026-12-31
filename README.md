@@ -47,7 +47,7 @@ Every change can be undone.
 Talk to a tutor that explains your course using the course's own diagrams.
 
 ### 8. Pick a look by its number
-Open **Styles**. Every style has a number, a picture, a short description and a script idea that suits it.
+Open **Styles**. Every style has a number, a picture, a short description and a script idea that suits it. Click a style to choose it for your next video, and press its star to keep it in Favorites. The same list, with search, is on the **What do you want to make?** page. Your video gets the style's colours, lettering and background on Kit Studio's own diagrams.
 
 | Numbers | What they are |
 |---|---|

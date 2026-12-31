@@ -7,6 +7,9 @@ import core
 import sound
 
 LOOKS = json.loads((core.HERE / "static" / "looks.json").read_text(encoding="utf-8"))
+_LIB = core.load(core.HERE / "static" / "style-looks.json", {"styles": {}, "same": {}})      # every style of the library, made by style_looks.py
+OWN = set(LOOKS)                                                   # Kit Studio's own looks; the rest come from the library
+LOOKS = _LIB["styles"] | LOOKS
 THEMES = {k: v["name"] for k, v in LOOKS.items()}
 CAPTIONS = {"off": "No captions", "plain": "Match the look", "hormozi": "Hormozi pop", "minimal": "Clean minimal", "neon": "Neon karaoke",
             "editorial": "Editorial serif", "boldbox": "Bold word box", "mono": "Mono tech"}
@@ -37,6 +40,27 @@ LATER = ("audience", "depth", "tone", "hook", "cta", "recap", "quiz", "notes", "
          "captions", "captions_wide", "music", "music_volume", "fx", "quality", "fps", "keep_english")   # what can still be changed once a project exists
 
 
+def find_theme(v):
+    """A look by its key, its number in the style library ("57" or "style 57") or its name."""
+    if v in LOOKS:
+        return v
+    v = str(v or "").strip().lower()
+    n = re.fullmatch(r"(?:style|number|no\.?|#)?\s*(\d{1,4})", v)
+    if n:
+        return next((k for k, x in LOOKS.items() if x.get("num") == int(n[1])), None)
+    plain = lambda t: re.sub(r"^\d+\.\s*", "", t.lower())
+    return next((k for k, x in sorted(LOOKS.items(), key=lambda i: i[0] not in OWN) if v and plain(x["name"]) == plain(v)), None)
+
+
+def themes_for(said):
+    """The looks to offer when a video is changed by prompt: our own, and the styles whose number or name was mentioned."""
+    nums = {int(n) for n in re.findall(r"(?:styles?|looks?|number|no\.?|#)\s*#?(\d{1,4})", said.lower())}
+    said = " " + re.sub(r"[^a-z0-9]+", " ", said.lower()) + " "
+    common = {"style", "look", "video", "with", "from", "that", "this", "make", "more", "like", "into", "motion", "explainer", "reel", "change", "text", "word", "words", "the", "and"}
+    hit = lambda x: x.get("num") in nums or any(f" {w} " in said for w in re.findall(r"[a-z0-9]{4,}", x["name"].lower()) if w not in common)
+    return {k: x["name"] for k, x in LOOKS.items() if k in OWN or hit(x)}
+
+
 def get(s, k):
     v = s.get(k)
     return DEFAULTS.get(k) if v is None else v
@@ -54,7 +78,7 @@ def clean(s):
     text = lambda k, n: " ".join(str(s.get(k) or "").split())[:n]
     colour = lambda k: s[k].lower() if re.fullmatch(r"#[0-9a-fA-F]{6}", str(s.get(k) or "")) else ""
     kind = pick("kind", KINDS, None)
-    out = {"audience": text("audience", 200), "depth": pick("depth", DEPTHS, "standard"), "theme": pick("theme", THEMES, "light"),
+    out = {"audience": text("audience", 200), "depth": pick("depth", DEPTHS, "standard"), "theme": find_theme(s.get("theme")) or "light",
            "languages": [x for x in s.get("languages") or [] if x in core.LANGS] or ["en"], "notes": str(s.get("notes") or "").strip()[:2000],
            "keep_english": text("keep_english", 500), "minutes": num("minutes", 1, 180), "shorts": num("shorts", 1, 20)}
     if kind is None and s.get("form"):                       # a project from before the three kinds
@@ -102,6 +126,9 @@ def writer_notes(s):
         out.append("TONE: " + TONES[get(s, "tone")][1])
     if HOOKS[get(s, "hook")][1]:
         out.append("OPEN WITH: " + HOOKS[get(s, "hook")][1] + ".")
+    style = LOOKS.get(get(s, "theme"), {})
+    if style.get("note"):
+        out.append(f"THE PICTURES ARE IN THIS STYLE: {re.sub(r'^[0-9]+[.] |[(].*?[)]', '', style['name']).strip()}. {style['note']} Let the wording and mood suit it, but stay on the topic. Never mention the style, its sample film or any channel.")
     if s.get("kind") and s.get("notes"):
         out.append("THE PERSON MAKING THIS ALSO SAID: " + s["notes"])
     return "\n".join(out)
@@ -111,7 +138,25 @@ def for_page():
     """What the settings forms need to draw themselves."""
     names = lambda d: {k: v[0] if isinstance(v, tuple) else v for k, v in d.items()}
     return {"defaults": DEFAULTS, "kinds": KINDS, "themes": THEMES, "captions": CAPTIONS, "voices": VOICES, "tones": names(TONES), "hooks": names(HOOKS),
-            "depths": DEPTHS, "looks": LOOKS, "music": names(sound.MOODS), "fx": sound.FX, "later": LATER, "languages": core.LANGS}
+            "depths": DEPTHS, "looks": LOOKS, "own_looks": [k for k in LOOKS if k in OWN], "same": _LIB["same"], "favorites": favorites(), "music": names(sound.MOODS), "fx": sound.FX, "later": LATER, "languages": core.LANGS}
+
+
+# ---------------------------------------------------------------- favourite styles, by their id in the style library
+FAVORITES = core.DATA / "favorites.json"
+
+
+def favorites():
+    return core.load(FAVORITES, [])
+
+
+def favorite(key, on):
+    """Newest first. A library style that is one of our own looks is kept under the look's key, so both places show the same star."""
+    key = _LIB["same"].get(key, key)
+    if on and not (key in LOOKS or re.fullmatch(r"[\w.-]{1,80}", str(key or ""))):
+        raise ValueError("That style isn't in the library.")
+    with core.lock("favorites"):
+        core.save(FAVORITES, ([key] if on else []) + [k for k in favorites() if k != key])
+    return favorites()
 
 
 # ---------------------------------------------------------------- saved sets of settings

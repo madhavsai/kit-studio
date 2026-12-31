@@ -132,6 +132,14 @@ def save_preset(body: dict):
         raise HTTPException(400, str(e))
 
 
+@app.post("/api/favorites")
+def set_favorite(body: dict):
+    try:
+        return {"favorites": options.favorite(body.get("id"), bool(body.get("on")))}
+    except ValueError as e:
+        raise HTTPException(400, str(e))
+
+
 @app.delete("/api/presets/{name}")
 def drop_preset(name: str):
     options.delete_preset(name)

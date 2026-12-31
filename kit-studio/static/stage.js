@@ -3,22 +3,22 @@
 const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
 const ease = t => (t = clamp(t), t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 const OUT = 1.15;                                    // after the last words the camera pulls back to the whole picture
-let D = null, SC = [], CAP = null;
+let D = null, SC = [], CAP = null, FIT = false;
 const google = f => 'https://fonts.googleapis.com/css2?' + f.map(n => 'family=' + n.replace(/ /g, '+')).join('&') + '&display=block';
 
 /* the look: colours, type and background. Shared by the video and the thumbnail */
 async function look(d) {
-  const all = await (await fetch('/looks.json')).json(), th = structuredClone(all[d.theme] || all.light), root = document.documentElement.style;
+  const all = { ...(await (await fetch('/style-looks.json')).json()).styles, ...await (await fetch('/looks.json')).json() }, th = structuredClone(all[d.theme] || all.light), root = document.documentElement.style;
   if (d.accent) th.accent = d.accent;
   if (d.marker) th.marker = d.marker;
   for (const k of ['bg', 'ink', 'soft', 'marker', 'panel', 'line', 'accent']) root.setProperty('--' + k, th[k]);
   const rest = "'Anek Latin','Anek Devanagari','Anek Telugu','Anek Tamil','Anek Kannada','Anek Malayalam','Anek Bangla','Anek Gujarati',sans-serif";
   root.setProperty('--type', `'${th.font}',${rest}`); root.setProperty('--head', `'${th.head}',${rest}`);
   root.setProperty('--on-marker', parseInt(th.marker.slice(1, 3), 16) * .3 + parseInt(th.marker.slice(3, 5), 16) * .59 + parseInt(th.marker.slice(5, 7), 16) * .11 > 140 ? '#111111' : '#ffffff');
-  document.documentElement.dataset.texture = th.texture || '';
+  document.documentElement.dataset.texture = th.texture || ''; document.body.style.background = th.back || ''; FIT = !!th.fit;
   const own = [...new Set([th.font, th.head])].filter(f => f !== 'Anek Latin');
   for (const f of own) {                              // each family on its own: not every one has every weight
-    for (const w of ['400;600;700;800', '400;500;600;700', '400;700', '400']) if (await css(google([`${f}:wght@${w}`]))) break;
+    for (const w of ['400;600;700;800', '400;500;600;700', '400;700', '400', '700', '300;700', '500', '800', '900']) if (await css(google([`${f}:wght@${w}`]))) break;
     await Promise.all(['400', '600', '700', '800'].map(w => document.fonts.load(`${w} 40px '${f}'`, 'Aa')));
     if (!document.fonts.check(`400 40px '${f}'`)) throw new Error(`The font ${f} could not be loaded. Is the internet on?`);
   }
@@ -68,9 +68,15 @@ async function load(data) {
       el.innerHTML = '<div class="big"><b></b><u></u><i></i></div>';
       el.querySelector('b').textContent = s.title; el.querySelector('i').textContent = s.sub || ''; shrink(el.firstChild, 0.55);
     }
+    if (FIT) heading(el.querySelector('h1'));
     SC.push(o);
   }
   return { total: D.total, notes: SC.map((o, i) => o.font && o.font < (D.fmt === '9x16' ? 20 : 15) ? i : -1).filter(i => i >= 0) };
+}
+/* a style can bring very wide or tall type: its headings get smaller until they stay clear of the drawing */
+function heading(h) {
+  if (!h) return; const most = D.fmt === '9x16' ? 162 : 84;
+  for (let f = parseFloat(getComputedStyle(h).fontSize); f > 24 && (h.scrollHeight > most || h.scrollWidth > h.clientWidth + 2); f -= 2) h.style.fontSize = f + 'px';
 }
 function shrink(box, least = 0.6) {                  // long text gets smaller instead of running off the screen
   const kids = [...box.querySelectorAll('b,i,div')], base = kids.map(k => parseFloat(getComputedStyle(k).fontSize));
